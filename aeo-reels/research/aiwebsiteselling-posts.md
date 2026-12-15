@@ -171,3 +171,36 @@ Carousels have no view count, so they sit at the bottom, sorted by likes.
 | Six formats, roughly equal | **Objection quotes dominate** (20 of 77). NEVER/STOP is the second pillar |
 | Funnel CTA = the bio's Skool "free if you join today" | CTA = **comment keyword**, "Web" by default. The big comment spikes come from **named free assets** (cold DM, prompt packs) |
 | A steady account | A **3-week-old** account posting ~4×/day. Growth comes from volume plus a handful of breakouts |
+
+---
+
+## Inside his top reels (frames every ~8 s)
+
+He has an audio track on every reel, and the on-screen words appear phrase by phrase in spoken rhythm, so it's almost certainly a **voiceover with matching kinetic type**. There's no face anywhere.
+
+**#1 "NEVER" (90 s, 58K).** Hook, then problem, a story, a diagnosis, three numbered fixes, a reframe, a contrast, and the CTA:
+1. 0–5 s: **NEVER** in brackets, then "show your client a website" builds word by word.
+2. ~7 s: "You're letting someone **who knows nothing**" judge it (avatar + "?").
+3. ~14–22 s: a story. "Imagine you've built…" a landscaper site in a phone mock. Owner bubbles: "I don't really like the green." "Can we make it blue?"
+4. ~31 s: the diagnosis. "you presented your website **as a piece of art** instead of **a business solution**" (the key phrase in a dark pill).
+5. ~40–50 s: numbered fixes on the **same phone mock**: **01 Reviews** *build trust first* → … → **03 Booking button**, each highlighting a block of the site.
+6. ~60 s: reframe. "You're no longer just showing them something ~~beautiful~~."
+7. ~70 s: price tag prop, "it's much easier to understand why you're [worth it]".
+8. ~80 s: contrast. "Present it as a *Design* → judged on **taste** / as a **Business solution** → judged on [results]".
+9. ~87 s: CTA card. "Want to sell websites for **thousands**, ~~not competing with cheap designers~~", with "comment 'Web'" typing into a comment box.
+
+**#2 "Referral objection" (59 s, 35K)** is a **13-chapter** reel. There's a "N / 13" counter top right and a running note card bottom left ("Business owner says:", "What most designers believe", "Demand already exists"). The flow:
+1. The objection ("We don't need a website. All our clients come from referrals.").
+2. What most designers think.
+3. An analogy: "imagine a friend recommends a dentist… what's the first thing you do?"
+4. A flow diagram: Referral → Search → Website → Client.
+5. "a website doesn't just…"
+6. CTA "want to close more high-paying web design clients?" with a comment box.
+
+**#4 "Steal this cold DM" (79 s, 30K, 568 comments)** goes: "the crazy part?" → "Most web designers make cold outreach WAY TOO complicated." → "Here's the exact message", a LinkedIn chat with "Hey, do you have a website?" → "this is where it gets interesting", with reply notifications ("No time") → "I'm not forcing a ~~sales pitch~~, I'm having a [conversation]" → "You don't need…" → CTA "Want my entire cold DM strategy? comment 'LINKEDIN'".
+
+**Shared rules:**
+- One idea per screen, and each screen builds word by word.
+- **One prop carries the whole reel**: the same phone or site comes back for every numbered step.
+- A strikethrough on the wrong word.
+- The **last screen is always the CTA card with the keyword typing into a comment box.**

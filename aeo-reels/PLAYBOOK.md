@@ -83,8 +83,9 @@ Type: **Inter Tight 800** for statements, **Instrument Serif Italic** for setup 
 | `ThreeCompetitors` | Process step | 12 s | AI answer that names 2 competitors and not your client: "That's the pitch." |
 | `Packages` | Pricing ladder | 12 s | $750 audit / $2,500 setup / $900 monthly, each with a screenshot-able deliverable |
 | `SearchBoxMorph` | Reframe / the shift | 11 s | "roofer tampa" becomes a full question, and ten links collapse into one answer |
+| **`NeverSellSeoLong`** | **His #1 reel's beat map**: hook → problem → client story → diagnosis → 01/02/03 on one phone mock → reframe → SEO-vs-AEO contrast → "comment AEO" CTA | **80 s** | "You're selling being named" plus a free AI-visibility test as the comment-keyword offer. Silent; needs a voiceover to match his |
 
-All business names are made up. Prices are on-screen examples and labeled as such.
+The short four are hooks and payoffs. `NeverSellSeoLong` is the template for full-length reels (see "Inside his top reels" in the research file). All business names are made up. Prices are on-screen examples and labeled as such.
 
 ```bash
 cd aeo-reels
