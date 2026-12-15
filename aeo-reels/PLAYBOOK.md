@@ -2,7 +2,7 @@
 
 Goal: run the same content and funnel model as @aiwebsiteselling, pointed at AEO (getting businesses named in AI answers) instead of AI-built websites, with a sharper look and stronger motion.
 
-> **What this analysis is based on.** One screenshot of his profile (bio, highlights, the first six grid posts) plus his public Skool page (see `SKOOL-SETUP.md`). Instagram only shows posts to signed-in visitors, so the full 89-post pass needs a session on your own computer using your Chrome. The patterns below come from those six posts, so treat them as a first read.
+> **What this analysis is based on.** All 89 of his posts, read one by one in a signed-in Chrome on Dec 14 2026 (views, likes, comments, length, cover hook, caption), plus his public Skool page. Every post is in `research/aiwebsiteselling-posts.md` (raw data: `.tsv`). His story highlights were not opened, because that would list our account as a viewer.
 
 ---
 
@@ -25,15 +25,23 @@ Goal: run the same content and funnel model as @aiwebsiteselling, pointed at AEO
 - **Series chrome:** a small "$ W ✓" icon strip in the top left, so every post reads as part of one series.
 - **Motion:** simple pops, slides and draw-on X marks. Short clips that loop.
 
-### Hook formats seen (6 posts)
-1. **Contrarian "NEVER":** "NEVER show your client a website"
-2. **Reframe:** "you're turning their existing referrals into paying clients"
-3. **Pricing ladder:** $1,500 / $2,500 / $5,000, "Every package needs REAL value", with a vague $3,999 tier crossed out
-4. **From zero:** "Here's exactly how I'd start from zero"
-5. **Authority compression:** "7 years of selling websites in 60 seconds"
-6. **Process step:** "I'd visit their 3 biggest competitors and compare"
+### What actually performs (all 89 posts)
+His account is **3 weeks old** (first post Nov 23) and posts **~4 times a day**: 77 reels, 12 carousels. The median reel gets 3.2K views, and a handful of breakouts (58K, 35K, 34K, 30K) carry the growth.
 
-Each one is a single idea, about 6–15 seconds long, and can be saved or screenshotted. Most are "what I'd do" first person, which teaches without lecturing.
+| Format | Reels | Median views | Best | Example cover |
+|---|---|---|---|---|
+| Contrarian **NEVER / STOP** | 12 | 3.9K | **58.4K** | "NEVER" alone in corner brackets |
+| Personal result / "steal this" | 7 | 3.8K | 29.7K | "I sent 7 DMs. I got 1 high-paying client" |
+| A vs B | 6 | 3.5K | 15.7K | "Two web designers. $500 vs ???" |
+| **Objection quote** (his workhorse) | 20 | 3.3K | 35.3K | "Your client says: 'We get all our clients from Instagram.'" |
+| Big number | 11 | 2.8K | 20.6K | "A web designer spends **6 hours**…" |
+| Authority compression | 2 | 5.5K | 8.8K | "7 years of selling websites in 60 seconds" |
+| Slow word build on blank paper | ~19 | 2.8K | 8.0K | "Try selling the…" (weakest: nothing on screen in second 1) |
+
+**Three corrections to the first read:**
+1. **Length.** His reels run **50–116 s (median 81 s)**, not 6–15 s. The cover is a hook card, and the body is a full teach-through, sometimes numbered ("2/13").
+2. **The CTA is a comment keyword, not the bio.** 70 of 89 captions say *"If you want to learn how to [outcome], comment 'Web' below."* That gets ~29 comments per post. The two posts that offer a **named free asset** ("comment LINKEDIN" for his cold DM) got **568 and 205 comments**, and his free prompt-pack carousels got 232 and 331. Named asset beats "join my community" by 5–20×.
+3. **Frame chrome.** Every reel uses the same set of parts: a 3-icon topic chip at the top, corner brackets around the key word, a strikethrough on the wrong word, a barcode plus a small "Pricing Problem —" note card at the bottom, and a 3D green tube drifting in from a corner.
 
 ---
 
@@ -42,6 +50,8 @@ Each one is a single idea, about 6–15 seconds long, and can be saved or screen
 | Keep | Raise |
 |---|---|
 | One idea per reel, first-person "what I'd do" | Every reel ends on a **proof object** the viewer can copy (an AI answer, a test, a price sheet) |
+| Hook card in second 1, then a **60–90 s** teach-through | Our 11–12 s cuts become the **hook + payoff** of longer reels. Never open on a blank or slow build |
+| "Comment [word]" CTA in every caption | Default keyword **AEO**. Each week, one post offers a **named free asset** ("comment TEST" for the free AI-visibility test, "comment PROMPTS" for the prompt pack) |
 | Paper background, mixed serif and sans | **Nocturne Signal** palette: more contrast, one loud accent used only for the payoff |
 | Flat UI props | AEO-native props: AI answer cards that type live, search box to question morph, "named / not named" verdicts |
 | Series chrome | A citrus **AEO** chip, the handle, and a **progress bar** (lifts completion rate on loops) |
@@ -134,6 +144,6 @@ To change the handle or series name, edit `HANDLE` / `SERIES` in `src/lib/theme.
   - ↓ Skool community (free while we're in beta)
 - **Highlights:** Start Here · Free Tests · Pricing · Results · Skool
 - **Pin:** `NeverSellSeo`, `ThreeCompetitors`, `Packages`
-- **Cadence:** 1 reel a day from the formats above. Each format comes back about every 6 days, so the grid stays varied.
+- **Cadence:** he does ~4 a day. Start at **2 a day** (one objection quote, one NEVER / result / A-vs-B) plus a give-away carousel every 2–3 days. Ramp up once a batch can be rendered in one sitting.
 
 See `SKOOL-SETUP.md` for the community.
