@@ -1,0 +1,190 @@
+{
+ "id": "w62-years-in-60",
+ "title": "Years of selling websites, in 60 seconds",
+ "tag": "FIRST CLIENT",
+ "keyword": "CLIENT",
+ "caption": "Seven lessons most web designers learn the slow way: niche, outcomes, price, the right question, free fixes, care plans and contracts. Save this and do them in order. Comment CLIENT for the first-client roadmap.",
+ "beats": [
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "What takes most designers",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "years to learn.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "60 seconds.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "Here's what takes most web designers years of mistakes to learn. In about sixty seconds."
+  },
+  {
+   "k": "bignum",
+   "value": "1",
+   "label": [
+    {
+     "t": "Pick"
+    },
+    {
+     "t": "one niche.",
+     "style": "hl"
+    }
+   ],
+   "vo": "One. Pick one kind of business. Roofers, dentists, whatever. Sell to everyone and nobody remembers you."
+  },
+  {
+   "k": "strike",
+   "pre": "Two. Stop selling",
+   "struck": "design.",
+   "post": [
+    {
+     "t": "Sell"
+    },
+    {
+     "t": "phone calls.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Two. Stop selling design. Sell phone calls, bookings and jobs. That's what owners pay for."
+  },
+  {
+   "k": "versus",
+   "top": "Three",
+   "a": {
+    "label": "$500 sites",
+    "sub": "picky clients, no margin"
+   },
+   "b": {
+    "label": "$3,000 sites",
+    "sub": "serious owners, real time"
+   },
+   "vo": "Three. Cheap sites attract the hardest clients. Five hundred dollar buyers argue about everything. Three thousand dollar buyers want results and let you work."
+  },
+  {
+   "k": "quote",
+   "who": "Four. On every call, ask",
+   "text": "“What's a new customer worth to you?”",
+   "vo": "Four. On every call, ask what a new customer is worth. Then your price makes sense on its own."
+  },
+  {
+   "k": "dm",
+   "app": "Instagram DM",
+   "from": "Four Seasons Roofing",
+   "lines": [
+    "Your site has no call button on mobile.",
+    "I mocked up a fix.",
+    "Want to see it?"
+   ],
+   "vo": "Five. Lead with a free fix, not a pitch. Point out one real problem and show a quick mockup."
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "The build",
+     "price": "$3,000",
+     "items": [
+      "5 pages",
+      "Call and quote buttons"
+     ]
+    },
+    {
+     "name": "Care plan",
+     "price": "$150/mo",
+     "items": [
+      "Hosting and edits",
+      "Monthly call report"
+     ],
+     "pick": true
+    }
+   ],
+   "vo": "Six. Always add a monthly care plan. One time projects keep you hunting forever. Monthly plans stack up."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Seven."
+    },
+    {
+     "t": "In writing",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "50% deposit up front",
+    "Two rounds of edits",
+    "A clear launch date"
+   ],
+   "vo": "Seven. Put it in writing. Half up front, two rounds of edits, and a launch date. That alone saves you weeks of back and forth."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "None of this is",
+       "style": "muted"
+      },
+      {
+       "t": "talent.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "It's"
+      },
+      {
+       "t": "order.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "None of this takes talent. It's just doing things in the right order."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "first-client roadmap?",
+   "sub": "all 7 steps, in order",
+   "keyword": "CLIENT",
+   "vo": "Want the whole thing as a roadmap? Comment client and I'll send it."
+  }
+ ],
+ "dur": [
+  4.89,
+  7.82,
+  6.27,
+  9.47,
+  5.95,
+  5.94,
+  6.6,
+  7.58,
+  3.39,
+  3.22
+ ]
+}

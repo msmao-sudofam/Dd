@@ -1,0 +1,142 @@
+{
+ "id": "w15-same-site-same-client",
+ "title": "Same site, same client, two outcomes",
+ "tag": "WEB DESIGN SALES",
+ "keyword": "OFFER",
+ "caption": "Send a link and you get opinions about colors. Hand over a plan tied to the owner's own goal, with a guarantee, and you get a decision.\n\nComment OFFER and I'll send my offer template with the guarantee wording.",
+ "beats": [
+  {
+   "k": "versus",
+   "top": "Same site. Same client.",
+   "a": {
+    "label": "Designer 01",
+    "sub": "sends a link"
+   },
+   "b": {
+    "label": "Designer 02",
+    "sub": "sends an offer"
+   },
+   "vo": "Two designers. Same website. Same client. One gets a maybe. The other gets paid. The only difference is how they hand it over."
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Bayview Family Law",
+   "lines": [
+    "Hi! Here's the new site design:",
+    "bayview-demo.com",
+    "Let me know what you think!"
+   ],
+   "vo": "Designer one sends this. Here's the new design, let me know what you think. Now the owner judges colors, fonts, the photo of the building."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“Can the blue be darker?”"
+    },
+    {
+     "who": "The owner",
+     "text": "“My partner liked the old one.”"
+    }
+   ],
+   "vo": "So the feedback is all taste. Can the blue be darker? My partner liked the old one. Two weeks of revisions, and no decision."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Designer 02 starts with",
+       "style": "muted"
+      }
+     ],
+     "size": 60
+    },
+    {
+     "parts": [
+      {
+       "t": "their goal.",
+       "style": "hl"
+      }
+     ],
+     "size": 104
+    }
+   ],
+   "vo": "Designer two starts with the goal the owner gave on the first call. More consultations from people searching for a family lawyer nearby."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Then shows"
+    },
+    {
+     "t": "three things",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Where the consult button is",
+    "What a stranger sees first",
+    "How calls get counted"
+   ],
+   "numbered": true,
+   "vo": "Then shows three things. Where the consult button sits. What a stranger sees in the first five seconds. And how every call gets counted."
+  },
+  {
+   "k": "quote",
+   "who": "Then the offer",
+   "text": "“If consult calls don't go up in 90 days, I keep working on it free.”",
+   "vo": "Then the offer. If consultation calls don't go up in ninety days, I keep working on it for free until they do."
+  },
+  {
+   "k": "strike",
+   "pre": "The owner stops judging",
+   "struck": "the design.",
+   "post": [
+    {
+     "t": "And judges"
+    },
+    {
+     "t": "the plan.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Now the owner stops judging the design. They judge the plan. And a plan with a guarantee is easy to say yes to."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "a link",
+    "sub": "gets opinions"
+   },
+   "b": {
+    "label": "an offer",
+    "sub": "gets a decision"
+   },
+   "vo": "A link gets opinions. An offer gets a decision."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "offer template?",
+   "sub": "goal, plan, guarantee",
+   "keyword": "OFFER",
+   "vo": "Want my offer template, with the guarantee wording? Comment offer."
+  }
+ ],
+ "dur": [
+  7.14,
+  10.03,
+  7.28,
+  7.31,
+  8.84,
+  7.17,
+  6.73,
+  3.1,
+  3.3
+ ]
+}

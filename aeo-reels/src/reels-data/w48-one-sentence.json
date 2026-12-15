@@ -1,0 +1,167 @@
+{
+ "id": "w48-one-sentence",
+ "title": "The sentence that makes you sound new",
+ "tag": "OFFERS",
+ "keyword": "OFFER",
+ "caption": "“I can build whatever you need” sounds helpful and lands as no expertise. Experts prescribe: who you help, the problem you fix, what you'd do first. Comment OFFER and I'll send my free offer template.",
+ "beats": [
+  {
+   "k": "quote",
+   "who": "You say",
+   "text": "“I can build whatever you need.”",
+   "sub": [
+    {
+     "t": "and the pitch quietly dies",
+     "style": "muted"
+    }
+   ],
+   "vo": "There's one sentence that makes you sound like a beginner instantly. I can build whatever you need."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "You mean",
+       "style": "muted"
+      },
+      {
+       "t": "flexible.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "They hear",
+       "style": "muted"
+      },
+      {
+       "t": "no expertise.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "You mean it as flexible and helpful. The owner hears, this person has no idea what I need either."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“What do you think we need?”"
+    },
+    {
+     "who": "You",
+     "text": "“Whatever you want!”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“…okay, I'll think about it.”"
+    }
+   ],
+   "vo": "Watch how it plays out. They ask, what do you think we need? You say, whatever you want. And they leave to think about it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Experts",
+       "style": "muted"
+      },
+      {
+       "t": "prescribe.",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Beginners",
+       "style": "muted"
+      },
+      {
+       "t": "take orders.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Experts prescribe. Beginners take orders. A doctor doesn't ask what medicine you'd like."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Say this instead"
+    }
+   ],
+   "items": [
+    "Who you help",
+    "The one problem you fix",
+    "What you'd do first"
+   ],
+   "numbered": true,
+   "vo": "Replace it with three things. Who you help. The one problem you fix for them. And what you'd do first for this business."
+  },
+  {
+   "k": "quote",
+   "who": "Like this",
+   "text": "“I build sites for roofers that get the phone ringing. For you, I'd start with the call button and your reviews.”",
+   "vo": "Like this. I build sites for roofers that get the phone ringing. For you, I'd start with the call button and your reviews."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "“Whatever you need”",
+    "sub": "sounds like a vendor"
+   },
+   "b": {
+    "label": "“Here's what I'd do”",
+    "sub": "sounds like an expert"
+   },
+   "vo": "Whatever you need sounds like a vendor. Here's what I'd do sounds like an expert, and experts get paid more."
+  },
+  {
+   "k": "strike",
+   "pre": "Stop offering",
+   "struck": "anything.",
+   "post": [
+    {
+     "t": "Offer"
+    },
+    {
+     "t": "one clear plan.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Stop offering anything. Offer one clear plan, and let them say yes to it."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "offer template?",
+   "sub": "who, problem, first move",
+   "keyword": "OFFER",
+   "vo": "Want my free offer template? Comment offer and I'll send it."
+  }
+ ],
+ "dur": [
+  5.39,
+  6.51,
+  6.62,
+  4.99,
+  7.46,
+  7.57,
+  6.24,
+  4.82,
+  2.88
+ ]
+}

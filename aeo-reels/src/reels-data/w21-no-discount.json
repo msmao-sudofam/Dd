@@ -1,0 +1,182 @@
+{
+ "id": "w21-no-discount",
+ "title": "Never give the discount",
+ "tag": "OBJECTIONS",
+ "keyword": "PRICE",
+ "caption": "When a client asks for a lower price, don't cut the number. Cut the scope, or trade something. Your price stays believable and you stay in charge. Comment PRICE and I'll send my pricing sheet with the trades written out.",
+ "beats": [
+  {
+   "k": "quote",
+   "who": "The client says",
+   "text": "“Can you do it for less?”",
+   "sub": [
+    {
+     "t": "and you're about to say yes.",
+     "style": "muted"
+    }
+   ],
+   "vo": "Can you do it for less? That's the line. And right now, you're about to say yes."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A discount says",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "your price was",
+       "style": "muted"
+      },
+      {
+       "t": "made up.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here's the problem. The second you drop the price, you've told them the first number was made up. Now they wonder what else is."
+  },
+  {
+   "k": "stat",
+   "title": "the $3,000 site · after “sure, $2,400”",
+   "rows": [
+    {
+     "label": "Your price",
+     "value": "$2,400"
+    },
+    {
+     "label": "Work you still do",
+     "value": "100%"
+    },
+    {
+     "label": "Next request",
+     "value": "“free blog?”",
+     "bad": true
+    }
+   ],
+   "vo": "Picture it. You knock a three thousand dollar site down to twenty four hundred. Same work, less money. And next week they ask for a free blog."
+  },
+  {
+   "k": "strike",
+   "pre": "Don't cut the",
+   "struck": "price.",
+   "post": [
+    {
+     "t": "Cut the"
+    },
+    {
+     "t": "scope.",
+     "style": "hl"
+    }
+   ],
+   "vo": "So don't cut the price. Cut the scope."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The client",
+     "text": "“Can you do it for less?”"
+    },
+    {
+     "who": "You",
+     "text": "“Sure. Want to drop the booking page or the service pages?”",
+     "right": true
+    },
+    {
+     "who": "The client",
+     "text": "“Oh. No, keep those.”"
+    }
+   ],
+   "vo": "When they ask, say: sure, I can get it lower. Do you want to drop the booking page, or the service pages? Most owners say, no, keep those."
+  },
+  {
+   "k": "list",
+   "numbered": true,
+   "title": [
+    {
+     "t": "Three things you can",
+     "style": "muted"
+    },
+    {
+     "t": "trade",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Fewer pages at launch",
+    "Their photos, not a shoot",
+    "Same price, two payments"
+   ],
+   "vo": "If they still need it lower, trade something. Fewer pages at launch. Their own photos instead of a shoot. Or the same price split into two payments."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The price",
+       "style": "muted"
+      },
+      {
+       "t": "stays.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "What they get",
+       "style": "muted"
+      },
+      {
+       "t": "moves.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The price stays where it is. Only what they get moves."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "the discount",
+    "sub": "you look desperate"
+   },
+   "b": {
+    "label": "the trade",
+    "sub": "you look in charge"
+   },
+   "vo": "A discount makes you look desperate. A trade makes you look like the person running the project."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "pricing sheet?",
+   "sub": "prices, scope and what to trade",
+   "keyword": "PRICE",
+   "vo": "Want my free pricing sheet, with the trades already written out? Comment price and I'll send it."
+  }
+ ],
+ "dur": [
+  4.42,
+  7.72,
+  9.28,
+  2.27,
+  9.23,
+  9.22,
+  3.37,
+  5.06,
+  4.51
+ ]
+}

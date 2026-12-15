@@ -1,0 +1,201 @@
+{
+ "id": "w03-one-price",
+ "title": "Never send one price",
+ "tag": "PRICING",
+ "keyword": "PRICE",
+ "caption": "One price turns your proposal into a yes or no question. Three options turn it into \"which one?\" Here's the ladder and why each rung is there.\n\nComment PRICE and I'll send my three-tier pricing sheet.",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "NEVER",
+   "line": [
+    {
+     "t": "send a client",
+     "style": "muted"
+    },
+    {
+     "t": "one price.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Never send a client one price."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One price is a",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "yes or no",
+       "style": "hl"
+      },
+      {
+       "t": "question.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "One price turns your proposal into a yes or no question. And when owners are unsure, no is the easy answer."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Picture a",
+     "style": "muted"
+    },
+    {
+     "t": "dentist.",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "The dentist",
+     "text": "“$2,500? Let me think about it.”"
+    },
+    {
+     "who": "The dentist",
+     "text": "“I'll get back to you.”"
+    },
+    {
+     "who": "You",
+     "text": "“…”",
+     "right": true
+    }
+   ],
+   "vo": "Picture a dentist. You send twenty five hundred dollars. They say, let me think about it. Then they go quiet for three weeks."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Give three.",
+       "style": "muted"
+      }
+     ],
+     "size": 72
+    },
+    {
+     "parts": [
+      {
+       "t": "Let them pick.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "Here's the fix. Give three options. Now the question isn't whether to hire you. It's which one."
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "Starter",
+     "price": "$1,500",
+     "items": [
+      "5 pages",
+      "call button",
+      "mobile ready"
+     ]
+    },
+    {
+     "name": "Growth",
+     "price": "$2,500",
+     "items": [
+      "everything in Starter",
+      "Google Business setup",
+      "review requests"
+     ],
+     "pick": true
+    },
+    {
+     "name": "Pro",
+     "price": "$4,500",
+     "items": [
+      "everything in Growth",
+      "online booking",
+      "monthly call report"
+     ]
+    }
+   ],
+   "vo": "Starter at fifteen hundred. Growth at twenty five hundred. Pro at forty five hundred. Each step adds something the owner can actually feel."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Why each"
+    },
+    {
+     "t": "tier exists",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Top makes middle look fair",
+    "Bottom shows the floor",
+    "Middle is your real offer"
+   ],
+   "vo": "The top tier makes the middle look reasonable. The bottom tier shows what cutting corners looks like. And the middle is the one you built to sell."
+  },
+  {
+   "k": "strike",
+   "pre": "Stop asking",
+   "struck": "“Do you want it?”",
+   "post": [
+    {
+     "t": "Start asking"
+    },
+    {
+     "t": "“Which one?”",
+     "style": "hl"
+    }
+   ],
+   "vo": "You stop asking, do you want it. You start asking, which one fits you best."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "one price",
+    "sub": "compared to doing nothing"
+   },
+   "b": {
+    "label": "three options",
+    "sub": "compared to each other"
+   },
+   "vo": "With one price, they compare you to doing nothing. With three, they compare you to yourself. That's a fight you win."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "pricing sheet?",
+   "sub": "three tiers, ready to copy",
+   "keyword": "PRICE",
+   "vo": "Want my three tier pricing sheet? Comment price and I'll send it to you."
+  }
+ ],
+ "dur": [
+  1.99,
+  7.34,
+  9.02,
+  6.3,
+  8.11,
+  7.53,
+  4.68,
+  7.55,
+  3.72
+ ]
+}

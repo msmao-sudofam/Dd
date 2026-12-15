@@ -1,0 +1,193 @@
+{
+ "id": "w13-cant-afford-it",
+ "title": "\"I can't afford it\"",
+ "tag": "OBJECTIONS",
+ "keyword": "PRICE",
+ "caption": "\"I can't afford it\" rarely means the number is wrong. It means they don't see the return, can't pay it all now, or don't trust you yet. Ask which one, then fix that.\n\nComment PRICE and I'll send my pricing sheet with payment plans built in.",
+ "beats": [
+  {
+   "k": "quote",
+   "who": "The owner says",
+   "text": "“I can't afford it.”",
+   "sub": [
+    {
+     "t": "and most designers drop the price",
+     "style": "muted"
+    }
+   ],
+   "vo": "I can't afford it. When an owner says that, most designers drop their price. Don't. It usually means something else."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "What it"
+    },
+    {
+     "t": "can mean",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "I don't see the return",
+    "I can't pay it all now",
+    "I don't trust you yet"
+   ],
+   "numbered": true,
+   "vo": "It can mean three things. I don't see the return. I can't pay it all at once. Or I don't trust you yet. Each one has a different fix."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "So ask",
+     "style": "muted"
+    },
+    {
+     "t": "first.",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“Totally fair. Is it the total, or paying it all up front?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“Up front, honestly.”"
+    }
+   ],
+   "vo": "So ask first. Totally fair. Is it the total, or paying it all up front? Their answer tells you which problem you're solving."
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "Pay in full",
+     "price": "$3,000",
+     "items": [
+      "one invoice",
+      "start this week"
+     ]
+    },
+    {
+     "name": "Split in 3",
+     "price": "$1,000 ×3",
+     "items": [
+      "deposit to start",
+      "rest over 2 months"
+     ],
+     "pick": true
+    }
+   ],
+   "vo": "If it's up front, split it. Same three thousand, three payments of a thousand. Same price, easier yes."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "If it's the return,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "use",
+       "style": "serif"
+      },
+      {
+       "t": "their numbers.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If it's the return, do the math with them, using their numbers, not yours."
+  },
+  {
+   "k": "stat",
+   "title": "the math, out loud",
+   "rows": [
+    {
+     "label": "Their average job",
+     "value": "$600"
+    },
+    {
+     "label": "The site",
+     "value": "$3,000"
+    },
+    {
+     "label": "Jobs to cover it",
+     "value": "5"
+    }
+   ],
+   "vo": "What's an average job worth? Six hundred. So the site pays for itself after five jobs. Then ask, how many jobs come from Google now?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "If it's trust,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "shrink the",
+       "style": "serif"
+      },
+      {
+       "t": "first step.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If it's trust, shrink the first step. Build the homepage first, then the rest once they see it working."
+  },
+  {
+   "k": "strike",
+   "pre": "Don't discount",
+   "struck": "the price.",
+   "post": [
+    {
+     "t": "Remove"
+    },
+    {
+     "t": "the reason.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Don't discount the price. Find the real reason and remove it."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "pricing sheet?",
+   "sub": "payment plans built in",
+   "keyword": "PRICE",
+   "vo": "Want my pricing sheet with payment plans built in? Comment price."
+  }
+ ],
+ "dur": [
+  7.91,
+  8.52,
+  7.14,
+  6.9,
+  4.68,
+  8.11,
+  6.37,
+  3.4,
+  3.46
+ ]
+}

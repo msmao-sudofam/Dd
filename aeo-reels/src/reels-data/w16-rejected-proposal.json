@@ -1,0 +1,203 @@
+{
+ "id": "w16-rejected-proposal",
+ "title": "They rejected $2,500. Now what?",
+ "tag": "OBJECTIONS",
+ "keyword": "PRICE",
+ "caption": "When a proposal gets a no, the reflex is to cut the price. Cut the scope instead: a smaller launch version keeps your pricing honest and still gets you in the door.\n\nComment PRICE and I'll send my pricing sheet with a launch version built in.",
+ "beats": [
+  {
+   "k": "stat",
+   "title": "proposal · Harbor Auto Repair",
+   "rows": [
+    {
+     "label": "Full website",
+     "value": "$2,500"
+    },
+    {
+     "label": "Status",
+     "value": "Rejected",
+     "bad": true
+    }
+   ],
+   "vo": "A client rejects your twenty five hundred dollar proposal. What you do in the next minute decides whether you ever hear from them again."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The reflex:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "cut the price.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "The reflex is to cut the price. Twenty five hundred becomes fifteen hundred, same site. Now they know your first number was padded."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Cut the",
+       "style": "muted"
+      },
+      {
+       "t": "scope,",
+       "style": "hl"
+      }
+     ],
+     "size": 96
+    },
+    {
+     "parts": [
+      {
+       "t": "not the price.",
+       "style": "serif"
+      }
+     ],
+     "size": 72
+    }
+   ],
+   "vo": "Here's the better move. Cut the scope, not the price. Less work, a lower total, the same value per dollar."
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "Full build",
+     "price": "$2,500",
+     "items": [
+      "8 pages",
+      "online booking",
+      "Google setup"
+     ]
+    },
+    {
+     "name": "Launch version",
+     "price": "$1,200",
+     "items": [
+      "1 strong page",
+      "call button + reviews",
+      "add the rest later"
+     ],
+     "pick": true
+    }
+   ],
+   "vo": "Offer a launch version. One strong page, a call button, their reviews. Twelve hundred. Then add the rest later, once it's paying off."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Say it",
+     "style": "muted"
+    },
+    {
+     "t": "like this.",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“Totally get it. Want a smaller version that gets calls first?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“What would that look like?”"
+    }
+   ],
+   "vo": "Say it like this. Totally get it. Want a smaller version that just gets the phone ringing first? That question keeps the door open."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Why it"
+    },
+    {
+     "t": "works",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Your pricing stays honest",
+    "They get an easy yes",
+    "Upgrades come later"
+   ],
+   "vo": "Your pricing stays honest. They get an easy yes. And once the phone rings, the upgrade conversation almost runs itself."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Still no?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Ask when to",
+       "style": "serif"
+      },
+      {
+       "t": "check back.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If it's still no, ask when to check back. Then put it in your calendar and actually do it. Bad timing kills plenty of deals."
+  },
+  {
+   "k": "strike",
+   "pre": "Often a no to",
+   "struck": "the price",
+   "post": [
+    {
+     "t": "is a no to"
+    },
+    {
+     "t": "the size.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Often a no to the price is really a no to the size. Make it smaller, not cheaper."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "pricing sheet?",
+   "sub": "launch version built in",
+   "keyword": "PRICE",
+   "vo": "Want my pricing sheet with the launch version built in? Comment price."
+  }
+ ],
+ "dur": [
+  6.99,
+  7.97,
+  6.63,
+  8.05,
+  8.26,
+  7.34,
+  7.45,
+  5.39,
+  3.59
+ ]
+}

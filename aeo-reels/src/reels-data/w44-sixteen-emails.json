@@ -1,0 +1,188 @@
+{
+ "id": "w44-sixteen-emails",
+ "title": "16 emails: your first week from zero",
+ "tag": "COLD OUTREACH",
+ "keyword": "CLIENT",
+ "caption": "Starting from zero? Skip the months of prep. One niche, one demo homepage, sixteen short emails, one follow-up. Comment CLIENT and I'll send my free first-client roadmap with the email template.",
+ "beats": [
+  {
+   "k": "bignum",
+   "value": "16",
+   "label": [
+    {
+     "t": "emails.",
+     "style": "serif"
+    },
+    {
+     "t": "That's your whole first week.",
+     "style": "muted"
+    }
+   ],
+   "vo": "Sixteen emails. That's the whole plan for your first week if you're starting from zero. Not a logo, not a course, not a perfect portfolio."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Most beginners",
+       "style": "muted"
+      },
+      {
+       "t": "prepare",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "and send",
+       "style": "muted"
+      },
+      {
+       "t": "nothing.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Most beginners spend months getting ready. New logo, new site, one more course. Then they send nothing, and wonder why nothing happens."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The 5-day plan"
+    }
+   ],
+   "items": [
+    "Pick one niche, one town",
+    "Find 16 weak sites",
+    "Build one demo homepage",
+    "Send 16 short emails",
+    "Follow up on day 5"
+   ],
+   "numbered": true,
+   "vo": "Here's the week. Pick one niche in one town. Find sixteen businesses with weak or missing sites. Build one demo homepage. Send sixteen short emails. Follow up on day five."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Why one demo?"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "It works",
+       "style": "muted"
+      },
+      {
+       "t": "for all 16.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why one demo? Because a roofing homepage works for every roofer on your list. You only swap the name, the town and the photos."
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Owner, Summit Roofing",
+   "lines": [
+    "Subject: quick idea for Summit Roofing",
+    "I mocked up a new homepage for you.",
+    "Call button up top, your reviews up front.",
+    "Want the link?"
+   ],
+   "vo": "The email is four lines. Subject, quick idea for your business. I mocked up a new homepage for you. Call button up top, your reviews up front. Want the link?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No price. No pitch.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Just a",
+       "style": "muted"
+      },
+      {
+       "t": "yes or no.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "No price, no pitch, no call to book. Just a question they can answer yes or no in two seconds."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "months of prep",
+    "sub": "zero conversations"
+   },
+   "b": {
+    "label": "16 emails",
+    "sub": "real replies to learn from"
+   },
+   "vo": "Months of prep gives you zero conversations. Sixteen emails give you real replies, and even a no teaches you what to fix."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then do it again",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "next week.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "Then do it again next week, with sixteen new names. That's not a phase you outgrow. It's the job."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "first-client roadmap?",
+   "sub": "the 5-day plan + email template",
+   "keyword": "CLIENT",
+   "vo": "Want my free first client roadmap, with the email template inside? Comment client and I'll send it."
+  }
+ ],
+ "dur": [
+  8.85,
+  8.24,
+  12.57,
+  8.34,
+  9.72,
+  6.84,
+  7.86,
+  6.26,
+  5.07
+ ]
+}

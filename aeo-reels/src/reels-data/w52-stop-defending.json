@@ -1,0 +1,158 @@
+{
+ "id": "w52-stop-defending",
+ "title": "Stop defending your price",
+ "tag": "OBJECTIONS",
+ "keyword": "OFFER",
+ "caption": "When a client flinches at your price, explaining only starts a price war. Ask “compared to what?” and let their answer tell you the move. Comment OFFER and I'll send my free offer template.",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "STOP",
+   "line": [
+    {
+     "t": "defending your price",
+     "style": "muted"
+    },
+    {
+     "t": "the second they flinch.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Stop defending your price the second a client flinches. The moment you start explaining, you've already lost the frame."
+  },
+  {
+   "k": "quote",
+   "who": "The client says",
+   "text": "“Three thousand? That's a lot.”",
+   "vo": "They say, three thousand dollars? That's a lot."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“Well, it includes hosting, five pages, SEO, revisions…”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“My cousin can do it for $500.”"
+    }
+   ],
+   "vo": "And you panic. Well, it includes hosting, five pages, SEO, unlimited revisions. Now you're a list of features, and their cousin does it for five hundred."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Defending invites",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a price war.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "Defending invites a price war you can't win. There's always someone cheaper."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't defend.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Ask.",
+       "style": "hl"
+      }
+     ],
+     "size": 110
+    }
+   ],
+   "vo": "So don't defend. Ask. A question puts them back in charge of the reasoning, and it tells you what the objection really is."
+  },
+  {
+   "k": "quote",
+   "who": "Say this",
+   "text": "“Totally fair. Compared to what?”",
+   "sub": [
+    {
+     "t": "then go quiet",
+     "style": "muted"
+    }
+   ],
+   "vo": "Say, totally fair. Compared to what? Then stop talking and let them answer."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "What you'll hear"
+    }
+   ],
+   "items": [
+    "“My cousin” → show value",
+    "“My budget” → trim scope",
+    "“Doing nothing” → show cost"
+   ],
+   "vo": "Their answer tells you the move. If it's the cousin, talk value. If it's their budget, trim the scope. If it's doing nothing, show what missed calls cost."
+  },
+  {
+   "k": "quote",
+   "who": "Then say",
+   "text": "“If one extra job a month covers it, is it still a lot?”",
+   "vo": "Then bring it back to their numbers. If one extra job a month pays for the site, is it still a lot?"
+  },
+  {
+   "k": "strike",
+   "pre": "Price is rarely",
+   "struck": "the objection.",
+   "post": [
+    {
+     "t": "It's"
+    },
+    {
+     "t": "unclear value.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Price is rarely the real objection. Unclear value is. Fix that, and the number stops being scary."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "offer template?",
+   "sub": "built so price comes last",
+   "keyword": "OFFER",
+   "vo": "Want my free offer template, built so price comes up last? Comment offer and I'll send it."
+  }
+ ],
+ "dur": [
+  6.41,
+  2.7,
+  10.31,
+  4.39,
+  6.88,
+  5.37,
+  9.94,
+  5.26,
+  5.96,
+  4.25
+ ]
+}

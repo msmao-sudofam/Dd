@@ -1,0 +1,155 @@
+{
+ "id": "w28-zero-clients-one-play",
+ "title": "Zero clients? One play.",
+ "tag": "FIRST CLIENT",
+ "keyword": "CLIENT",
+ "caption": "Stop spreading yourself across ten tactics. Find ten weak sites, build one demo, send one short video. Every day. Small enough to keep doing when nobody replies. Comment CLIENT and I'll send the roadmap with the video script.",
+ "phone": {
+  "name": "Oak Street Landscaping",
+  "rows": [
+   "Weak site, found on Google Maps",
+   "New homepage built as a demo",
+   "60-second video sent to the owner"
+  ],
+  "button": "Get a quote"
+ },
+ "beats": [
+  {
+   "k": "bignum",
+   "value": "0",
+   "label": [
+    {
+     "t": "clients?",
+     "style": "muted"
+    },
+    {
+     "t": "Run",
+     "style": "muted"
+    },
+    {
+     "t": "one play.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Zero clients? Stop trying ten things. Run one play, every day."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A little of",
+       "style": "muted"
+      },
+      {
+       "t": "everything",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "gets",
+       "style": "muted"
+      },
+      {
+       "t": "nothing.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Most beginners spread out. A little posting, a little Fiverr, one cold call. Nothing gets enough reps to work."
+  },
+  {
+   "k": "step",
+   "n": "01",
+   "title": "Find 10 weak sites",
+   "sub": "one niche, one town, Google Maps",
+   "focus": 1,
+   "vo": "Step one. Open Google Maps, pick one niche in one town, and list ten businesses with weak or missing sites."
+  },
+  {
+   "k": "step",
+   "n": "02",
+   "title": "Build one demo",
+   "sub": "their homepage, done right",
+   "focus": 2,
+   "vo": "Step two. Pick the best one and build their new homepage. With AI tools, that's an afternoon, not a week."
+  },
+  {
+   "k": "step",
+   "n": "03",
+   "title": "Send a 60-sec video",
+   "sub": "walk them through it",
+   "focus": 3,
+   "vo": "Step three. Record a sixty second video walking them through it, and send it by email or DM."
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Tom · Oak Street Landscaping",
+   "lines": [
+    "Hey Tom, I rebuilt your homepage as an example.",
+    "60 sec video here showing what changed.",
+    "If you like it, want a quick call?"
+   ],
+   "vo": "Keep it short. Hey Tom, I rebuilt your homepage as an example. Here's a sixty second video showing what changed. Want a quick call?"
+  },
+  {
+   "k": "stat",
+   "title": "the daily version",
+   "rows": [
+    {
+     "label": "Sites found",
+     "value": "10"
+    },
+    {
+     "label": "Demos built",
+     "value": "1"
+    },
+    {
+     "label": "Videos sent",
+     "value": "1"
+    }
+   ],
+   "vo": "Do that daily. Ten found, one demo, one video. Small enough that you keep going even when nobody replies."
+  },
+  {
+   "k": "strike",
+   "pre": "Stop asking for",
+   "struck": "a chance.",
+   "post": [
+    {
+     "t": "Show up with"
+    },
+    {
+     "t": "the finished thing.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You're not asking for a chance anymore. You're showing up with the finished thing."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "first-client roadmap?",
+   "sub": "with the 60-second video script",
+   "keyword": "CLIENT",
+   "vo": "Want the full first client roadmap, with the video script? Comment client and I'll send it."
+  }
+ ],
+ "dur": [
+  4.74,
+  7.14,
+  7.42,
+  7.79,
+  6.15,
+  8.15,
+  6.91,
+  4.0,
+  4.83
+ ]
+}

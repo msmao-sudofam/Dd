@@ -1,0 +1,173 @@
+{
+ "id": "w02-referral-objection",
+ "title": "The referral objection",
+ "tag": "OBJECTIONS",
+ "keyword": "CALL",
+ "counter": "2/13",
+ "caption": "\"All our work comes from referrals\" is the objection you'll hear most. Don't argue with it. Show the owner where a referral actually goes before it picks up the phone.\n\nComment CALL and I'll send my sales call script with all 13 objections.",
+ "beats": [
+  {
+   "k": "quote",
+   "who": "The owner says",
+   "text": "“We don't need a website. All our work comes from referrals.”",
+   "sub": [
+    {
+     "t": "objection 2 of 13",
+     "style": "muted"
+    }
+   ],
+   "vo": "We don't need a website. All our work comes from referrals. You'll hear this every week. And most designers argue with it, which is the mistake."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't argue.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Agree",
+       "style": "hl"
+      },
+      {
+       "t": "with them.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Don't argue. Agree with them. Referrals are the best leads there are. Now you're on their side."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Then ask",
+     "style": "muted"
+    },
+    {
+     "t": "one question.",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“When a friend gives someone your name, what do they do before they call?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“…Look us up, I guess.”"
+    }
+   ],
+   "vo": "Then ask one question. When a friend gives someone your name, what do they do before they call? Let the owner answer. They'll say it: they look you up."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Where a referral"
+    },
+    {
+     "t": "goes",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Friend says your name",
+    "They Google it",
+    "They land on your site",
+    "They call. Or they don't."
+   ],
+   "numbered": true,
+   "vo": "Walk it through. A friend says your name. They Google it. They land on whatever comes up. Then they call, or they quietly pick someone else."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The site doesn't replace",
+       "style": "muted"
+      },
+      {
+       "t": "referrals.",
+       "style": "serif"
+      }
+     ],
+     "size": 60
+    },
+    {
+     "parts": [
+      {
+       "t": "It closes them.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "So the website doesn't replace referrals. It closes them. It's the last stop before the phone rings."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "nothing, or a 2012 site",
+    "sub": "the referral has doubts"
+   },
+   "b": {
+    "label": "a clear site",
+    "sub": "reviews, then a tap to call"
+   },
+   "vo": "A referral who finds nothing, or a site from 2012, starts to doubt. A referral who finds reviews and a call button just calls."
+  },
+  {
+   "k": "quote",
+   "who": "Say this",
+   "text": "“You already earn the referral. I make sure it doesn't leak when they look you up.”",
+   "vo": "Say it like this. You already earn the referral. I just make sure it doesn't leak when they look you up."
+  },
+  {
+   "k": "strike",
+   "pre": "You're not selling",
+   "struck": "more leads.",
+   "post": [
+    {
+     "t": "You're protecting"
+    },
+    {
+     "t": "the ones they get.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Notice what changed. You're not selling more leads. You're protecting the ones they already get."
+  },
+  {
+   "k": "cta",
+   "pre": "Want all 13",
+   "big": "objection scripts?",
+   "sub": "my sales call script, word for word",
+   "keyword": "CALL",
+   "vo": "Want my sales call script with all thirteen objections? Comment call and I'll send it."
+  }
+ ],
+ "dur": [
+  7.86,
+  5.57,
+  7.93,
+  8.71,
+  5.25,
+  8.34,
+  5.13,
+  5.33,
+  4.34
+ ]
+}

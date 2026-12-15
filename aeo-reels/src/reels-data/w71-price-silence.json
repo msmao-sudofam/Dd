@@ -1,0 +1,176 @@
+{
+ "id": "w71-price-silence",
+ "title": "The 5 seconds after you say your price",
+ "tag": "PRICING",
+ "keyword": "PRICE",
+ "caption": "Silence after your price isn't a no. It's the client doing the math. Say it once, stop talking, count to five and let them speak first. Comment PRICE for my pricing sheet with the exact words.",
+ "beats": [
+  {
+   "k": "bignum",
+   "value": "5 sec",
+   "label": [
+    {
+     "t": "after you say",
+     "style": "muted"
+    },
+    {
+     "t": "your price.",
+     "style": "serif"
+    }
+   ],
+   "vo": "The five seconds after you say your price can decide the whole deal."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“It's four thousand.”",
+     "right": true
+    },
+    {
+     "who": "The client",
+     "text": "“…”"
+    },
+    {
+     "who": "You",
+     "text": "“But I could do a payment plan, or cut some pages, or…”",
+     "right": true
+    }
+   ],
+   "vo": "You say, it's four thousand. They go quiet. And you panic, and start offering discounts nobody asked for."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Silence isn't a",
+       "style": "muted"
+      },
+      {
+       "t": "no.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "It's them"
+      },
+      {
+       "t": "doing the math.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Silence isn't a no. It's them doing the math."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "instead",
+     "style": "hl"
+    }
+   ],
+   "numbered": true,
+   "items": [
+    "Say the price once",
+    "Stop talking",
+    "Count to five in your head",
+    "Let them speak first"
+   ],
+   "vo": "So say the price once, clearly. Then stop talking. Count to five in your head. Let them speak first."
+  },
+  {
+   "k": "quote",
+   "who": "Usually you'll hear",
+   "text": "“What's included in that?”",
+   "sub": [
+    {
+     "t": "That's a buying question.",
+     "style": "muted"
+    }
+   ],
+   "vo": "Usually the next thing you hear is, what's included in that? That's a buying question, not an objection."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Practice your price",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "until it's"
+      },
+      {
+       "t": "boring.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Practice saying your price out loud until it sounds boring. If it sounds scary to you, it sounds scary to them."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "talk after the price",
+    "sub": "you sound unsure"
+   },
+   "b": {
+    "label": "pause after the price",
+    "sub": "you sound sure"
+   },
+   "vo": "Talk right after the price and you sound unsure. Pause, and you sound like someone who knows what the work is worth."
+  },
+  {
+   "k": "strike",
+   "pre": "The pause isn't",
+   "struck": "awkward.",
+   "post": [
+    {
+     "t": "It's"
+    },
+    {
+     "t": "confidence.",
+     "style": "hl"
+    }
+   ],
+   "vo": "The pause isn't awkward. It's the most confident thing you'll say all call."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "pricing sheet?",
+   "sub": "with the exact words to say it",
+   "keyword": "PRICE",
+   "vo": "Want my pricing sheet with the exact words? Comment price."
+  }
+ ],
+ "dur": [
+  3.89,
+  7.05,
+  3.03,
+  6.83,
+  5.85,
+  6.35,
+  5.96,
+  4.15,
+  2.82
+ ]
+}

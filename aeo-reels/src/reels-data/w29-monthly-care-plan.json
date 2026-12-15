@@ -1,0 +1,190 @@
+{
+ "id": "w29-monthly-care-plan",
+ "title": "Stop starting over every month",
+ "tag": "OFFERS",
+ "keyword": "OFFER",
+ "caption": "One-time builds mean you start from zero every month. A care plan with real work in it turns the same clients into monthly income. Pitch it before the build, not after. Comment OFFER and I'll send the template with the care plan included.",
+ "beats": [
+  {
+   "k": "stat",
+   "title": "same 10 clients · two ways",
+   "rows": [
+    {
+     "label": "One-time $2,500 builds",
+     "value": "$25,000 once"
+    },
+    {
+     "label": "Plus $150/mo care plans",
+     "value": "+$18,000/yr"
+    }
+   ],
+   "vo": "Ten clients at twenty five hundred each, and you're back at zero next month. Add a hundred fifty a month care plan, and that's eighteen thousand a year on top."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One-time projects",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "mean",
+       "style": "muted"
+      },
+      {
+       "t": "starting over.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One time projects mean you start over every single month, hunting for the next one."
+  },
+  {
+   "k": "quote",
+   "who": "The owner asks",
+   "text": "“What am I paying monthly for?”",
+   "sub": [
+    {
+     "t": "have a real answer.",
+     "style": "muted"
+    }
+   ],
+   "vo": "The catch is, the owner will ask, what am I paying monthly for? Hosting alone isn't a good enough answer."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "What goes in",
+     "style": "muted"
+    },
+    {
+     "t": "the plan",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Hosting, backups, security",
+    "Edits within 48 hours",
+    "New photos and reviews",
+    "Monthly calls report"
+   ],
+   "vo": "So make it real. Hosting, backups and security. Edits done within two days. New photos and reviews added. And a short monthly report on calls and leads."
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "Basic",
+     "price": "$79/mo",
+     "items": [
+      "Hosting and backups",
+      "1 edit a month"
+     ]
+    },
+    {
+     "name": "Care",
+     "price": "$149/mo",
+     "items": [
+      "Small edits anytime",
+      "Reviews and photos added",
+      "Monthly report"
+     ],
+     "pick": true
+    },
+    {
+     "name": "Growth",
+     "price": "$299/mo",
+     "items": [
+      "Everything in Care",
+      "1 new page a month",
+      "Google profile posts"
+     ]
+    }
+   ],
+   "vo": "Then offer three levels, and make the middle one the obvious choice."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Pitch it",
+       "style": "muted"
+      },
+      {
+       "t": "before",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the build starts.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "And pitch it before the build starts, not after. It's part of how the site keeps working, not an extra."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“After launch, the care plan means you never think about the site again.”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“Okay. Add it.”"
+    }
+   ],
+   "vo": "Say, after launch, the care plan means you never have to think about the site again. That's what they're really paying for."
+  },
+  {
+   "k": "strike",
+   "pre": "You're not selling",
+   "struck": "a project.",
+   "post": [
+    {
+     "t": "You're building"
+    },
+    {
+     "t": "monthly income.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You're not selling a project anymore. You're building income that shows up every month."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "offer template?",
+   "sub": "care plan tiers included",
+   "keyword": "OFFER",
+   "vo": "Want my offer template, with the care plan already in it? Comment offer and I'll send it."
+  }
+ ],
+ "dur": [
+  8.55,
+  4.62,
+  6.57,
+  10.63,
+  3.56,
+  5.87,
+  6.67,
+  4.33,
+  4.71
+ ]
+}

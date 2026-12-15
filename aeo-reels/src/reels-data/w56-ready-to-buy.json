@@ -1,0 +1,188 @@
+{
+ "id": "w56-ready-to-buy",
+ "title": "When they're ready, stop talking",
+ "tag": "WEB DESIGN SALES",
+ "keyword": "CALL",
+ "caption": "Every extra feature you mention after they're ready is a new question, and questions bring doubt. Learn the buying signals, answer, close, then go quiet. Comment CALL and I'll send my free sales call script.",
+ "beats": [
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They're",
+       "style": "muted"
+      },
+      {
+       "t": "ready to buy.",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "And you",
+       "style": "muted"
+      },
+      {
+       "t": "keep talking.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "The client is ready to buy. And you keep talking."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“Okay, this sounds good.”"
+    },
+    {
+     "who": "You",
+     "text": "“And we can add a blog, a booking app, a chatbot…”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“Hm. Let me think about it.”"
+    }
+   ],
+   "vo": "They say, okay, this sounds good. You get excited and add a blog, a booking app, a chatbot. And they say, hm, let me think about it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every extra word",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is a new",
+       "style": "muted"
+      },
+      {
+       "t": "question.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Every extra thing you mention is a new question in their head. New questions bring doubt, and doubt kills the yes."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Buying signals"
+    }
+   ],
+   "items": [
+    "“How soon could it be live?”",
+    "“Do I pay all up front?”",
+    "“Can my wife see it?”",
+    "They plan out loud"
+   ],
+   "vo": "Learn the buying signals. How soon could it be live? Do I pay it all up front? Can my wife see it? Or they start planning out loud."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Signal heard?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Close.",
+       "style": "hl"
+      }
+     ],
+     "size": 110
+    }
+   ],
+   "vo": "When you hear one, stop selling. Answer the question, then close."
+  },
+  {
+   "k": "quote",
+   "who": "Say this",
+   "text": "“Live in two weeks. I'll send the agreement and first invoice today. Sound good?”",
+   "vo": "They ask how soon. You say, live in two weeks. I'll send the agreement and the first invoice today. Sound good? Then be quiet."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The silence",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is their",
+       "style": "muted"
+      },
+      {
+       "t": "decision.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The silence after that question feels awful. Sit in it anyway. That silence is them deciding."
+  },
+  {
+   "k": "strike",
+   "pre": "Once they say yes, don't",
+   "struck": "keep selling.",
+   "post": [
+    {
+     "t": "Stop and"
+    },
+    {
+     "t": "book the start date.",
+     "style": "hl"
+    }
+   ],
+   "vo": "And once they say yes, don't keep selling. Stop, thank them, and book the start date."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "sales call script?",
+   "sub": "buying signals + the close",
+   "keyword": "CALL",
+   "vo": "Want my free sales call script, buying signals included? Comment call and I'll send it."
+  }
+ ],
+ "dur": [
+  2.79,
+  8.73,
+  6.68,
+  7.27,
+  4.48,
+  8.08,
+  6.29,
+  5.25,
+  4.9
+ ]
+}

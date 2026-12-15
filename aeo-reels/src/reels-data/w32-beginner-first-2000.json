@@ -1,0 +1,188 @@
+{
+ "id": "w32-beginner-first-2000",
+ "title": "A beginner's first $2,000 site",
+ "tag": "FIRST CLIENT",
+ "keyword": "CLIENT",
+ "caption": "A three-week plan for a beginner with zero clients: one niche, one town, one demo built with AI and finished by hand, then a short email. Here's how I'd run it. Comment CLIENT and I'll send the week-by-week roadmap.",
+ "phone": {
+  "name": "Maple Family Dental",
+  "rows": [
+   "Book online · same-week slots",
+   "Meet the team · real photos",
+   "★★★★★ reviews from Google"
+  ],
+  "button": "Book a cleaning"
+ },
+ "beats": [
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Picture a beginner",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "with",
+       "style": "muted"
+      },
+      {
+       "t": "zero",
+       "style": "hl"
+      },
+      {
+       "t": "clients.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Picture a beginner with zero clients, no portfolio, and two free hours a night. Here's how I'd get them to a two thousand dollar first sale."
+  },
+  {
+   "k": "stat",
+   "title": "week 1 · the setup",
+   "rows": [
+    {
+     "label": "Niche",
+     "value": "dentists"
+    },
+    {
+     "label": "Town",
+     "value": "one, nearby"
+    },
+    {
+     "label": "Sites checked",
+     "value": "20"
+    },
+    {
+     "label": "Weak ones",
+     "value": "8",
+     "bad": true
+    }
+   ],
+   "vo": "Week one. Pick dentists in one nearby town. Check twenty sites. Say eight are slow, dated, or have no online booking."
+  },
+  {
+   "k": "step",
+   "n": "01",
+   "title": "Rebuild one homepage",
+   "sub": "AI for the draft, you for the words",
+   "focus": 1,
+   "vo": "Week two. Rebuild the homepage for the best one. Let AI do the first draft, then fix the copy by hand so it sounds human."
+  },
+  {
+   "k": "step",
+   "n": "02",
+   "title": "Use their real team",
+   "sub": "names and photos from their site",
+   "focus": 2,
+   "vo": "Use their real team photos and names, pulled from their current site. It has to look like theirs, not a template."
+  },
+  {
+   "k": "step",
+   "n": "03",
+   "title": "Pull in reviews",
+   "sub": "their best Google reviews",
+   "focus": 3,
+   "vo": "Pull in their best Google reviews. Now the demo looks finished, and personal."
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Dr. Patel · Maple Family Dental",
+   "lines": [
+    "Hi Dr. Patel, I rebuilt your homepage as a demo.",
+    "Online booking is right at the top now.",
+    "Link inside. Worth a 10 min call?"
+   ],
+   "vo": "Week three. Email it. Hi Doctor Patel, I rebuilt your homepage as a demo, with booking right at the top. Worth a ten minute call?"
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "Homepage",
+     "price": "$900",
+     "items": [
+      "New homepage",
+      "Booking button"
+     ]
+    },
+    {
+     "name": "Full site",
+     "price": "$2,000",
+     "items": [
+      "Homepage + 6 pages",
+      "Online booking",
+      "Reviews section"
+     ],
+     "pick": true
+    },
+    {
+     "name": "Full + care",
+     "price": "$2,000 + $99/mo",
+     "items": [
+      "Everything in Full",
+      "Hosting and edits"
+     ]
+    }
+   ],
+   "vo": "On the call, offer three options. The full site at two thousand sits in the middle, and it's the one you want them to choose."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Send it to",
+       "style": "muted"
+      },
+      {
+       "t": "all 8.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "You need",
+       "style": "muted"
+      },
+      {
+       "t": "one yes.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then do the same for all eight. You only need one yes to have your first real client."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "first-client roadmap?",
+   "sub": "the three weeks, step by step",
+   "keyword": "CLIENT",
+   "vo": "Want the full roadmap, week by week? Comment client and I'll send it."
+  }
+ ],
+ "dur": [
+  8.01,
+  9.06,
+  8.25,
+  6.18,
+  4.22,
+  9.25,
+  6.74,
+  5.16,
+  3.55
+ ]
+}

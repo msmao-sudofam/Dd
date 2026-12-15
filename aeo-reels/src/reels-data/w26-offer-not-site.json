@@ -1,0 +1,200 @@
+{
+ "id": "w26-offer-not-site",
+ "title": "They loved it. Didn't buy.",
+ "tag": "OFFERS",
+ "keyword": "OFFER",
+ "caption": "A website is a thing. An offer is a reason to say yes this week. Build yours from four parts: who it's for, the result, how fast, and what happens if it doesn't work. Comment OFFER and I'll send the template.",
+ "beats": [
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They loved",
+       "style": "muted"
+      },
+      {
+       "t": "your work.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "They still",
+       "style": "muted"
+      },
+      {
+       "t": "didn't buy.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "They loved your work. They said it looked great. And they still didn't buy."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Good work",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "isn't an offer.",
+       "style": "hl"
+      }
+     ],
+     "size": 96
+    }
+   ],
+   "vo": "Because good work isn't an offer. A website is a thing. An offer is a reason to say yes this week."
+  },
+  {
+   "k": "quote",
+   "who": "Most designers offer",
+   "text": "“A custom 5-page website.”",
+   "sub": [
+    {
+     "t": "the owner thinks: so what?",
+     "style": "muted"
+    }
+   ],
+   "vo": "Most designers offer a custom five page website. The owner thinks, so what?"
+  },
+  {
+   "k": "list",
+   "numbered": true,
+   "title": [
+    {
+     "t": "An offer has",
+     "style": "muted"
+    },
+    {
+     "t": "four parts",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Who it's for",
+    "The result",
+    "How fast",
+    "What if it fails"
+   ],
+   "vo": "A real offer has four parts. Who it's for. The result they get. How fast. And what happens if it doesn't work."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "For plumbers:",
+       "style": "muted"
+      }
+     ],
+     "size": 64
+    },
+    {
+     "parts": [
+      {
+       "t": "a site that books jobs,",
+       "style": "serif"
+      }
+     ],
+     "size": 64
+    },
+    {
+     "parts": [
+      {
+       "t": "live in 10 days.",
+       "style": "hl"
+      }
+     ],
+     "size": 80
+    }
+   ],
+   "vo": "Put together, it sounds like this. For plumbers. A site that books jobs from Google, live in ten days, or you don't pay the second half."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "a 5-page website",
+    "sub": "compared to cheaper designers"
+   },
+   "b": {
+    "label": "booked jobs in 10 days",
+    "sub": "compared to doing nothing"
+   },
+   "vo": "A five page website gets compared to the cheaper guy. Booked jobs in ten days gets compared to doing nothing."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Take the risk off them,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "price matters",
+       "style": "muted"
+      },
+      {
+       "t": "less.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And when you take the risk off them, the price matters a lot less. They're not betting on you. You're betting on yourself."
+  },
+  {
+   "k": "strike",
+   "pre": "You're not selling",
+   "struck": "pages.",
+   "post": [
+    {
+     "t": "You're selling"
+    },
+    {
+     "t": "a safe yes.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You're not selling pages. You're selling a safe yes."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "offer template?",
+   "sub": "four blanks, one offer",
+   "keyword": "OFFER",
+   "vo": "Want the template? Fill in four blanks, and your offer's done. Comment offer and I'll send it."
+  }
+ ],
+ "dur": [
+  4.05,
+  6.33,
+  5.1,
+  8.35,
+  7.85,
+  6.42,
+  7.45,
+  2.89,
+  5.96
+ ]
+}

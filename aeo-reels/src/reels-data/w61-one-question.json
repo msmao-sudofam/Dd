@@ -1,0 +1,195 @@
+{
+ "id": "w61-one-question",
+ "title": "The one question for every sales call",
+ "tag": "WEB DESIGN SALES",
+ "keyword": "CALL",
+ "caption": "Stop opening sales calls with colors and logos. Ask what one new customer is worth, and let the owner do the math on your price. Comment CALL for the full call script.",
+ "beats": [
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Ask every client",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one question.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "There's one question you should ask on every single sales call."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Most designers ask",
+       "style": "muted"
+      },
+      {
+       "t": "about colors.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "That makes you a decorator."
+      }
+     ],
+     "size": 64
+    }
+   ],
+   "vo": "Most designers open with colors, logos and which sites they like. That turns you into a decorator."
+  },
+  {
+   "k": "quote",
+   "who": "Ask this instead",
+   "text": "“What's one new customer worth to you?”",
+   "vo": "Ask this instead. What's one new customer worth to you?"
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Picture a",
+     "style": "muted"
+    },
+    {
+     "t": "dentist",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "The dentist",
+     "text": "“A new patient? Maybe two grand over a few years.”"
+    },
+    {
+     "who": "You",
+     "text": "“How many find you online each month?”",
+     "right": true
+    },
+    {
+     "who": "The dentist",
+     "text": "“Honestly, no idea.”"
+    }
+   ],
+   "vo": "Picture a dentist. She says a new patient is worth maybe two grand over a few years. Then you ask how many find her online. She has no idea."
+  },
+  {
+   "k": "stat",
+   "title": "her numbers · said out loud",
+   "rows": [
+    {
+     "label": "One new patient",
+     "value": "$2,000"
+    },
+    {
+     "label": "Site price",
+     "value": "$4,000"
+    },
+    {
+     "label": "Patients to pay it off",
+     "value": "2"
+    }
+   ],
+   "vo": "Now the math is hers, not yours. Two extra patients, and a four thousand dollar site has paid for itself."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your price stops being",
+       "style": "muted"
+      },
+      {
+       "t": "a cost.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "It becomes"
+      },
+      {
+       "t": "math.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "Your price stops feeling like a cost. It becomes simple math she did herself."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Then"
+    },
+    {
+     "t": "follow up",
+     "style": "hl"
+    }
+   ],
+   "numbered": true,
+   "items": [
+    "Where do customers find you?",
+    "What happens after they call?",
+    "What would five more change?"
+   ],
+   "vo": "Then follow up. Where do customers find you now? What happens after they call? And what would five more a month change for you?"
+  },
+  {
+   "k": "strike",
+   "pre": "Stop asking what they",
+   "struck": "like.",
+   "post": [
+    {
+     "t": "Ask what it's"
+    },
+    {
+     "t": "worth.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Stop asking what they like. Ask what it's worth."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my full",
+   "big": "sales call script?",
+   "sub": "every question, in order",
+   "keyword": "CALL",
+   "vo": "Want the full call script with every question in order? Comment call and I'll send it."
+  }
+ ],
+ "dur": [
+  3.41,
+  6.71,
+  3.23,
+  8.94,
+  6.35,
+  4.51,
+  7.31,
+  2.65,
+  4.43
+ ]
+}

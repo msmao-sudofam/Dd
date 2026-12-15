@@ -1,0 +1,174 @@
+{
+ "id": "w23-how-much-charge",
+ "title": "“How much do you charge?”",
+ "tag": "PRICING",
+ "keyword": "PRICE",
+ "caption": "Never answer “how much?” with a bare number. Give a range, say what moves it, and ask about their goal. Then show three options. Comment PRICE and I'll send my pricing sheet with the ranges and tiers.",
+ "beats": [
+  {
+   "k": "dm",
+   "app": "Instagram DM",
+   "from": "Lena · Glow Salon",
+   "lines": [
+    "Hey! How much do you charge for a website?",
+    "Just want a rough idea."
+   ],
+   "vo": "Hey, how much do you charge for a website? Just want a rough idea. You've seen this message. Here's what not to do."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Say $500:",
+       "style": "muted"
+      },
+      {
+       "t": "you're the cheap one.",
+       "style": "serif"
+      }
+     ],
+     "size": 64
+    },
+    {
+     "parts": [
+      {
+       "t": "Say $5,000:",
+       "style": "muted"
+      },
+      {
+       "t": "they vanish.",
+       "style": "hl"
+      }
+     ],
+     "size": 64
+    }
+   ],
+   "vo": "Say five hundred, and you're the cheap guy forever. Say five thousand with no context, and they disappear."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A number with no context",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "always feels",
+       "style": "muted"
+      },
+      {
+       "t": "too high.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "A price with no context is just a number. And a number on its own always feels too high."
+  },
+  {
+   "k": "dm",
+   "app": "Instagram DM",
+   "from": "Lena · Glow Salon",
+   "lines": [
+    "Most salon sites I build land between $1,500 and $4,000.",
+    "Depends on booking, pages and photos.",
+    "Are you after new clients, or filling gaps in the week?"
+   ],
+   "vo": "So reply with a range and a question. Most salon sites I build land between fifteen hundred and four thousand. Are you after new clients, or filling gaps in the week?"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "What that reply",
+     "style": "muted"
+    },
+    {
+     "t": "does",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Answers, so no dodging",
+    "Range anchors you high",
+    "Question keeps them talking"
+   ],
+   "vo": "That reply answers the question, so you're not dodging. The range anchors you above cheap. And the question keeps them talking."
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "Starter",
+     "price": "$1,500",
+     "items": [
+      "5 pages",
+      "Tap to call",
+      "Google profile linked"
+     ]
+    },
+    {
+     "name": "Booking",
+     "price": "$2,500",
+     "items": [
+      "Online booking",
+      "Service pages",
+      "Reviews section"
+     ],
+     "pick": true
+    },
+    {
+     "name": "Growth",
+     "price": "$4,000",
+     "items": [
+      "Everything in Booking",
+      "Photo shoot",
+      "Pages for 3 towns"
+     ]
+    }
+   ],
+   "vo": "Then, once you know the goal, show three options. The middle one is the one you want them to pick."
+  },
+  {
+   "k": "strike",
+   "pre": "Stop answering",
+   "struck": "how much?",
+   "post": [
+    {
+     "t": "Start answering"
+    },
+    {
+     "t": "for what?",
+     "style": "hl"
+    }
+   ],
+   "vo": "Stop answering how much. Start answering, for what."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "pricing sheet?",
+   "sub": "the ranges, the tiers, the replies",
+   "keyword": "PRICE",
+   "vo": "Want my pricing sheet, with the ranges and the three tiers? Comment price and I'll send it."
+  }
+ ],
+ "dur": [
+  6.35,
+  6.39,
+  5.68,
+  9.71,
+  6.7,
+  5.44,
+  3.19,
+  4.74
+ ]
+}

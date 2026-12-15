@@ -1,0 +1,164 @@
+{
+ "id": "w08-three-things",
+ "title": "Don't start without these 3",
+ "tag": "FIRST CLIENT",
+ "keyword": "NICHE",
+ "caption": "Design skills are the easy part now. What stalls beginners is everything around the site: who it's for, what it promises, and whether you reach out every day.\n\nComment NICHE and I'll send my niche picker.",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "DON'T",
+   "line": [
+    {
+     "t": "start selling websites",
+     "style": "muted"
+    },
+    {
+     "t": "without these 3.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Don't start a web design business without these three things. And none of them is a better portfolio."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Skills are",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the easy part.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "Design skills are the easy part now. AI drafts a site fast. What sinks beginners is everything around the site."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The"
+    },
+    {
+     "t": "three",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "One niche",
+    "One offer",
+    "One daily outreach habit"
+   ],
+   "numbered": true,
+   "vo": "Here are the three. One niche. One offer. One outreach habit you do every day."
+  },
+  {
+   "k": "versus",
+   "top": "01 · a niche",
+   "a": {
+    "label": "“I build sites for anyone”",
+    "sub": "sounds like everyone"
+   },
+   "b": {
+    "label": "“I build sites for roofers”",
+    "sub": "every roofer stops"
+   },
+   "vo": "One. A niche. I build websites for small businesses sounds like everyone. I build websites for roofers makes every roofer stop and read."
+  },
+  {
+   "k": "quote",
+   "who": "02 · your offer in one line",
+   "text": "“A site that turns Google searches into booked roof inspections.”",
+   "vo": "Two. An offer you can say in one line. A site that turns Google searches into booked roof inspections. If it takes a paragraph, it's not ready."
+  },
+  {
+   "k": "stat",
+   "title": "03 · your daily habit",
+   "rows": [
+    {
+     "label": "Sites checked",
+     "value": "20"
+    },
+    {
+     "label": "Real problems found",
+     "value": "10"
+    },
+    {
+     "label": "Messages sent",
+     "value": "10"
+    }
+   ],
+   "vo": "Three. A daily habit. Check twenty sites, find ten real problems, send ten messages. Every day, even when it feels pointless."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Miss one,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the other two",
+       "style": "serif"
+      },
+      {
+       "t": "stall.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Miss one and the others stall. A niche with no offer gets ignored. An offer with no outreach gets seen by nobody."
+  },
+  {
+   "k": "strike",
+   "pre": "You don't need",
+   "struck": "a perfect portfolio.",
+   "post": [
+    {
+     "t": "You need"
+    },
+    {
+     "t": "a system.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You don't need a perfect portfolio. You need a system you run every single day."
+  },
+  {
+   "k": "cta",
+   "pre": "Not sure which",
+   "big": "niche to pick?",
+   "sub": "free niche picker",
+   "keyword": "NICHE",
+   "vo": "Not sure which niche to pick? Comment niche and I'll send you my niche picker."
+  }
+ ],
+ "dur": [
+  5.41,
+  7.29,
+  5.0,
+  9.65,
+  8.87,
+  8.65,
+  7.39,
+  5.35,
+  3.94
+ ]
+}

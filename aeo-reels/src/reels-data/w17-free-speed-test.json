@@ -1,0 +1,206 @@
+{
+ "id": "w17-free-speed-test",
+ "title": "The free Google tool that opens doors",
+ "tag": "COLD OUTREACH",
+ "keyword": "SITE",
+ "caption": "PageSpeed Insights is free from Google and tests how any site loads on a phone. Don't send the score alone. Translate it into one plain-English fix the owner cares about.\n\nComment SITE and I'll send my homepage checklist for what to fix after the test.",
+ "beats": [
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "There's a",
+       "style": "muted"
+      },
+      {
+       "t": "free tool",
+       "style": "hl"
+      }
+     ],
+     "size": 90
+    },
+    {
+     "parts": [
+      {
+       "t": "almost nobody pitches with.",
+       "style": "serif"
+      }
+     ],
+     "size": 60
+    }
+   ],
+   "vo": "There's a free tool from Google that finds problems on any local business site in about a minute. Almost nobody uses it to pitch."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "It's called",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "PageSpeed Insights.",
+       "style": "serif"
+      }
+     ],
+     "size": 84
+    }
+   ],
+   "vo": "It's called PageSpeed Insights. Paste in any website, and it tests how that site loads on a phone."
+  },
+  {
+   "k": "stat",
+   "title": "pagespeed · joesplumbing.com · mobile",
+   "rows": [
+    {
+     "label": "Performance",
+     "value": "38",
+     "bad": true
+    },
+    {
+     "label": "Top photo",
+     "value": "4.2 MB",
+     "bad": true
+    },
+    {
+     "label": "Accessibility",
+     "value": "71",
+     "bad": true
+    }
+   ],
+   "vo": "Picture a plumber's site scoring thirty eight on mobile, with a four megabyte photo at the top. That's something real you can point to."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't send",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the score",
+       "style": "serif"
+      },
+      {
+       "t": "alone.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "But don't send the score alone. Owners don't know what thirty eight means. Translate it into something they care about."
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Joe's Plumbing",
+   "lines": [
+    "Hi Joe, I ran your site through Google's speed test.",
+    "On phones it scored 38 out of 100.",
+    "The big photo up top is the main reason.",
+    "Want me to send the 3 fixes?"
+   ],
+   "vo": "I ran your site through Google's speed test. On phones it scored thirty eight out of a hundred. The big top photo is the main reason. Want the three fixes?"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Use it in"
+    },
+    {
+     "t": "3 steps",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Test 20 sites in your niche",
+    "Pick the lowest scores",
+    "Send one plain-English fix"
+   ],
+   "numbered": true,
+   "vo": "Run twenty sites in your niche. Pick the lowest scores. Send each owner one fix in plain English. Not a report. One fix."
+  },
+  {
+   "k": "strike",
+   "pre": "You're not saying",
+   "struck": "“your site is bad.”",
+   "post": [
+    {
+     "t": "You're showing"
+    },
+    {
+     "t": "Google's own test.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You're not saying their site is bad. You're showing them Google's own test. It's not your opinion anymore."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Free tool.",
+       "style": "muted"
+      }
+     ],
+     "size": 64
+    },
+    {
+     "parts": [
+      {
+       "t": "Real proof.",
+       "style": "serif"
+      }
+     ],
+     "size": 72
+    },
+    {
+     "parts": [
+      {
+       "t": "Easy opener.",
+       "style": "hl"
+      }
+     ],
+     "size": 90
+    }
+   ],
+   "vo": "Free tool, real proof, and an opener that doesn't feel like a pitch."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "homepage checklist?",
+   "sub": "what to fix after the test",
+   "keyword": "SITE",
+   "vo": "Want my homepage checklist for what to fix after the test? Comment site."
+  }
+ ],
+ "dur": [
+  7.09,
+  5.94,
+  7.69,
+  5.85,
+  8.63,
+  8.61,
+  5.86,
+  4.1,
+  3.78
+ ]
+}

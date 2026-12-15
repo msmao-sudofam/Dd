@@ -1,0 +1,180 @@
+{
+ "id": "w74-niche-you-know",
+ "title": "Your first niche is a world you already know",
+ "tag": "FIRST CLIENT",
+ "keyword": "NICHE",
+ "caption": "Don't pick a niche off a list. Look at jobs you've worked, businesses your family runs and hobbies you spend money on. Knowing their world is an edge you can't fake. Comment NICHE for my niche picker.",
+ "beats": [
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your first niche",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is a world you"
+      },
+      {
+       "t": "already know.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your first niche shouldn't come from a list online. It should come from a world you already know."
+  },
+  {
+   "k": "quote",
+   "who": "Most beginners say",
+   "text": "“I'll pick dentists. They have money.”",
+   "sub": [
+    {
+     "t": "Then know nothing about dentists.",
+     "style": "muted"
+    }
+   ],
+   "vo": "Most beginners pick dentists because they have money. Then they get on a call and don't know a single thing about dentists."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Look in"
+    },
+    {
+     "t": "three places",
+     "style": "hl"
+    }
+   ],
+   "numbered": true,
+   "items": [
+    "Jobs you've worked",
+    "Businesses your family runs",
+    "Hobbies you spend money on"
+   ],
+   "vo": "Look in three places. Jobs you've worked. Businesses your family or friends run. And hobbies you already spend money on."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Picture this",
+     "style": "muted"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“I waited tables for three years.”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“So you know Friday nights.”"
+    },
+    {
+     "who": "You",
+     "text": "“And why nobody can find your menu.”",
+     "right": true
+    }
+   ],
+   "vo": "Picture someone who waited tables for three years. They already know Friday night chaos, and why customers can't find the menu online."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "That's not a résumé line.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "It's your"
+      },
+      {
+       "t": "edge.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "That's not just a résumé line. That's an edge most designers can't fake."
+  },
+  {
+   "k": "stat",
+   "title": "your niche · gut check",
+   "rows": [
+    {
+     "label": "Know their busy season?",
+     "value": "yes"
+    },
+    {
+     "label": "Know the words they use?",
+     "value": "yes"
+    },
+    {
+     "label": "Can name 20 near you?",
+     "value": "yes"
+    }
+   ],
+   "vo": "Gut check. Do you know their busy season? Do you know the words they use? Can you name twenty of them near you?"
+  },
+  {
+   "k": "dm",
+   "app": "Text message",
+   "from": "Uncle Ray · Ray's Auto Body",
+   "lines": [
+    "Hey Ray, I'm building sites for body shops.",
+    "Can I redo yours free, as a sample?"
+   ],
+   "vo": "Then text the closest one you know. Offer to rebuild their site as a free sample. Your first case study is one text away."
+  },
+  {
+   "k": "strike",
+   "pre": "You don't need",
+   "struck": "the richest niche.",
+   "post": [
+    {
+     "t": "You need the one you"
+    },
+    {
+     "t": "understand.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You don't need the richest niche. You need the one you understand."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "niche picker?",
+   "sub": "find yours in 10 minutes",
+   "keyword": "NICHE",
+   "vo": "Want my niche picker? Comment niche and I'll send it."
+  }
+ ],
+ "dur": [
+  5.49,
+  6.58,
+  7.19,
+  7.96,
+  4.38,
+  6.75,
+  7.26,
+  3.87,
+  2.34
+ ]
+}

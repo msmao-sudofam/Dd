@@ -1,0 +1,173 @@
+{
+ "id": "w41-client-status",
+ "title": "Check their status before you pitch",
+ "tag": "FIRST CLIENT",
+ "keyword": "NICHE",
+ "caption": "Great reviews plus a missing website is the warmest lead in local business. Run the four-point status check before you send a single message. Comment NICHE and I'll send my free niche picker.",
+ "beats": [
+  {
+   "k": "stat",
+   "title": "a local plumber · right now",
+   "rows": [
+    {
+     "label": "Google rating",
+     "value": "4.9 ★ (180)"
+    },
+    {
+     "label": "Website",
+     "value": "none",
+     "bad": true
+    },
+    {
+     "label": "Last Facebook post",
+     "value": "2021",
+     "bad": true
+    }
+   ],
+   "vo": "Picture a plumber with a 4.9 rating, a hundred and eighty reviews, and no website. His last Facebook post is from 2021."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "That's not a",
+       "style": "muted"
+      },
+      {
+       "t": "cold lead.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "That's a",
+       "style": "muted"
+      },
+      {
+       "t": "warm one.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That's not a cold lead. That's the warmest lead you'll find. Customers love him, and he's invisible online."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Beginners pitch",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "anyone with a phone number.",
+       "style": "serif"
+      }
+     ],
+     "size": 64
+    }
+   ],
+   "vo": "Most beginners pitch anyone with a phone number. Then they wonder why nobody answers."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The status check"
+    }
+   ],
+   "items": [
+    "50+ reviews, 4.5 or higher",
+    "No site, or a broken one",
+    "Still answers the phone",
+    "Already pays for leads"
+   ],
+   "numbered": true,
+   "vo": "Before you send anything, check four things. Fifty plus reviews at 4.5 or better. No site, or a broken one. They still answer the phone. And they already pay for leads."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Good business.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Bad website.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    },
+    {
+     "parts": [
+      {
+       "t": "That gap is the pitch.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Good business, bad website. That gap is the whole pitch. You're not convincing them they're good. You're showing them what they're missing."
+  },
+  {
+   "k": "dm",
+   "app": "Facebook Message",
+   "from": "the plumber",
+   "lines": [
+    "Saw your 180 reviews. People love you.",
+    "But search “plumber near me”",
+    "and 3 shops with sites show up first.",
+    "Want to see what I'd change?"
+   ],
+   "vo": "Send this. Saw your hundred and eighty reviews. People clearly love you. But search plumber near me, and three shops with websites show up first. Want to see what I'd change?"
+  },
+  {
+   "k": "versus",
+   "top": "same hour of work",
+   "a": {
+    "label": "100 random DMs",
+    "sub": "strangers who don't care"
+   },
+   "b": {
+    "label": "10 checked DMs",
+    "sub": "owners with a real gap"
+   },
+   "vo": "A hundred random messages go to strangers who don't care. Ten checked messages go to owners with a real gap. Spend your hour on the ten."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "niche picker?",
+   "sub": "trades where the gaps are biggest",
+   "keyword": "NICHE",
+   "vo": "Want my niche picker? It shows which local trades tend to have the biggest gaps. Comment niche and I'll send it."
+  }
+ ],
+ "dur": [
+  8.12,
+  6.32,
+  4.53,
+  12.21,
+  7.5,
+  10.96,
+  8.93,
+  6.32
+ ]
+}

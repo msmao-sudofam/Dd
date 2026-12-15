@@ -1,0 +1,188 @@
+{
+ "id": "w58-three-minute-audit",
+ "title": "The free 3-minute audit",
+ "tag": "COLD OUTREACH",
+ "keyword": "DM",
+ "caption": "A free strategy that costs three minutes per business: screen-record their site on your phone, point out three problems they can see, and ask before you send it. Comment DM and I'll send my free cold DM pack with the audit message.",
+ "beats": [
+  {
+   "k": "bignum",
+   "value": "3 min",
+   "label": [
+    {
+     "t": "of free work",
+     "style": "muted"
+    },
+    {
+     "t": "that gets replies.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Three minutes per business. That's all this free strategy costs, and it's a lot harder to ignore than another copied template."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Owners delete",
+       "style": "muted"
+      },
+      {
+       "t": "pitches.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "They watch",
+       "style": "muted"
+      },
+      {
+       "t": "their own site.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Owners delete pitches all day. But it's hard to resist a video of someone looking at your own website."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The 3-minute audit"
+    }
+   ],
+   "items": [
+    "Open their site on your phone",
+    "Screen record, talk out loud",
+    "Point out 3 problems",
+    "One fix for each",
+    "Stop at 3 minutes"
+   ],
+   "numbered": true,
+   "vo": "Here's how. Open their site on your phone. Screen record and talk out loud. Point out three problems, say one fix for each, and stop at three minutes."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Problems they",
+       "style": "muted"
+      },
+      {
+       "t": "can see.",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Not jargon.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Pick problems they can see. The phone number isn't clickable. The hours are wrong. The menu covers the page. No jargon."
+  },
+  {
+   "k": "dm",
+   "app": "Instagram DM",
+   "from": "Bella's Bistro",
+   "lines": [
+    "Hi! I recorded a quick look at your site.",
+    "3 small things that might cost you bookings.",
+    "Want me to send it over?"
+   ],
+   "vo": "Then ask before you send it. I recorded a quick look at your site. Three small things that might be costing you bookings. Want me to send it?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Ask first.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Now it's a",
+       "style": "muted"
+      },
+      {
+       "t": "favor,",
+       "style": "hl"
+      },
+      {
+       "t": "not spam.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Asking first matters. They said yes, so they actually watch it, and the video lands as a favor, not spam."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“Wow, I had no idea about the phone thing.”"
+    },
+    {
+     "who": "The owner",
+     "text": "“How much to fix all three?”"
+    },
+    {
+     "who": "You",
+     "text": "“Let's do a quick call Thursday.”",
+     "right": true
+    }
+   ],
+   "vo": "And when a reply comes, it's a question like this. How much to fix all three? That's your opening. Book a short call."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "a copied pitch",
+    "sub": "about you"
+   },
+   "b": {
+    "label": "a 3-minute audit",
+    "sub": "about them"
+   },
+   "vo": "A copied pitch is about you. A three minute audit is about them. That's the whole difference."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "cold DM pack?",
+   "sub": "the audit DM + what to say on video",
+   "keyword": "DM",
+   "vo": "Want my free cold DM pack, with the audit message and what to say on video? Comment DM and I'll send it."
+  }
+ ],
+ "dur": [
+  6.55,
+  5.82,
+  9.46,
+  7.69,
+  7.48,
+  6.54,
+  7.14,
+  5.39,
+  6.47
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "id": "w20-booked-out",
+ "title": "\"I don't need a website, I'm booked out\"",
+ "tag": "OBJECTIONS",
+ "keyword": "SITE",
+ "caption": "A booked-out owner doesn't need more calls. They need better ones. Pitch the site as a filter: minimum job size, real project photos and a quote form that asks budget.\n\nComment SITE and I'll send my homepage checklist, lead filter included.",
+ "phone": {
+  "name": "Granite Peak Builders",
+  "rows": [
+   "Projects from $25k · minimum job size",
+   "Gallery · past builds, real photos",
+   "Quote form · budget + timeline"
+  ],
+  "button": "Request a quote"
+ },
+ "beats": [
+  {
+   "k": "quote",
+   "who": "The owner says",
+   "text": "“I don't need a website. I'm booked out for weeks.”",
+   "vo": "I don't need a website. I'm booked out for weeks. Honestly? They might be right. So don't sell them more leads."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Busy owners don't need",
+       "style": "muted"
+      },
+      {
+       "t": "more calls.",
+       "style": "serif"
+      }
+     ],
+     "size": 60
+    },
+    {
+     "parts": [
+      {
+       "t": "They need better ones.",
+       "style": "hl"
+      }
+     ],
+     "size": 84
+    }
+   ],
+   "vo": "A busy owner doesn't need more calls. They need better ones. That's a completely different pitch."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Ask",
+     "style": "muted"
+    },
+    {
+     "t": "this.",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“How many calls a week are tiny jobs or price shoppers?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“Too many. Half my day is on the phone.”"
+    }
+   ],
+   "vo": "Ask this. How many of your calls are tiny jobs or price shoppers? Picture a contractor sighing. Too many. Half my day goes to the phone."
+  },
+  {
+   "k": "step",
+   "n": "01",
+   "title": "Show your minimum",
+   "sub": "small jobs filter themselves out",
+   "focus": 1,
+   "vo": "So the site does three jobs. One: show the minimum project size. Small jobs filter themselves out before they ever call."
+  },
+  {
+   "k": "step",
+   "n": "02",
+   "title": "Show the work",
+   "sub": "big clients buy from photos",
+   "focus": 2,
+   "vo": "Two: show the work. Real photos of past builds, so the clients they want show up already sold."
+  },
+  {
+   "k": "step",
+   "n": "03",
+   "title": "Ask budget up front",
+   "sub": "only serious buyers get a call back",
+   "focus": 3,
+   "vo": "Three: a quote form that asks for budget and timeline. Now they only call back people who are ready."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Booked out is the best time",
+       "style": "muted"
+      }
+     ],
+     "size": 58
+    },
+    {
+     "parts": [
+      {
+       "t": "to raise prices.",
+       "style": "hl"
+      }
+     ],
+     "size": 92
+    }
+   ],
+   "vo": "And here's the part they'll like. Being booked out is the best time to raise prices. The site is what makes higher prices believable."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "a site for more leads",
+    "sub": "they don't want it"
+   },
+   "b": {
+    "label": "a site for better leads",
+    "sub": "fewer calls, bigger jobs"
+   },
+   "vo": "Selling more leads to a busy owner gets a no. Selling fewer calls and bigger jobs gets their full attention."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "homepage checklist?",
+   "sub": "lead filter included",
+   "keyword": "SITE",
+   "vo": "Want my homepage checklist, lead filter included? Comment site."
+  }
+ ],
+ "dur": [
+  6.42,
+  5.48,
+  8.53,
+  8.34,
+  6.26,
+  5.54,
+  7.45,
+  6.47,
+  3.7
+ ]
+}

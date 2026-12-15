@@ -1,0 +1,168 @@
+{
+ "id": "w36-time-to-think",
+ "title": "“I need time to think”",
+ "tag": "OBJECTIONS",
+ "keyword": "CALL",
+ "caption": "“I need time to think” is rarely about time. Find out what's actually stuck: price, timing, or whether it'll work. Answer only that, then follow up with proof. Comment CALL and I'll send my call script with every objection answer.",
+ "beats": [
+  {
+   "k": "quote",
+   "who": "The client says",
+   "text": "“I need some time to think about it.”",
+   "sub": [
+    {
+     "t": "you say:",
+     "style": "muted"
+    },
+    {
+     "t": "“Sure, no rush!”",
+     "style": "serif"
+    }
+   ],
+   "vo": "I need some time to think about it. And you say, sure, no rush. Then you never hear from them again."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "It's rarely about",
+       "style": "muted"
+      },
+      {
+       "t": "time.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Think about it is rarely about time. It's a polite way of saying something doesn't feel right yet."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't push.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Find out",
+       "style": "muted"
+      },
+      {
+       "t": "what.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "Your job isn't to push. It's to find out what."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“Of course. Is it the price, the timing, or whether it'll work?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“Honestly? Whether it'll actually bring calls.”"
+    }
+   ],
+   "vo": "Say, of course. So I can help you think it through, is it the price, the timing, or whether it'll actually work? Now they tell you."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Answer",
+     "style": "muted"
+    },
+    {
+     "t": "only that one",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Price: split payments",
+    "Timing: pick a start date",
+    "Will it work: show a demo"
+   ],
+   "vo": "Then answer only that one. Price, offer split payments. Timing, pick a start date together. Will it work, show them a demo or a similar site."
+  },
+  {
+   "k": "dm",
+   "app": "Text",
+   "from": "Dave · Dave's Roofing",
+   "lines": [
+    "Hey Dave, here's the roofer demo I mentioned.",
+    "Call button up top, quote form right below.",
+    "Want to start on the 1st or the 15th?"
+   ],
+   "vo": "Then follow up the next morning with something real. Here's the demo I mentioned. Want to start on the first, or the fifteenth?"
+  },
+  {
+   "k": "stat",
+   "title": "if they go quiet",
+   "rows": [
+    {
+     "label": "Day 1",
+     "value": "send proof"
+    },
+    {
+     "label": "Day 3",
+     "value": "one short question"
+    },
+    {
+     "label": "Day 7",
+     "value": "close the loop"
+    }
+   ],
+   "vo": "If they go quiet, day one, send proof. Day three, one short question. Day seven, close the loop politely."
+  },
+  {
+   "k": "strike",
+   "pre": "Don't just give them",
+   "struck": "space.",
+   "post": [
+    {
+     "t": "Give them"
+    },
+    {
+     "t": "an answer.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Don't just give them space. Give them an answer to the thing they're actually stuck on."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "sales call script?",
+   "sub": "every objection, with the answer",
+   "keyword": "CALL",
+   "vo": "Want my sales call script, with an answer for every objection? Comment call and I'll send it."
+  }
+ ],
+ "dur": [
+  5.11,
+  5.07,
+  2.88,
+  8.16,
+  8.89,
+  7.03,
+  8.78,
+  5.08,
+  4.97
+ ]
+}

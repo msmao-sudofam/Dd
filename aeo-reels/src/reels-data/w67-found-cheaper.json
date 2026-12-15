@@ -1,0 +1,192 @@
+{
+ "id": "w67-found-cheaper",
+ "title": "When they say 'I found someone cheaper'",
+ "tag": "OBJECTIONS",
+ "keyword": "OFFER",
+ "caption": "When a client finds someone cheaper, cut the scope, never the price. Show a full and a lite version side by side and let them choose what to give up. Comment OFFER for the template with both versions.",
+ "beats": [
+  {
+   "k": "quote",
+   "who": "The client says",
+   "text": "“I found someone cheaper.”",
+   "vo": "I found someone cheaper. Most designers hear that and drop their price on the spot."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Cut your price fast,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "and it looks"
+      },
+      {
+       "t": "padded.",
+       "style": "hl"
+      }
+     ],
+     "size": 96
+    }
+   ],
+   "vo": "But cut your price the second they push, and you just told them it was padded all along."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Cut the"
+      },
+      {
+       "t": "scope,",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not the price.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "So never cut the price. Cut the scope."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Say this",
+     "style": "muted"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“Totally fair. What did they quote?”",
+     "right": true
+    },
+    {
+     "who": "The client",
+     "text": "“Twelve hundred.”"
+    },
+    {
+     "who": "You",
+     "text": "“Let's see what we'd take out to get close.”",
+     "right": true
+    }
+   ],
+   "vo": "Say, totally fair, what did they quote? Twelve hundred. Okay, let's look at what we'd take out to get close to that."
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "Full",
+     "price": "$3,000",
+     "items": [
+      "5 pages + copy",
+      "Quote form + tracking",
+      "60 days of edits"
+     ],
+     "pick": true
+    },
+    {
+     "name": "Lite",
+     "price": "$1,400",
+     "items": [
+      "3 pages, your copy",
+      "Call button only",
+      "No edits after launch"
+     ]
+    }
+   ],
+   "vo": "Then show both side by side. Full at three thousand. Lite at fourteen hundred, with three pages, their own copy, and no edits after launch."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Now they're choosing",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "what to"
+      },
+      {
+       "t": "give up.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now they aren't comparing you to a stranger. They're choosing what they're willing to give up."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Ask about"
+    },
+    {
+     "t": "their quote",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Does it include the copy?",
+    "Who sets up Google?",
+    "Who tracks the calls?",
+    "What happens after launch?"
+   ],
+   "vo": "And ask what the cheaper quote includes. The copy? Google setup? Call tracking? What happens after launch? Often nobody asked."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "drop the price",
+    "sub": "you look padded"
+   },
+   "b": {
+    "label": "drop the scope",
+    "sub": "you look honest"
+   },
+   "vo": "Drop the price and you look padded. Drop the scope and you look honest."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "offer template?",
+   "sub": "full and lite versions built in",
+   "keyword": "OFFER",
+   "vo": "Want my offer template with both versions built in? Comment offer."
+  }
+ ],
+ "dur": [
+  4.38,
+  4.89,
+  2.1,
+  7.9,
+  9.4,
+  4.41,
+  8.12,
+  3.65,
+  3.44
+ ]
+}

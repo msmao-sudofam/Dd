@@ -1,0 +1,171 @@
+{
+ "id": "w33-first-client-first-brick",
+ "title": "Your first client is a niche",
+ "tag": "FIRST CLIENT",
+ "keyword": "NICHE",
+ "caption": "Don't finish your first site and start from scratch. Track what changes, write a one-page case study, and ask for two names. Then stay in that niche. Comment NICHE and I'll send my niche picker.",
+ "phone": {
+  "name": "Bella's Hair Studio",
+  "rows": [
+   "Booking requests: tracked weekly",
+   "Case study: before vs. after",
+   "Ask: who else needs this?"
+  ],
+  "button": "Book now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "STOP",
+   "line": [
+    {
+     "t": "treating your first client like",
+     "style": "muted"
+    },
+    {
+     "t": "a one-off.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Stop treating your first client like a one off."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Finish. Invoice.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Back to",
+       "style": "muted"
+      },
+      {
+       "t": "zero.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Most designers finish the site, send the invoice, and go right back to square one."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Your first client is",
+     "style": "muted"
+    },
+    {
+     "t": "three things",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "A niche",
+    "A case study",
+    "A way into who they know"
+   ],
+   "vo": "But that first client is three things. A niche, a case study, and a way into everyone they know."
+  },
+  {
+   "k": "step",
+   "n": "01",
+   "title": "Track what changes",
+   "sub": "booking requests, every week",
+   "focus": 1,
+   "vo": "One. Track what changes after launch. Booking requests, calls, messages. Write the numbers down every week."
+  },
+  {
+   "k": "step",
+   "n": "02",
+   "title": "Write it up",
+   "sub": "before, after, what you did",
+   "focus": 2,
+   "vo": "Two. After a month, write a one page case study. What the site was, what you changed, and what happened."
+  },
+  {
+   "k": "step",
+   "n": "03",
+   "title": "Ask for two names",
+   "sub": "owners they already know",
+   "focus": 3,
+   "vo": "Three. Ask for two names. Owners talk to owners, so use that."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“Who do you know that runs a salon and hates their site?”",
+     "right": true
+    },
+    {
+     "who": "Bella",
+     "text": "“Honestly? My friend Jess. And the barber next door.”"
+    }
+   ],
+   "vo": "Say, who do you know that runs a salon and hates their site? Ask it that plainly, and names come easier than you'd think."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Then",
+     "style": "muted"
+    },
+    {
+     "t": "go narrow",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Same niche",
+    "Same offer",
+    "Case study in every pitch"
+   ],
+   "vo": "Then go narrow. Same niche, same offer, and that case study in every single pitch."
+  },
+  {
+   "k": "strike",
+   "pre": "It's not",
+   "struck": "one website.",
+   "post": [
+    {
+     "t": "It's the"
+    },
+    {
+     "t": "first brick.",
+     "style": "hl"
+    }
+   ],
+   "vo": "It's not one website. It's the first brick of a business."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "niche picker?",
+   "sub": "pick the niche to build around",
+   "keyword": "NICHE",
+   "vo": "Want help picking the niche to build around? Comment niche and I'll send my niche picker."
+  }
+ ],
+ "dur": [
+  2.38,
+  4.86,
+  5.91,
+  7.97,
+  6.68,
+  4.15,
+  7.18,
+  5.74,
+  3.0,
+  4.41
+ ]
+}

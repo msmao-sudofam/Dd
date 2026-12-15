@@ -1,0 +1,177 @@
+{
+ "id": "w68-zero-clients-linkedin",
+ "title": "Zero clients? Start on LinkedIn",
+ "tag": "FIRST CLIENT",
+ "keyword": "CLIENT",
+ "caption": "No clients yet? Business owners are on LinkedIn and their inboxes are quiet. Fix your profile, search by job title, ask one question and offer a two-minute video. Comment CLIENT for the full roadmap.",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "ZERO",
+   "line": [
+    {
+     "t": "clients?",
+     "style": "muted"
+    },
+    {
+     "t": "Open"
+    },
+    {
+     "t": "LinkedIn.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Zero clients? Close Instagram and open LinkedIn."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Owners are on there.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Their inbox is"
+      },
+      {
+       "t": "quiet.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Business owners are on LinkedIn, and their inboxes are a lot quieter than their Instagram DMs."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Fix your profile"
+    },
+    {
+     "t": "first",
+     "style": "hl"
+    }
+   ],
+   "numbered": true,
+   "items": [
+    "Headline: who you help",
+    "Banner: one before and after",
+    "Featured: one mockup"
+   ],
+   "vo": "First, fix your profile. Headline says who you help, like sites that book more roofing jobs. Banner shows one before and after. Featured shows one mockup."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Search by",
+       "style": "muted"
+      },
+      {
+       "t": "job title,",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not industry.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Then search by job title, not industry. Owner, founder, and a city near you."
+  },
+  {
+   "k": "dm",
+   "app": "LinkedIn",
+   "from": "Dana · owner, Oak Dental",
+   "lines": [
+    "Hi Dana, saw Oak Dental is near me.",
+    "Quick one:",
+    "Is your site bringing in new patients,",
+    "or mostly just sitting there?"
+   ],
+   "vo": "Send a short note. Hi Dana, saw your practice is near me. Quick one. Is your site bringing in new patients, or mostly just sitting there?"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Dana",
+     "text": "“Honestly, mostly sitting there.”"
+    },
+    {
+     "who": "You",
+     "text": "“Mind if I record a 2-min video of what I'd change?”",
+     "right": true
+    }
+   ],
+   "vo": "If she says it's mostly sitting there, ask if you can record a two minute video showing what you'd change."
+  },
+  {
+   "k": "stat",
+   "title": "your week · on LinkedIn",
+   "rows": [
+    {
+     "label": "Messages a day",
+     "value": "10"
+    },
+    {
+     "label": "Days a week",
+     "value": "5"
+    },
+    {
+     "label": "Conversations started",
+     "value": "50"
+    }
+   ],
+   "vo": "Ten messages a day, five days a week. That's fifty conversations started, without spending a dollar."
+  },
+  {
+   "k": "strike",
+   "pre": "You don't need",
+   "struck": "a portfolio.",
+   "post": [
+    {
+     "t": "You need"
+    },
+    {
+     "t": "conversations.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You don't need a big portfolio to start. You need conversations, and a video that shows you understand their business."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "first-client roadmap?",
+   "sub": "profile, search, messages, close",
+   "keyword": "CLIENT",
+   "vo": "Want the whole roadmap, from profile to close? Comment client."
+  }
+ ],
+ "dur": [
+  3.35,
+  5.38,
+  10.56,
+  5.23,
+  7.7,
+  5.65,
+  6.26,
+  6.81,
+  3.4
+ ]
+}

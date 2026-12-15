@@ -1,0 +1,189 @@
+{
+ "id": "w27-one-price-two-reactions",
+ "title": "One price, two reactions",
+ "tag": "OBJECTIONS",
+ "keyword": "OFFER",
+ "caption": "Same site, same price. One owner says it's a lot, the other says fine. The difference is what they compare it to. Ask what one job is worth before you say your number. Comment OFFER and I'll send the template.",
+ "beats": [
+  {
+   "k": "bignum",
+   "value": "$2,500",
+   "label": [
+    {
+     "t": "Same site.",
+     "style": "muted"
+    },
+    {
+     "t": "Two",
+     "style": "muted"
+    },
+    {
+     "t": "different reactions.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Same site. Same twenty five hundred dollars. Two owners, two completely different reactions."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Owner A",
+     "text": "“$2,500? For a website? That's a lot.”"
+    },
+    {
+     "who": "Owner B",
+     "text": "“$2,500? That's one job. Fine.”"
+    }
+   ],
+   "vo": "Owner A says, twenty five hundred for a website? That's a lot. Owner B says, that's one job, fine."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The price",
+       "style": "muted"
+      },
+      {
+       "t": "didn't change.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "The",
+       "style": "muted"
+      },
+      {
+       "t": "comparison",
+       "style": "hl"
+      },
+      {
+       "t": "did.",
+       "style": "muted"
+      }
+     ]
+    }
+   ],
+   "vo": "The price didn't change. What they compared it to did."
+  },
+  {
+   "k": "stat",
+   "title": "what owner A compared it to",
+   "rows": [
+    {
+     "label": "DIY site builder",
+     "value": "a few bucks/mo",
+     "bad": true
+    },
+    {
+     "label": "His nephew's quote",
+     "value": "$300",
+     "bad": true
+    }
+   ],
+   "vo": "Owner A compared it to a do it yourself builder, and his nephew's quote. Against those, you'll always look expensive."
+  },
+  {
+   "k": "stat",
+   "title": "what owner B compared it to",
+   "rows": [
+    {
+     "label": "One roof repair",
+     "value": "$2,500"
+    },
+    {
+     "label": "Jobs to pay off the site",
+     "value": "1"
+    },
+    {
+     "label": "Every job after that",
+     "value": "profit"
+    }
+   ],
+   "vo": "Owner B compared it to one roof repair. One job pays for the whole site. Every job after that is profit."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't defend the price.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Pick the",
+       "style": "muted"
+      },
+      {
+       "t": "comparison.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "So don't defend the price. Choose what it gets compared to, before they do."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“What's an average job worth to you?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“About $2,500.”"
+    },
+    {
+     "who": "You",
+     "text": "“So this pays for itself with one extra job.”",
+     "right": true
+    }
+   ],
+   "vo": "Ask, what's an average job worth to you? About twenty five hundred. Then say, so this site pays for itself with one extra job."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "vs. other designers",
+    "sub": "you lose on price"
+   },
+   "b": {
+    "label": "vs. one job",
+    "sub": "you win on math"
+   },
+   "vo": "Compared to other designers, you lose on price. Compared to one job, you win on simple math."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "offer template?",
+   "sub": "with the job-value question built in",
+   "keyword": "OFFER",
+   "vo": "Want my offer template, with the job value question built in? Comment offer and I'll send it."
+  }
+ ],
+ "dur": [
+  5.61,
+  7.83,
+  3.13,
+  6.88,
+  7.14,
+  4.66,
+  8.41,
+  5.68,
+  4.9
+ ]
+}

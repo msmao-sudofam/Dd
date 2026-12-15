@@ -1,0 +1,160 @@
+{
+ "id": "w54-one-sells",
+ "title": "Two sites. Only one sells.",
+ "tag": "WEB DESIGN",
+ "keyword": "SITE",
+ "caption": "Same roofer, same budget, two homepages. The one that sells says what and where, shows proof before it asks, and gives one action. Design for the stranger, not the owner's taste. Comment SITE and I'll send my free homepage checklist.",
+ "phone": {
+  "name": "Ridgeline Roofing",
+  "rows": [
+   "Roof leak? Call now · tap to call",
+   "★★★★★  140 reviews · real roofs",
+   "Serving Plano, Frisco, Allen"
+  ],
+  "button": "Free inspection"
+ },
+ "beats": [
+  {
+   "k": "versus",
+   "top": "same roofer, same budget",
+   "a": {
+    "label": "Site A",
+    "sub": "big photo, slogan, menu"
+   },
+   "b": {
+    "label": "Site B",
+    "sub": "call button, reviews, towns"
+   },
+   "vo": "Two websites for the same roofer, same budget. Site A has a big photo, a slogan and a menu. Site B has a call button, reviews and the towns he serves."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Only one",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "sells.",
+       "style": "hl"
+      }
+     ],
+     "size": 110
+    }
+   ],
+   "vo": "Only one of them sells. And it's not the prettier one."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A stranger decides",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "in a few seconds.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "A stranger on a phone decides in a few seconds whether to call or hit back. Site A makes them scroll to find out what you even do."
+  },
+  {
+   "k": "step",
+   "n": "01",
+   "title": "Say what, then where",
+   "sub": "the service and the towns",
+   "focus": 3,
+   "vo": "Site B does three things. First, it says what they do and where. Roof repair in Plano, Frisco and Allen. No guessing."
+  },
+  {
+   "k": "step",
+   "n": "02",
+   "title": "Trust before asking",
+   "sub": "reviews from real neighbors",
+   "focus": 2,
+   "vo": "Second, it shows trust before it asks for anything. Real reviews, real photos of roofs they've done nearby."
+  },
+  {
+   "k": "step",
+   "n": "03",
+   "title": "One action",
+   "sub": "tap to call, on every screen",
+   "focus": 1,
+   "vo": "Third, one action. Tap to call, sitting at the top of every screen."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Stranger → caller",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Caller →",
+       "style": "muted"
+      },
+      {
+       "t": "client.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That's how a stranger turns into a caller, and a caller turns into a job. And the owner sees it, so he keeps paying you."
+  },
+  {
+   "k": "strike",
+   "pre": "Stop designing for",
+   "struck": "the owner's taste.",
+   "post": [
+    {
+     "t": "Design for"
+    },
+    {
+     "t": "the stranger.",
+     "style": "hl"
+    }
+   ],
+   "vo": "So stop designing for the owner's taste. Design for the stranger who has never heard of them."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "homepage checklist?",
+   "sub": "everything Site B gets right",
+   "keyword": "SITE",
+   "vo": "Want my free homepage checklist, everything Site B gets right? Comment site and I'll send it."
+  }
+ ],
+ "dur": [
+  10.17,
+  2.89,
+  8.15,
+  8.36,
+  7.26,
+  4.2,
+  7.57,
+  5.05,
+  5.02
+ ]
+}

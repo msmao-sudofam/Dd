@@ -1,0 +1,182 @@
+{
+ "id": "w75-restart-from-zero",
+ "title": "Starting from zero: the 4-week restart plan",
+ "tag": "FIRST CLIENT",
+ "keyword": "CLIENT",
+ "caption": "No clients, no portfolio, no network? Build one sample for a real business, send it, repeat daily, and charge your first three a fair starter price. Comment CLIENT for the four-week roadmap.",
+ "beats": [
+  {
+   "k": "bignum",
+   "value": "0",
+   "label": [
+    {
+     "t": "clients."
+    },
+    {
+     "t": "No portfolio. No network.",
+     "style": "muted"
+    }
+   ],
+   "vo": "Zero clients, zero portfolio, nobody in your contacts. Here's the order I'd rebuild in."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Skip the portfolio.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Build a"
+      },
+      {
+       "t": "sample.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "Don't spend a month on a portfolio. Build one sample for a real business, for free."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Week 1:"
+    },
+    {
+     "t": "one sample",
+     "style": "hl"
+    }
+   ],
+   "numbered": true,
+   "items": [
+    "Pick one niche",
+    "Find a weak site nearby",
+    "Rebuild only the homepage",
+    "Record a 2-min walkthrough"
+   ],
+   "vo": "Week one. Pick one niche. Find a local business with a weak site. Rebuild only the homepage. Record a two minute walkthrough of what changed."
+  },
+  {
+   "k": "dm",
+   "app": "Instagram DM",
+   "from": "Elena · Glow Hair Studio",
+   "lines": [
+    "Elena, I redid your homepage as practice.",
+    "The book button is up top now.",
+    "Want the 2-min video?"
+   ],
+   "vo": "Week two. Send it to them. Elena, I redid your homepage as practice. The book button is up top now. Want the video?"
+  },
+  {
+   "k": "stat",
+   "title": "week 3 · your daily rhythm",
+   "rows": [
+    {
+     "label": "Messages a day",
+     "value": "15"
+    },
+    {
+     "label": "Sample videos a day",
+     "value": "1"
+    },
+    {
+     "label": "New portfolio pieces",
+     "value": "every day"
+    }
+   ],
+   "vo": "Week three. Fifteen messages a day, one sample video a day. Every sample you make is a new portfolio piece."
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "First 3 clients",
+     "price": "$1,000",
+     "items": [
+      "Homepage + 3 pages",
+      "A testimonial in return"
+     ]
+    },
+    {
+     "name": "After that",
+     "price": "$2,500+",
+     "items": [
+      "Full site",
+      "Monthly care plan"
+     ],
+     "pick": true
+    }
+   ],
+   "vo": "Week four. Charge your first three clients a fair starter price, and ask each one for a testimonial. Then raise it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Samples become",
+       "style": "muted"
+      },
+      {
+       "t": "proof.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Proof becomes"
+      },
+      {
+       "t": "clients.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Each step makes the next one easier. Samples become proof. Proof makes calls easier. Calls become clients."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "wait until you're ready",
+    "sub": "months of nothing"
+   },
+   "b": {
+    "label": "one sample a day",
+    "sub": "moving by week three"
+   },
+   "vo": "Waiting until you feel ready gets you months of nothing. One sample a day gets you moving by week three."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "first-client roadmap?",
+   "sub": "all four weeks, day by day",
+   "keyword": "CLIENT",
+   "vo": "Want the four week roadmap, day by day? Comment client."
+  }
+ ],
+ "dur": [
+  6.19,
+  4.99,
+  9.75,
+  7.37,
+  7.22,
+  6.59,
+  7.9,
+  6.03,
+  2.91
+ ]
+}

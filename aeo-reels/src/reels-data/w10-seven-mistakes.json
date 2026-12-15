@@ -1,0 +1,200 @@
+{
+ "id": "w10-seven-mistakes",
+ "title": "7 mistakes that cost new web designers years",
+ "tag": "WEB DESIGN SALES",
+ "keyword": "NICHE",
+ "caption": "Seven mistakes, and not one of them is about design. They're all about how you sell. Start with the first one.\n\nComment NICHE and I'll send my niche picker.",
+ "beats": [
+  {
+   "k": "bignum",
+   "value": "7",
+   "label": [
+    {
+     "t": "mistakes that cost",
+     "style": "muted"
+    },
+    {
+     "t": "new web designers"
+    },
+    {
+     "t": "years.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Seven mistakes that cost new web designers years. Here they are in about a minute."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "01",
+       "style": "muted"
+      }
+     ],
+     "size": 64
+    },
+    {
+     "parts": [
+      {
+       "t": "Selling to",
+       "style": "serif"
+      },
+      {
+       "t": "everyone.",
+       "style": "hl"
+      }
+     ],
+     "size": 92
+    }
+   ],
+   "vo": "One. Selling to everyone. When you sell to everyone, nobody feels like you're talking to them."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "02",
+       "style": "muted"
+      }
+     ],
+     "size": 64
+    },
+    {
+     "parts": [
+      {
+       "t": "Pricing by",
+       "style": "serif"
+      },
+      {
+       "t": "the page.",
+       "style": "hl"
+      }
+     ],
+     "size": 92
+    }
+   ],
+   "vo": "Two. Pricing by the page. Owners don't care how many pages. They care how many calls."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "03",
+       "style": "muted"
+      }
+     ],
+     "size": 64
+    },
+    {
+     "parts": [
+      {
+       "t": "Quoting in",
+       "style": "serif"
+      },
+      {
+       "t": "the DM.",
+       "style": "hl"
+      }
+     ],
+     "size": 92
+    }
+   ],
+   "vo": "Three. Quoting a price in the DM, before you know what they need. Now you're just a number to compare."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "04 and"
+    },
+    {
+     "t": "05",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Building before they pay",
+    "No contract, no deposit"
+   ],
+   "vo": "Four. Building the whole site before they pay. Five. No contract and no deposit. Both teach clients your time is free."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "06 and"
+    },
+    {
+     "t": "07",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Vanishing after launch",
+    "Never following up"
+   ],
+   "vo": "Six. Disappearing after launch, right when a monthly plan sells best. Seven. Never following up. Plenty of yeses come on the second message."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "None of them is about",
+       "style": "muted"
+      }
+     ],
+     "size": 60
+    },
+    {
+     "parts": [
+      {
+       "t": "design.",
+       "style": "hl"
+      }
+     ],
+     "size": 110
+    }
+   ],
+   "vo": "Notice something? None of the seven is about design. They're all about how you sell."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "fix your design",
+    "sub": "another month of tutorials"
+   },
+   "b": {
+    "label": "fix how you sell",
+    "sub": "a client this month"
+   },
+   "vo": "So stop polishing your design. Fix how you sell, and the clients show up faster."
+  },
+  {
+   "k": "cta",
+   "pre": "Start with mistake one.",
+   "big": "Pick your niche.",
+   "sub": "free niche picker",
+   "keyword": "NICHE",
+   "vo": "Start with mistake one. Comment niche and I'll send my niche picker."
+  }
+ ],
+ "dur": [
+  5.06,
+  5.39,
+  5.29,
+  6.11,
+  7.53,
+  9.95,
+  4.92,
+  4.58,
+  3.39
+ ]
+}

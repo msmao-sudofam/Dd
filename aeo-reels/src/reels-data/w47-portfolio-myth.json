@@ -1,0 +1,178 @@
+{
+ "id": "w47-portfolio-myth",
+ "title": "You need a niche, not a portfolio",
+ "tag": "FIRST CLIENT",
+ "keyword": "NICHE",
+ "caption": "A random portfolio says you'll do anything. Three honest redesign concepts in one niche say you know their business, and they double as your first three pitches. Comment NICHE and I'll send my free niche picker.",
+ "beats": [
+  {
+   "k": "strike",
+   "pre": "You don't need",
+   "struck": "a portfolio.",
+   "post": [
+    {
+     "t": "You need"
+    },
+    {
+     "t": "3 sites in one niche.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You don't need a portfolio to land your first client. You need three sites in one niche."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A random portfolio says",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "“I'll do anything.”",
+       "style": "serif"
+      }
+     ],
+     "size": 90
+    }
+   ],
+   "vo": "A portfolio with a bakery, a gym and a law firm says I'll do anything. Owners want someone who does their thing."
+  },
+  {
+   "k": "quote",
+   "who": "A dentist thinks",
+   "text": "“Has this person built for dentists?”",
+   "vo": "A dentist looking at your work only asks one question. Has this person built sites for dentists before?"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "This weekend"
+    }
+   ],
+   "items": [
+    "Pick one niche",
+    "Find 3 real local businesses",
+    "Build each a new homepage",
+    "Use AI for the first draft",
+    "Write what you changed"
+   ],
+   "numbered": true,
+   "vo": "So this weekend, pick one niche. Find three real local businesses in it. Build each one a new homepage. Use AI for the first draft. Then note what you changed and why."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Label them",
+       "style": "muted"
+      },
+      {
+       "t": "honestly.",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "“Redesign concept.”",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Label them honestly as redesign concepts. Don't pretend they're clients. The work speaks, and being upfront builds trust."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "3 dentist sites"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "beat",
+       "style": "muted"
+      },
+      {
+       "t": "30 random ones.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Three dentist sites beat thirty random ones. Now when a dentist asks, you've got exactly what they want to see."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "generalist",
+    "sub": "“I build websites”"
+   },
+   "b": {
+    "label": "specialist",
+    "sub": "“I build sites for dentists”"
+   },
+   "vo": "A generalist says, I build websites. A specialist says, I build sites for dentists. Guess who gets the meeting."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Those 3 concepts",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "are your",
+       "style": "muted"
+      },
+      {
+       "t": "first 3 pitches.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And here's the bonus. Those three concepts are also your first three pitches. Send each owner the one you built for them."
+  },
+  {
+   "k": "cta",
+   "pre": "Not sure which niche?",
+   "big": "niche picker",
+   "sub": "free · comment below",
+   "keyword": "NICHE",
+   "vo": "Not sure which niche to pick? Comment niche and I'll send you my free niche picker."
+  }
+ ],
+ "dur": [
+  5.3,
+  7.8,
+  5.84,
+  9.83,
+  7.15,
+  6.72,
+  7.9,
+  7.06,
+  3.78
+ ]
+}

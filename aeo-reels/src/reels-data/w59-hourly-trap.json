@@ -1,0 +1,210 @@
+{
+ "id": "w59-hourly-trap",
+ "title": "Stop charging by the hour",
+ "tag": "PRICING",
+ "keyword": "PRICE",
+ "caption": "AI made building sites faster. If you still bill by the hour, it also made you cheaper. Price the result the site brings in, not the time it took you. Comment PRICE and I'll send my pricing sheet.",
+ "beats": [
+  {
+   "k": "bignum",
+   "value": "3 hrs",
+   "label": [
+    {
+     "t": "to build a site",
+     "style": "muted"
+    },
+    {
+     "t": "with AI.",
+     "style": "serif"
+    }
+   ],
+   "vo": "With AI, you can build a solid five page site in about three hours."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "So why bill",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "by the hour?",
+       "style": "hl"
+      }
+     ],
+     "size": 96
+    }
+   ],
+   "vo": "So why on earth would you bill for it by the hour?"
+  },
+  {
+   "k": "stat",
+   "title": "same site · hourly math",
+   "rows": [
+    {
+     "label": "Hours",
+     "value": "3"
+    },
+    {
+     "label": "Rate",
+     "value": "$50/hr"
+    },
+    {
+     "label": "Invoice",
+     "value": "$150",
+     "bad": true
+    }
+   ],
+   "vo": "Do the math. Three hours at fifty bucks is a hundred and fifty dollars. You got faster, and your paycheck got smaller."
+  },
+  {
+   "k": "quote",
+   "who": "The roofer is thinking",
+   "text": "“How many jobs will this bring me?”",
+   "sub": [
+    {
+     "t": "Not how many hours.",
+     "style": "muted"
+    }
+   ],
+   "vo": "And the roofer never asks how long it took you. He wants to know how many jobs it brings in."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Price the",
+       "style": "muted"
+      },
+      {
+       "t": "result,",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not the clock.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "So price the result, not the clock."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Price it in"
+    },
+    {
+     "t": "3 steps",
+     "style": "hl"
+    }
+   ],
+   "numbered": true,
+   "items": [
+    "Ask what one job is worth",
+    "Estimate extra jobs a month",
+    "Charge a slice of year one"
+   ],
+   "vo": "Three steps. Ask what one job is worth to them. Estimate how many extra jobs a better site could bring. Then charge a small slice of that first year."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Say this",
+     "style": "muted"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“What's an average roof job worth to you?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“About eight grand.”"
+    },
+    {
+     "who": "You",
+     "text": "“So one extra job pays for this site twice.”",
+     "right": true
+    }
+   ],
+   "vo": "Say this. What's an average roof job worth to you? About eight grand. Then one extra job pays for a four thousand dollar site twice."
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "Starter",
+     "price": "$1,500",
+     "items": [
+      "5 pages",
+      "Call button",
+      "Reviews up top"
+     ]
+    },
+    {
+     "name": "Growth",
+     "price": "$3,500",
+     "items": [
+      "Everything in Starter",
+      "Quote form",
+      "Monthly call report"
+     ],
+     "pick": true
+    }
+   ],
+   "vo": "Then give two options. A starter site at fifteen hundred, and a growth site at thirty five hundred with a quote form and a monthly call report."
+  },
+  {
+   "k": "strike",
+   "pre": "You're not selling",
+   "struck": "hours.",
+   "post": [
+    {
+     "t": "You're selling"
+    },
+    {
+     "t": "the result.",
+     "style": "hl"
+    }
+   ],
+   "vo": "AI made you faster. Don't let it make you cheaper. You're not selling hours. You're selling the result."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "pricing sheet?",
+   "sub": "value-based prices for 6 niches",
+   "keyword": "PRICE",
+   "vo": "Want my pricing sheet? Comment price and I'll send it over."
+  }
+ ],
+ "dur": [
+  4.6,
+  2.56,
+  7.59,
+  5.58,
+  2.13,
+  9.87,
+  8.65,
+  8.63,
+  5.63,
+  2.84
+ ]
+}

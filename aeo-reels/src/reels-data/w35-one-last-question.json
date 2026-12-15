@@ -1,0 +1,162 @@
+{
+ "id": "w35-one-last-question",
+ "title": "Ask this before you hang up",
+ "tag": "OBJECTIONS",
+ "keyword": "CALL",
+ "caption": "Before any sales call ends, ask what would stop them from starting this week. The real objection comes out while you can still fix it. Comment CALL and I'll send my call script with this question built in.",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "NEVER",
+   "line": [
+    {
+     "t": "hang up a sales call without",
+     "style": "muted"
+    },
+    {
+     "t": "this question.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Never hang up a sales call without asking this one question."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "“I'll think about it”",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "means something's",
+       "style": "muted"
+      },
+      {
+       "t": "in the way.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When a call ends with, I'll think about it, there's almost always something in the way they didn't say out loud."
+  },
+  {
+   "k": "quote",
+   "who": "So ask",
+   "text": "“Is there anything that would stop you from starting this week?”",
+   "vo": "So before you hang up, ask. Is there anything that would stop you from starting this week?"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "What you'll",
+     "style": "muted"
+    },
+    {
+     "t": "hear",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "“My partner has to see it”",
+    "“Cash is tight this month”",
+    "“Not sure about timing”"
+   ],
+   "vo": "Now the real stuff comes out. My partner has to see it. Cash is tight this month. I'm not sure about the timing."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“My wife does the books. She'd need to see it.”"
+    },
+    {
+     "who": "You",
+     "text": "“Fair. 15 minutes with both of you Thursday?”",
+     "right": true
+    }
+   ],
+   "vo": "And each one has an answer. My wife does the books. Fair, can we do fifteen minutes with both of you Thursday?"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“Cash is tight this month.”"
+    },
+    {
+     "who": "You",
+     "text": "“We can split it. Half now, half at launch.”",
+     "right": true
+    }
+   ],
+   "vo": "Cash is tight. No problem, we can split it, half now and half at launch."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The objection you hear,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you can",
+       "style": "muted"
+      },
+      {
+       "t": "solve.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "An objection you hear on the call is one you can solve. The one you never hear kills the deal quietly."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "“let me know!”",
+    "sub": "you wait and hope"
+   },
+   "b": {
+    "label": "“what would stop you?”",
+    "sub": "you fix it now"
+   },
+   "vo": "Let me know leaves you waiting and hoping. What would stop you lets you fix it while you're still on the phone."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "sales call script?",
+   "sub": "with this question built in",
+   "keyword": "CALL",
+   "vo": "Want my sales call script, with this question built in? Comment call and I'll send it."
+  }
+ ],
+ "dur": [
+  3.2,
+  5.79,
+  4.41,
+  7.1,
+  6.62,
+  4.4,
+  6.08,
+  6.12,
+  4.49
+ ]
+}

@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { C, HANDLE, SERIES, mono, sans, serif, shadow } from "./theme";
+import { C, SERIES, mono, sans, serif, shadow } from "./theme";
 
 export const useSpring = (delay: number, damping = 16, mass = 0.7) => {
   const frame = useCurrentFrame();
@@ -37,7 +37,7 @@ export const Paper: React.FC<{ children?: React.ReactNode; dark?: boolean }> = (
 };
 
 /** Series chrome: brand chip top-left, handle top-right, progress bar at the bottom. */
-export const Chrome: React.FC<{ dur: number; dark?: boolean }> = ({ dur, dark }) => {
+export const Chrome: React.FC<{ dur: number; dark?: boolean; tag?: string; counter?: string }> = ({ dur, dark, tag, counter }) => {
   const frame = useCurrentFrame();
   const p = Math.min(1, frame / (dur - 1));
   const fg = dark ? "#fff" : C.ink;
@@ -50,12 +50,9 @@ export const Chrome: React.FC<{ dur: number; dark?: boolean }> = ({ dur, dark })
             background: C.citrus, padding: "10px 18px", borderRadius: 999,
           }}
         >
-          {SERIES}
+          {tag ?? SERIES}
         </div>
-        <div style={{ fontFamily: mono, fontSize: 26, color: dark ? "#9BA0B5" : C.muted }}>/ playbook</div>
-      </div>
-      <div style={{ position: "absolute", top: 132, right: 72, fontFamily: mono, fontSize: 26, color: fg, opacity: 0.6 }}>
-        {HANDLE}
+        <div style={{ fontFamily: mono, fontSize: 26, color: dark ? "#9BA0B5" : C.muted }}>{counter ? `/ ${counter}` : null}</div>
       </div>
       <div style={{ position: "absolute", bottom: 150, left: 72, right: 72, height: 6, borderRadius: 3, background: dark ? "#ffffff1f" : "#10131c14" }}>
         <div style={{ width: `${p * 100}%`, height: "100%", borderRadius: 3, background: C.cobalt }} />
@@ -64,7 +61,7 @@ export const Chrome: React.FC<{ dur: number; dark?: boolean }> = ({ dur, dark })
   );
 };
 
-type Part = { t: string; style?: "serif" | "bold" | "muted" | "hl" | "cobalt" };
+export type Part = { t: string; style?: "serif" | "bold" | "muted" | "hl" | "cobalt" };
 
 /** Line of words that rise in one by one. Mixes italic serif with heavy sans. */
 export const Words: React.FC<{ parts: Part[]; delay: number; size: number; stagger?: number; align?: "center" | "left"; dark?: boolean; lh?: number }> = ({

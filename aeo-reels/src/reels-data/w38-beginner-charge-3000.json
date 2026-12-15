@@ -1,0 +1,204 @@
+{
+ "id": "w38-beginner-charge-3000",
+ "title": "Beginners can charge $3,000",
+ "tag": "PRICING",
+ "keyword": "NICHE",
+ "caption": "Experience doesn't set your price. Who you sell to does. Pick a niche where one new customer is worth a lot, and one customer pays for the whole site. Comment NICHE and I'll send my niche picker.",
+ "beats": [
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A beginner",
+       "style": "muted"
+      },
+      {
+       "t": "can",
+       "style": "serif"
+      },
+      {
+       "t": "charge",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "$3,000.",
+       "style": "hl"
+      }
+     ],
+     "size": 110
+    }
+   ],
+   "vo": "A beginner can charge three thousand dollars for a website. Not someday. On the first client."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Experience doesn't",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "set your price.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Because experience isn't what sets your price. Who you sell to does."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "a coffee shop",
+    "sub": "one sale is a few dollars"
+   },
+   "b": {
+    "label": "a dental office",
+    "sub": "one patient can be worth thousands"
+   },
+   "vo": "A coffee shop makes a few bucks a sale. A dentist's new patient can be worth thousands over the years. Same site, very different budget."
+  },
+  {
+   "k": "list",
+   "numbered": true,
+   "title": [
+    {
+     "t": "Pick niches where",
+     "style": "muted"
+    },
+    {
+     "t": "one customer",
+     "style": "hl"
+    },
+    {
+     "t": "is worth a lot",
+     "style": "muted"
+    }
+   ],
+   "items": [
+    "Dentists",
+    "Roofers and HVAC",
+    "Law firms",
+    "Med spas"
+   ],
+   "vo": "So pick niches where one customer is worth a lot. Dentists. Roofers and HVAC. Law firms. Med spas."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One new customer",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "pays for the site.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "In those niches, one new customer can pay for the whole site. That's the only sentence you need to defend the price."
+  },
+  {
+   "k": "bignum",
+   "value": "1",
+   "label": [
+    {
+     "t": "niche.",
+     "style": "muted"
+    },
+    {
+     "t": "Not five.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Then pick one. Not five. One niche means one demo, one offer, and words that sound like you get their business."
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "Starter",
+     "price": "$1,800",
+     "items": [
+      "5 pages",
+      "Tap to call",
+      "Reviews"
+     ]
+    },
+    {
+     "name": "Practice",
+     "price": "$3,000",
+     "items": [
+      "Online booking",
+      "Service pages",
+      "Google profile setup"
+     ],
+     "pick": true
+    },
+    {
+     "name": "Practice+",
+     "price": "$4,500",
+     "items": [
+      "Everything in Practice",
+      "Photo shoot",
+      "3 location pages"
+     ]
+    }
+   ],
+   "vo": "Then build a three tier menu, with the price you actually want sitting right in the middle."
+  },
+  {
+   "k": "strike",
+   "pre": "It's not about",
+   "struck": "your experience.",
+   "post": [
+    {
+     "t": "It's about"
+    },
+    {
+     "t": "their numbers.",
+     "style": "hl"
+    }
+   ],
+   "vo": "It's not about your experience. It's about their numbers."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "niche picker?",
+   "sub": "score a niche before you pick it",
+   "keyword": "NICHE",
+   "vo": "Want my niche picker, with the questions to score any niche? Comment niche and I'll send it."
+  }
+ ],
+ "dur": [
+  5.89,
+  4.42,
+  8.96,
+  7.75,
+  6.17,
+  7.13,
+  4.75,
+  2.94,
+  4.4
+ ]
+}

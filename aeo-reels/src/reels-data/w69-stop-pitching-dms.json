@@ -1,0 +1,180 @@
+{
+ "id": "w69-stop-pitching-dms",
+ "title": "Stop sending cold DMs like this",
+ "tag": "COLD OUTREACH",
+ "keyword": "DM",
+ "caption": "A cold DM about you gets deleted. Notice something real, name one problem, offer a tiny fix and ask a yes or no question. Comment DM for the script pack for six local niches.",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "STOP",
+   "line": [
+    {
+     "t": "sending",
+     "style": "muted"
+    },
+    {
+     "t": "cold DMs",
+     "style": "serif"
+    },
+    {
+     "t": "like this.",
+     "style": "muted"
+    }
+   ],
+   "vo": "Stop sending cold messages like this one."
+  },
+  {
+   "k": "dm",
+   "app": "Instagram DM",
+   "from": "Joe's Auto Repair",
+   "lines": [
+    "Hi! I'm a web designer.",
+    "I build modern, responsive sites.",
+    "Want a free quote?"
+   ],
+   "vo": "Hi, I'm a web designer. I build modern responsive websites. Would you like a free quote? Delete."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "That's about",
+       "style": "muted"
+      },
+      {
+       "t": "you.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "He cares about"
+      },
+      {
+       "t": "his shop.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That message is all about you. The owner only cares about one thing. His shop."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The"
+    },
+    {
+     "t": "4-step",
+     "style": "hl"
+    },
+    {
+     "t": "DM"
+    }
+   ],
+   "numbered": true,
+   "items": [
+    "Notice something real",
+    "Name one problem",
+    "Offer a tiny fix",
+    "Ask a yes or no"
+   ],
+   "vo": "Here's the order. Notice something real. Name one problem it causes. Offer a tiny fix. Then ask a simple yes or no question."
+  },
+  {
+   "k": "dm",
+   "app": "Instagram DM",
+   "from": "Joe's Auto Repair",
+   "lines": [
+    "Joe, your brake job reel is great.",
+    "Your site has no booking button though.",
+    "I mocked one up.",
+    "Want me to send it?"
+   ],
+   "vo": "Like this. Joe, your brake job reel is great. Your site has no booking button though. I mocked one up. Want me to send it?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Yes or no",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is easy from a phone.",
+       "style": "muted"
+      }
+     ]
+    }
+   ],
+   "vo": "A yes or no question is easy to answer from a phone. An open question feels like homework."
+  },
+  {
+   "k": "stat",
+   "title": "before you hit send",
+   "rows": [
+    {
+     "label": "His name in it",
+     "value": "yes"
+    },
+    {
+     "label": "One real detail",
+     "value": "yes"
+    },
+    {
+     "label": "Under 40 words",
+     "value": "yes"
+    },
+    {
+     "label": "A link in message one",
+     "value": "no",
+     "bad": true
+    }
+   ],
+   "vo": "Before you hit send, check it. His name, one real detail, under forty words, and no link in the first message."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "a pitch",
+    "sub": "about you, ignored"
+   },
+   "b": {
+    "label": "a small favor",
+    "sub": "about him, answered"
+   },
+   "vo": "A pitch is about you, so it gets ignored. A small favor is about him, so it gets answered."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "cold DM script pack?",
+   "sub": "for 6 local niches",
+   "keyword": "DM",
+   "vo": "Want the DM pack for six local niches? Comment DM and I'll send it."
+  }
+ ],
+ "dur": [
+  2.35,
+  5.86,
+  5.16,
+  8.07,
+  8.26,
+  5.6,
+  7.01,
+  6.01,
+  3.9
+ ]
+}

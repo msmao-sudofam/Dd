@@ -1,0 +1,192 @@
+{
+ "id": "w04-steal-this-dm",
+ "title": "Steal this cold DM",
+ "tag": "COLD OUTREACH",
+ "keyword": "DM",
+ "caption": "Four lines, no pitch, and it's about their business instead of yours. Only send it when the problem is real: check the site on your phone first.\n\nComment DM and I'll send the pack with versions for six niches.",
+ "beats": [
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Steal this",
+       "style": "muted"
+      }
+     ],
+     "size": 72
+    },
+    {
+     "parts": [
+      {
+       "t": "cold DM.",
+       "style": "hl"
+      }
+     ],
+     "size": 110
+    }
+   ],
+   "vo": "If you can't get clients, steal this cold DM. It's four lines and it doesn't pitch anything."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Most cold DMs read like",
+       "style": "muted"
+      }
+     ],
+     "size": 60
+    },
+    {
+     "parts": [
+      {
+       "t": "a brochure.",
+       "style": "serif"
+      }
+     ],
+     "size": 96
+    }
+   ],
+   "vo": "Most cold DMs read like a brochure. Hi, I'm a web designer, I build stunning websites. That gets deleted in two seconds."
+  },
+  {
+   "k": "dm",
+   "app": "Instagram DM",
+   "from": "Luxe Hair Studio",
+   "lines": [
+    "Hey! Tried to book a color on your site from my phone.",
+    "The book button opened a blank page.",
+    "Not selling anything, thought you'd want to know.",
+    "Want me to send a screenshot?"
+   ],
+   "vo": "Here's the message. Hey, I tried to book from my phone and the button opened a blank page. Thought you'd want to know. Want a screenshot?"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Why it gets"
+    },
+    {
+     "t": "answered",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "It's about their business",
+    "It points to lost money",
+    "It asks for a tiny yes"
+   ],
+   "vo": "Why it works. It's about their business, not yours. It points to money they're losing. And it asks for a tiny yes, not a meeting."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Then they",
+     "style": "muted"
+    },
+    {
+     "t": "reply.",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“Oh no. Yes please send it.”"
+    },
+    {
+     "who": "You",
+     "text": "“Here it is. Want to see a fixed version?”",
+     "right": true
+    }
+   ],
+   "vo": "When they reply, send the screenshot. Then ask if they'd like to see a fixed version. That's where the sale starts, not in the first message."
+  },
+  {
+   "k": "strike",
+   "pre": "You're not sending a",
+   "struck": "pitch.",
+   "post": [
+    {
+     "t": "You're starting a"
+    },
+    {
+     "t": "conversation.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You're not sending a pitch. You're starting a conversation."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Only send it if",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the problem is",
+       "style": "muted"
+      },
+      {
+       "t": "real.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One rule. Only send it if the problem is real. Check the site on your phone first. Made up problems burn your name fast."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Send 10"
+    },
+    {
+     "t": "today",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Search salon near me",
+    "Open 10 sites on your phone",
+    "Note one real problem each",
+    "Send the DM"
+   ],
+   "numbered": true,
+   "vo": "Do it today. Search salon near me. Open ten sites on your phone. Write down one real problem for each. Then send ten messages."
+  },
+  {
+   "k": "cta",
+   "pre": "Want the full",
+   "big": "cold DM pack?",
+   "sub": "this DM for 6 niches",
+   "keyword": "DM",
+   "vo": "Want the full pack, with versions for six niches? Comment DM and I'll send it."
+  }
+ ],
+ "dur": [
+  5.25,
+  8.1,
+  7.51,
+  8.91,
+  8.4,
+  3.0,
+  8.47,
+  8.05,
+  4.8
+ ]
+}

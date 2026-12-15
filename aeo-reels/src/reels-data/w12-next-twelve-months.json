@@ -1,0 +1,164 @@
+{
+ "id": "w12-next-twelve-months",
+ "title": "Sell the next 12 months, not the website",
+ "tag": "OFFERS",
+ "keyword": "OFFER",
+ "caption": "One website is one paycheck. A care plan offered at handoff, plus two referral names, turns your first client into the start of a business.\n\nComment OFFER and I'll send my monthly care plan template.",
+ "beats": [
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Try selling the",
+       "style": "muted"
+      }
+     ],
+     "size": 64
+    },
+    {
+     "parts": [
+      {
+       "t": "next 12 months.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "Try selling your first client the next twelve months. Not just the website."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One site =",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one paycheck.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Your first client feels huge. But one website is one paycheck. Then you start from zero again."
+  },
+  {
+   "k": "stat",
+   "title": "one client · two ways",
+   "rows": [
+    {
+     "label": "One-time site",
+     "value": "$2,000"
+    },
+    {
+     "label": "Site + $150/mo care",
+     "value": "$3,800 yr 1"
+    }
+   ],
+   "vo": "Look at the same client two ways. A two thousand dollar site, once. Or that site plus a hundred fifty a month for care. Thirty eight hundred in year one."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "What $150/mo"
+    },
+    {
+     "t": "covers",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Updates within 48 hours",
+    "Monthly calls report",
+    "Review requests sent",
+    "Hosting and backups"
+   ],
+   "vo": "And the monthly part has to be real. Fast updates. A monthly report on calls. Review requests sent for them. Hosting and backups handled."
+  },
+  {
+   "k": "quote",
+   "who": "Say this at handoff",
+   "text": "“Want me to keep it working and send you the numbers every month?”",
+   "vo": "Offer it at handoff, when they're happiest. Say, want me to keep this working and send you the numbers every month?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then ask for",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "two names.",
+       "style": "hl"
+      }
+     ],
+     "size": 104
+    }
+   ],
+   "vo": "Then ask for two names. Who else do you know who'd want this? Happy clients refer when you ask. Rarely when you don't."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "10 one-off sites",
+    "sub": "10 times starting over"
+   },
+   "b": {
+    "label": "10 care-plan clients",
+    "sub": "$1,500 on the 1st of the month"
+   },
+   "vo": "Ten one-off sites means starting over ten times. Ten care plan clients means fifteen hundred dollars already there on the first of the month."
+  },
+  {
+   "k": "strike",
+   "pre": "Your first client isn't",
+   "struck": "a project.",
+   "post": [
+    {
+     "t": "It's"
+    },
+    {
+     "t": "a business.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Your first client isn't a project. It's the start of a business, if you sell it that way."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "care plan template?",
+   "sub": "the monthly offer, wording included",
+   "keyword": "OFFER",
+   "vo": "Want my monthly care plan template? Comment offer and I'll send it."
+  }
+ ],
+ "dur": [
+  4.19,
+  6.32,
+  9.34,
+  8.86,
+  5.63,
+  6.61,
+  8.0,
+  4.7,
+  3.37
+ ]
+}

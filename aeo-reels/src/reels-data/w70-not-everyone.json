@@ -1,0 +1,158 @@
+{
+ "id": "w70-not-everyone",
+ "title": "Stop selling websites to everyone",
+ "tag": "WEB DESIGN SALES",
+ "keyword": "NICHE",
+ "caption": "\"I build websites for businesses\" sounds like everyone. Pick a niche with three checks: high job value, lots of them nearby, owners you can reach. Comment NICHE for my niche picker.",
+ "beats": [
+  {
+   "k": "versus",
+   "top": "You're a roofer. Who do you call?",
+   "a": {
+    "label": "sites for any business",
+    "sub": "sounds like everyone"
+   },
+   "b": {
+    "label": "sites for roofers",
+    "sub": "sounds like an expert"
+   },
+   "vo": "Two designers. One builds websites for any business. The other builds websites for roofers. If you're a roofer, who do you call?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Sell to",
+       "style": "muted"
+      },
+      {
+       "t": "everyone,",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "and"
+      },
+      {
+       "t": "nobody hears you.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When you sell to everyone, nobody feels like you're talking to them."
+  },
+  {
+   "k": "quote",
+   "who": "The roofer is wondering",
+   "text": "“Does this guy get storm season?”",
+   "vo": "A roofer doesn't care that you built a bakery site. He wants to know if you understand storm season and insurance jobs."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Pick a niche with"
+    },
+    {
+     "t": "3 checks",
+     "style": "hl"
+    }
+   ],
+   "numbered": true,
+   "items": [
+    "Big money per job",
+    "Lots of them near you",
+    "You can reach the owner"
+   ],
+   "vo": "Pick your niche with three checks. They make good money per job. There are lots of them near you. And you can actually reach the owner."
+  },
+  {
+   "k": "stat",
+   "title": "one extra customer is worth",
+   "rows": [
+    {
+     "label": "Bakery order",
+     "value": "$40",
+     "bad": true
+    },
+    {
+     "label": "Dental implant",
+     "value": "$4,000"
+    },
+    {
+     "label": "Roof replacement",
+     "value": "$9,000"
+    }
+   ],
+   "vo": "Why job value? A bakery order might be forty bucks. A roof can be thousands. One extra roof job can pay for your whole site."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then your offer",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "sharpens itself.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Once you pick, your offer gets sharper almost on its own."
+  },
+  {
+   "k": "quote",
+   "who": "Your new pitch",
+   "text": "“Roofing sites that turn storm searches into booked inspections.”",
+   "vo": "Instead of, I build websites, you say, I build roofing sites that turn storm searches into booked inspections."
+  },
+  {
+   "k": "strike",
+   "pre": "You're not",
+   "struck": "a web designer.",
+   "post": [
+    {
+     "t": "You're"
+    },
+    {
+     "t": "the roofing site guy.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You stop being just a web designer. You become the roofing website guy. That's the name roofers pass around to each other."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "niche picker?",
+   "sub": "score 20 niches in 10 minutes",
+   "keyword": "NICHE",
+   "vo": "Want my niche picker? Comment niche and I'll send it."
+  }
+ ],
+ "dur": [
+  8.23,
+  3.61,
+  6.4,
+  6.62,
+  8.47,
+  3.59,
+  6.94,
+  6.81,
+  2.34
+ ]
+}

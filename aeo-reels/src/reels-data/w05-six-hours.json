@@ -1,0 +1,183 @@
+{
+ "id": "w05-six-hours",
+ "title": "Six hours on a site nobody asked for",
+ "tag": "FIRST CLIENT",
+ "keyword": "CLIENT",
+ "caption": "Building isn't the hard part anymore. AI drafts the site, you fix the details, and the rest of your week goes to the part AI can't do: talking to owners.\n\nComment CLIENT and I'll send my first-client roadmap.",
+ "phone": {
+  "name": "Oak Street Plumbing",
+  "rows": [
+   "Tap to call · 24/7 emergency",
+   "★★★★★ reviews · real job photos",
+   "Free quote in 2 minutes"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "bignum",
+   "value": "6 hrs",
+   "label": [
+    {
+     "t": "on a site",
+     "style": "muted"
+    },
+    {
+     "t": "nobody asked for.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Six hours on a beautiful website. For a business that never asked for one."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then you post it.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "And nothing",
+       "style": "serif"
+      },
+      {
+       "t": "happens.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then you post it in your portfolio, and nothing happens. No calls, no DMs. Just likes from other designers."
+  },
+  {
+   "k": "stat",
+   "title": "your week so far",
+   "rows": [
+    {
+     "label": "Hours designing",
+     "value": "6"
+    },
+    {
+     "label": "Owners contacted",
+     "value": "0",
+     "bad": true
+    },
+    {
+     "label": "Clients",
+     "value": "0",
+     "bad": true
+    }
+   ],
+   "vo": "Look at the week. Six hours designing. Zero owners contacted. That's the whole problem. Building isn't the hard part anymore."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "AI drafts the site.",
+       "style": "muted"
+      }
+     ],
+     "size": 64
+    },
+    {
+     "parts": [
+      {
+       "t": "You talk to",
+       "style": "serif"
+      },
+      {
+       "t": "owners.",
+       "style": "hl"
+      }
+     ],
+     "size": 96
+    }
+   ],
+   "vo": "AI tools can draft a clean site in about an hour. So stop spending your week there. Spend it on the part AI can't do. Talking to owners."
+  },
+  {
+   "k": "step",
+   "n": "01",
+   "title": "Draft it in an hour",
+   "sub": "AI builds, you fix the details",
+   "focus": 1,
+   "vo": "Here's the beginner route. One: build the draft with AI in about an hour. Then you fix the details it gets wrong."
+  },
+  {
+   "k": "step",
+   "n": "02",
+   "title": "Make it for one real business",
+   "sub": "their name, reviews and number",
+   "focus": 2,
+   "vo": "Two: build it for one real business. A plumber near you. Their name, their reviews, their phone number."
+  },
+  {
+   "k": "step",
+   "n": "03",
+   "title": "Send it, don't post it",
+   "sub": "DM the owner the link",
+   "focus": 3,
+   "vo": "Three: don't post it. Send it. Message the owner, I made a new version of your site, want the link?"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“Wait, you made this for us?”"
+    },
+    {
+     "who": "The owner",
+     "text": "“How much to make it live?”"
+    },
+    {
+     "who": "You",
+     "text": "“Can I ask a few questions first?”",
+     "right": true
+    }
+   ],
+   "vo": "Now the owner is looking at their own business, looking better. The question stops being, who are you. It becomes, how much to make it live."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "6 hrs on a portfolio piece",
+    "sub": "seen by designers"
+   },
+   "b": {
+    "label": "1 hr on a real business",
+    "sub": "seen by the owner"
+   },
+   "vo": "Six hours on a portfolio piece gets seen by designers. One hour on a real business gets seen by the person who pays."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "first-client roadmap?",
+   "sub": "build, send, close in one week",
+   "keyword": "CLIENT",
+   "vo": "Want my first client roadmap? Comment client and I'll send it."
+  }
+ ],
+ "dur": [
+  4.31,
+  6.68,
+  7.75,
+  9.75,
+  6.86,
+  6.73,
+  5.88,
+  8.79,
+  7.81,
+  3.26
+ ]
+}

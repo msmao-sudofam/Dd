@@ -1,0 +1,177 @@
+{
+ "id": "w72-ghosted-after-call",
+ "title": "Why clients ghost after a great call",
+ "tag": "WEB DESIGN SALES",
+ "keyword": "CALL",
+ "caption": "Clients rarely ghost you. You hang up without a next step. End every call by recapping, saying what happens next and booking the date while you're both still on. Comment CALL for the full script.",
+ "beats": [
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "End of a",
+     "style": "muted"
+    },
+    {
+     "t": "great call",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "The client",
+     "text": "“This is great. Send me something and I'll look it over.”"
+    },
+    {
+     "who": "You",
+     "text": "“Perfect, talk soon!”",
+     "right": true
+    }
+   ],
+   "vo": "The call went great. They say, send me something and I'll look it over. You say, perfect, talk soon. Then nothing."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They didn't ghost you.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "You never booked"
+      },
+      {
+       "t": "the next step.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "They didn't really ghost you. You hung up without a next step."
+  },
+  {
+   "k": "strike",
+   "pre": "Talk soon is",
+   "struck": "a plan.",
+   "post": [
+    {
+     "t": "It's"
+    },
+    {
+     "t": "a hope.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Talk soon isn't a plan. It's a hope."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "End every call"
+    },
+    {
+     "t": "like this",
+     "style": "hl"
+    }
+   ],
+   "numbered": true,
+   "items": [
+    "Recap their problem",
+    "Say what happens next",
+    "Book the date on the call",
+    "Send the invite live"
+   ],
+   "vo": "End every call the same way. Recap their problem. Say what happens next. Book the next date while you're both still on. Send the invite right then."
+  },
+  {
+   "k": "quote",
+   "who": "Say this",
+   "text": "“I'll send the proposal tonight. Can we go over it Thursday at 10?”",
+   "vo": "Say, I'll send the proposal tonight. Can we go through it together Thursday at ten? Then wait for the yes."
+  },
+  {
+   "k": "stat",
+   "title": "proposal sent · no meeting booked",
+   "rows": [
+    {
+     "label": "They read it alone",
+     "value": "maybe"
+    },
+    {
+     "label": "Questions go unasked",
+     "value": "yes",
+     "bad": true
+    },
+    {
+     "label": "You chase for weeks",
+     "value": "yes",
+     "bad": true
+    }
+   ],
+   "vo": "Without that meeting, they skim it alone, their questions go unasked, and you spend weeks chasing."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Never send a proposal",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you can't"
+      },
+      {
+       "t": "walk them through.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Never send a proposal you can't walk them through."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "“talk soon”",
+    "sub": "ends in silence"
+   },
+   "b": {
+    "label": "“Thursday at 10?”",
+    "sub": "ends on the calendar"
+   },
+   "vo": "Talk soon ends in silence. Thursday at ten ends on the calendar."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "sales call script?",
+   "sub": "including the close",
+   "keyword": "CALL",
+   "vo": "Want the full script, including exactly how to end the call? Comment call."
+  }
+ ],
+ "dur": [
+  6.97,
+  3.21,
+  2.23,
+  11.22,
+  5.91,
+  5.87,
+  2.96,
+  3.81,
+  4.06
+ ]
+}

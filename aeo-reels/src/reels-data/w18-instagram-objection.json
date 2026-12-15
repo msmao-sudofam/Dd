@@ -1,0 +1,191 @@
+{
+ "id": "w18-instagram-objection",
+ "title": "Objection 01: \"Our clients come from Instagram\"",
+ "tag": "OBJECTIONS",
+ "keyword": "CALL",
+ "counter": "1/5",
+ "caption": "Instagram reaches people who already know the business. Google reaches people who need it today and have never heard of it. Agree, ask, then search together on the call.\n\nComment CALL and I'll send the sales call script with all five objections.",
+ "beats": [
+  {
+   "k": "quote",
+   "who": "Objection 01",
+   "text": "“We get all our clients from Instagram.”",
+   "sub": [
+    {
+     "t": "your client says",
+     "style": "muted"
+    }
+   ],
+   "vo": "Objection number one. We get all our clients from Instagram. Here's the calm way through it, word for word."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Step one:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "agree.",
+       "style": "hl"
+      }
+     ],
+     "size": 110
+    }
+   ],
+   "vo": "Step one, agree. That's great. Not every business can say that. You've built something real on there."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Step two:",
+     "style": "muted"
+    },
+    {
+     "t": "ask.",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“If someone's dog needs a groom this Saturday, and they've never heard of you, where do they look?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“…Google, I guess.”"
+    }
+   ],
+   "vo": "Step two, ask. If someone's dog needs a groom this Saturday, and they've never heard of you, where do they look? Let them say Google."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Instagram reaches",
+       "style": "muted"
+      },
+      {
+       "t": "people who know you.",
+       "style": "serif"
+      }
+     ],
+     "size": 58
+    },
+    {
+     "parts": [
+      {
+       "t": "Google reaches",
+       "style": "muted"
+      },
+      {
+       "t": "people who need you.",
+       "style": "hl"
+      }
+     ],
+     "size": 58
+    }
+   ],
+   "vo": "Instagram reaches people who already know you. Google reaches people who need you today and haven't met you yet."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "a follower",
+    "sub": "liked a post last month"
+   },
+   "b": {
+    "label": "a searcher",
+    "sub": "needs a groom this week"
+   },
+   "vo": "One is a follower who liked a post last month. The other is ready to book this week. Right now, they're booking someone else."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Step three:",
+     "style": "muted"
+    },
+    {
+     "t": "show them.",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“Want to search ‘dog groomer near me’ together, right now?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“…Sure.”"
+    }
+   ],
+   "vo": "Step three, show them. Want to search dog groomer near me together, right now? Then look at who comes up, and who doesn't."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "If they're"
+    },
+    {
+     "t": "missing",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Google Business Profile",
+    "A site Google can read",
+    "Reviews tied to both"
+   ],
+   "vo": "If they're missing, that's your pitch. A Google Business Profile, a site Google can actually read, and reviews tied to both."
+  },
+  {
+   "k": "strike",
+   "pre": "Don't replace",
+   "struck": "Instagram.",
+   "post": [
+    {
+     "t": "Add the customers"
+    },
+    {
+     "t": "it can't reach.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You're not replacing Instagram. You're adding the customers it can't reach."
+  },
+  {
+   "k": "cta",
+   "pre": "Want all 5",
+   "big": "objection scripts?",
+   "sub": "my sales call script",
+   "keyword": "CALL",
+   "vo": "Want the sales call script with all five objections? Comment call."
+  }
+ ],
+ "dur": [
+  6.57,
+  5.84,
+  8.64,
+  5.91,
+  6.74,
+  7.74,
+  7.74,
+  4.33,
+  3.48
+ ]
+}

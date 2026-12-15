@@ -1,0 +1,164 @@
+{
+ "id": "w34-send-the-design",
+ "title": "“Yes, send the design”",
+ "tag": "COLD OUTREACH",
+ "keyword": "DM",
+ "caption": "“Want a website?” is easy to ignore. “Want to see yours?” isn't. Build a quick mockup first, then ask one tiny question. No ad budget needed. Comment DM and I'll send my DM script pack.",
+ "beats": [
+  {
+   "k": "dm",
+   "app": "Instagram DM",
+   "from": "Rico · Rico's Tacos",
+   "lines": [
+    "Hey! I do websites for small businesses.",
+    "Interested?"
+   ],
+   "vo": "Hey, I do websites for small businesses, interested? That message gets ignored all day long."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "It asks them to do",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "all the work.",
+       "style": "hl"
+      }
+     ],
+     "size": 96
+    }
+   ],
+   "vo": "Because it asks the owner to do all the work. Picture the new site, guess the price, and decide if they trust you."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Do the work",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "before you",
+       "style": "muted"
+      },
+      {
+       "t": "ask.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Flip it. Do the work before you ask for anything."
+  },
+  {
+   "k": "dm",
+   "app": "Instagram DM",
+   "from": "Rico · Rico's Tacos",
+   "lines": [
+    "Hey Rico, love the al pastor pics.",
+    "I mocked up a site where people order pickup.",
+    "Want me to send the design?"
+   ],
+   "vo": "Hey Rico, love the al pastor photos. I mocked up a site where people can order pickup straight from Google. Want me to send the design?"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Rico",
+     "text": "“Yes, send the design”"
+    },
+    {
+     "who": "You",
+     "text": "“Here it is. 10 min call to walk through it?”",
+     "right": true
+    }
+   ],
+   "vo": "You're only asking, want to see it? That's an easy yes. Then you send it, and ask for a ten minute call."
+  },
+  {
+   "k": "list",
+   "numbered": true,
+   "title": [
+    {
+     "t": "Who to",
+     "style": "muted"
+    },
+    {
+     "t": "message",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Busy Instagram, weak site",
+    "Great reviews, no booking",
+    "Posts daily, empty bio link"
+   ],
+   "vo": "Who to message? A busy Instagram with a weak site. Great reviews, but no way to order or book. Posting every day with nothing in the bio link."
+  },
+  {
+   "k": "stat",
+   "title": "what this costs you",
+   "rows": [
+    {
+     "label": "Ad spend",
+     "value": "$0"
+    },
+    {
+     "label": "Tools",
+     "value": "free tiers"
+    },
+    {
+     "label": "Time per mockup",
+     "value": "about an hour"
+    }
+   ],
+   "vo": "No ad budget. Free tools. About an hour per mockup."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "“want a website?”",
+    "sub": "easy to ignore"
+   },
+   "b": {
+    "label": "“want to see yours?”",
+    "sub": "hard to ignore"
+   },
+   "vo": "Want a website is easy to ignore. Want to see yours is really hard to ignore."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "DM script pack?",
+   "sub": "openers that lead with the mockup",
+   "keyword": "DM",
+   "vo": "Want my DM script pack, with openers for different niches? Comment DM and I'll send it."
+  }
+ ],
+ "dur": [
+  5.32,
+  9.02,
+  2.8,
+  7.4,
+  6.41,
+  9.09,
+  3.83,
+  4.89,
+  4.83
+ ]
+}

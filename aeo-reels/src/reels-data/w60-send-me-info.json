@@ -1,0 +1,184 @@
+{
+ "id": "w60-send-me-info",
+ "title": "When they say 'just send me some info'",
+ "tag": "OBJECTIONS",
+ "keyword": "DM",
+ "caption": "\"Just send me some info\" is usually a polite exit, not a request. Ask one question first, then send a three-line text about their business instead of a brochure about yours. Comment DM and I'll send the follow-up messages.",
+ "beats": [
+  {
+   "k": "quote",
+   "who": "The owner says",
+   "text": "“Just send me some info.”",
+   "sub": [
+    {
+     "t": "Translation: goodbye.",
+     "style": "muted"
+    }
+   ],
+   "vo": "Just send me some info. If you hear that and reply with a PDF, you just lost the deal."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Nobody reads",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the brochure.",
+       "style": "serif"
+      }
+     ],
+     "size": 96
+    }
+   ],
+   "vo": "Nobody reads the brochure. It goes in a folder, and you go in that folder with it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "It's not a request.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "It's a"
+      },
+      {
+       "t": "polite exit.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That line usually isn't a request. It's a polite way to end the conversation."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Say this",
+     "style": "muted"
+    },
+    {
+     "t": "instead",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“Happy to. So I send the right thing, one quick question?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“Sure.”"
+    },
+    {
+     "who": "You",
+     "text": "“Do you want more calls, or fewer junk leads?”",
+     "right": true
+    }
+   ],
+   "vo": "So say this. Happy to. So I send the right thing, can I ask one quick question? Do you want more calls, or fewer junk leads?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Now they're talking",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "about their business.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now they're talking about their business, not about you. That's where deals start."
+  },
+  {
+   "k": "dm",
+   "app": "Text message",
+   "from": "Mike · Peak Plumbing",
+   "lines": [
+    "Hey Mike, as promised.",
+    "3 things costing you calls:",
+    "1. No call button on mobile",
+    "2. Reviews buried on page 4",
+    "10 min call for the 3rd?"
+   ],
+   "vo": "Then send a short text, not a PDF. Three things costing them calls. Name two. Save the third for a ten minute call."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "What to"
+    },
+    {
+     "t": "send",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Three lines, max",
+    "Their name, their site",
+    "One specific problem",
+    "One easy next step"
+   ],
+   "vo": "Keep it to three lines. Use their name and their actual site. Name one real problem, and ask for one easy next step."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "a PDF brochure",
+    "sub": "about you, gets filed"
+   },
+   "b": {
+    "label": "a 3-line text",
+    "sub": "about them, gets a reply"
+   },
+   "vo": "A brochure is about you, so it gets filed. A three line text is about them, so it gets a reply."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "follow-up texts?",
+   "sub": "the exact messages, ready to copy",
+   "keyword": "DM",
+   "vo": "Want the exact follow-up messages? Comment DM and I'll send you the pack."
+  }
+ ],
+ "dur": [
+  4.52,
+  4.34,
+  4.27,
+  8.71,
+  4.63,
+  8.74,
+  6.72,
+  6.31,
+  3.8
+ ]
+}

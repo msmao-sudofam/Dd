@@ -1,0 +1,158 @@
+{
+ "id": "w11-ten-seconds",
+ "title": "How a $5,000 deal dies in 10 seconds",
+ "tag": "OBJECTIONS",
+ "keyword": "CALL",
+ "caption": "\"Another guy quoted me $800\" is where most website deals die, because the designer panics and drops the price. Don't lower the price. Make the difference obvious and let the owner say it.\n\nComment CALL and I'll send my sales call script with every price objection.",
+ "beats": [
+  {
+   "k": "bignum",
+   "value": "$5,000",
+   "label": [
+    {
+     "t": "gone in",
+     "style": "muted"
+    },
+    {
+     "t": "10 seconds.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Here's how a five thousand dollar website deal dies in ten seconds."
+  },
+  {
+   "k": "quote",
+   "who": "The owner says",
+   "text": "“That's a lot. Another guy quoted me $800.”",
+   "vo": "The owner says, that's a lot. Another guy quoted me eight hundred."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "And you say,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "“I can do $2,500.”",
+       "style": "serif"
+      }
+     ],
+     "size": 90
+    }
+   ],
+   "vo": "And you panic and say, okay, I can do twenty five hundred. Deal's dead. You just told them your price was made up."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't compete on",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "price.",
+       "style": "hl"
+      }
+     ],
+     "size": 110
+    }
+   ],
+   "vo": "Don't compete on price. Compete on what's different. And let the owner say it, not you."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Say this",
+     "style": "muted"
+    },
+    {
+     "t": "instead.",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“Fair. What does his $800 include?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“A website, I think.”"
+    },
+    {
+     "who": "You",
+     "text": "“Does it track calls? Get you found on Google?”",
+     "right": true
+    }
+   ],
+   "vo": "Say this instead. Fair, what does the eight hundred include? Usually they're not sure. Then ask, does it track calls? Does it get you found on Google?"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "$800 site",
+    "sub": "pages, then goodbye"
+   },
+   "b": {
+    "label": "$5,000 system",
+    "sub": "found, called, counted"
+   },
+   "vo": "Now they're comparing a website to a system. Pages and goodbye, against getting found, getting calls, and seeing the count every month."
+  },
+  {
+   "k": "quote",
+   "who": "Then close calm",
+   "text": "“If his gets you the calls, take it. If not, I'm here.”",
+   "vo": "Then close calm. If his gets you the calls, honestly, take it. If not, I'm here. Confidence sells better than a discount."
+  },
+  {
+   "k": "strike",
+   "pre": "Don't lower",
+   "struck": "the price.",
+   "post": [
+    {
+     "t": "Raise"
+    },
+    {
+     "t": "the difference.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Don't lower the price. Raise the difference."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "sales call script?",
+   "sub": "every price objection, answered",
+   "keyword": "CALL",
+   "vo": "Want my sales call script with every price objection answered? Comment call."
+  }
+ ],
+ "dur": [
+  3.91,
+  4.36,
+  8.06,
+  5.46,
+  9.49,
+  7.8,
+  8.67,
+  2.55,
+  3.94
+ ]
+}

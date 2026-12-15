@@ -1,0 +1,165 @@
+{
+ "id": "w63-one-star-site",
+ "title": "Their site is the 1-star review nobody writes",
+ "tag": "OBJECTIONS",
+ "keyword": "SITE",
+ "phone": {
+  "name": "Valley Plumbing",
+  "rows": [
+   "Call now · 24/7 emergency",
+   "★★★★★  186 reviews",
+   "Free quote · 3 quick fields"
+  ],
+  "button": "Call now"
+ },
+ "caption": "When an owner says \"my website's fine,\" don't argue. Run the 60-second phone test with them and let them feel what their customer feels. Comment SITE for the homepage checklist.",
+ "beats": [
+  {
+   "k": "stat",
+   "title": "the review · ★☆☆☆☆",
+   "rows": [
+    {
+     "label": "“Couldn't find a phone number.”",
+     "value": "1★",
+     "bad": true
+    },
+    {
+     "label": "“Wouldn't load on my phone.”",
+     "value": "1★",
+     "bad": true
+    }
+   ],
+   "vo": "Couldn't find a phone number. Wouldn't load on my phone. Most customers never write this review. They just hit back and call the next guy."
+  },
+  {
+   "k": "quote",
+   "who": "Then the owner says",
+   "text": "“My website's fine. It works.”",
+   "vo": "Then you reach out, and the owner tells you, my website's fine. It works."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't argue.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Show the"
+      },
+      {
+       "t": "experience.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Don't argue. Arguing makes him defend it. Show him what his customer goes through instead."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The"
+    },
+    {
+     "t": "60-second",
+     "style": "hl"
+    },
+    {
+     "t": "phone test"
+    }
+   ],
+   "numbered": true,
+   "items": [
+    "Open it on his phone",
+    "Find the phone number",
+    "Try to get a quote",
+    "Count the seconds"
+   ],
+   "vo": "Run the sixty second phone test, together. Open the site on his phone. Find the number. Try to get a quote. Count out loud."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“How long did that take?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“Huh. Like forty seconds.”"
+    },
+    {
+     "who": "You",
+     "text": "“Would you wait that long with a leak?”",
+     "right": true
+    }
+   ],
+   "vo": "Then ask, how long did that take? He says, forty seconds. Ask him, would you wait that long with water on the floor?"
+  },
+  {
+   "k": "step",
+   "n": "01",
+   "title": "Call button first",
+   "sub": "visible before any scrolling",
+   "focus": 1,
+   "vo": "Now show the fix. One. A call button he can see before scrolling."
+  },
+  {
+   "k": "step",
+   "n": "02",
+   "title": "Reviews up top",
+   "sub": "proof on the first screen",
+   "focus": 2,
+   "vo": "Two. His best reviews on the first screen, not buried on a page nobody opens."
+  },
+  {
+   "k": "step",
+   "n": "03",
+   "title": "Quote in one tap",
+   "sub": "three fields, done",
+   "focus": 3,
+   "vo": "Three. A quote form with three fields. Name, phone, and what's broken."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "telling him",
+    "sub": "his site is bad"
+   },
+   "b": {
+    "label": "showing him",
+    "sub": "what his customer feels"
+   },
+   "vo": "Telling him his site is bad starts a fight. Letting him feel what his customer feels starts a deal."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "homepage checklist?",
+   "sub": "run the phone test on any site",
+   "keyword": "SITE",
+   "vo": "Want the checklist I'd use for that test? Comment site and I'll send it."
+  }
+ ],
+ "dur": [
+  8.17,
+  4.26,
+  5.29,
+  8.37,
+  6.19,
+  3.65,
+  5.32,
+  4.36,
+  5.55,
+  3.29
+ ]
+}
