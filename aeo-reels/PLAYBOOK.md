@@ -2,7 +2,7 @@
 
 Goal: run the same content and funnel model as @aiwebsiteselling, pointed at AEO (getting businesses named in AI answers) instead of AI-built websites, with a sharper look and stronger motion.
 
-> **What this analysis is based on.** One screenshot of his profile: bio, highlights, and the first six grid posts. The full 89-post pass is still to do. Fetching Instagram from the cloud session was blocked, so we need your OK, or a screen recording of his grid and reels, to finish it. The patterns below come from those six posts, so treat them as a first read.
+> **What this analysis is based on.** One screenshot of his profile (bio, highlights, the first six grid posts) plus his public Skool page (see `SKOOL-SETUP.md`). Instagram only shows posts to signed-in visitors, so the full 89-post pass needs a session on your own computer using your Chrome. The patterns below come from those six posts, so treat them as a first read.
 
 ---
 
