@@ -24,6 +24,23 @@ if jobs:
     jf = os.path.join(tempfile.gettempdir(), "reel_tts_jobs.json")
     json.dump({"settings": voice["settings"], "jobs": jobs}, open(jf, "w", encoding="utf-8"))
     subprocess.run([PY[voice["engine"]], os.path.join(HERE, "scripts", f"tts_{voice['engine']}.py"), jf], check=True)
+    # Re-voice lines Whisper can't match to the script (score < 0.8), with a new seed, up to 2 more tries.
+    WPY = r"D:\AI Video Editor\.venv\Scripts\python.exe"
+    texts = {j["out"]: j["text"] for j in jobs}
+    todo = list(texts)
+    for attempt in range(1, 3):
+        chk = [{"text": texts[w], "wav": w} for w in todo if os.path.exists(w)]
+        if not chk: break
+        vin, vout = jf + ".v.json", jf + ".vo.json"
+        json.dump(chk, open(vin, "w", encoding="utf-8"))
+        subprocess.run([WPY, os.path.join(HERE, "scripts", "verify_vo.py"), vin, vout], check=True)
+        todo = [x["wav"] for x in json.load(open(vout, encoding="utf-8")) if x["score"] < 0.8]
+        print("RETRY", attempt, len(todo), "lines", flush=True)
+        if not todo: break
+        st = dict(voice["settings"]); st["seed"] = st.get("seed", 7) + 100 * attempt
+        json.dump({"settings": st, "jobs": [{"text": texts[w], "out": w} for w in todo]}, open(jf, "w", encoding="utf-8"))
+        subprocess.run([PY[voice["engine"]], os.path.join(HERE, "scripts", f"tts_{voice['engine']}.py"), jf], check=True)
+    for w in todo: print("STILL_OFF", w, flush=True)
     for raw, out, tag, key in post:
         if not os.path.exists(raw): print("MISSING", raw); continue
         af = ("silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,"
