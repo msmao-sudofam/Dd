@@ -9,7 +9,12 @@
    "k": "quote",
    "who": "The owner says",
    "text": "“Now's not the right time.”",
-   "vo": "Now's not the right time. You'll hear it a lot. Here's what it usually means, and what to send back."
+   "vo": "Now's not the right time. You'll hear it a lot. Here's what it usually means, and what to send back.",
+   "prop": {
+    "p": "tag",
+    "text": "Not now",
+    "sub": "usually not no"
+   }
   },
   {
    "k": "words",
@@ -32,7 +37,15 @@
      "size": 100
     }
    ],
-   "vo": "There's never a right time to spend money. Busy season, they're too busy. Slow season, money's tight."
+   "vo": "There's never a right time to spend money. Busy season, they're too busy. Slow season, money's tight.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Busy season",
+     "Slow season"
+    ]
+   },
+   "note": "Never a right time"
   },
   {
    "k": "list",
@@ -71,7 +84,8 @@
      "bad": true
     }
    ],
-   "vo": "So show the cost of waiting. Picture a roofer six weeks before storm season. The build takes three. Wait a month, and the site misses the rush."
+   "vo": "So show the cost of waiting. Picture a roofer six weeks before storm season. The build takes three. Wait a month, and the site misses the rush.",
+   "note": "Show the cost"
   },
   {
    "k": "chat",
@@ -117,7 +131,15 @@
      "style": "hl"
     }
    ],
-   "vo": "Don't hear no. Hear not yet, and give it a date."
+   "vo": "Don't hear no. Hear not yet, and give it a date.",
+   "note": "Give it a date",
+   "prop": {
+    "p": "slider",
+    "left": "No",
+    "right": "Not yet",
+    "from": 0.1,
+    "to": 0.9
+   }
   },
   {
    "k": "versus",

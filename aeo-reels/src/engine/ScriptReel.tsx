@@ -3,10 +3,11 @@
 import React from "react";
 import { Audio, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { Card, Center, Chrome, Paper, Part, Scene, Typed, Words, fade, useSpring } from "../lib/kit";
-import { C, FPS, mono, sans, serif } from "../lib/theme";
+import { C, FPS, mono, sans, serif, shadow } from "../lib/theme";
+import { Prop, PropView, Site, SiteData } from "./props";
 
 type Msg = { who: string; text: string; right?: boolean };
-export type Beat = { vo: string } & (
+export type Beat = { vo: string; prop?: Prop; note?: string } & (
   | { k: "hook"; big: string; line: Part[] }
   | { k: "words"; lines: { parts: Part[]; size?: number }[] }
   | { k: "quote"; who: string; text: string; sub?: Part[] }
@@ -36,11 +37,11 @@ const at = (start: number, len: number, i: number, n: number) => start + 3 + Mat
 
 const Brackets: React.FC<{ children: React.ReactNode; delay: number }> = ({ children, delay }) => {
   const o = fade(useCurrentFrame(), delay, delay + 10);
-  const pos = [{ left: -34, top: -18 }, { right: -34, top: -18 }, { right: -34, bottom: -8 }, { left: -34, bottom: -8 }];
-  const bw = ["6px 0 0 6px", "6px 6px 0 0", "0 6px 6px 0", "0 0 6px 6px"];
+  const pos = [{ left: -30, top: -14 }, { right: -30, top: -14 }, { right: -30, bottom: -4 }, { left: -30, bottom: -4 }];
+  const bw = ["4px 0 0 4px", "4px 4px 0 0", "0 4px 4px 0", "0 0 4px 4px"];
   return (
     <div style={{ position: "relative" }}>
-      {pos.map((p, i) => <div key={i} style={{ position: "absolute", width: 46, height: 46, border: `6px solid ${C.ink}`, borderWidth: bw[i], opacity: o, ...p }} />)}
+      {pos.map((p, i) => <div key={i} style={{ position: "absolute", width: 40, height: 40, border: `4px solid ${C.ink}`, borderWidth: bw[i], opacity: o, ...p }} />)}
       {children}
     </div>
   );
@@ -50,26 +51,21 @@ const Bubble: React.FC<Msg & { delay: number }> = ({ text, delay, who, right }) 
   const s = useSpring(delay, 14);
   return (
     <div style={{ alignSelf: right ? "flex-end" : "flex-start", transform: `translateY(${(1 - s) * 60}px)`, opacity: s, maxWidth: 800 }}>
-      <div style={{ fontFamily: mono, fontSize: 26, color: C.muted, margin: "0 18px 10px", textAlign: right ? "right" : "left" }}>{who}</div>
+      <div style={{ display: "flex", justifyContent: right ? "flex-end" : "flex-start", margin: "0 8px 12px" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 12, background: C.card, borderRadius: 999, padding: "8px 22px 8px 8px", boxShadow: shadow, fontFamily: sans, fontWeight: 700, fontSize: 28, color: C.ink }}>
+          <div style={{ width: 40, height: 40, borderRadius: 40, background: right ? C.cobalt : C.ink }} />{who}
+        </div>
+      </div>
       <div style={{ fontFamily: sans, fontWeight: 600, fontSize: 46, lineHeight: 1.25, padding: "26px 34px", background: right ? C.ink : C.card, color: right ? "#fff" : C.ink, borderRadius: right ? "34px 34px 8px 34px" : "34px 34px 34px 8px", border: right ? "none" : `1.5px solid ${C.line}` }}>{text}</div>
     </div>
   );
 };
 
-const Phone: React.FC<{ p: NonNullable<ReelScript["phone"]>; focus: number; delay: number }> = ({ p, focus, delay }) => {
-  const s = useSpring(delay, 16);
-  return (
-    <div style={{ width: 520, padding: 22, borderRadius: 64, background: C.ink, transform: `translateY(${(1 - s) * 120 + 60}px) scale(1.25)`, transformOrigin: "top center", opacity: s }}>
-      <div style={{ borderRadius: 46, background: C.card, padding: 28, display: "flex", flexDirection: "column", gap: 18 }}>
-        <div style={{ fontFamily: sans, fontWeight: 800, fontSize: 34, color: C.ink }}>⌂ {p.name}</div>
-        {p.rows.map((r, i) => (
-          <div key={i} style={{ minHeight: 100, borderRadius: 18, background: C.paperDeep, display: "flex", alignItems: "center", padding: "0 24px", fontFamily: sans, fontWeight: 600, fontSize: 26, color: C.inkSoft, outline: focus === i + 1 ? `5px solid ${C.cobalt}` : "none", outlineOffset: 6, opacity: focus === 0 || focus === i + 1 ? 1 : 0.45 }}>{r}</div>
-        ))}
-        <div style={{ height: 76, borderRadius: 38, background: C.cobalt, color: "#fff", display: "grid", placeItems: "center", fontFamily: sans, fontWeight: 700, fontSize: 30 }}>{p.button}</div>
-      </div>
-    </div>
-  );
-};
+const DEFAULT_SITE: SiteData = { name: "Summit Roofing", rows: ["Tap to call · answers 24/7", "★★★★★  212 reviews", "Free roof check"], button: "Get a quote" };
+
+/** Frames between words so a line lands in step with the voice, not all at once. */
+const wst = (len: number, words: number) => Math.max(3, Math.min(9, Math.round((len * 0.55) / Math.max(words, 1))));
+const wc = (parts: Part[]) => parts.reduce((n, p) => n + (p.style === "pill" || p.style === "box" ? 1 : p.t.split(" ").length), 0);
 
 const Rise: React.FC<{ delay: number; children: React.ReactNode; style?: React.CSSProperties }> = ({ delay, children, style }) => {
   const s = useSpring(delay, 15);
@@ -86,10 +82,11 @@ const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = 
             <div style={{ fontFamily: sans, fontWeight: 800, fontSize: b.big.length > 6 ? 190 : 250, letterSpacing: "-0.06em", color: C.cobalt, lineHeight: 0.9, textAlign: "center" }}>{b.big}</div>
           </Brackets>
           <Words delay={f0 + 12} size={76} parts={b.line} />
+          {b.prop && <PropView prop={b.prop} d={f0 + Math.round(len * 0.35)} len={len} site={s.phone ?? DEFAULT_SITE} />}
         </Center>
       );
     case "words":
-      return <Center>{b.lines.map((l, i) => <Words key={i} delay={at(f0, len, i, b.lines.length)} size={l.size ?? 70} parts={l.parts} />)}</Center>;
+      return <Center>{b.lines.map((l, i) => <Words key={i} delay={at(f0, len * (b.prop ? 0.6 : 1), i, b.lines.length)} stagger={wst(len / b.lines.length, wc(l.parts))} size={l.size ?? 70} parts={l.parts} />)}{b.prop && <PropView prop={b.prop} d={f0 + Math.round(len * 0.35)} len={len} site={s.phone ?? DEFAULT_SITE} />}</Center>;
     case "quote":
       return (
         <Center>
@@ -98,6 +95,7 @@ const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = 
             <Card style={{ width: 900, padding: "48px 52px", fontFamily: serif, fontStyle: "italic", fontSize: 78, lineHeight: 1.12, color: C.ink, textAlign: "center" }}>“{b.text.replace(/^["“”]+|["“”]+$/g, "")}”</Card>
           </Rise>
           {b.sub && <Words delay={at(f0, len, 1, 2)} size={54} parts={b.sub} />}
+          {b.prop && <PropView prop={b.prop} d={f0 + Math.round(len * 0.35)} len={len} site={s.phone ?? DEFAULT_SITE} />}
         </Center>
       );
     case "chat":
@@ -127,17 +125,8 @@ const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = 
       );
     case "step":
       return (
-        <Center top={250}>
-          <Rise delay={f0 + 2}>
-            <Card style={{ width: 900, padding: "30px 36px", display: "flex", gap: 28, alignItems: "center" }}>
-              <div style={{ width: 92, height: 92, flex: "none", borderRadius: 92, background: C.ink, color: C.citrus, display: "grid", placeItems: "center", fontFamily: mono, fontWeight: 700, fontSize: 38 }}>{b.n}</div>
-              <div>
-                <div style={{ fontFamily: sans, fontWeight: 800, fontSize: 52, letterSpacing: "-0.03em", color: C.ink }}>{b.title}</div>
-                <div style={{ fontFamily: serif, fontStyle: "italic", fontSize: 40, color: C.muted }}>{b.sub}</div>
-              </div>
-            </Card>
-          </Rise>
-          {s.phone && <Phone p={s.phone} focus={b.focus} delay={f0 + 8} />}
+        <Center>
+          <Site site={s.phone ?? DEFAULT_SITE} d={f0 + 2} focus={b.focus} label={{ n: b.n, title: b.title, sub: b.sub }} />
         </Center>
       );
     case "list":
@@ -169,6 +158,7 @@ const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = 
             </span>
           </Rise>
           <Words delay={at(f0, len, 2, 3)} size={84} parts={b.post} />
+          {b.prop && <PropView prop={b.prop} d={f0 + Math.round(len * 0.35)} len={len} site={s.phone ?? DEFAULT_SITE} />}
         </Center>
       );
     }
@@ -228,18 +218,24 @@ const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = 
             <div style={{ fontFamily: sans, fontWeight: 800, fontSize: b.value.length > 4 ? 200 : 280, letterSpacing: "-0.06em", color: C.cobalt, lineHeight: 0.9 }}>{b.value}</div>
           </Brackets>
           <Words delay={f0 + 14} size={66} parts={b.label} />
+          {b.prop && <PropView prop={b.prop} d={f0 + Math.round(len * 0.35)} len={len} site={s.phone ?? DEFAULT_SITE} />}
         </Center>
       );
     case "cta": {
       const cs = useSpring(f0 + 30);
+      const sendAt = f0 + 40 + Math.ceil((b.keyword.length / 6) * FPS) + 8;
+      const sent = frame >= sendAt;
       return (
         <Center>
           <Words delay={f0 + 3} size={58} parts={[{ t: b.pre, style: "muted" }]} />
           <Words delay={f0 + 12} size={92} parts={[{ t: b.big }]} lh={1} />
           <Words delay={f0 + 22} size={44} parts={[{ t: b.sub, style: "serif" }]} />
-          <div style={{ width: 860, transform: `scale(${0.9 + cs * 0.1})`, opacity: cs, background: C.card, borderRadius: 999, border: `2px solid ${C.line}`, padding: "28px 44px", display: "flex", alignItems: "center", gap: 20 }}>
-            <div style={{ fontFamily: sans, fontSize: 40, color: C.muted }}>comment</div>
-            <Typed text={`**${b.keyword}**`} start={f0 + 40} size={44} cps={6} />
+          <div style={{ width: 880, display: "flex", flexDirection: "column", alignItems: "flex-end", gap: 20, transform: `translateY(${(1 - cs) * 60}px)`, opacity: cs, filter: `blur(${(1 - cs) * 8}px)` }}>
+            <div style={{ width: "100%", boxSizing: "border-box", background: C.card, borderRadius: 999, boxShadow: shadow, padding: "28px 44px", display: "flex", alignItems: "center", gap: 18 }}>
+              <div style={{ fontFamily: sans, fontSize: 40, color: C.muted }}>comment</div>
+              <Typed text={`**${b.keyword}**`} start={f0 + 40} size={44} cps={6} />
+            </div>
+            <div style={{ fontFamily: sans, fontWeight: 700, fontSize: 32, padding: "14px 36px", borderRadius: 999, background: sent ? C.ink : C.paperDeep, color: sent ? "#fff" : C.muted, transform: `scale(${1 + Math.max(0, 1 - Math.abs(frame - sendAt) / 6) * 0.08})` }}>Send</div>
           </div>
         </Center>
       );
@@ -247,10 +243,17 @@ const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = 
   }
 };
 
+/** Footer note: the newest beat note so far, else the reel's title up to any colon. */
+const noteAt = (s: ReelScript, starts: number[], frame: number) => {
+  let i = starts.filter((x) => x <= frame).length - 1;
+  for (; i >= 0; i--) if (s.beats[i].note) return s.beats[i].note;
+  return s.title.split(":")[0];
+};
 export const ScriptReel: React.FC<{ script: ReelScript }> = ({ script }) => {
   const fr = beatFrames(script);
   const starts = fr.map((_, i) => fr.slice(0, i).reduce((a, b) => a + b, 0));
   const total = reelFrames(script);
+  const frame = useCurrentFrame();
   return (
     <Paper>
       {script.beats.map((b, i) => (
@@ -277,7 +280,7 @@ export const ScriptReel: React.FC<{ script: ReelScript }> = ({ script }) => {
           {b.k === "cta" && <Sequence from={starts[i] + 40} durationInFrames={36}><Audio src={staticFile("sfx/typing.wav")} volume={0.14} /></Sequence>}
         </React.Fragment>
       ))}
-      <Chrome dur={total} tag={script.tag} counter={script.counter} />
+      <Chrome dur={total} tag={script.tag} counter={script.counter} note={noteAt(script, starts, frame)} />
     </Paper>
   );
 };

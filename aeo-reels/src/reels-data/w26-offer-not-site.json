@@ -33,7 +33,14 @@
      ]
     }
    ],
-   "vo": "They loved your work. They said it looked great. And they still didn't buy."
+   "vo": "They loved your work. They said it looked great. And they still didn't buy.",
+   "prop": {
+    "p": "slider",
+    "left": "Praise",
+    "right": "Sale",
+    "from": 0.9,
+    "to": 0.1
+   }
   },
   {
    "k": "words",
@@ -56,7 +63,16 @@
      "size": 96
     }
    ],
-   "vo": "Because good work isn't an offer. A website is a thing. An offer is a reason to say yes this week."
+   "vo": "Because good work isn't an offer. A website is a thing. An offer is a reason to say yes this week.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "A website",
+     "An offer"
+    ],
+    "on": 2
+   },
+   "note": "A site is not an offer"
   },
   {
    "k": "quote",
@@ -89,7 +105,8 @@
     "How fast",
     "What if it fails"
    ],
-   "vo": "A real offer has four parts. Who it's for. The result they get. How fast. And what happens if it doesn't work."
+   "vo": "A real offer has four parts. Who it's for. The result they get. How fast. And what happens if it doesn't work.",
+   "note": "Four parts"
   },
   {
    "k": "words",
@@ -122,7 +139,16 @@
      "size": 80
     }
    ],
-   "vo": "Put together, it sounds like this. For plumbers. A site that books jobs from Google, live in ten days, or you don't pay the second half."
+   "vo": "Put together, it sounds like this. For plumbers. A site that books jobs from Google, live in ten days, or you don't pay the second half.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "For plumbers",
+     "Books jobs",
+     "Live in 10 days"
+    ]
+   },
+   "note": "An example offer"
   },
   {
    "k": "versus",
@@ -160,7 +186,15 @@
      ]
     }
    ],
-   "vo": "And when you take the risk off them, the price matters a lot less. They're not betting on you. You're betting on yourself."
+   "vo": "And when you take the risk off them, the price matters a lot less. They're not betting on you. You're betting on yourself.",
+   "prop": {
+    "p": "slider",
+    "left": "Their risk",
+    "right": "Your risk",
+    "from": 0.1,
+    "to": 0.9
+   },
+   "note": "Take the risk off them"
   },
   {
    "k": "strike",

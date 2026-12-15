@@ -27,7 +27,13 @@
      "size": 110
     }
    ],
-   "vo": "If you can't get clients, steal this cold DM. It's four lines and it doesn't pitch anything."
+   "vo": "If you can't get clients, steal this cold DM. It's four lines and it doesn't pitch anything.",
+   "prop": {
+    "p": "tag",
+    "text": "4 lines",
+    "sub": "no pitch"
+   },
+   "note": "The cold DM"
   },
   {
    "k": "words",
@@ -51,7 +57,14 @@
      "size": 96
     }
    ],
-   "vo": "Most cold DMs read like a brochure. Hi, I'm a web designer, I build stunning websites. That gets deleted in two seconds."
+   "vo": "Most cold DMs read like a brochure. Hi, I'm a web designer, I build stunning websites. That gets deleted in two seconds.",
+   "prop": {
+    "p": "slider",
+    "left": "Read",
+    "right": "Deleted",
+    "to": 0.95,
+    "from": 0.1
+   }
   },
   {
    "k": "dm",
@@ -63,7 +76,8 @@
     "Not selling anything, thought you'd want to know.",
     "Want me to send a screenshot?"
    ],
-   "vo": "Here's the message. Hey, I tried to book from my phone and the button opened a blank page. Thought you'd want to know. Want a screenshot?"
+   "vo": "Here's the message. Hey, I tried to book from my phone and the button opened a blank page. Thought you'd want to know. Want a screenshot?",
+   "note": "The message"
   },
   {
    "k": "list",
@@ -147,7 +161,13 @@
      ]
     }
    ],
-   "vo": "One rule. Only send it if the problem is real. Check the site on your phone first. Made up problems burn your name fast."
+   "vo": "One rule. Only send it if the problem is real. Check the site on your phone first. Made up problems burn your name fast.",
+   "prop": {
+    "p": "person",
+    "label": "Real problem",
+    "mark": "✓"
+   },
+   "note": "The one rule"
   },
   {
    "k": "list",
@@ -184,7 +204,7 @@
   7.51,
   8.91,
   8.4,
-  3.0,
+  3,
   8.47,
   8.05,
   4.8

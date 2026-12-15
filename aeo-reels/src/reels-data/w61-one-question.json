@@ -26,7 +26,13 @@
      "size": 100
     }
    ],
-   "vo": "There's one question you should ask on every single sales call."
+   "vo": "There's one question you should ask on every single sales call.",
+   "prop": {
+    "p": "person",
+    "label": "You",
+    "mark": "?"
+   },
+   "note": "The one question"
   },
   {
    "k": "words",
@@ -52,7 +58,16 @@
      "size": 64
     }
    ],
-   "vo": "Most designers open with colors, logos and which sites they like. That turns you into a decorator."
+   "vo": "Most designers open with colors, logos and which sites they like. That turns you into a decorator.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Colors",
+     "Logos",
+     "Sites they like"
+    ]
+   },
+   "note": "What most designers ask"
   },
   {
    "k": "quote",
@@ -126,7 +141,8 @@
     {
      "parts": [
       {
-       "t": "It becomes"
+       "t": "It becomes",
+       "style": "pill"
       },
       {
        "t": "math.",
@@ -136,7 +152,15 @@
      "size": 100
     }
    ],
-   "vo": "Your price stops feeling like a cost. It becomes simple math she did herself."
+   "vo": "Your price stops feeling like a cost. It becomes simple math she did herself.",
+   "prop": {
+    "p": "slider",
+    "left": "Cost",
+    "right": "Math",
+    "from": 0.1,
+    "to": 0.9
+   },
+   "note": "Why it works"
   },
   {
    "k": "list",

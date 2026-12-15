@@ -16,7 +16,8 @@
     "label": "Designer B",
     "sub": "$4,000 per website"
    },
-   "vo": "Two web designers. Same skills, same tools. Designer A charges five hundred. Designer B charges four thousand, and still gets a yes."
+   "vo": "Two web designers. Same skills, same tools. Designer A charges five hundred. Designer B charges four thousand, and still gets a yes.",
+   "note": "Same skills, different price"
   },
   {
    "k": "words",
@@ -39,7 +40,14 @@
      "size": 100
     }
    ],
-   "vo": "The difference isn't the design. You could swap their portfolios and nobody would notice."
+   "vo": "The difference isn't the design. You could swap their portfolios and nobody would notice.",
+   "prop": {
+    "p": "slider",
+    "left": "Design",
+    "right": "Offer",
+    "to": 0.9,
+    "from": 0.2
+   }
   },
   {
    "k": "quote",
@@ -55,7 +63,13 @@
      "style": "serif"
     }
    ],
-   "vo": "Designer A says, I'll build you a modern five page website. The owner hears a cost, and starts shopping for a cheaper one."
+   "vo": "Designer A says, I'll build you a modern five page website. The owner hears a cost, and starts shopping for a cheaper one.",
+   "note": "What A says",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
   },
   {
    "k": "quote",
@@ -71,7 +85,8 @@
      "style": "hl"
     }
    ],
-   "vo": "Designer B says, I'll get you more booked jobs from Google, and I'll show you the count every month. The owner hears a return."
+   "vo": "Designer B says, I'll get you more booked jobs from Google, and I'll show you the count every month. The owner hears a return.",
+   "note": "What B says"
   },
   {
    "k": "list",
@@ -127,13 +142,18 @@
      "parts": [
       {
        "t": "Different offer.",
-       "style": "hl"
+       "style": "pill"
       }
      ],
      "size": 100
     }
    ],
-   "vo": "Same site underneath. A different offer on top. That's where the extra thirty five hundred lives."
+   "vo": "Same site underneath. A different offer on top. That's where the extra thirty five hundred lives.",
+   "prop": {
+    "p": "tag",
+    "text": "+$3,500",
+    "sub": "the offer"
+   }
   },
   {
    "k": "strike",
@@ -148,7 +168,10 @@
      "style": "hl"
     }
    ],
-   "vo": "Stop selling pages. Sell the outcome, and price it like one."
+   "vo": "Stop selling pages. Sell the outcome, and price it like one.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "cta",

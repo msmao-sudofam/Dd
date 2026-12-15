@@ -16,7 +16,8 @@
     "label": "sites for roofers",
     "sub": "sounds like an expert"
    },
-   "vo": "Two designers. One builds websites for any business. The other builds websites for roofers. If you're a roofer, who do you call?"
+   "vo": "Two designers. One builds websites for any business. The other builds websites for roofers. If you're a roofer, who do you call?",
+   "note": "Two designers"
   },
   {
    "k": "words",
@@ -45,7 +46,12 @@
      ]
     }
    ],
-   "vo": "When you sell to everyone, nobody feels like you're talking to them."
+   "vo": "When you sell to everyone, nobody feels like you're talking to them.",
+   "prop": {
+    "p": "person",
+    "label": "Everyone",
+    "mark": "?"
+   }
   },
   {
    "k": "quote",
@@ -70,7 +76,8 @@
     "Lots of them near you",
     "You can reach the owner"
    ],
-   "vo": "Pick your niche with three checks. They make good money per job. There are lots of them near you. And you can actually reach the owner."
+   "vo": "Pick your niche with three checks. They make good money per job. There are lots of them near you. And you can actually reach the owner.",
+   "note": "Pick your niche"
   },
   {
    "k": "stat",
@@ -107,12 +114,19 @@
      "parts": [
       {
        "t": "sharpens itself.",
-       "style": "hl"
+       "style": "pill"
       }
      ]
     }
    ],
-   "vo": "Once you pick, your offer gets sharper almost on its own."
+   "vo": "Once you pick, your offer gets sharper almost on its own.",
+   "prop": {
+    "p": "slider",
+    "left": "Vague",
+    "right": "Sharp",
+    "from": 0.2,
+    "to": 0.9
+   }
   },
   {
    "k": "quote",
@@ -133,7 +147,13 @@
      "style": "hl"
     }
    ],
-   "vo": "You stop being just a web designer. You become the roofing website guy. That's the name roofers pass around to each other."
+   "vo": "You stop being just a web designer. You become the roofing website guy. That's the name roofers pass around to each other.",
+   "note": "The payoff",
+   "prop": {
+    "p": "tag",
+    "text": "Roofing sites",
+    "sub": "the name roofers pass around"
+   }
   },
   {
    "k": "cta",

@@ -15,7 +15,12 @@
      "style": "muted"
     }
    ],
-   "vo": "Can you do it for less? That's the line. And right now, you're about to say yes."
+   "vo": "Can you do it for less? That's the line. And right now, you're about to say yes.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
   },
   {
    "k": "words",
@@ -41,7 +46,15 @@
      ]
     }
    ],
-   "vo": "Here's the problem. The second you drop the price, you've told them the first number was made up. Now they wonder what else is."
+   "vo": "Here's the problem. The second you drop the price, you've told them the first number was made up. Now they wonder what else is.",
+   "prop": {
+    "p": "slider",
+    "left": "Trust",
+    "right": "Doubt",
+    "from": 0.2,
+    "to": 0.85
+   },
+   "note": "The objection"
   },
   {
    "k": "stat",
@@ -76,7 +89,8 @@
      "style": "hl"
     }
    ],
-   "vo": "So don't cut the price. Cut the scope."
+   "vo": "So don't cut the price. Cut the scope.",
+   "note": "Cut scope, not price"
   },
   {
    "k": "chat",
@@ -140,12 +154,18 @@
       },
       {
        "t": "moves.",
-       "style": "hl"
+       "style": "box"
       }
      ]
     }
    ],
-   "vo": "The price stays where it is. Only what they get moves."
+   "vo": "The price stays where it is. Only what they get moves.",
+   "prop": {
+    "p": "tag",
+    "text": "Price",
+    "sub": "stays put"
+   },
+   "note": "The fix"
   },
   {
    "k": "versus",

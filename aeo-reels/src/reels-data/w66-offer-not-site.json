@@ -27,7 +27,16 @@
      "style": "hl"
     }
    ],
-   "vo": "Your websites aren't the problem. Your offer is."
+   "vo": "Your websites aren't the problem. Your offer is.",
+   "note": "The real problem",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Website",
+     "Offer"
+    ],
+    "on": 2
+   }
   },
   {
    "k": "quote",
@@ -55,7 +64,8 @@
     {
      "parts": [
       {
-       "t": "result + deadline +"
+       "t": "result + deadline +",
+       "style": "pill"
       },
       {
        "t": "safety net.",
@@ -65,7 +75,16 @@
      "size": 64
     }
    ],
-   "vo": "A real offer has three parts. A clear result, a clear deadline, and something that makes saying yes feel safe."
+   "vo": "A real offer has three parts. A clear result, a clear deadline, and something that makes saying yes feel safe.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Result",
+     "Deadline",
+     "Safety net"
+    ]
+   },
+   "note": "A real offer"
   },
   {
    "k": "step",
@@ -95,7 +114,13 @@
    "k": "quote",
    "who": "Your new offer, in one breath",
    "text": "“More booked patients. Live in 14 days. Free edits for 60.”",
-   "vo": "Now say it in one breath. More booked patients, live in fourteen days, with free edits for sixty days."
+   "vo": "Now say it in one breath. More booked patients, live in fourteen days, with free edits for sixty days.",
+   "note": "In one breath",
+   "prop": {
+    "p": "tag",
+    "text": "14 days",
+    "sub": "60 days free edits"
+   }
   },
   {
    "k": "versus",

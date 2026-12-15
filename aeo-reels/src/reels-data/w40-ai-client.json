@@ -45,7 +45,15 @@
      ]
     }
    ],
-   "vo": "AI really can build a site in ten minutes. That's true. But building it was never the hard part."
+   "vo": "AI really can build a site in ten minutes. That's true. But building it was never the hard part.",
+   "prop": {
+    "p": "slider",
+    "left": "Building",
+    "right": "Calls",
+    "to": 0.9,
+    "from": 0.1
+   },
+   "note": "What most designers fear"
   },
   {
    "k": "words",
@@ -69,7 +77,16 @@
      "size": 96
     }
    ],
-   "vo": "The hard part is making that site turn visitors into phone calls. And AI doesn't know their customers, their town, or why people pick them."
+   "vo": "The hard part is making that site turn visitors into phone calls. And AI doesn't know their customers, their town, or why people pick them.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Visitor",
+     "Click",
+     "Call"
+    ]
+   },
+   "note": "The real job"
   },
   {
    "k": "chat",
@@ -167,7 +184,13 @@
      ]
     }
    ],
-   "vo": "So use AI yourself. Build faster, and charge for the part they can't type into a prompt. That's why a site can still cost three thousand dollars."
+   "vo": "So use AI yourself. Build faster, and charge for the part they can't type into a prompt. That's why a site can still cost three thousand dollars.",
+   "prop": {
+    "p": "tag",
+    "text": "$3,000",
+    "sub": "the thinking"
+   },
+   "note": "What to charge for"
   },
   {
    "k": "cta",

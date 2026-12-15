@@ -16,7 +16,13 @@
      "style": "muted"
     }
    ],
-   "vo": "Objection number one. We get all our clients from Instagram. Here's the calm way through it, word for word."
+   "vo": "Objection number one. We get all our clients from Instagram. Here's the calm way through it, word for word.",
+   "note": "Objection number one",
+   "prop": {
+    "p": "tag",
+    "text": "Instagram",
+    "sub": "all our clients"
+   }
   },
   {
    "k": "words",
@@ -39,7 +45,12 @@
      "size": 110
     }
    ],
-   "vo": "Step one, agree. That's great. Not every business can say that. You've built something real on there."
+   "vo": "Step one, agree. That's great. Not every business can say that. You've built something real on there.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "✓"
+   }
   },
   {
    "k": "chat",
@@ -64,7 +75,8 @@
      "text": "“…Google, I guess.”"
     }
    ],
-   "vo": "Step two, ask. If someone's dog needs a groom this Saturday, and they've never heard of you, where do they look? Let them say Google."
+   "vo": "Step two, ask. If someone's dog needs a groom this Saturday, and they've never heard of you, where do they look? Let them say Google.",
+   "note": "Ask the question"
   },
   {
    "k": "words",
@@ -96,7 +108,14 @@
      "size": 58
     }
    ],
-   "vo": "Instagram reaches people who already know you. Google reaches people who need you today and haven't met you yet."
+   "vo": "Instagram reaches people who already know you. Google reaches people who need you today and haven't met you yet.",
+   "prop": {
+    "p": "slider",
+    "left": "Know you",
+    "right": "Need you",
+    "to": 0.9,
+    "from": 0.2
+   }
   },
   {
    "k": "versus",
@@ -133,7 +152,8 @@
      "text": "“…Sure.”"
     }
    ],
-   "vo": "Step three, show them. Want to search dog groomer near me together, right now? Then look at who comes up, and who doesn't."
+   "vo": "Step three, show them. Want to search dog groomer near me together, right now? Then look at who comes up, and who doesn't.",
+   "note": "Show them"
   },
   {
    "k": "list",
@@ -166,7 +186,10 @@
      "style": "hl"
     }
    ],
-   "vo": "You're not replacing Instagram. You're adding the customers it can't reach."
+   "vo": "You're not replacing Instagram. You're adding the customers it can't reach.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "cta",

@@ -24,7 +24,12 @@
      "style": "muted"
     }
    ],
-   "vo": "The owner asks, can I see your portfolio? And you've got nothing. No past clients, no case studies."
+   "vo": "The owner asks, can I see your portfolio? And you've got nothing. No past clients, no case studies.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
   },
   {
    "k": "words",
@@ -49,7 +54,11 @@
      ]
     }
    ],
-   "vo": "Don't apologize, and please don't fake one with made-up companies. There's a better move."
+   "vo": "Don't apologize, and please don't fake one with made-up companies. There's a better move.",
+   "prop": {
+    "p": "arrow"
+   },
+   "note": "The objection"
   },
   {
    "k": "words",
@@ -80,7 +89,12 @@
      ]
     }
    ],
-   "vo": "Show them their own website, already redesigned. A portfolio is someone else's business. This is theirs, and that's the only one they care about."
+   "vo": "Show them their own website, already redesigned. A portfolio is someone else's business. This is theirs, and that's the only one they care about.",
+   "prop": {
+    "p": "site",
+    "focus": 2
+   },
+   "note": "The better move"
   },
   {
    "k": "step",
@@ -127,7 +141,8 @@
     "label": "a demo of theirs",
     "sub": "they picture it live"
    },
-   "vo": "A portfolio asks them to imagine. A demo of their own site lets them picture it live, with their name on it."
+   "vo": "A portfolio asks them to imagine. A demo of their own site lets them picture it live, with their name on it.",
+   "note": "Why it works"
   },
   {
    "k": "cta",

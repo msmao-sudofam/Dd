@@ -50,7 +50,15 @@
      ]
     }
    ],
-   "vo": "One. Open Google Maps, search a trade in your town, and look for businesses with good reviews and no website button."
+   "vo": "One. Open Google Maps, search a trade in your town, and look for businesses with good reviews and no website button.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Good reviews",
+     "No website"
+    ]
+   },
+   "note": "Way one"
   },
   {
    "k": "words",
@@ -76,7 +84,14 @@
      ]
     }
    ],
-   "vo": "Two. Walk in. Pick three shops near you, ask for the owner, and mention something you noticed on their Google listing. Almost nobody does this."
+   "vo": "Two. Walk in. Pick three shops near you, ask for the owner, and mention something you noticed on their Google listing. Almost nobody does this.",
+   "prop": {
+    "p": "grid",
+    "n": 3,
+    "on": 3,
+    "icon": "person"
+   },
+   "note": "Way two"
   },
   {
    "k": "quote",
@@ -108,7 +123,12 @@
      ]
     }
    ],
-   "vo": "Three. Partner with someone who meets owners first. A logo designer, a sign shop, a bookkeeper. They get asked about websites all the time."
+   "vo": "Three. Partner with someone who meets owners first. A logo designer, a sign shop, a bookkeeper. They get asked about websites all the time.",
+   "prop": {
+    "p": "people",
+    "a": "Designer",
+    "b": "Owner"
+   }
   },
   {
    "k": "words",
@@ -134,7 +154,15 @@
      ]
     }
    ],
-   "vo": "Four. Local Facebook groups. Don't post ads. Answer questions when someone asks who builds websites, and be useful."
+   "vo": "Four. Local Facebook groups. Don't post ads. Answer questions when someone asks who builds websites, and be useful.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Answer",
+     "Be useful"
+    ],
+    "on": 2
+   }
   },
   {
    "k": "dm",
@@ -145,7 +173,8 @@
     "Know an owner whose site is old or missing?",
     "I'll do a free mockup for them."
    ],
-   "vo": "Five. Text everyone you know. I'm building sites for local businesses now. Know any owner with an old site? I'll do a free mockup for them."
+   "vo": "Five. Text everyone you know. I'm building sites for local businesses now. Know any owner with an old site? I'll do a free mockup for them.",
+   "note": "Way five"
   },
   {
    "k": "words",
@@ -175,7 +204,12 @@
      ]
     }
    ],
-   "vo": "None of this costs money. All of it costs a little nerve. That's the real price of a first client."
+   "vo": "None of this costs money. All of it costs a little nerve. That's the real price of a first client.",
+   "prop": {
+    "p": "tag",
+    "text": "Nerve",
+    "sub": "the real price"
+   }
   },
   {
    "k": "cta",
@@ -187,7 +221,7 @@
   }
  ],
  "dur": [
-  6.0,
+  6,
   6.73,
   8.2,
   8.64,

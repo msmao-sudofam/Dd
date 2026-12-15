@@ -27,7 +27,13 @@
      "style": "serif"
     }
    ],
-   "vo": "Six hours on a beautiful website. For a business that never asked for one."
+   "vo": "Six hours on a beautiful website. For a business that never asked for one.",
+   "note": "Six hours wasted",
+   "prop": {
+    "p": "tag",
+    "text": "6 hours",
+    "sub": "no one asked"
+   }
   },
   {
    "k": "words",
@@ -53,7 +59,14 @@
      ]
     }
    ],
-   "vo": "Then you post it in your portfolio, and nothing happens. No calls, no DMs. Just likes from other designers."
+   "vo": "Then you post it in your portfolio, and nothing happens. No calls, no DMs. Just likes from other designers.",
+   "prop": {
+    "p": "slider",
+    "left": "Likes",
+    "right": "Calls",
+    "to": 0.05,
+    "from": 0.5
+   }
   },
   {
    "k": "stat",
@@ -102,7 +115,16 @@
      "size": 96
     }
    ],
-   "vo": "AI tools can draft a clean site in about an hour. So stop spending your week there. Spend it on the part AI can't do. Talking to owners."
+   "vo": "AI tools can draft a clean site in about an hour. So stop spending your week there. Spend it on the part AI can't do. Talking to owners.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "AI draft",
+     "1 hour",
+     "Talk to owners"
+    ]
+   },
+   "note": "What to do instead"
   },
   {
    "k": "step",
@@ -126,7 +148,8 @@
    "title": "Send it, don't post it",
    "sub": "DM the owner the link",
    "focus": 3,
-   "vo": "Three: don't post it. Send it. Message the owner, I made a new version of your site, want the link?"
+   "vo": "Three: don't post it. Send it. Message the owner, I made a new version of your site, want the link?",
+   "note": "The beginner route"
   },
   {
    "k": "chat",

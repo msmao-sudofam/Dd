@@ -16,7 +16,8 @@
     "label": "Designer 02",
     "sub": "sends an offer"
    },
-   "vo": "Two designers. Same website. Same client. One gets a maybe. The other gets paid. The only difference is how they hand it over."
+   "vo": "Two designers. Same website. Same client. One gets a maybe. The other gets paid. The only difference is how they hand it over.",
+   "note": "Same site, same client"
   },
   {
    "k": "dm",
@@ -65,7 +66,13 @@
      "size": 104
     }
    ],
-   "vo": "Designer two starts with the goal the owner gave on the first call. More consultations from people searching for a family lawyer nearby."
+   "vo": "Designer two starts with the goal the owner gave on the first call. More consultations from people searching for a family lawyer nearby.",
+   "prop": {
+    "p": "tag",
+    "text": "More consultations",
+    "sub": "their goal"
+   },
+   "note": "Designer two"
   },
   {
    "k": "list",
@@ -90,7 +97,15 @@
    "k": "quote",
    "who": "Then the offer",
    "text": "“If consult calls don't go up in 90 days, I keep working on it free.”",
-   "vo": "Then the offer. If consultation calls don't go up in ninety days, I keep working on it for free until they do."
+   "vo": "Then the offer. If consultation calls don't go up in ninety days, I keep working on it for free until they do.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Goal",
+     "90 days",
+     "Keep working"
+    ]
+   }
   },
   {
    "k": "strike",
@@ -105,7 +120,11 @@
      "style": "hl"
     }
    ],
-   "vo": "Now the owner stops judging the design. They judge the plan. And a plan with a guarantee is easy to say yes to."
+   "vo": "Now the owner stops judging the design. They judge the plan. And a plan with a guarantee is easy to say yes to.",
+   "note": "The shift",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "versus",

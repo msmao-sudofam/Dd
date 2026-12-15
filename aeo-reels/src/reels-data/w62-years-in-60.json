@@ -34,7 +34,15 @@
      "size": 100
     }
    ],
-   "vo": "Here's what takes most web designers years of mistakes to learn. In about sixty seconds."
+   "vo": "Here's what takes most web designers years of mistakes to learn. In about sixty seconds.",
+   "prop": {
+    "p": "slider",
+    "left": "Years",
+    "right": "60 seconds",
+    "from": 0.1,
+    "to": 0.9
+   },
+   "note": "Seven lessons"
   },
   {
    "k": "bignum",
@@ -63,7 +71,10 @@
      "style": "hl"
     }
    ],
-   "vo": "Two. Stop selling design. Sell phone calls, bookings and jobs. That's what owners pay for."
+   "vo": "Two. Stop selling design. Sell phone calls, bookings and jobs. That's what owners pay for.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "versus",
@@ -93,7 +104,8 @@
     "I mocked up a fix.",
     "Want to see it?"
    ],
-   "vo": "Five. Lead with a free fix, not a pitch. Point out one real problem and show a quick mockup."
+   "vo": "Five. Lead with a free fix, not a pitch. Point out one real problem and show a quick mockup.",
+   "note": "Getting clients"
   },
   {
    "k": "price",
@@ -154,7 +166,8 @@
     {
      "parts": [
       {
-       "t": "It's"
+       "t": "It's",
+       "style": "pill"
       },
       {
        "t": "order.",
@@ -164,7 +177,17 @@
      "size": 100
     }
    ],
-   "vo": "None of this takes talent. It's just doing things in the right order."
+   "vo": "None of this takes talent. It's just doing things in the right order.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Niche",
+     "Calls",
+     "Price",
+     "Proof"
+    ]
+   },
+   "note": "The point"
   },
   {
    "k": "cta",

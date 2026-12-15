@@ -15,7 +15,12 @@
      "style": "muted"
     }
    ],
-   "vo": "Your price is too high. And you'll hear it even at a thousand dollars."
+   "vo": "Your price is too high. And you'll hear it even at a thousand dollars.",
+   "note": "The objection",
+   "prop": {
+    "p": "tag",
+    "text": "Too high?"
+   }
   },
   {
    "k": "words",
@@ -44,7 +49,14 @@
      ]
     }
    ],
-   "vo": "It's almost never the number. It's that they can't see what they get back for it."
+   "vo": "It's almost never the number. It's that they can't see what they get back for it.",
+   "prop": {
+    "p": "slider",
+    "left": "The price",
+    "right": "What they get back",
+    "from": 0.2,
+    "to": 0.9
+   }
   },
   {
    "k": "chat",
@@ -88,7 +100,8 @@
     "Close with their math",
     "Keep with monthly numbers"
    ],
-   "vo": "So fix the whole chain. Find owners who are clearly losing calls. Close with their math, not your design. Keep them with numbers every month."
+   "vo": "So fix the whole chain. Find owners who are clearly losing calls. Close with their math, not your design. Keep them with numbers every month.",
+   "note": "The fix"
   },
   {
    "k": "stat",
@@ -135,7 +148,8 @@
     {
      "parts": [
       {
-       "t": "stop asking"
+       "t": "stop asking",
+       "style": "pill"
       },
       {
        "t": "about price.",
@@ -144,7 +158,13 @@
      ]
     }
    ],
-   "vo": "When clients see numbers every month, they stop asking about price. They ask what else you can do."
+   "vo": "When clients see numbers every month, they stop asking about price. They ask what else you can do.",
+   "prop": {
+    "p": "person",
+    "label": "The client",
+    "mark": "✓"
+   },
+   "note": "Why it works"
   },
   {
    "k": "strike",

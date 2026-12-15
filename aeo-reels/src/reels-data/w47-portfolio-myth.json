@@ -18,7 +18,8 @@
      "style": "hl"
     }
    ],
-   "vo": "You don't need a portfolio to land your first client. You need three sites in one niche."
+   "vo": "You don't need a portfolio to land your first client. You need three sites in one niche.",
+   "note": "The myth"
   },
   {
    "k": "words",
@@ -41,7 +42,15 @@
      "size": 90
     }
    ],
-   "vo": "A portfolio with a bakery, a gym and a law firm says I'll do anything. Owners want someone who does their thing."
+   "vo": "A portfolio with a bakery, a gym and a law firm says I'll do anything. Owners want someone who does their thing.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Bakery",
+     "Gym",
+     "Law firm"
+    ]
+   }
   },
   {
    "k": "quote",
@@ -64,7 +73,8 @@
     "Write what you changed"
    ],
    "numbered": true,
-   "vo": "So this weekend, pick one niche. Find three real local businesses in it. Build each one a new homepage. Use AI for the first draft. Then note what you changed and why."
+   "vo": "So this weekend, pick one niche. Find three real local businesses in it. Build each one a new homepage. Use AI for the first draft. Then note what you changed and why.",
+   "note": "The weekend plan"
   },
   {
    "k": "words",
@@ -90,7 +100,12 @@
      ]
     }
    ],
-   "vo": "Label them honestly as redesign concepts. Don't pretend they're clients. The work speaks, and being upfront builds trust."
+   "vo": "Label them honestly as redesign concepts. Don't pretend they're clients. The work speaks, and being upfront builds trust.",
+   "prop": {
+    "p": "tag",
+    "text": "Redesign concept",
+    "sub": "label it honestly"
+   }
   },
   {
    "k": "words",
@@ -115,7 +130,13 @@
      ]
     }
    ],
-   "vo": "Three dentist sites beat thirty random ones. Now when a dentist asks, you've got exactly what they want to see."
+   "vo": "Three dentist sites beat thirty random ones. Now when a dentist asks, you've got exactly what they want to see.",
+   "prop": {
+    "p": "grid",
+    "n": 3,
+    "on": 3,
+    "icon": "person"
+   }
   },
   {
    "k": "versus",
@@ -127,7 +148,8 @@
     "label": "specialist",
     "sub": "“I build sites for dentists”"
    },
-   "vo": "A generalist says, I build websites. A specialist says, I build sites for dentists. Guess who gets the meeting."
+   "vo": "A generalist says, I build websites. A specialist says, I build sites for dentists. Guess who gets the meeting.",
+   "note": "Why one niche wins"
   },
   {
    "k": "words",
@@ -153,7 +175,12 @@
      ]
     }
    ],
-   "vo": "And here's the bonus. Those three concepts are also your first three pitches. Send each owner the one you built for them."
+   "vo": "And here's the bonus. Those three concepts are also your first three pitches. Send each owner the one you built for them.",
+   "prop": {
+    "p": "people",
+    "a": "Concept",
+    "b": "Owner"
+   }
   },
   {
    "k": "cta",

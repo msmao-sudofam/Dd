@@ -45,7 +45,15 @@
      "size": 64
     }
    ],
-   "vo": "Say five hundred, and you're the cheap guy forever. Say five thousand with no context, and they disappear."
+   "vo": "Say five hundred, and you're the cheap guy forever. Say five thousand with no context, and they disappear.",
+   "prop": {
+    "p": "slider",
+    "left": "$500",
+    "right": "$5,000",
+    "from": 0.15,
+    "to": 0.85
+   },
+   "note": "The two wrong answers"
   },
   {
    "k": "words",
@@ -71,7 +79,12 @@
      ]
     }
    ],
-   "vo": "A price with no context is just a number. And a number on its own always feels too high."
+   "vo": "A price with no context is just a number. And a number on its own always feels too high.",
+   "prop": {
+    "p": "tag",
+    "text": "A number",
+    "sub": "with no context"
+   }
   },
   {
    "k": "dm",
@@ -82,7 +95,8 @@
     "Depends on booking, pages and photos.",
     "Are you after new clients, or filling gaps in the week?"
    ],
-   "vo": "So reply with a range and a question. Most salon sites I build land between fifteen hundred and four thousand. Are you after new clients, or filling gaps in the week?"
+   "vo": "So reply with a range and a question. Most salon sites I build land between fifteen hundred and four thousand. Are you after new clients, or filling gaps in the week?",
+   "note": "The better reply"
   },
   {
    "k": "list",
@@ -135,7 +149,8 @@
      ]
     }
    ],
-   "vo": "Then, once you know the goal, show three options. The middle one is the one you want them to pick."
+   "vo": "Then, once you know the goal, show three options. The middle one is the one you want them to pick.",
+   "note": "Show three options"
   },
   {
    "k": "strike",
@@ -150,7 +165,10 @@
      "style": "hl"
     }
    ],
-   "vo": "Stop answering how much. Start answering, for what."
+   "vo": "Stop answering how much. Start answering, for what.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "cta",

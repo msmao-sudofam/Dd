@@ -48,7 +48,13 @@
      "size": 96
     }
    ],
-   "vo": "Free tells the owner it's worth nothing. So they treat it like nothing. They skip calls, send photos late, and change their mind every week."
+   "vo": "Free tells the owner it's worth nothing. So they treat it like nothing. They skip calls, send photos late, and change their mind every week.",
+   "prop": {
+    "p": "tag",
+    "text": "$0",
+    "sub": "worth nothing"
+   },
+   "note": "Why free backfires"
   },
   {
    "k": "chat",
@@ -102,7 +108,15 @@
      ]
     }
    ],
-   "vo": "So charge something. Just not full price. Call it a founding client rate, and be honest about why it's lower."
+   "vo": "So charge something. Just not full price. Call it a founding client rate, and be honest about why it's lower.",
+   "prop": {
+    "p": "slider",
+    "left": "Free",
+    "right": "Full price",
+    "to": 0.4,
+    "from": 0
+   },
+   "note": "The fix"
   },
   {
    "k": "price",
@@ -162,7 +176,13 @@
      ]
     }
    ],
-   "vo": "Now they've paid. So they show up, they answer emails, and they care whether the site works."
+   "vo": "Now they've paid. So they show up, they answer emails, and they care whether the site works.",
+   "prop": {
+    "p": "person",
+    "label": "Paid client",
+    "mark": "✓"
+   },
+   "note": "Why it works"
   },
   {
    "k": "strike",

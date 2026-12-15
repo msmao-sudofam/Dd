@@ -18,13 +18,24 @@
      "style": "hl"
     }
    ],
-   "vo": "Here's how a five thousand dollar website deal dies in ten seconds."
+   "vo": "Here's how a five thousand dollar website deal dies in ten seconds.",
+   "note": "How the deal dies",
+   "prop": {
+    "p": "tag",
+    "text": "$5,000",
+    "sub": "dead in 10 seconds"
+   }
   },
   {
    "k": "quote",
    "who": "The owner says",
    "text": "“That's a lot. Another guy quoted me $800.”",
-   "vo": "The owner says, that's a lot. Another guy quoted me eight hundred."
+   "vo": "The owner says, that's a lot. Another guy quoted me eight hundred.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "!"
+   }
   },
   {
    "k": "words",
@@ -47,7 +58,13 @@
      "size": 90
     }
    ],
-   "vo": "And you panic and say, okay, I can do twenty five hundred. Deal's dead. You just told them your price was made up."
+   "vo": "And you panic and say, okay, I can do twenty five hundred. Deal's dead. You just told them your price was made up.",
+   "prop": {
+    "p": "tag",
+    "text": "$2,500",
+    "sub": "made up?"
+   },
+   "note": "The panic"
   },
   {
    "k": "words",
@@ -70,7 +87,14 @@
      "size": 110
     }
    ],
-   "vo": "Don't compete on price. Compete on what's different. And let the owner say it, not you."
+   "vo": "Don't compete on price. Compete on what's different. And let the owner say it, not you.",
+   "prop": {
+    "p": "slider",
+    "left": "Price",
+    "right": "Difference",
+    "to": 0.9,
+    "from": 0.2
+   }
   },
   {
    "k": "chat",
@@ -100,7 +124,8 @@
      "right": true
     }
    ],
-   "vo": "Say this instead. Fair, what does the eight hundred include? Usually they're not sure. Then ask, does it track calls? Does it get you found on Google?"
+   "vo": "Say this instead. Fair, what does the eight hundred include? Usually they're not sure. Then ask, does it track calls? Does it get you found on Google?",
+   "note": "Say this instead"
   },
   {
    "k": "versus",

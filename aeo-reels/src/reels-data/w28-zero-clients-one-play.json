@@ -31,7 +31,14 @@
      "style": "hl"
     }
    ],
-   "vo": "Zero clients? Stop trying ten things. Run one play, every day."
+   "vo": "Zero clients? Stop trying ten things. Run one play, every day.",
+   "prop": {
+    "p": "slider",
+    "left": "Ten things",
+    "right": "One play",
+    "from": 0.1,
+    "to": 0.9
+   }
   },
   {
    "k": "words",
@@ -61,7 +68,16 @@
      ]
     }
    ],
-   "vo": "Most beginners spread out. A little posting, a little Fiverr, one cold call. Nothing gets enough reps to work."
+   "vo": "Most beginners spread out. A little posting, a little Fiverr, one cold call. Nothing gets enough reps to work.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Posting",
+     "Fiverr",
+     "Cold calls"
+    ]
+   },
+   "note": "Why beginners stall"
   },
   {
    "k": "step",
@@ -69,7 +85,8 @@
    "title": "Find 10 weak sites",
    "sub": "one niche, one town, Google Maps",
    "focus": 1,
-   "vo": "Step one. Open Google Maps, pick one niche in one town, and list ten businesses with weak or missing sites."
+   "vo": "Step one. Open Google Maps, pick one niche in one town, and list ten businesses with weak or missing sites.",
+   "note": "Step one"
   },
   {
    "k": "step",
@@ -115,7 +132,8 @@
      "value": "1"
     }
    ],
-   "vo": "Do that daily. Ten found, one demo, one video. Small enough that you keep going even when nobody replies."
+   "vo": "Do that daily. Ten found, one demo, one video. Small enough that you keep going even when nobody replies.",
+   "note": "Run it daily"
   },
   {
    "k": "strike",
@@ -130,7 +148,10 @@
      "style": "hl"
     }
    ],
-   "vo": "You're not asking for a chance anymore. You're showing up with the finished thing."
+   "vo": "You're not asking for a chance anymore. You're showing up with the finished thing.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "cta",
@@ -149,7 +170,7 @@
   6.15,
   8.15,
   6.91,
-  4.0,
+  4,
   4.83
  ]
 }

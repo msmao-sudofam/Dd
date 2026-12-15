@@ -18,7 +18,12 @@
      "style": "serif"
     }
    ],
-   "vo": "Never send a client one price."
+   "vo": "Never send a client one price.",
+   "note": "The one-price trap",
+   "prop": {
+    "p": "tag",
+    "text": "One price"
+   }
   },
   {
    "k": "words",
@@ -44,7 +49,14 @@
      ]
     }
    ],
-   "vo": "One price turns your proposal into a yes or no question. And when owners are unsure, no is the easy answer."
+   "vo": "One price turns your proposal into a yes or no question. And when owners are unsure, no is the easy answer.",
+   "prop": {
+    "p": "slider",
+    "left": "Yes",
+    "right": "No",
+    "to": 0.9,
+    "from": 0.5
+   }
   },
   {
    "k": "chat",
@@ -91,13 +103,23 @@
      "parts": [
       {
        "t": "Let them pick.",
-       "style": "hl"
+       "style": "pill"
       }
      ],
      "size": 100
     }
    ],
-   "vo": "Here's the fix. Give three options. Now the question isn't whether to hire you. It's which one."
+   "vo": "Here's the fix. Give three options. Now the question isn't whether to hire you. It's which one.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Starter",
+     "Growth",
+     "Pro"
+    ],
+    "on": 2
+   },
+   "note": "The fix"
   },
   {
    "k": "price",
@@ -149,7 +171,8 @@
     "Bottom shows the floor",
     "Middle is your real offer"
    ],
-   "vo": "The top tier makes the middle look reasonable. The bottom tier shows what cutting corners looks like. And the middle is the one you built to sell."
+   "vo": "The top tier makes the middle look reasonable. The bottom tier shows what cutting corners looks like. And the middle is the one you built to sell.",
+   "note": "Why it works"
   },
   {
    "k": "strike",
@@ -164,7 +187,10 @@
      "style": "hl"
     }
    ],
-   "vo": "You stop asking, do you want it. You start asking, which one fits you best."
+   "vo": "You stop asking, do you want it. You start asking, which one fits you best.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "versus",

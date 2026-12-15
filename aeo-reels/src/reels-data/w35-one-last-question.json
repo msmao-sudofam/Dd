@@ -18,7 +18,12 @@
      "style": "hl"
     }
    ],
-   "vo": "Never hang up a sales call without asking this one question."
+   "vo": "Never hang up a sales call without asking this one question.",
+   "prop": {
+    "p": "tag",
+    "text": "One question",
+    "sub": "before you hang up"
+   }
   },
   {
    "k": "words",
@@ -44,13 +49,20 @@
      ]
     }
    ],
-   "vo": "When a call ends with, I'll think about it, there's almost always something in the way they didn't say out loud."
+   "vo": "When a call ends with, I'll think about it, there's almost always something in the way they didn't say out loud.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   },
+   "note": "What \"I'll think\" means"
   },
   {
    "k": "quote",
    "who": "So ask",
    "text": "“Is there anything that would stop you from starting this week?”",
-   "vo": "So before you hang up, ask. Is there anything that would stop you from starting this week?"
+   "vo": "So before you hang up, ask. Is there anything that would stop you from starting this week?",
+   "note": "The question"
   },
   {
    "k": "list",
@@ -125,7 +137,15 @@
      ]
     }
    ],
-   "vo": "An objection you hear on the call is one you can solve. The one you never hear kills the deal quietly."
+   "vo": "An objection you hear on the call is one you can solve. The one you never hear kills the deal quietly.",
+   "prop": {
+    "p": "slider",
+    "left": "Unheard",
+    "right": "Solved",
+    "from": 0.1,
+    "to": 0.9
+   },
+   "note": "Why it works"
   },
   {
    "k": "versus",

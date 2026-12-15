@@ -18,7 +18,13 @@
      "style": "serif"
     }
    ],
-   "vo": "Can you land your first web design client in seven days? It's possible. Not guaranteed. Here's the week I'd run."
+   "vo": "Can you land your first web design client in seven days? It's possible. Not guaranteed. Here's the week I'd run.",
+   "note": "The seven day plan",
+   "prop": {
+    "p": "tag",
+    "text": "7 days",
+    "sub": "first client"
+   }
   },
   {
    "k": "words",
@@ -44,7 +50,13 @@
      ]
     }
    ],
-   "vo": "Not by posting and waiting. By doing one specific thing each day, and not skipping ahead."
+   "vo": "Not by posting and waiting. By doing one specific thing each day, and not skipping ahead.",
+   "prop": {
+    "p": "grid",
+    "n": 7,
+    "on": 1,
+    "icon": "send"
+   }
   },
   {
    "k": "list",
@@ -62,7 +74,8 @@
     "Day 2: list 50 businesses",
     "Day 3: check sites on phone"
    ],
-   "vo": "Day one, pick one niche. Day two, list fifty local businesses in it. Day three, open every site on your phone and note what's broken."
+   "vo": "Day one, pick one niche. Day two, list fifty local businesses in it. Day three, open every site on your phone and note what's broken.",
+   "note": "Days one to three"
   },
   {
    "k": "list",
@@ -122,7 +135,13 @@
      "style": "hl"
     }
    ],
-   "vo": "The goal of week one isn't a perfect site. It's one yes. You can build the site after they say it."
+   "vo": "The goal of week one isn't a perfect site. It's one yes. You can build the site after they say it.",
+   "note": "The goal of week one",
+   "prop": {
+    "p": "person",
+    "label": "One yes",
+    "mark": "✓"
+   }
   },
   {
    "k": "cta",

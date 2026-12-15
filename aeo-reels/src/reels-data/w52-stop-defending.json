@@ -24,7 +24,13 @@
    "k": "quote",
    "who": "The client says",
    "text": "“Three thousand? That's a lot.”",
-   "vo": "They say, three thousand dollars? That's a lot."
+   "vo": "They say, three thousand dollars? That's a lot.",
+   "note": "The objection",
+   "prop": {
+    "p": "tag",
+    "text": "$3,000",
+    "sub": "that's a lot"
+   }
   },
   {
    "k": "chat",
@@ -62,7 +68,15 @@
      "size": 100
     }
    ],
-   "vo": "Defending invites a price war you can't win. There's always someone cheaper."
+   "vo": "Defending invites a price war you can't win. There's always someone cheaper.",
+   "prop": {
+    "p": "slider",
+    "left": "Defend",
+    "right": "Ask",
+    "to": 0.9,
+    "from": 0.1
+   },
+   "note": "The mistake"
   },
   {
    "k": "words",
@@ -85,7 +99,12 @@
      "size": 110
     }
    ],
-   "vo": "So don't defend. Ask. A question puts them back in charge of the reasoning, and it tells you what the objection really is."
+   "vo": "So don't defend. Ask. A question puts them back in charge of the reasoning, and it tells you what the objection really is.",
+   "prop": {
+    "p": "person",
+    "label": "Client",
+    "mark": "?"
+   }
   },
   {
    "k": "quote",
@@ -97,7 +116,8 @@
      "style": "muted"
     }
    ],
-   "vo": "Say, totally fair. Compared to what? Then stop talking and let them answer."
+   "vo": "Say, totally fair. Compared to what? Then stop talking and let them answer.",
+   "note": "The fix"
   },
   {
    "k": "list",

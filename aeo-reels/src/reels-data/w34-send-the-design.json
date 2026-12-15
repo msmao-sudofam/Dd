@@ -36,7 +36,16 @@
      "size": 96
     }
    ],
-   "vo": "Because it asks the owner to do all the work. Picture the new site, guess the price, and decide if they trust you."
+   "vo": "Because it asks the owner to do all the work. Picture the new site, guess the price, and decide if they trust you.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Picture it",
+     "Guess price",
+     "Trust you"
+    ]
+   },
+   "note": "Why the opener fails"
   },
   {
    "k": "words",
@@ -62,7 +71,10 @@
      ]
     }
    ],
-   "vo": "Flip it. Do the work before you ask for anything."
+   "vo": "Flip it. Do the work before you ask for anything.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "dm",
@@ -73,7 +85,8 @@
     "I mocked up a site where people order pickup.",
     "Want me to send the design?"
    ],
-   "vo": "Hey Rico, love the al pastor photos. I mocked up a site where people can order pickup straight from Google. Want me to send the design?"
+   "vo": "Hey Rico, love the al pastor photos. I mocked up a site where people can order pickup straight from Google. Want me to send the design?",
+   "note": "The better DM"
   },
   {
    "k": "chat",
@@ -108,7 +121,8 @@
     "Great reviews, no booking",
     "Posts daily, empty bio link"
    ],
-   "vo": "Who to message? A busy Instagram with a weak site. Great reviews, but no way to order or book. Posting every day with nothing in the bio link."
+   "vo": "Who to message? A busy Instagram with a weak site. Great reviews, but no way to order or book. Posting every day with nothing in the bio link.",
+   "note": "Who to message"
   },
   {
    "k": "stat",

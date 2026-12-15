@@ -54,7 +54,15 @@
      ]
     }
    ],
-   "vo": "That's not a cold lead. That's the warmest lead you'll find. Customers love him, and he's invisible online."
+   "vo": "That's not a cold lead. That's the warmest lead you'll find. Customers love him, and he's invisible online.",
+   "prop": {
+    "p": "slider",
+    "left": "Invisible",
+    "right": "Found online",
+    "to": 0.1,
+    "from": 0.9
+   },
+   "note": "The warmest lead"
   },
   {
    "k": "words",
@@ -77,7 +85,14 @@
      "size": 64
     }
    ],
-   "vo": "Most beginners pitch anyone with a phone number. Then they wonder why nobody answers."
+   "vo": "Most beginners pitch anyone with a phone number. Then they wonder why nobody answers.",
+   "prop": {
+    "p": "grid",
+    "n": 10,
+    "on": 0,
+    "icon": "person"
+   },
+   "note": "What beginners do"
   },
   {
    "k": "list",
@@ -124,7 +139,16 @@
      ]
     }
    ],
-   "vo": "Good business, bad website. That gap is the whole pitch. You're not convincing them they're good. You're showing them what they're missing."
+   "vo": "Good business, bad website. That gap is the whole pitch. You're not convincing them they're good. You're showing them what they're missing.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Good business",
+     "Bad website"
+    ],
+    "on": 2
+   },
+   "note": "The pitch"
   },
   {
    "k": "dm",

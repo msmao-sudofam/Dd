@@ -33,7 +33,7 @@
       },
       {
        "t": "zero",
-       "style": "hl"
+       "style": "box"
       },
       {
        "t": "clients.",
@@ -42,7 +42,15 @@
      ]
     }
    ],
-   "vo": "Picture a beginner with zero clients, no portfolio, and two free hours a night. Here's how I'd get them to a two thousand dollar first sale."
+   "vo": "Picture a beginner with zero clients, no portfolio, and two free hours a night. Here's how I'd get them to a two thousand dollar first sale.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Zero clients",
+     "Demo",
+     "$2,000"
+    ]
+   }
   },
   {
    "k": "stat",
@@ -66,7 +74,8 @@
      "bad": true
     }
    ],
-   "vo": "Week one. Pick dentists in one nearby town. Check twenty sites. Say eight are slow, dated, or have no online booking."
+   "vo": "Week one. Pick dentists in one nearby town. Check twenty sites. Say eight are slow, dated, or have no online booking.",
+   "note": "Week one"
   },
   {
    "k": "step",
@@ -74,7 +83,8 @@
    "title": "Rebuild one homepage",
    "sub": "AI for the draft, you for the words",
    "focus": 1,
-   "vo": "Week two. Rebuild the homepage for the best one. Let AI do the first draft, then fix the copy by hand so it sounds human."
+   "vo": "Week two. Rebuild the homepage for the best one. Let AI do the first draft, then fix the copy by hand so it sounds human.",
+   "note": "Week two"
   },
   {
    "k": "step",
@@ -101,7 +111,8 @@
     "Online booking is right at the top now.",
     "Link inside. Worth a 10 min call?"
    ],
-   "vo": "Week three. Email it. Hi Doctor Patel, I rebuilt your homepage as a demo, with booking right at the top. Worth a ten minute call?"
+   "vo": "Week three. Email it. Hi Doctor Patel, I rebuilt your homepage as a demo, with booking right at the top. Worth a ten minute call?",
+   "note": "Week three"
   },
   {
    "k": "price",
@@ -133,7 +144,8 @@
      ]
     }
    ],
-   "vo": "On the call, offer three options. The full site at two thousand sits in the middle, and it's the one you want them to choose."
+   "vo": "On the call, offer three options. The full site at two thousand sits in the middle, and it's the one you want them to choose.",
+   "note": "The offer"
   },
   {
    "k": "words",
@@ -163,7 +175,13 @@
      ]
     }
    ],
-   "vo": "Then do the same for all eight. You only need one yes to have your first real client."
+   "vo": "Then do the same for all eight. You only need one yes to have your first real client.",
+   "prop": {
+    "p": "grid",
+    "n": 8,
+    "on": 1,
+    "icon": "person"
+   }
   },
   {
    "k": "cta",

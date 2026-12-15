@@ -54,7 +54,13 @@
      ]
     }
    ],
-   "vo": "Let me get back to you doesn't mean no. It means you ended the call without a next step, and now it's on them."
+   "vo": "Let me get back to you doesn't mean no. It means you ended the call without a next step, and now it's on them.",
+   "prop": {
+    "p": "person",
+    "label": "Client",
+    "mark": "?"
+   },
+   "note": "What it really means"
   },
   {
    "k": "words",
@@ -81,7 +87,12 @@
      "size": 104
     }
    ],
-   "vo": "So here's the rule. Never end a sales call without a date on the calendar. Not a maybe. A date."
+   "vo": "So here's the rule. Never end a sales call without a date on the calendar. Not a maybe. A date.",
+   "prop": {
+    "p": "tag",
+    "text": "Thursday",
+    "sub": "a date, not a maybe"
+   }
   },
   {
    "k": "chat",
@@ -100,7 +111,8 @@
      "text": "“Mostly the price.”"
     }
    ],
-   "vo": "When they say let me think about it, ask one question. Of course. What part do you want to think through? Now you know the real issue."
+   "vo": "When they say let me think about it, ask one question. Of course. What part do you want to think through? Now you know the real issue.",
+   "note": "The question"
   },
   {
    "k": "quote",
@@ -132,7 +144,14 @@
      ]
     }
    ],
-   "vo": "Giving them permission to say no sounds backwards. But it's what gets you a real answer instead of silence."
+   "vo": "Giving them permission to say no sounds backwards. But it's what gets you a real answer instead of silence.",
+   "prop": {
+    "p": "slider",
+    "left": "Silence",
+    "right": "Real answer",
+    "to": 0.9,
+    "from": 0.1
+   }
   },
   {
    "k": "list",
@@ -148,7 +167,8 @@
     "Send a recap tonight"
    ],
    "numbered": true,
-   "vo": "Before you hang up, check four boxes. Name the real concern. Answer it right there. Book the next date. And send a short recap that night."
+   "vo": "Before you hang up, check four boxes. Name the real concern. Answer it right there. Book the next date. And send a short recap that night.",
+   "note": "The checklist"
   },
   {
    "k": "versus",
@@ -176,7 +196,7 @@
   5.63,
   5.94,
   7.83,
-  6.0,
+  6,
   5.59,
   9.04,
   5.92,

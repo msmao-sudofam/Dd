@@ -22,7 +22,13 @@
      "style": "muted"
     }
    ],
-   "vo": "Stop sending cold messages like this one."
+   "vo": "Stop sending cold messages like this one.",
+   "note": "The bad DM",
+   "prop": {
+    "p": "person",
+    "label": "The owner",
+    "mark": "!"
+   }
   },
   {
    "k": "dm",
@@ -62,7 +68,12 @@
      ]
     }
    ],
-   "vo": "That message is all about you. The owner only cares about one thing. His shop."
+   "vo": "That message is all about you. The owner only cares about one thing. His shop.",
+   "prop": {
+    "p": "people",
+    "a": "You",
+    "b": "His shop"
+   }
   },
   {
    "k": "list",
@@ -85,7 +96,8 @@
     "Offer a tiny fix",
     "Ask a yes or no"
    ],
-   "vo": "Here's the order. Notice something real. Name one problem it causes. Offer a tiny fix. Then ask a simple yes or no question."
+   "vo": "Here's the order. Notice something real. Name one problem it causes. Offer a tiny fix. Then ask a simple yes or no question.",
+   "note": "The right order"
   },
   {
    "k": "dm",
@@ -106,7 +118,7 @@
      "parts": [
       {
        "t": "Yes or no",
-       "style": "hl"
+       "style": "pill"
       }
      ]
     },
@@ -119,7 +131,15 @@
      ]
     }
    ],
-   "vo": "A yes or no question is easy to answer from a phone. An open question feels like homework."
+   "vo": "A yes or no question is easy to answer from a phone. An open question feels like homework.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Yes",
+     "No"
+    ],
+    "on": 1
+   }
   },
   {
    "k": "stat",
@@ -143,7 +163,8 @@
      "bad": true
     }
    ],
-   "vo": "Before you hit send, check it. His name, one real detail, under forty words, and no link in the first message."
+   "vo": "Before you hit send, check it. His name, one real detail, under forty words, and no link in the first message.",
+   "note": "Before you send"
   },
   {
    "k": "versus",

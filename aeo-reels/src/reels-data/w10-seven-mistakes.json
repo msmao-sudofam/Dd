@@ -21,7 +21,8 @@
      "style": "hl"
     }
    ],
-   "vo": "Seven mistakes that cost new web designers years. Here they are in about a minute."
+   "vo": "Seven mistakes that cost new web designers years. Here they are in about a minute.",
+   "note": "Seven mistakes"
   },
   {
    "k": "words",
@@ -49,7 +50,12 @@
      "size": 92
     }
    ],
-   "vo": "One. Selling to everyone. When you sell to everyone, nobody feels like you're talking to them."
+   "vo": "One. Selling to everyone. When you sell to everyone, nobody feels like you're talking to them.",
+   "prop": {
+    "p": "people",
+    "a": "You",
+    "b": "Everyone"
+   }
   },
   {
    "k": "words",
@@ -77,7 +83,14 @@
      "size": 92
     }
    ],
-   "vo": "Two. Pricing by the page. Owners don't care how many pages. They care how many calls."
+   "vo": "Two. Pricing by the page. Owners don't care how many pages. They care how many calls.",
+   "prop": {
+    "p": "slider",
+    "left": "Pages",
+    "right": "Calls",
+    "to": 0.9,
+    "from": 0.1
+   }
   },
   {
    "k": "words",
@@ -105,7 +118,12 @@
      "size": 92
     }
    ],
-   "vo": "Three. Quoting a price in the DM, before you know what they need. Now you're just a number to compare."
+   "vo": "Three. Quoting a price in the DM, before you know what they need. Now you're just a number to compare.",
+   "prop": {
+    "p": "person",
+    "label": "Just a number",
+    "mark": "?"
+   }
   },
   {
    "k": "list",
@@ -122,7 +140,8 @@
     "Building before they pay",
     "No contract, no deposit"
    ],
-   "vo": "Four. Building the whole site before they pay. Five. No contract and no deposit. Both teach clients your time is free."
+   "vo": "Four. Building the whole site before they pay. Five. No contract and no deposit. Both teach clients your time is free.",
+   "note": "More mistakes"
   },
   {
    "k": "list",
@@ -157,13 +176,17 @@
      "parts": [
       {
        "t": "design.",
-       "style": "hl"
+       "style": "box"
       }
      ],
      "size": 110
     }
    ],
-   "vo": "Notice something? None of the seven is about design. They're all about how you sell."
+   "vo": "Notice something? None of the seven is about design. They're all about how you sell.",
+   "prop": {
+    "p": "arrow"
+   },
+   "note": "The pattern"
   },
   {
    "k": "versus",

@@ -18,7 +18,13 @@
      "style": "serif"
     }
    ],
-   "vo": "The five seconds after you say your price can decide the whole deal."
+   "vo": "The five seconds after you say your price can decide the whole deal.",
+   "note": "The five seconds",
+   "prop": {
+    "p": "tag",
+    "text": "5 seconds",
+    "sub": "after the price"
+   }
   },
   {
    "k": "chat",
@@ -67,7 +73,12 @@
      ]
     }
    ],
-   "vo": "Silence isn't a no. It's them doing the math."
+   "vo": "Silence isn't a no. It's them doing the math.",
+   "prop": {
+    "p": "person",
+    "label": "The client",
+    "mark": "?"
+   }
   },
   {
    "k": "list",
@@ -87,7 +98,8 @@
     "Count to five in your head",
     "Let them speak first"
    ],
-   "vo": "So say the price once, clearly. Then stop talking. Count to five in your head. Let them speak first."
+   "vo": "So say the price once, clearly. Then stop talking. Count to five in your head. Let them speak first.",
+   "note": "What to do"
   },
   {
    "k": "quote",
@@ -115,7 +127,8 @@
     {
      "parts": [
       {
-       "t": "until it's"
+       "t": "until it's",
+       "style": "pill"
       },
       {
        "t": "boring.",
@@ -124,7 +137,14 @@
      ]
     }
    ],
-   "vo": "Practice saying your price out loud until it sounds boring. If it sounds scary to you, it sounds scary to them."
+   "vo": "Practice saying your price out loud until it sounds boring. If it sounds scary to you, it sounds scary to them.",
+   "prop": {
+    "p": "slider",
+    "left": "Scary",
+    "right": "Boring",
+    "from": 0.1,
+    "to": 0.9
+   }
   },
   {
    "k": "versus",
@@ -136,7 +156,8 @@
     "label": "pause after the price",
     "sub": "you sound sure"
    },
-   "vo": "Talk right after the price and you sound unsure. Pause, and you sound like someone who knows what the work is worth."
+   "vo": "Talk right after the price and you sound unsure. Pause, and you sound like someone who knows what the work is worth.",
+   "note": "Why it works"
   },
   {
    "k": "strike",

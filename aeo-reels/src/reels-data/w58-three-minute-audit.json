@@ -48,7 +48,13 @@
      ]
     }
    ],
-   "vo": "Owners delete pitches all day. But it's hard to resist a video of someone looking at your own website."
+   "vo": "Owners delete pitches all day. But it's hard to resist a video of someone looking at your own website.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "!"
+   },
+   "note": "Why a video works"
   },
   {
    "k": "list",
@@ -65,7 +71,8 @@
     "Stop at 3 minutes"
    ],
    "numbered": true,
-   "vo": "Here's how. Open their site on your phone. Screen record and talk out loud. Point out three problems, say one fix for each, and stop at three minutes."
+   "vo": "Here's how. Open their site on your phone. Screen record and talk out loud. Point out three problems, say one fix for each, and stop at three minutes.",
+   "note": "The recipe"
   },
   {
    "k": "words",
@@ -91,7 +98,15 @@
      ]
     }
    ],
-   "vo": "Pick problems they can see. The phone number isn't clickable. The hours are wrong. The menu covers the page. No jargon."
+   "vo": "Pick problems they can see. The phone number isn't clickable. The hours are wrong. The menu covers the page. No jargon.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Phone link",
+     "Wrong hours",
+     "Menu covers page"
+    ]
+   }
   },
   {
    "k": "dm",
@@ -132,7 +147,13 @@
      ]
     }
    ],
-   "vo": "Asking first matters. They said yes, so they actually watch it, and the video lands as a favor, not spam."
+   "vo": "Asking first matters. They said yes, so they actually watch it, and the video lands as a favor, not spam.",
+   "prop": {
+    "p": "people",
+    "a": "You",
+    "b": "Owner"
+   },
+   "note": "Ask first"
   },
   {
    "k": "chat",

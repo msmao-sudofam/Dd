@@ -18,7 +18,12 @@
      "style": "serif"
     }
    ],
-   "vo": "With AI, you can build a solid five page site in about three hours."
+   "vo": "With AI, you can build a solid five page site in about three hours.",
+   "prop": {
+    "p": "tag",
+    "text": "3 hours",
+    "sub": "5-page site"
+   }
   },
   {
    "k": "words",
@@ -41,7 +46,15 @@
      "size": 96
     }
    ],
-   "vo": "So why on earth would you bill for it by the hour?"
+   "vo": "So why on earth would you bill for it by the hour?",
+   "prop": {
+    "p": "slider",
+    "left": "By the hour",
+    "right": "By the result",
+    "from": 0.15,
+    "to": 0.85
+   },
+   "note": "The hourly trap"
   },
   {
    "k": "stat",
@@ -86,7 +99,7 @@
       },
       {
        "t": "result,",
-       "style": "hl"
+       "style": "box"
       }
      ]
     },
@@ -99,7 +112,16 @@
      ]
     }
    ],
-   "vo": "So price the result, not the clock."
+   "vo": "So price the result, not the clock.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "The clock",
+     "The result"
+    ],
+    "on": 2
+   },
+   "note": "The fix"
   },
   {
    "k": "list",
@@ -169,7 +191,8 @@
      "pick": true
     }
    ],
-   "vo": "Then give two options. A starter site at fifteen hundred, and a growth site at thirty five hundred with a quote form and a monthly call report."
+   "vo": "Then give two options. A starter site at fifteen hundred, and a growth site at thirty five hundred with a quote form and a monthly call report.",
+   "note": "Two options"
   },
   {
    "k": "strike",

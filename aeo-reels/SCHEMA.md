@@ -80,3 +80,26 @@ Every beat has `"k"` and `"vo"`. A Part is `{ "t": "text", "style": "muted"|"ser
 | cta | `pre`, `big`, `sub`, `keyword` | last beat |
 
 `src/reels-data/w01-never-pretty.json` is a finished example.
+
+## Props and notes (Dec 15 restyle)
+
+His reels act the line out with a small illustrated prop under the words. Ours do too. A prop goes on a **`words`, `hook`, `quote`, `strike` or `bignum` beat** (max 3 short lines on that beat), as `"prop": {...}`. It enters about a third of the way into the line, so the words land first.
+
+| `p` | Fields | Use it when the voice says… |
+|---|---|---|
+| `slider` | `left`, `right`, `to` (0–1), `from?` | a scale or judgement moving: "$ → $$$$", "Design → Calls", "cheap → premium" |
+| `person` | `label?`, `mark?` ("?" "!" "✓") | one person: the owner, a stranger, "someone who knows nothing" |
+| `people` | `a`, `b` | one person leads to another: "friend → you", "owner → customer" |
+| `flow` | `steps` (2–4 short words) | a chain: "Referral → Search → Website → Call" |
+| `grid` | `n` (≤15), `on`, `icon?` ("person" "send" "mail") | counts: "7 DMs, 1 reply", "10 visitors, 3 call" (`on` = how many light up) |
+| `tag` | `text`, `sub?` | a price or a label hanging on something: "$3,000", "worth it" |
+| `bars` | `values` (3–5 numbers, last is the highlighted one), `label?` | growth or a comparison of amounts |
+| `chips` | `items` (2–5 short), `on?` (1-based) | options or a menu: tiers, niches, channels, with one picked |
+| `site` | `focus?` (1-based row of the reel's `phone`), `label?` `{n,title,sub?}`, `tint?` | showing the fictional business site; needs top-level `phone` |
+| `arrow` | none | "instead", "here's what to do", a turn |
+
+Rules: about **one prop every 2–3 beats**, never two in a row of the same `p`, at least **3 props per reel**. The prop must show what the voice says on that beat, not decorate it. Numbers in props must match the voice. No real brands or people.
+
+New part styles: `"pill"` puts the key phrase in a dark pill ("a business solution"), `"box"` puts corner brackets round one word ("STRATEGY"). Use each at most once a beat. `"muted"` is now light grey upright sans, for setup words ("show your") before the heavy keyword.
+
+`"note": "Short label"` on any beat (≤34 chars) changes the small footer label from that beat on, like a chapter: "The objection", "What most designers think", "The fix". Use 2–4 per reel.

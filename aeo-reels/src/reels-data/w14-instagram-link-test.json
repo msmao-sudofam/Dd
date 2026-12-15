@@ -18,7 +18,13 @@
    "k": "quote",
    "who": "The owner says",
    "text": "“We get all our clients through Instagram.”",
-   "vo": "We get all our clients through Instagram. Great. Don't fight that. Use it."
+   "vo": "We get all our clients through Instagram. Great. Don't fight that. Use it.",
+   "note": "The Instagram objection",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "!"
+   }
   },
   {
    "k": "words",
@@ -44,7 +50,12 @@
      ]
     }
    ],
-   "vo": "Ask them one thing. Pull up your profile and tap your own link in bio. Right now, on your phone."
+   "vo": "Ask them one thing. Pull up your profile and tap your own link in bio. Right now, on your phone.",
+   "prop": {
+    "p": "site",
+    "focus": 1
+   },
+   "note": "The link test"
   },
   {
    "k": "chat",
@@ -101,7 +112,15 @@
      "size": 90
     }
    ],
-   "vo": "Instagram is where people find you. The site is where they decide. Prices, reviews, the booking button. It finishes what the post started."
+   "vo": "Instagram is where people find you. The site is where they decide. Prices, reviews, the booking button. It finishes what the post started.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Instagram",
+     "Website",
+     "Booked"
+    ]
+   }
   },
   {
    "k": "versus",
@@ -121,7 +140,8 @@
    "title": "Booking at the top",
    "sub": "one tap from the bio link",
    "focus": 1,
-   "vo": "So pitch the site as the place the bio link goes. One: booking at the very top, one tap from Instagram."
+   "vo": "So pitch the site as the place the bio link goes. One: booking at the very top, one tap from Instagram.",
+   "note": "What to pitch"
   },
   {
    "k": "step",
@@ -152,7 +172,10 @@
      "style": "hl"
     }
    ],
-   "vo": "You're not replacing their Instagram. You're giving it somewhere to land."
+   "vo": "You're not replacing their Instagram. You're giving it somewhere to land.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "cta",

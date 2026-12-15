@@ -18,7 +18,8 @@
      "right": true
     }
    ],
-   "vo": "This looks great, I just need some time to think about it. And you say, of course, no rush. That deal just went cold."
+   "vo": "This looks great, I just need some time to think about it. And you say, of course, no rush. That deal just went cold.",
+   "note": "The stall"
   },
   {
    "k": "words",
@@ -34,7 +35,8 @@
     {
      "parts": [
       {
-       "t": "means"
+       "t": "means",
+       "style": "pill"
       },
       {
        "t": "something's unclear.",
@@ -43,13 +45,26 @@
      ]
     }
    ],
-   "vo": "Think about it usually means something is still unclear. And they won't figure it out alone."
+   "vo": "Think about it usually means something is still unclear. And they won't figure it out alone.",
+   "prop": {
+    "p": "person",
+    "label": "The client",
+    "mark": "?"
+   }
   },
   {
    "k": "quote",
    "who": "Say this",
    "text": "“Totally fair. Which part do you want to think over, the price or the plan?”",
-   "vo": "So say, totally fair. Which part do you want to think over, the price, or the plan itself?"
+   "vo": "So say, totally fair. Which part do you want to think over, the price, or the plan itself?",
+   "note": "Ask which part",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Price",
+     "The plan"
+    ]
+   }
   },
   {
    "k": "list",
@@ -83,7 +98,12 @@
      "style": "hl"
     }
    ],
-   "vo": "And if they still want time, book a follow-up within forty eight hours, while the call is still fresh."
+   "vo": "And if they still want time, book a follow-up within forty eight hours, while the call is still fresh.",
+   "prop": {
+    "p": "tag",
+    "text": "48 hours",
+    "sub": "follow-up"
+   }
   },
   {
    "k": "dm",
@@ -106,7 +126,8 @@
     "label": "“which part?”",
     "sub": "the deal gets clear"
    },
-   "vo": "No rush lets the deal go cold. Which part, makes it clear."
+   "vo": "No rush lets the deal go cold. Which part, makes it clear.",
+   "note": "The difference"
   },
   {
    "k": "cta",

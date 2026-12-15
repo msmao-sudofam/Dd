@@ -31,7 +31,13 @@
      "size": 60
     }
    ],
-   "vo": "There's a free tool from Google that finds problems on any local business site in about a minute. Almost nobody uses it to pitch."
+   "vo": "There's a free tool from Google that finds problems on any local business site in about a minute. Almost nobody uses it to pitch.",
+   "prop": {
+    "p": "tag",
+    "text": "Free",
+    "sub": "Google speed test"
+   },
+   "note": "The free tool"
   },
   {
    "k": "words",
@@ -54,7 +60,15 @@
      "size": 84
     }
    ],
-   "vo": "It's called PageSpeed Insights. Paste in any website, and it tests how that site loads on a phone."
+   "vo": "It's called PageSpeed Insights. Paste in any website, and it tests how that site loads on a phone.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Paste site",
+     "Phone test",
+     "Score"
+    ]
+   }
   },
   {
    "k": "stat",
@@ -102,7 +116,11 @@
      ]
     }
    ],
-   "vo": "But don't send the score alone. Owners don't know what thirty eight means. Translate it into something they care about."
+   "vo": "But don't send the score alone. Owners don't know what thirty eight means. Translate it into something they care about.",
+   "prop": {
+    "p": "arrow"
+   },
+   "note": "Translate the score"
   },
   {
    "k": "dm",
@@ -133,7 +151,8 @@
     "Send one plain-English fix"
    ],
    "numbered": true,
-   "vo": "Run twenty sites in your niche. Pick the lowest scores. Send each owner one fix in plain English. Not a report. One fix."
+   "vo": "Run twenty sites in your niche. Pick the lowest scores. Send each owner one fix in plain English. Not a report. One fix.",
+   "note": "Your routine"
   },
   {
    "k": "strike",
@@ -175,13 +194,21 @@
      "parts": [
       {
        "t": "Easy opener.",
-       "style": "hl"
+       "style": "pill"
       }
      ],
      "size": 90
     }
    ],
-   "vo": "Free tool, real proof, and an opener that doesn't feel like a pitch."
+   "vo": "Free tool, real proof, and an opener that doesn't feel like a pitch.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Free tool",
+     "Real proof",
+     "Easy opener"
+    ]
+   }
   },
   {
    "k": "cta",

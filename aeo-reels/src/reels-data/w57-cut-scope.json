@@ -24,7 +24,8 @@
      "style": "serif"
     }
    ],
-   "vo": "Whatever you do, never just say okay."
+   "vo": "Whatever you do, never just say okay.",
+   "note": "The trap"
   },
   {
    "k": "words",
@@ -50,7 +51,12 @@
      ]
     }
    ],
-   "vo": "If you drop to half for the same work, you just told them your first price was made up. And they'll push on every invoice after."
+   "vo": "If you drop to half for the same work, you just told them your first price was made up. And they'll push on every invoice after.",
+   "prop": {
+    "p": "tag",
+    "text": "Half price",
+    "sub": "same work"
+   }
   },
   {
    "k": "words",
@@ -76,7 +82,16 @@
      "size": 100
     }
    ],
-   "vo": "So keep the price per piece. Move the scope instead."
+   "vo": "So keep the price per piece. Move the scope instead.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Price",
+     "Scope"
+    ],
+    "on": 2
+   },
+   "note": "The fix"
   },
   {
    "k": "price",
@@ -133,7 +148,12 @@
      ]
     }
    ],
-   "vo": "Seeing what disappears often changes their mind about the full one. And if they pick starter, you're still paid fairly for the work."
+   "vo": "Seeing what disappears often changes their mind about the full one. And if they pick starter, you're still paid fairly for the work.",
+   "prop": {
+    "p": "person",
+    "label": "Client",
+    "mark": "✓"
+   }
   },
   {
    "k": "versus",
@@ -145,7 +165,8 @@
     "label": "rescope",
     "sub": "less work, fair money"
    },
-   "vo": "A discount is the same work for less money. A rescope is less work for fair money. Only one keeps your business alive."
+   "vo": "A discount is the same work for less money. A rescope is less work for fair money. Only one keeps your business alive.",
+   "note": "Why it works"
   },
   {
    "k": "cta",
@@ -160,7 +181,7 @@
   4.44,
   2.28,
   7.15,
-  3.0,
+  3,
   9.13,
   6.33,
   6.9,

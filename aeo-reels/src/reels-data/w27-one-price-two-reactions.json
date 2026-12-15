@@ -22,7 +22,12 @@
      "style": "hl"
     }
    ],
-   "vo": "Same site. Same twenty five hundred dollars. Two owners, two completely different reactions."
+   "vo": "Same site. Same twenty five hundred dollars. Two owners, two completely different reactions.",
+   "prop": {
+    "p": "people",
+    "a": "Owner A",
+    "b": "Owner B"
+   }
   },
   {
    "k": "chat",
@@ -36,7 +41,8 @@
      "text": "“$2,500? That's one job. Fine.”"
     }
    ],
-   "vo": "Owner A says, twenty five hundred for a website? That's a lot. Owner B says, that's one job, fine."
+   "vo": "Owner A says, twenty five hundred for a website? That's a lot. Owner B says, that's one job, fine.",
+   "note": "Two owners"
   },
   {
    "k": "words",
@@ -70,7 +76,15 @@
      ]
     }
    ],
-   "vo": "The price didn't change. What they compared it to did."
+   "vo": "The price didn't change. What they compared it to did.",
+   "prop": {
+    "p": "slider",
+    "left": "Do-it-yourself",
+    "right": "One roof job",
+    "from": 0.1,
+    "to": 0.9
+   },
+   "note": "The comparison"
   },
   {
    "k": "stat",
@@ -127,12 +141,22 @@
       },
       {
        "t": "comparison.",
-       "style": "hl"
+       "style": "pill"
       }
      ]
     }
    ],
-   "vo": "So don't defend the price. Choose what it gets compared to, before they do."
+   "vo": "So don't defend the price. Choose what it gets compared to, before they do.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "DIY builder",
+     "Nephew's quote",
+     "One job"
+    ],
+    "on": 3
+   },
+   "note": "Pick the comparison"
   },
   {
    "k": "chat",

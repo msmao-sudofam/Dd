@@ -18,7 +18,13 @@
      "style": "serif"
     }
    ],
-   "vo": "Don't start a web design business without these three things. And none of them is a better portfolio."
+   "vo": "Don't start a web design business without these three things. And none of them is a better portfolio.",
+   "note": "Before you start",
+   "prop": {
+    "p": "grid",
+    "n": 3,
+    "on": 3
+   }
   },
   {
    "k": "words",
@@ -41,7 +47,14 @@
      "size": 100
     }
    ],
-   "vo": "Design skills are the easy part now. AI drafts a site fast. What sinks beginners is everything around the site."
+   "vo": "Design skills are the easy part now. AI drafts a site fast. What sinks beginners is everything around the site.",
+   "prop": {
+    "p": "slider",
+    "left": "Skills",
+    "right": "System",
+    "to": 0.85,
+    "from": 0.2
+   }
   },
   {
    "k": "list",
@@ -60,7 +73,8 @@
     "One daily outreach habit"
    ],
    "numbered": true,
-   "vo": "Here are the three. One niche. One offer. One outreach habit you do every day."
+   "vo": "Here are the three. One niche. One offer. One outreach habit you do every day.",
+   "note": "The three things"
   },
   {
    "k": "versus",
@@ -79,7 +93,11 @@
    "k": "quote",
    "who": "02 · your offer in one line",
    "text": "“A site that turns Google searches into booked roof inspections.”",
-   "vo": "Two. An offer you can say in one line. A site that turns Google searches into booked roof inspections. If it takes a paragraph, it's not ready."
+   "vo": "Two. An offer you can say in one line. A site that turns Google searches into booked roof inspections. If it takes a paragraph, it's not ready.",
+   "prop": {
+    "p": "tag",
+    "text": "One line"
+   }
   },
   {
    "k": "stat",
@@ -124,7 +142,16 @@
      ]
     }
    ],
-   "vo": "Miss one and the others stall. A niche with no offer gets ignored. An offer with no outreach gets seen by nobody."
+   "vo": "Miss one and the others stall. A niche with no offer gets ignored. An offer with no outreach gets seen by nobody.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Niche",
+     "Offer",
+     "Outreach"
+    ]
+   },
+   "note": "Why all three"
   },
   {
    "k": "strike",
@@ -153,7 +180,7 @@
  "dur": [
   5.41,
   7.29,
-  5.0,
+  5,
   9.65,
   8.87,
   8.65,

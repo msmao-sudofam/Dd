@@ -18,7 +18,10 @@
      "style": "hl"
     }
    ],
-   "vo": "You don't have a client problem. You have a pricing problem."
+   "vo": "You don't have a client problem. You have a pricing problem.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "words",
@@ -43,12 +46,18 @@
       },
       {
        "t": "jobs.",
-       "style": "hl"
+       "style": "box"
       }
      ]
     }
    ],
-   "vo": "You're pricing by hours and pages. The owner is thinking about jobs and money."
+   "vo": "You're pricing by hours and pages. The owner is thinking about jobs and money.",
+   "prop": {
+    "p": "people",
+    "a": "You: hours",
+    "b": "Owner: jobs"
+   },
+   "note": "Hours vs jobs"
   },
   {
    "k": "stat",
@@ -91,7 +100,8 @@
      "value": "$12,000"
     }
    ],
-   "vo": "Now picture an HVAC company. Say one install is six thousand. If the site brings in just two extra a year, that's twelve thousand dollars to them."
+   "vo": "Now picture an HVAC company. Say one install is six thousand. If the site brings in just two extra a year, that's twelve thousand dollars to them.",
+   "note": "The HVAC math"
   },
   {
    "k": "words",
@@ -117,7 +127,16 @@
      ]
     }
    ],
-   "vo": "Against twelve thousand, a three thousand dollar site is an easy yes. Against your hours, even eight hundred feels like a lot."
+   "vo": "Against twelve thousand, a three thousand dollar site is an easy yes. Against your hours, even eight hundred feels like a lot.",
+   "prop": {
+    "p": "bars",
+    "values": [
+     800,
+     3000,
+     12000
+    ],
+    "label": "$800 · $3,000 · $12,000"
+   }
   },
   {
    "k": "list",
@@ -137,7 +156,8 @@
     "How many more a year?",
     "Charge a fair slice"
    ],
-   "vo": "So price it with three questions. What's one job worth? How many more could a good site bring in a year? Then charge a fair slice of that."
+   "vo": "So price it with three questions. What's one job worth? How many more could a good site bring in a year? Then charge a fair slice of that.",
+   "note": "Three questions"
   },
   {
    "k": "quote",

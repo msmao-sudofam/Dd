@@ -59,7 +59,15 @@
      ]
     }
    ],
-   "vo": "Business owners don't buy design. They buy the phone ringing."
+   "vo": "Business owners don't buy design. They buy the phone ringing.",
+   "prop": {
+    "p": "slider",
+    "left": "Design",
+    "right": "Calls",
+    "from": 0.1,
+    "to": 0.9
+   },
+   "note": "Pretty site problem"
   },
   {
    "k": "stat",
@@ -141,7 +149,17 @@
      "size": 104
     }
    ],
-   "vo": "Because you sold them a design, instead of more calls."
+   "vo": "Because you sold them a design, instead of more calls.",
+   "prop": {
+    "p": "bars",
+    "values": [
+     3,
+     5,
+     9,
+     14
+    ],
+    "label": "calls per month"
+   }
   },
   {
    "k": "step",
@@ -149,7 +167,8 @@
    "title": "Call button up top",
    "sub": "one tap, on every screen",
    "focus": 1,
-   "vo": "Here's the fix. One: put a call button at the top. One tap, on every screen."
+   "vo": "Here's the fix. One: put a call button at the top. One tap, on every screen.",
+   "note": "The fix"
   },
   {
    "k": "step",

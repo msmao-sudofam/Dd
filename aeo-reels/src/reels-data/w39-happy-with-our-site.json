@@ -63,7 +63,12 @@
      ]
     }
    ],
-   "vo": "But happy with it isn't the same as it's working. A lot of owners never check."
+   "vo": "But happy with it isn't the same as it's working. A lot of owners never check.",
+   "prop": {
+    "p": "site",
+    "focus": 1
+   },
+   "note": "Happy isn't working"
   },
   {
    "k": "words",
@@ -90,7 +95,10 @@
      "size": 100
     }
    ],
-   "vo": "So don't argue. Get curious."
+   "vo": "So don't argue. Get curious.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "quote",
@@ -102,7 +110,13 @@
      "style": "muted"
     }
    ],
-   "vo": "Say, glad to hear it. Out of curiosity, how many calls a month does it bring in? A lot of owners can't answer that."
+   "vo": "Say, glad to hear it. Out of curiosity, how many calls a month does it bring in? A lot of owners can't answer that.",
+   "note": "Get curious",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
   },
   {
    "k": "step",
@@ -110,7 +124,8 @@
    "title": "Test it on a phone",
    "sub": "can you call in one tap?",
    "focus": 1,
-   "vo": "Then offer a free check. One. Open it on a phone. Can you call them in one tap?"
+   "vo": "Then offer a free check. One. Open it on a phone. Can you call them in one tap?",
+   "note": "The free check"
   },
   {
    "k": "step",
@@ -137,7 +152,8 @@
     "Two things may be costing you calls on mobile.",
     "Want the screenshots? No pitch."
    ],
-   "vo": "Send it like this. Totally get it, ran a quick check anyway. Two things may be costing you calls on mobile. Want the screenshots? No pitch."
+   "vo": "Send it like this. Totally get it, ran a quick check anyway. Two things may be costing you calls on mobile. Want the screenshots? No pitch.",
+   "note": "Send it like this"
   },
   {
    "k": "strike",

@@ -51,7 +51,15 @@
      "size": 96
     }
    ],
-   "vo": "That's usually where the deal dies. You just turned a warm lead into someone comparing PDFs."
+   "vo": "That's usually where the deal dies. You just turned a warm lead into someone comparing PDFs.",
+   "prop": {
+    "p": "slider",
+    "left": "Warm lead",
+    "right": "Comparing PDFs",
+    "from": 0.1,
+    "to": 0.9
+   },
+   "note": "Where the deal dies"
   },
   {
    "k": "words",
@@ -76,12 +84,19 @@
       },
       {
        "t": "opening.",
-       "style": "hl"
+       "style": "box"
       }
      ]
     }
    ],
-   "vo": "Interest isn't a yes. It's an opening. Your only job in the next message is to get a short call on the calendar."
+   "vo": "Interest isn't a yes. It's an opening. Your only job in the next message is to get a short call on the calendar.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Interest",
+     "Short call"
+    ]
+   }
   },
   {
    "k": "dm",
@@ -92,7 +107,8 @@
     "Can I ask you 3 quick ones on a 10 min call?",
     "Tomorrow at 10 or Thursday at 2?"
    ],
-   "vo": "So send this. Good question, it depends on a couple things. Can I ask you three quick ones on a ten minute call? Tomorrow at ten, or Thursday at two?"
+   "vo": "So send this. Good question, it depends on a couple things. Can I ask you three quick ones on a ten minute call? Tomorrow at ten, or Thursday at two?",
+   "note": "What to send"
   },
   {
    "k": "list",
@@ -111,7 +127,8 @@
     "Ten minutes feels safe",
     "Two times, easy pick"
    ],
-   "vo": "Why it works. You answered honestly. Ten minutes feels safe. And two set times is easier to pick than, when are you free?"
+   "vo": "Why it works. You answered honestly. Ten minutes feels safe. And two set times is easier to pick than, when are you free?",
+   "note": "Why it works"
   },
   {
    "k": "list",
@@ -146,7 +163,10 @@
      "style": "hl"
     }
    ],
-   "vo": "You're not sending a price list anymore. You're booking a conversation."
+   "vo": "You're not sending a price list anymore. You're booking a conversation.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "versus",

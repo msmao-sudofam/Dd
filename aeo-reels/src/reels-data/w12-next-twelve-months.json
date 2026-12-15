@@ -27,7 +27,16 @@
      "size": 100
     }
    ],
-   "vo": "Try selling your first client the next twelve months. Not just the website."
+   "vo": "Try selling your first client the next twelve months. Not just the website.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Month 1",
+     "Month 6",
+     "Month 12"
+    ]
+   },
+   "note": "Sell the year"
   },
   {
    "k": "words",
@@ -49,7 +58,12 @@
      ]
     }
    ],
-   "vo": "Your first client feels huge. But one website is one paycheck. Then you start from zero again."
+   "vo": "Your first client feels huge. But one website is one paycheck. Then you start from zero again.",
+   "prop": {
+    "p": "tag",
+    "text": "One paycheck",
+    "sub": "then zero again"
+   }
   },
   {
    "k": "stat",
@@ -64,7 +78,8 @@
      "value": "$3,800 yr 1"
     }
    ],
-   "vo": "Look at the same client two ways. A two thousand dollar site, once. Or that site plus a hundred fifty a month for care. Thirty eight hundred in year one."
+   "vo": "Look at the same client two ways. A two thousand dollar site, once. Or that site plus a hundred fifty a month for care. Thirty eight hundred in year one.",
+   "note": "The math"
   },
   {
    "k": "list",
@@ -89,7 +104,8 @@
    "k": "quote",
    "who": "Say this at handoff",
    "text": "“Want me to keep it working and send you the numbers every month?”",
-   "vo": "Offer it at handoff, when they're happiest. Say, want me to keep this working and send you the numbers every month?"
+   "vo": "Offer it at handoff, when they're happiest. Say, want me to keep this working and send you the numbers every month?",
+   "note": "At handoff"
   },
   {
    "k": "words",
@@ -106,13 +122,18 @@
      "parts": [
       {
        "t": "two names.",
-       "style": "hl"
+       "style": "pill"
       }
      ],
      "size": 104
     }
    ],
-   "vo": "Then ask for two names. Who else do you know who'd want this? Happy clients refer when you ask. Rarely when you don't."
+   "vo": "Then ask for two names. Who else do you know who'd want this? Happy clients refer when you ask. Rarely when you don't.",
+   "prop": {
+    "p": "people",
+    "a": "Client",
+    "b": "Friend"
+   }
   },
   {
    "k": "versus",
@@ -157,7 +178,7 @@
   8.86,
   5.63,
   6.61,
-  8.0,
+  8,
   4.7,
   3.37
  ]

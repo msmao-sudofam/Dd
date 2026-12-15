@@ -33,7 +33,12 @@
      ]
     }
    ],
-   "vo": "The client is ready to buy. And you keep talking."
+   "vo": "The client is ready to buy. And you keep talking.",
+   "prop": {
+    "p": "person",
+    "label": "Client",
+    "mark": "✓"
+   }
   },
   {
    "k": "chat",
@@ -52,7 +57,8 @@
      "text": "“Hm. Let me think about it.”"
     }
    ],
-   "vo": "They say, okay, this sounds good. You get excited and add a blog, a booking app, a chatbot. And they say, hm, let me think about it."
+   "vo": "They say, okay, this sounds good. You get excited and add a blog, a booking app, a chatbot. And they say, hm, let me think about it.",
+   "note": "The mistake"
   },
   {
    "k": "words",
@@ -78,7 +84,15 @@
      ]
     }
    ],
-   "vo": "Every extra thing you mention is a new question in their head. New questions bring doubt, and doubt kills the yes."
+   "vo": "Every extra thing you mention is a new question in their head. New questions bring doubt, and doubt kills the yes.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Blog",
+     "Booking app",
+     "Chatbot"
+    ]
+   }
   },
   {
    "k": "list",
@@ -93,7 +107,8 @@
     "“Can my wife see it?”",
     "They plan out loud"
    ],
-   "vo": "Learn the buying signals. How soon could it be live? Do I pay it all up front? Can my wife see it? Or they start planning out loud."
+   "vo": "Learn the buying signals. How soon could it be live? Do I pay it all up front? Can my wife see it? Or they start planning out loud.",
+   "note": "The buying signals"
   },
   {
    "k": "words",
@@ -116,7 +131,10 @@
      "size": 110
     }
    ],
-   "vo": "When you hear one, stop selling. Answer the question, then close."
+   "vo": "When you hear one, stop selling. Answer the question, then close.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "quote",
@@ -148,7 +166,15 @@
      ]
     }
    ],
-   "vo": "The silence after that question feels awful. Sit in it anyway. That silence is them deciding."
+   "vo": "The silence after that question feels awful. Sit in it anyway. That silence is them deciding.",
+   "prop": {
+    "p": "slider",
+    "left": "Silence",
+    "right": "Decision",
+    "to": 0.9,
+    "from": 0.1
+   },
+   "note": "The close"
   },
   {
    "k": "strike",

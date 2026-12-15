@@ -45,7 +45,16 @@
      "size": 96
     }
    ],
-   "vo": "That's because one-off projects are a treadmill. You finish a site, get paid once, and start looking for the next one."
+   "vo": "That's because one-off projects are a treadmill. You finish a site, get paid once, and start looking for the next one.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Build",
+     "Paid once",
+     "Hunt again"
+    ]
+   },
+   "note": "The treadmill"
   },
   {
    "k": "words",
@@ -68,7 +77,12 @@
      "size": 96
     }
    ],
-   "vo": "But a website is never actually done. Hours change, prices change, photos get old, and the owner has no idea how to fix any of it."
+   "vo": "But a website is never actually done. Hours change, prices change, photos get old, and the owner has no idea how to fix any of it.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
   },
   {
    "k": "price",
@@ -92,7 +106,8 @@
      "pick": true
     }
    ],
-   "vo": "So sell a care plan. Basic at ninety nine a month covers hosting, backups and small edits. Growth at two forty nine adds a monthly report and Google profile updates."
+   "vo": "So sell a care plan. Basic at ninety nine a month covers hosting, backups and small edits. Growth at two forty nine adds a monthly report and Google profile updates.",
+   "note": "The fix"
   },
   {
    "k": "stat",
@@ -168,7 +183,16 @@
      "size": 100
     }
    ],
-   "vo": "Sell it with the build, not three months later. Put it on the proposal as the default, and let them opt out."
+   "vo": "Sell it with the build, not three months later. Put it on the proposal as the default, and let them opt out.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Care plan",
+     "No plan"
+    ],
+    "on": 1
+   },
+   "note": "How to sell it"
   },
   {
    "k": "strike",

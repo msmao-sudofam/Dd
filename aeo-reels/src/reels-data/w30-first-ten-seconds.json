@@ -18,7 +18,12 @@
      "style": "hl"
     }
    ],
-   "vo": "You get about ten seconds on a cold call before they decide to hang up."
+   "vo": "You get about ten seconds on a cold call before they decide to hang up.",
+   "prop": {
+    "p": "tag",
+    "text": "10 sec",
+    "sub": "before they hang up"
+   }
   },
   {
    "k": "quote",
@@ -30,7 +35,13 @@
      "style": "muted"
     }
    ],
-   "vo": "And most designers burn it like this. Hi, my name is Jake, I'm a web designer and I help local businesses. Click."
+   "vo": "And most designers burn it like this. Hi, my name is Jake, I'm a web designer and I help local businesses. Click.",
+   "note": "How most calls start",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "!"
+   }
   },
   {
    "k": "words",
@@ -57,7 +68,13 @@
      "size": 96
     }
    ],
-   "vo": "Nobody cares who you are yet. Lead with something about them."
+   "vo": "Nobody cares who you are yet. Lead with something about them.",
+   "prop": {
+    "p": "people",
+    "a": "You",
+    "b": "Them"
+   },
+   "note": "Start with them"
   },
   {
    "k": "chat",
@@ -77,7 +94,8 @@
      "right": true
     }
    ],
-   "vo": "Try this. Hey, is this Sam? Quick one. I tried to book on your site and couldn't find how. Got thirty seconds? I'll tell you what I saw."
+   "vo": "Try this. Hey, is this Sam? Quick one. I tried to book on your site and couldn't find how. Got thirty seconds? I'll tell you what I saw.",
+   "note": "Try this"
   },
   {
    "k": "list",

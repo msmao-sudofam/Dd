@@ -28,7 +28,13 @@
      ]
     }
    ],
-   "vo": "Your first niche shouldn't come from a list online. It should come from a world you already know."
+   "vo": "Your first niche shouldn't come from a list online. It should come from a world you already know.",
+   "prop": {
+    "p": "person",
+    "label": "You",
+    "mark": "✓"
+   },
+   "note": "Pick what you know"
   },
   {
    "k": "quote",
@@ -40,7 +46,12 @@
      "style": "muted"
     }
    ],
-   "vo": "Most beginners pick dentists because they have money. Then they get on a call and don't know a single thing about dentists."
+   "vo": "Most beginners pick dentists because they have money. Then they get on a call and don't know a single thing about dentists.",
+   "prop": {
+    "p": "tag",
+    "text": "Dentists",
+    "sub": "they have money"
+   }
   },
   {
    "k": "list",
@@ -59,7 +70,8 @@
     "Businesses your family runs",
     "Hobbies you spend money on"
    ],
-   "vo": "Look in three places. Jobs you've worked. Businesses your family or friends run. And hobbies you already spend money on."
+   "vo": "Look in three places. Jobs you've worked. Businesses your family or friends run. And hobbies you already spend money on.",
+   "note": "Where to look"
   },
   {
    "k": "chat",
@@ -101,7 +113,8 @@
     {
      "parts": [
       {
-       "t": "It's your"
+       "t": "It's your",
+       "style": "pill"
       },
       {
        "t": "edge.",
@@ -111,7 +124,14 @@
      "size": 100
     }
    ],
-   "vo": "That's not just a résumé line. That's an edge most designers can't fake."
+   "vo": "That's not just a résumé line. That's an edge most designers can't fake.",
+   "prop": {
+    "p": "slider",
+    "left": "Résumé line",
+    "right": "Edge",
+    "from": 0.2,
+    "to": 0.9
+   }
   },
   {
    "k": "stat",
@@ -130,7 +150,8 @@
      "value": "yes"
     }
    ],
-   "vo": "Gut check. Do you know their busy season? Do you know the words they use? Can you name twenty of them near you?"
+   "vo": "Gut check. Do you know their busy season? Do you know the words they use? Can you name twenty of them near you?",
+   "note": "Gut check"
   },
   {
    "k": "dm",

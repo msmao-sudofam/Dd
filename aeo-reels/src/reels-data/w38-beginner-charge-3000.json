@@ -34,7 +34,12 @@
      "size": 110
     }
    ],
-   "vo": "A beginner can charge three thousand dollars for a website. Not someday. On the first client."
+   "vo": "A beginner can charge three thousand dollars for a website. Not someday. On the first client.",
+   "prop": {
+    "p": "tag",
+    "text": "$3,000",
+    "sub": "first client"
+   }
   },
   {
    "k": "words",
@@ -56,7 +61,15 @@
      ]
     }
    ],
-   "vo": "Because experience isn't what sets your price. Who you sell to does."
+   "vo": "Because experience isn't what sets your price. Who you sell to does.",
+   "prop": {
+    "p": "slider",
+    "left": "Your experience",
+    "right": "Who you sell to",
+    "from": 0.2,
+    "to": 0.85
+   },
+   "note": "What sets the price"
   },
   {
    "k": "versus",
@@ -115,7 +128,16 @@
      ]
     }
    ],
-   "vo": "In those niches, one new customer can pay for the whole site. That's the only sentence you need to defend the price."
+   "vo": "In those niches, one new customer can pay for the whole site. That's the only sentence you need to defend the price.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "One customer",
+     "Pays",
+     "The whole site"
+    ]
+   },
+   "note": "One customer pays"
   },
   {
    "k": "bignum",
@@ -164,7 +186,8 @@
      ]
     }
    ],
-   "vo": "Then build a three tier menu, with the price you actually want sitting right in the middle."
+   "vo": "Then build a three tier menu, with the price you actually want sitting right in the middle.",
+   "note": "Three tiers"
   },
   {
    "k": "strike",

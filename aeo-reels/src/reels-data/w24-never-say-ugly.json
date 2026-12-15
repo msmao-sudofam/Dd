@@ -39,7 +39,8 @@
      "style": "muted"
     }
    ],
-   "vo": "Even if it is. Because what they hear is, you think my business looks bad. And they stop listening."
+   "vo": "Even if it is. Because what they hear is, you think my business looks bad. And they stop listening.",
+   "note": "Why it backfires"
   },
   {
    "k": "words",
@@ -76,7 +77,12 @@
      "size": 96
     }
    ],
-   "vo": "Maybe their nephew built it. Maybe they paid for it ten years ago. Either way, insulting the site means insulting them."
+   "vo": "Maybe their nephew built it. Maybe they paid for it ten years ago. Either way, insulting the site means insulting them.",
+   "prop": {
+    "p": "person",
+    "label": "The owner",
+    "mark": "!"
+   }
   },
   {
    "k": "words",
@@ -93,13 +99,17 @@
      "parts": [
       {
        "t": "costs them.",
-       "style": "hl"
+       "style": "pill"
       }
      ],
      "size": 100
     }
    ],
-   "vo": "So skip looks completely. Talk about what the site is costing them."
+   "vo": "So skip looks completely. Talk about what the site is costing them.",
+   "prop": {
+    "p": "site",
+    "focus": 2
+   }
   },
   {
    "k": "step",
@@ -107,7 +117,8 @@
    "title": "Find the phone",
    "sub": "time it, on a phone",
    "focus": 1,
-   "vo": "One. Time how long it takes to find their phone number on a phone. If it's hiding in the footer, that's your opener."
+   "vo": "One. Time how long it takes to find their phone number on a phone. If it's hiding in the footer, that's your opener.",
+   "note": "Three checks"
   },
   {
    "k": "step",
@@ -134,7 +145,8 @@
     "Couldn't find a way, and the number took a minute.",
     "Happy to show you a 2 minute fix."
    ],
-   "vo": "Then send it as a finding, not an opinion. I tried to book a cleaning on your site tonight and couldn't. Happy to show you a two minute fix."
+   "vo": "Then send it as a finding, not an opinion. I tried to book a cleaning on your site tonight and couldn't. Happy to show you a two minute fix.",
+   "note": "Send it as a finding"
   },
   {
    "k": "strike",
@@ -149,7 +161,10 @@
      "style": "hl"
     }
    ],
-   "vo": "You're not criticizing their design. You're pointing at patients they're losing."
+   "vo": "You're not criticizing their design. You're pointing at patients they're losing.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "cta",

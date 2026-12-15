@@ -27,7 +27,10 @@
      "style": "serif"
     }
    ],
-   "vo": "Stop treating your first client like a one off."
+   "vo": "Stop treating your first client like a one off.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "words",
@@ -53,7 +56,16 @@
      ]
     }
    ],
-   "vo": "Most designers finish the site, send the invoice, and go right back to square one."
+   "vo": "Most designers finish the site, send the invoice, and go right back to square one.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Site",
+     "Invoice",
+     "Zero"
+    ]
+   },
+   "note": "The one-off trap"
   },
   {
    "k": "list",
@@ -72,7 +84,8 @@
     "A case study",
     "A way into who they know"
    ],
-   "vo": "But that first client is three things. A niche, a case study, and a way into everyone they know."
+   "vo": "But that first client is three things. A niche, a case study, and a way into everyone they know.",
+   "note": "What a client really is"
   },
   {
    "k": "step",
@@ -96,7 +109,8 @@
    "title": "Ask for two names",
    "sub": "owners they already know",
    "focus": 3,
-   "vo": "Three. Ask for two names. Owners talk to owners, so use that."
+   "vo": "Three. Ask for two names. Owners talk to owners, so use that.",
+   "note": "Ask for two names"
   },
   {
    "k": "chat",
@@ -145,7 +159,12 @@
      "style": "hl"
     }
    ],
-   "vo": "It's not one website. It's the first brick of a business."
+   "vo": "It's not one website. It's the first brick of a business.",
+   "prop": {
+    "p": "tag",
+    "text": "First brick",
+    "sub": "of a business"
+   }
   },
   {
    "k": "cta",
@@ -165,7 +184,7 @@
   4.15,
   7.18,
   5.74,
-  3.0,
+  3,
   4.41
  ]
 }

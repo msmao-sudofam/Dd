@@ -18,7 +18,13 @@
    "k": "quote",
    "who": "The owner says",
    "text": "“I don't need a website. I'm booked out for weeks.”",
-   "vo": "I don't need a website. I'm booked out for weeks. Honestly? They might be right. So don't sell them more leads."
+   "vo": "I don't need a website. I'm booked out for weeks. Honestly? They might be right. So don't sell them more leads.",
+   "note": "The objection",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "!"
+   }
   },
   {
    "k": "words",
@@ -40,13 +46,20 @@
      "parts": [
       {
        "t": "They need better ones.",
-       "style": "hl"
+       "style": "pill"
       }
      ],
      "size": 84
     }
    ],
-   "vo": "A busy owner doesn't need more calls. They need better ones. That's a completely different pitch."
+   "vo": "A busy owner doesn't need more calls. They need better ones. That's a completely different pitch.",
+   "prop": {
+    "p": "slider",
+    "left": "More calls",
+    "right": "Better calls",
+    "to": 0.9,
+    "from": 0.2
+   }
   },
   {
    "k": "chat",
@@ -79,7 +92,8 @@
    "title": "Show your minimum",
    "sub": "small jobs filter themselves out",
    "focus": 1,
-   "vo": "So the site does three jobs. One: show the minimum project size. Small jobs filter themselves out before they ever call."
+   "vo": "So the site does three jobs. One: show the minimum project size. Small jobs filter themselves out before they ever call.",
+   "note": "What the site does"
   },
   {
    "k": "step",
@@ -119,7 +133,12 @@
      "size": 92
     }
    ],
-   "vo": "And here's the part they'll like. Being booked out is the best time to raise prices. The site is what makes higher prices believable."
+   "vo": "And here's the part they'll like. Being booked out is the best time to raise prices. The site is what makes higher prices believable.",
+   "prop": {
+    "p": "site",
+    "focus": 1
+   },
+   "note": "Raise prices"
   },
   {
    "k": "versus",

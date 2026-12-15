@@ -34,7 +34,17 @@
      "size": 80
     }
    ],
-   "vo": "SEO. CTA. CRO. UX. If that's how you talk on a sales call, you're losing the room."
+   "vo": "SEO. CTA. CRO. UX. If that's how you talk on a sales call, you're losing the room.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "SEO",
+     "CTA",
+     "CRO",
+     "UX"
+    ]
+   },
+   "note": "The mistake"
   },
   {
    "k": "words",
@@ -64,7 +74,12 @@
      ]
     }
    ],
-   "vo": "You think it makes you sound smart. The owner hears expensive and confusing, and nobody buys what they don't understand."
+   "vo": "You think it makes you sound smart. The owner hears expensive and confusing, and nobody buys what they don't understand.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
   },
   {
    "k": "quote",
@@ -91,7 +106,8 @@
     "CRO → more calls, same visitors",
     "UX → easy on a phone"
    ],
-   "vo": "So translate everything. SEO means you show up when people search. A CTA is the call button. CRO is more calls from the same visitors. UX means it's easy on a phone."
+   "vo": "So translate everything. SEO means you show up when people search. A CTA is the call button. CRO is more calls from the same visitors. UX means it's easy on a phone.",
+   "note": "Translate it"
   },
   {
    "k": "versus",
@@ -129,7 +145,16 @@
      ]
     }
    ],
-   "vo": "Better yet, talk in their numbers. Calls, booked jobs, dollars. A roofer knows exactly what one extra roof is worth."
+   "vo": "Better yet, talk in their numbers. Calls, booked jobs, dollars. A roofer knows exactly what one extra roof is worth.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Calls",
+     "Jobs",
+     "Dollars"
+    ]
+   },
+   "note": "Use their numbers"
   },
   {
    "k": "chat",

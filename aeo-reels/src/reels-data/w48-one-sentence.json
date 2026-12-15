@@ -45,7 +45,13 @@
      ]
     }
    ],
-   "vo": "You mean it as flexible and helpful. The owner hears, this person has no idea what I need either."
+   "vo": "You mean it as flexible and helpful. The owner hears, this person has no idea what I need either.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   },
+   "note": "The beginner tell"
   },
   {
    "k": "chat",
@@ -94,7 +100,14 @@
      ]
     }
    ],
-   "vo": "Experts prescribe. Beginners take orders. A doctor doesn't ask what medicine you'd like."
+   "vo": "Experts prescribe. Beginners take orders. A doctor doesn't ask what medicine you'd like.",
+   "prop": {
+    "p": "slider",
+    "left": "Take orders",
+    "right": "Prescribe",
+    "to": 0.9,
+    "from": 0.1
+   }
   },
   {
    "k": "list",
@@ -109,7 +122,8 @@
     "What you'd do first"
    ],
    "numbered": true,
-   "vo": "Replace it with three things. Who you help. The one problem you fix for them. And what you'd do first for this business."
+   "vo": "Replace it with three things. Who you help. The one problem you fix for them. And what you'd do first for this business.",
+   "note": "The fix"
   },
   {
    "k": "quote",
@@ -127,7 +141,8 @@
     "label": "“Here's what I'd do”",
     "sub": "sounds like an expert"
    },
-   "vo": "Whatever you need sounds like a vendor. Here's what I'd do sounds like an expert, and experts get paid more."
+   "vo": "Whatever you need sounds like a vendor. Here's what I'd do sounds like an expert, and experts get paid more.",
+   "note": "Why it works"
   },
   {
    "k": "strike",
@@ -142,7 +157,12 @@
      "style": "hl"
     }
    ],
-   "vo": "Stop offering anything. Offer one clear plan, and let them say yes to it."
+   "vo": "Stop offering anything. Offer one clear plan, and let them say yes to it.",
+   "prop": {
+    "p": "tag",
+    "text": "One plan",
+    "sub": "let them say yes"
+   }
   },
   {
    "k": "cta",

@@ -28,7 +28,8 @@
      "right": true
     }
    ],
-   "vo": "The call went great. They say, send me something and I'll look it over. You say, perfect, talk soon. Then nothing."
+   "vo": "The call went great. They say, send me something and I'll look it over. You say, perfect, talk soon. Then nothing.",
+   "note": "The ghost"
   },
   {
    "k": "words",
@@ -53,7 +54,15 @@
      ]
     }
    ],
-   "vo": "They didn't really ghost you. You hung up without a next step."
+   "vo": "They didn't really ghost you. You hung up without a next step.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Call",
+     "No next step",
+     "Silence"
+    ]
+   }
   },
   {
    "k": "strike",
@@ -68,7 +77,14 @@
      "style": "hl"
     }
    ],
-   "vo": "Talk soon isn't a plan. It's a hope."
+   "vo": "Talk soon isn't a plan. It's a hope.",
+   "prop": {
+    "p": "slider",
+    "left": "Hope",
+    "right": "Plan",
+    "from": 0.5,
+    "to": 0.1
+   }
   },
   {
    "k": "list",
@@ -88,7 +104,8 @@
     "Book the date on the call",
     "Send the invite live"
    ],
-   "vo": "End every call the same way. Recap their problem. Say what happens next. Book the next date while you're both still on. Send the invite right then."
+   "vo": "End every call the same way. Recap their problem. Say what happens next. Book the next date while you're both still on. Send the invite right then.",
+   "note": "End every call"
   },
   {
    "k": "quote",
@@ -131,7 +148,8 @@
     {
      "parts": [
       {
-       "t": "you can't"
+       "t": "you can't",
+       "style": "pill"
       },
       {
        "t": "walk them through.",
@@ -140,7 +158,12 @@
      ]
     }
    ],
-   "vo": "Never send a proposal you can't walk them through."
+   "vo": "Never send a proposal you can't walk them through.",
+   "prop": {
+    "p": "people",
+    "a": "You",
+    "b": "The client"
+   }
   },
   {
    "k": "versus",
@@ -152,7 +175,8 @@
     "label": "“Thursday at 10?”",
     "sub": "ends on the calendar"
    },
-   "vo": "Talk soon ends in silence. Thursday at ten ends on the calendar."
+   "vo": "Talk soon ends in silence. Thursday at ten ends on the calendar.",
+   "note": "Talk soon vs Thursday"
   },
   {
    "k": "cta",

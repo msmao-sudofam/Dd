@@ -43,7 +43,13 @@
      ]
     }
    ],
-   "vo": "They don't know. That's why they're talking to you. Now they guess, you nod along, and the call goes nowhere."
+   "vo": "They don't know. That's why they're talking to you. Now they guess, you nod along, and the call goes nowhere.",
+   "prop": {
+    "p": "person",
+    "label": "Client",
+    "mark": "?"
+   },
+   "note": "The mistake"
   },
   {
    "k": "words",
@@ -66,13 +72,26 @@
      "size": 100
     }
    ],
-   "vo": "Instead, open with what you found. Spend ten minutes on their site and their Google profile before the call."
+   "vo": "Instead, open with what you found. Spend ten minutes on their site and their Google profile before the call.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "10 min research",
+     "Call"
+    ]
+   },
+   "note": "The fix"
   },
   {
    "k": "quote",
    "who": "Open like this",
    "text": "“I looked at your site on my phone. It took three scrolls to find a way to call you.”",
-   "vo": "Open like this. I looked at your site on my phone, and it took three scrolls to find a way to call you."
+   "vo": "Open like this. I looked at your site on my phone, and it took three scrolls to find a way to call you.",
+   "prop": {
+    "p": "tag",
+    "text": "3 scrolls",
+    "sub": "to find the call button"
+   }
   },
   {
    "k": "chat",
@@ -103,7 +122,8 @@
     "One thing that's broken"
    ],
    "numbered": true,
-   "vo": "Before every call, check four things. Their site on your phone. Their Google reviews. The top three competitors. And one specific thing that's broken."
+   "vo": "Before every call, check four things. Their site on your phone. Their Google reviews. The top three competitors. And one specific thing that's broken.",
+   "note": "Before every call"
   },
   {
    "k": "versus",

@@ -41,7 +41,8 @@
     "Check out my portfolio",
     "Can we hop on a call?"
    ],
-   "vo": "Here's what gets ignored. I'm a web designer. Your site looks outdated. Need a website? Check my portfolio. Can we hop on a call? They all share one mistake."
+   "vo": "Here's what gets ignored. I'm a web designer. Your site looks outdated. Need a website? Check my portfolio. Can we hop on a call? They all share one mistake.",
+   "note": "What gets ignored"
   },
   {
    "k": "words",
@@ -64,7 +65,14 @@
      "size": 104
     }
    ],
-   "vo": "Every one of them is about you. Your job, your portfolio, your calendar. The owner doesn't care yet."
+   "vo": "Every one of them is about you. Your job, your portfolio, your calendar. The owner doesn't care yet.",
+   "prop": {
+    "p": "slider",
+    "left": "Me",
+    "right": "Them",
+    "to": 0.1,
+    "from": 0.1
+   }
   },
   {
    "k": "words",
@@ -92,7 +100,17 @@
      "size": 92
     }
    ],
-   "vo": "The one that works is about something they lost this week. A missed call, a broken form, a bad review left unanswered."
+   "vo": "The one that works is about something they lost this week. A missed call, a broken form, a bad review left unanswered.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Missed call",
+     "Broken form",
+     "Bad review"
+    ],
+    "on": 1
+   },
+   "note": "What works"
   },
   {
    "k": "dm",
@@ -162,7 +180,14 @@
      "size": 60
     }
    ],
-   "vo": "Send seven of these a day, each one specific to that business. Seven real messages beat seventy copy and paste ones."
+   "vo": "Send seven of these a day, each one specific to that business. Seven real messages beat seventy copy and paste ones.",
+   "prop": {
+    "p": "grid",
+    "n": 7,
+    "on": 7,
+    "icon": "send"
+   },
+   "note": "The daily number"
   },
   {
    "k": "cta",

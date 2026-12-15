@@ -18,7 +18,12 @@
      "style": "serif"
     }
    ],
-   "vo": "A two thousand dollar website looks like the deal. It isn't. It's the door into the client."
+   "vo": "A two thousand dollar website looks like the deal. It isn't. It's the door into the client.",
+   "prop": {
+    "p": "tag",
+    "text": "$2,000",
+    "sub": "the door in"
+   }
   },
   {
    "k": "words",
@@ -45,7 +50,16 @@
      "size": 104
     }
    ],
-   "vo": "Most beginners build the site, hand it over, send a thank you, and disappear. Then they go find a stranger to start over with."
+   "vo": "Most beginners build the site, hand it over, send a thank you, and disappear. Then they go find a stranger to start over with.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Build",
+     "Hand over",
+     "Gone"
+    ]
+   },
+   "note": "What most designers do"
   },
   {
    "k": "stat",
@@ -99,7 +113,8 @@
     "Seasonal service pages",
     "New photos twice a year"
    ],
-   "vo": "Have a short menu ready. A care plan, a Google profile cleanup, review request texts, seasonal service pages, and fresh photos twice a year."
+   "vo": "Have a short menu ready. A care plan, a Google profile cleanup, review request texts, seasonal service pages, and fresh photos twice a year.",
+   "note": "The add-on menu"
   },
   {
    "k": "words",
@@ -125,7 +140,14 @@
      ]
     }
    ],
-   "vo": "Timing matters. Offer the next thing right after the first one works. When the calls pick up, they're ready to hear more."
+   "vo": "Timing matters. Offer the next thing right after the first one works. When the calls pick up, they're ready to hear more.",
+   "prop": {
+    "p": "slider",
+    "left": "Site live",
+    "right": "Ready for more",
+    "to": 0.9,
+    "from": 0.2
+   }
   },
   {
    "k": "quote",
@@ -152,7 +174,8 @@
      "style": "hl"
     }
    ],
-   "vo": "You didn't land a project. You landed an account, and accounts are how this turns into a business."
+   "vo": "You didn't land a project. You landed an account, and accounts are how this turns into a business.",
+   "note": "The bigger picture"
   },
   {
    "k": "cta",

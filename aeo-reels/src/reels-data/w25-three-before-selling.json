@@ -44,7 +44,16 @@
      ]
     }
    ],
-   "vo": "Most beginners start with a logo, business cards and their own portfolio site. None of that gets you a client."
+   "vo": "Most beginners start with a logo, business cards and their own portfolio site. None of that gets you a client.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Logo",
+     "Cards",
+     "Portfolio"
+    ]
+   },
+   "note": "What beginners do"
   },
   {
    "k": "list",
@@ -68,7 +77,8 @@
     "One demo site",
     "One clear offer"
    ],
-   "vo": "Here's what you actually need. One niche. One demo site. And one clear offer."
+   "vo": "Here's what you actually need. One niche. One demo site. And one clear offer.",
+   "note": "What you need"
   },
   {
    "k": "versus",
@@ -106,7 +116,16 @@
      ]
     }
    ],
-   "vo": "Second, the demo. Pick a real roofer near you with a weak site, and build the version they should have. Now you have proof."
+   "vo": "Second, the demo. Pick a real roofer near you with a weak site, and build the version they should have. Now you have proof.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Weak site",
+     "Your demo",
+     "Proof"
+    ]
+   },
+   "note": "Second: the demo"
   },
   {
    "k": "words",
@@ -134,7 +153,13 @@
      "size": 72
     }
    ],
-   "vo": "Third, the offer. One sentence. A site that makes the phone ring, live in fourteen days, and they pay the rest only when they love it."
+   "vo": "Third, the offer. One sentence. A site that makes the phone ring, live in fourteen days, and they pay the rest only when they love it.",
+   "prop": {
+    "p": "tag",
+    "text": "14 days",
+    "sub": "pay the rest when you love it"
+   },
+   "note": "Third: the offer"
   },
   {
    "k": "stat",

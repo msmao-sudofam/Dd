@@ -44,7 +44,16 @@
      ]
     }
    ],
-   "vo": "One time projects mean you start over every single month, hunting for the next one."
+   "vo": "One time projects mean you start over every single month, hunting for the next one.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Project",
+     "Done",
+     "Hunt again"
+    ]
+   },
+   "note": "One-time vs monthly"
   },
   {
    "k": "quote",
@@ -76,7 +85,8 @@
     "New photos and reviews",
     "Monthly calls report"
    ],
-   "vo": "So make it real. Hosting, backups and security. Edits done within two days. New photos and reviews added. And a short monthly report on calls and leads."
+   "vo": "So make it real. Hosting, backups and security. Edits done within two days. New photos and reviews added. And a short monthly report on calls and leads.",
+   "note": "What the plan covers"
   },
   {
    "k": "price",
@@ -135,7 +145,16 @@
      ]
     }
    ],
-   "vo": "And pitch it before the build starts, not after. It's part of how the site keeps working, not an extra."
+   "vo": "And pitch it before the build starts, not after. It's part of how the site keeps working, not an extra.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Before build",
+     "After launch"
+    ],
+    "on": 1
+   },
+   "note": "Pitch it early"
   },
   {
    "k": "chat",
@@ -165,7 +184,10 @@
      "style": "hl"
     }
    ],
-   "vo": "You're not selling a project anymore. You're building income that shows up every month."
+   "vo": "You're not selling a project anymore. You're building income that shows up every month.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "cta",

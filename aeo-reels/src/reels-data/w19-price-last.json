@@ -9,7 +9,13 @@
    "k": "quote",
    "who": "The owner says",
    "text": "“$3,000? For a website?”",
-   "vo": "Three thousand dollars? For a website? If you hear that, the problem isn't the price. It's when you said it."
+   "vo": "Three thousand dollars? For a website? If you hear that, the problem isn't the price. It's when you said it.",
+   "note": "The price shock",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
   },
   {
    "k": "words",
@@ -26,7 +32,7 @@
      "parts": [
       {
        "t": "before",
-       "style": "hl"
+       "style": "box"
       },
       {
        "t": "the value.",
@@ -35,7 +41,14 @@
      ]
     }
    ],
-   "vo": "You said the number before they understood what it does. So they compared it to the cheapest thing they've seen."
+   "vo": "You said the number before they understood what it does. So they compared it to the cheapest thing they've seen.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Price",
+     "Value"
+    ]
+   }
   },
   {
    "k": "list",
@@ -55,7 +68,8 @@
     "Then the price"
    ],
    "numbered": true,
-   "vo": "Flip the order. Their goal first. Then what doing nothing is costing them. Then your plan. The price comes last."
+   "vo": "Flip the order. Their goal first. Then what doing nothing is costing them. Then your plan. The price comes last.",
+   "note": "Flip the order"
   },
   {
    "k": "chat",
@@ -123,7 +137,12 @@
      "style": "hl"
     }
    ],
-   "vo": "Now say three thousand. Same number as before. But next to forty eight hundred, it sounds small."
+   "vo": "Now say three thousand. Same number as before. But next to forty eight hundred, it sounds small.",
+   "prop": {
+    "p": "tag",
+    "text": "$3,000",
+    "sub": "next to $4,800"
+   }
   },
   {
    "k": "strike",
@@ -138,7 +157,8 @@
      "style": "hl"
     }
    ],
-   "vo": "The price didn't drop. The context changed. And the owner did the math themselves, so they believe it."
+   "vo": "The price didn't drop. The context changed. And the owner did the math themselves, so they believe it.",
+   "note": "What changed"
   },
   {
    "k": "cta",

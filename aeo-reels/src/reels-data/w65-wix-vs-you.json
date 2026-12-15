@@ -18,13 +18,19 @@
      "style": "serif"
     }
    ],
-   "vo": "The client is ready to pay three thousand. Then a friend tells her, just use Wix, it's seventeen bucks a month."
+   "vo": "The client is ready to pay three thousand. Then a friend tells her, just use Wix, it's seventeen bucks a month.",
+   "prop": {
+    "p": "tag",
+    "text": "$3,000",
+    "sub": "vs $17 a month"
+   }
   },
   {
    "k": "quote",
    "who": "Now she asks",
    "text": "“Why would I pay you more?”",
-   "vo": "Now she's asking you, why would I pay you more?"
+   "vo": "Now she's asking you, why would I pay you more?",
+   "note": "The Wix objection"
   },
   {
    "k": "words",
@@ -40,7 +46,8 @@
     {
      "parts": [
       {
-       "t": "Change the"
+       "t": "Change the",
+       "style": "pill"
       },
       {
        "t": "comparison.",
@@ -49,7 +56,11 @@
      ]
     }
    ],
-   "vo": "Don't drop your price. Change what she's comparing."
+   "vo": "Don't drop your price. Change what she's comparing.",
+   "prop": {
+    "p": "arrow"
+   },
+   "note": "Don't drop the price"
   },
   {
    "k": "strike",
@@ -129,7 +140,8 @@
     "Call and form tracking",
     "Edits for 60 days"
    ],
-   "vo": "Then list what's in it. Copy written for her customers. Google profile set up. Call tracking. Edits for sixty days. Things a template never does for her."
+   "vo": "Then list what's in it. Copy written for her customers. Google profile set up. Call tracking. Edits for sixty days. Things a template never does for her.",
+   "note": "What's in it"
   },
   {
    "k": "words",
@@ -158,7 +170,15 @@
      ]
     }
    ],
-   "vo": "Never trash the cheap option. Agree with it, then show the real cost."
+   "vo": "Never trash the cheap option. Agree with it, then show the real cost.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Agree",
+     "Show the real cost"
+    ],
+    "on": 2
+   }
   },
   {
    "k": "cta",

@@ -14,7 +14,8 @@
     "When someone searches 'divorce lawyer' near you,",
     "do they land on a page that makes them call?"
    ],
-   "vo": "This is the LinkedIn message I'd send a local law firm owner. Short, specific, and all about her."
+   "vo": "This is the LinkedIn message I'd send a local law firm owner. Short, specific, and all about her.",
+   "note": "The message"
   },
   {
    "k": "words",
@@ -39,12 +40,17 @@
      "parts": [
       {
        "t": "One question.",
-       "style": "hl"
+       "style": "pill"
       }
      ]
     }
    ],
-   "vo": "Notice what's missing. No intro about me. No pitch. Just one question she can answer in her head."
+   "vo": "Notice what's missing. No intro about me. No pitch. Just one question she can answer in her head.",
+   "prop": {
+    "p": "person",
+    "label": "Law firm owner",
+    "mark": "?"
+   }
   },
   {
    "k": "words",
@@ -67,7 +73,10 @@
      "size": 110
     }
    ],
-   "vo": "The real goal is to make her pull out her phone and check her own site."
+   "vo": "The real goal is to make her pull out her phone and check her own site.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "chat",
@@ -86,7 +95,8 @@
      "text": "“Oh. Can you show me?”"
     }
    ],
-   "vo": "If she replies, not sure, why? You say, I searched it. You show up third, but there's no call button. Now she wants to see."
+   "vo": "If she replies, not sure, why? You say, I searched it. You show up third, but there's no call button. Now she wants to see.",
+   "note": "If she replies"
   },
   {
    "k": "list",
@@ -105,7 +115,8 @@
     "A question, not a claim",
     "Nothing to click yet"
    ],
-   "vo": "Why it works. Her name and her city. Her exact service. A question, not a claim. And no link to click yet."
+   "vo": "Why it works. Her name and her city. Her exact service. A question, not a claim. And no link to click yet.",
+   "note": "Why it works"
   },
   {
    "k": "versus",
@@ -149,7 +160,15 @@
      "size": 64
     }
    ],
-   "vo": "Swap the search phrase for any niche. Emergency plumber. Dentist near me. Hair salon open Sunday."
+   "vo": "Swap the search phrase for any niche. Emergency plumber. Dentist near me. Hair salon open Sunday.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Plumber",
+     "Dentist",
+     "Hair salon"
+    ]
+   }
   },
   {
    "k": "strike",

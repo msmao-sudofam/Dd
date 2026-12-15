@@ -16,7 +16,13 @@
      "style": "muted"
     }
    ],
-   "vo": "We don't need a website. All our work comes from referrals. You'll hear this every week. And most designers argue with it, which is the mistake."
+   "vo": "We don't need a website. All our work comes from referrals. You'll hear this every week. And most designers argue with it, which is the mistake.",
+   "note": "The objection",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "!"
+   }
   },
   {
    "k": "words",
@@ -42,7 +48,13 @@
      ]
     }
    ],
-   "vo": "Don't argue. Agree with them. Referrals are the best leads there are. Now you're on their side."
+   "vo": "Don't argue. Agree with them. Referrals are the best leads there are. Now you're on their side.",
+   "prop": {
+    "p": "people",
+    "a": "You",
+    "b": "Owner"
+   },
+   "note": "Agree first"
   },
   {
    "k": "chat",
@@ -115,7 +127,17 @@
      "size": 100
     }
    ],
-   "vo": "So the website doesn't replace referrals. It closes them. It's the last stop before the phone rings."
+   "vo": "So the website doesn't replace referrals. It closes them. It's the last stop before the phone rings.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Referral",
+     "Google",
+     "Website",
+     "Call"
+    ]
+   },
+   "note": "The reframe"
   },
   {
    "k": "versus",
@@ -133,7 +155,8 @@
    "k": "quote",
    "who": "Say this",
    "text": "“You already earn the referral. I make sure it doesn't leak when they look you up.”",
-   "vo": "Say it like this. You already earn the referral. I just make sure it doesn't leak when they look you up."
+   "vo": "Say it like this. You already earn the referral. I just make sure it doesn't leak when they look you up.",
+   "note": "What to say"
   },
   {
    "k": "strike",
@@ -148,7 +171,10 @@
      "style": "hl"
     }
    ],
-   "vo": "Notice what changed. You're not selling more leads. You're protecting the ones they already get."
+   "vo": "Notice what changed. You're not selling more leads. You're protecting the ones they already get.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "cta",

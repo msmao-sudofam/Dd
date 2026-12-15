@@ -19,7 +19,8 @@
      "bad": true
     }
    ],
-   "vo": "A client rejects your twenty five hundred dollar proposal. What you do in the next minute decides whether you ever hear from them again."
+   "vo": "A client rejects your twenty five hundred dollar proposal. What you do in the next minute decides whether you ever hear from them again.",
+   "note": "The rejection"
   },
   {
    "k": "words",
@@ -41,7 +42,12 @@
      ]
     }
    ],
-   "vo": "The reflex is to cut the price. Twenty five hundred becomes fifteen hundred, same site. Now they know your first number was padded."
+   "vo": "The reflex is to cut the price. Twenty five hundred becomes fifteen hundred, same site. Now they know your first number was padded.",
+   "prop": {
+    "p": "tag",
+    "text": "$2,500 → $1,500",
+    "sub": "padded?"
+   }
   },
   {
    "k": "words",
@@ -54,7 +60,7 @@
       },
       {
        "t": "scope,",
-       "style": "hl"
+       "style": "box"
       }
      ],
      "size": 96
@@ -69,7 +75,16 @@
      "size": 72
     }
    ],
-   "vo": "Here's the better move. Cut the scope, not the price. Less work, a lower total, the same value per dollar."
+   "vo": "Here's the better move. Cut the scope, not the price. Less work, a lower total, the same value per dollar.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Scope",
+     "Price"
+    ],
+    "on": 1
+   },
+   "note": "The better move"
   },
   {
    "k": "price",
@@ -163,7 +178,16 @@
      ]
     }
    ],
-   "vo": "If it's still no, ask when to check back. Then put it in your calendar and actually do it. Bad timing kills plenty of deals."
+   "vo": "If it's still no, ask when to check back. Then put it in your calendar and actually do it. Bad timing kills plenty of deals.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "No",
+     "Check back",
+     "Calendar"
+    ]
+   },
+   "note": "If it is still no"
   },
   {
    "k": "strike",

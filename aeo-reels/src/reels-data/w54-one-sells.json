@@ -48,7 +48,15 @@
      "size": 110
     }
    ],
-   "vo": "Only one of them sells. And it's not the prettier one."
+   "vo": "Only one of them sells. And it's not the prettier one.",
+   "prop": {
+    "p": "slider",
+    "left": "Prettier",
+    "right": "Sells",
+    "to": 0.9,
+    "from": 0.1
+   },
+   "note": "The question"
   },
   {
    "k": "words",
@@ -70,7 +78,12 @@
      ]
     }
    ],
-   "vo": "A stranger on a phone decides in a few seconds whether to call or hit back. Site A makes them scroll to find out what you even do."
+   "vo": "A stranger on a phone decides in a few seconds whether to call or hit back. Site A makes them scroll to find out what you even do.",
+   "prop": {
+    "p": "person",
+    "label": "Stranger",
+    "mark": "?"
+   }
   },
   {
    "k": "step",
@@ -78,7 +91,8 @@
    "title": "Say what, then where",
    "sub": "the service and the towns",
    "focus": 3,
-   "vo": "Site B does three things. First, it says what they do and where. Roof repair in Plano, Frisco and Allen. No guessing."
+   "vo": "Site B does three things. First, it says what they do and where. Roof repair in Plano, Frisco and Allen. No guessing.",
+   "note": "What Site B does"
   },
   {
    "k": "step",
@@ -120,7 +134,15 @@
      ]
     }
    ],
-   "vo": "That's how a stranger turns into a caller, and a caller turns into a job. And the owner sees it, so he keeps paying you."
+   "vo": "That's how a stranger turns into a caller, and a caller turns into a job. And the owner sees it, so he keeps paying you.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Stranger",
+     "Caller",
+     "Job"
+    ]
+   }
   },
   {
    "k": "strike",
@@ -135,7 +157,8 @@
      "style": "hl"
     }
    ],
-   "vo": "So stop designing for the owner's taste. Design for the stranger who has never heard of them."
+   "vo": "So stop designing for the owner's taste. Design for the stranger who has never heard of them.",
+   "note": "The takeaway"
   },
   {
    "k": "cta",

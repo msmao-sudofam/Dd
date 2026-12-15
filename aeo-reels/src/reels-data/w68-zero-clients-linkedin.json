@@ -21,7 +21,11 @@
      "style": "serif"
     }
    ],
-   "vo": "Zero clients? Close Instagram and open LinkedIn."
+   "vo": "Zero clients? Close Instagram and open LinkedIn.",
+   "note": "Zero clients?",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "words",
@@ -46,7 +50,15 @@
      ]
     }
    ],
-   "vo": "Business owners are on LinkedIn, and their inboxes are a lot quieter than their Instagram DMs."
+   "vo": "Business owners are on LinkedIn, and their inboxes are a lot quieter than their Instagram DMs.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Instagram",
+     "LinkedIn"
+    ],
+    "on": 2
+   }
   },
   {
    "k": "list",
@@ -65,7 +77,8 @@
     "Banner: one before and after",
     "Featured: one mockup"
    ],
-   "vo": "First, fix your profile. Headline says who you help, like sites that book more roofing jobs. Banner shows one before and after. Featured shows one mockup."
+   "vo": "First, fix your profile. Headline says who you help, like sites that book more roofing jobs. Banner shows one before and after. Featured shows one mockup.",
+   "note": "Fix the profile"
   },
   {
    "k": "words",
@@ -78,7 +91,7 @@
       },
       {
        "t": "job title,",
-       "style": "hl"
+       "style": "pill"
       }
      ]
     },
@@ -91,7 +104,15 @@
      ]
     }
    ],
-   "vo": "Then search by job title, not industry. Owner, founder, and a city near you."
+   "vo": "Then search by job title, not industry. Owner, founder, and a city near you.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Owner",
+     "Founder",
+     "City"
+    ]
+   }
   },
   {
    "k": "dm",
@@ -103,7 +124,8 @@
     "Is your site bringing in new patients,",
     "or mostly just sitting there?"
    ],
-   "vo": "Send a short note. Hi Dana, saw your practice is near me. Quick one. Is your site bringing in new patients, or mostly just sitting there?"
+   "vo": "Send a short note. Hi Dana, saw your practice is near me. Quick one. Is your site bringing in new patients, or mostly just sitting there?",
+   "note": "The message"
   },
   {
    "k": "chat",

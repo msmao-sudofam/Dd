@@ -15,7 +15,8 @@
      "style": "muted"
     }
    ],
-   "vo": "Just send me some info. If you hear that and reply with a PDF, you just lost the deal."
+   "vo": "Just send me some info. If you hear that and reply with a PDF, you just lost the deal.",
+   "note": "The brush-off"
   },
   {
    "k": "words",
@@ -38,7 +39,12 @@
      "size": 96
     }
    ],
-   "vo": "Nobody reads the brochure. It goes in a folder, and you go in that folder with it."
+   "vo": "Nobody reads the brochure. It goes in a folder, and you go in that folder with it.",
+   "prop": {
+    "p": "tag",
+    "text": "PDF",
+    "sub": "goes in a folder"
+   }
   },
   {
    "k": "words",
@@ -54,7 +60,8 @@
     {
      "parts": [
       {
-       "t": "It's a"
+       "t": "It's a",
+       "style": "pill"
       },
       {
        "t": "polite exit.",
@@ -63,7 +70,15 @@
      ]
     }
    ],
-   "vo": "That line usually isn't a request. It's a polite way to end the conversation."
+   "vo": "That line usually isn't a request. It's a polite way to end the conversation.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Send info",
+     "Filed",
+     "Silence"
+    ]
+   }
   },
   {
    "k": "chat",
@@ -93,7 +108,8 @@
      "right": true
     }
    ],
-   "vo": "So say this. Happy to. So I send the right thing, can I ask one quick question? Do you want more calls, or fewer junk leads?"
+   "vo": "So say this. Happy to. So I send the right thing, can I ask one quick question? Do you want more calls, or fewer junk leads?",
+   "note": "The reply"
   },
   {
    "k": "words",
@@ -115,7 +131,12 @@
      ]
     }
    ],
-   "vo": "Now they're talking about their business, not about you. That's where deals start."
+   "vo": "Now they're talking about their business, not about you. That's where deals start.",
+   "prop": {
+    "p": "person",
+    "label": "The owner",
+    "mark": "✓"
+   }
   },
   {
    "k": "dm",
@@ -159,7 +180,8 @@
     "label": "a 3-line text",
     "sub": "about them, gets a reply"
    },
-   "vo": "A brochure is about you, so it gets filed. A three line text is about them, so it gets a reply."
+   "vo": "A brochure is about you, so it gets filed. A three line text is about them, so it gets a reply.",
+   "note": "Why it works"
   },
   {
    "k": "cta",

@@ -28,7 +28,8 @@
      "right": true
     }
    ],
-   "vo": "You're halfway through a sales call and the owner says, we already have a guy who does our website."
+   "vo": "You're halfway through a sales call and the owner says, we already have a guy who does our website.",
+   "note": "The objection"
   },
   {
    "k": "words",
@@ -51,7 +52,14 @@
      "size": 96
     }
    ],
-   "vo": "Most designers either fold right there, or start trashing the other guy. Both lose the deal."
+   "vo": "Most designers either fold right there, or start trashing the other guy. Both lose the deal.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Fold",
+     "Trash the other guy"
+    ]
+   }
   },
   {
    "k": "words",
@@ -67,7 +75,8 @@
     {
      "parts": [
       {
-       "t": "Get"
+       "t": "Get",
+       "style": "pill"
       },
       {
        "t": "curious.",
@@ -77,7 +86,13 @@
      "size": 100
     }
    ],
-   "vo": "Don't compete with him. Get curious instead."
+   "vo": "Don't compete with him. Get curious instead.",
+   "prop": {
+    "p": "person",
+    "label": "You",
+    "mark": "?"
+   },
+   "note": "Get curious"
   },
   {
    "k": "quote",
@@ -133,7 +148,12 @@
      ]
     }
    ],
-   "vo": "Now you're not replacing him. He's the fix it guy. You're the one who grows the phone calls."
+   "vo": "Now you're not replacing him. He's the fix it guy. You're the one who grows the phone calls.",
+   "prop": {
+    "p": "people",
+    "a": "Fix-it guy",
+    "b": "Growth guy"
+   }
   },
   {
    "k": "list",
@@ -153,7 +173,8 @@
     "Numbers sent every month",
     "Judge me after 90 days"
    ],
-   "vo": "Then offer this. Keep your guy for small fixes. I'll handle calls and leads, send you numbers monthly, and you judge me after ninety days."
+   "vo": "Then offer this. Keep your guy for small fixes. I'll handle calls and leads, send you numbers monthly, and you judge me after ninety days.",
+   "note": "The offer"
   },
   {
    "k": "versus",

@@ -15,7 +15,13 @@
      "style": "muted"
     }
    ],
-   "vo": "I can't afford it. When an owner says that, most designers drop their price. Don't. It usually means something else."
+   "vo": "I can't afford it. When an owner says that, most designers drop their price. Don't. It usually means something else.",
+   "note": "The objection",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
   },
   {
    "k": "list",
@@ -59,7 +65,8 @@
      "text": "“Up front, honestly.”"
     }
    ],
-   "vo": "So ask first. Totally fair. Is it the total, or paying it all up front? Their answer tells you which problem you're solving."
+   "vo": "So ask first. Totally fair. Is it the total, or paying it all up front? Their answer tells you which problem you're solving.",
+   "note": "Find the real reason"
   },
   {
    "k": "price",
@@ -108,7 +115,14 @@
      ]
     }
    ],
-   "vo": "If it's the return, do the math with them, using their numbers, not yours."
+   "vo": "If it's the return, do the math with them, using their numbers, not yours.",
+   "prop": {
+    "p": "slider",
+    "left": "My numbers",
+    "right": "Their numbers",
+    "to": 0.9,
+    "from": 0.2
+   }
   },
   {
    "k": "stat",
@@ -153,7 +167,14 @@
      ]
     }
    ],
-   "vo": "If it's trust, shrink the first step. Build the homepage first, then the rest once they see it working."
+   "vo": "If it's trust, shrink the first step. Build the homepage first, then the rest once they see it working.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Homepage",
+     "The rest"
+    ]
+   }
   },
   {
    "k": "strike",
@@ -168,7 +189,11 @@
      "style": "hl"
     }
    ],
-   "vo": "Don't discount the price. Find the real reason and remove it."
+   "vo": "Don't discount the price. Find the real reason and remove it.",
+   "note": "The rule",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "cta",

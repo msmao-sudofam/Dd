@@ -17,7 +17,13 @@
      "style": "muted"
     }
    ],
-   "vo": "Zero clients, zero portfolio, nobody in your contacts. Here's the order I'd rebuild in."
+   "vo": "Zero clients, zero portfolio, nobody in your contacts. Here's the order I'd rebuild in.",
+   "note": "Starting from zero",
+   "prop": {
+    "p": "person",
+    "label": "You",
+    "mark": "?"
+   }
   },
   {
    "k": "words",
@@ -33,7 +39,8 @@
     {
      "parts": [
       {
-       "t": "Build a"
+       "t": "Build a",
+       "style": "pill"
       },
       {
        "t": "sample.",
@@ -43,7 +50,10 @@
      "size": 100
     }
    ],
-   "vo": "Don't spend a month on a portfolio. Build one sample for a real business, for free."
+   "vo": "Don't spend a month on a portfolio. Build one sample for a real business, for free.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "list",
@@ -63,7 +73,8 @@
     "Rebuild only the homepage",
     "Record a 2-min walkthrough"
    ],
-   "vo": "Week one. Pick one niche. Find a local business with a weak site. Rebuild only the homepage. Record a two minute walkthrough of what changed."
+   "vo": "Week one. Pick one niche. Find a local business with a weak site. Rebuild only the homepage. Record a two minute walkthrough of what changed.",
+   "note": "Week by week"
   },
   {
    "k": "dm",
@@ -145,7 +156,17 @@
      ]
     }
    ],
-   "vo": "Each step makes the next one easier. Samples become proof. Proof makes calls easier. Calls become clients."
+   "vo": "Each step makes the next one easier. Samples become proof. Proof makes calls easier. Calls become clients.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Samples",
+     "Proof",
+     "Calls",
+     "Clients"
+    ]
+   },
+   "note": "Why it works"
   },
   {
    "k": "versus",

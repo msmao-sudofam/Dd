@@ -9,7 +9,8 @@
    "k": "quote",
    "who": "The client says",
    "text": "“I found someone cheaper.”",
-   "vo": "I found someone cheaper. Most designers hear that and drop their price on the spot."
+   "vo": "I found someone cheaper. Most designers hear that and drop their price on the spot.",
+   "note": "The objection"
   },
   {
    "k": "words",
@@ -35,7 +36,14 @@
      "size": 96
     }
    ],
-   "vo": "But cut your price the second they push, and you just told them it was padded all along."
+   "vo": "But cut your price the second they push, and you just told them it was padded all along.",
+   "prop": {
+    "p": "slider",
+    "left": "Fair",
+    "right": "Padded",
+    "from": 0.2,
+    "to": 0.9
+   }
   },
   {
    "k": "words",
@@ -43,7 +51,8 @@
     {
      "parts": [
       {
-       "t": "Cut the"
+       "t": "Cut the",
+       "style": "pill"
       },
       {
        "t": "scope,",
@@ -60,7 +69,16 @@
      ]
     }
    ],
-   "vo": "So never cut the price. Cut the scope."
+   "vo": "So never cut the price. Cut the scope.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Price",
+     "Scope"
+    ],
+    "on": 2
+   },
+   "note": "Cut scope instead"
   },
   {
    "k": "chat",
@@ -111,7 +129,8 @@
      ]
     }
    ],
-   "vo": "Then show both side by side. Full at three thousand. Lite at fourteen hundred, with three pages, their own copy, and no edits after launch."
+   "vo": "Then show both side by side. Full at three thousand. Lite at fourteen hundred, with three pages, their own copy, and no edits after launch.",
+   "note": "Two versions"
   },
   {
    "k": "words",
@@ -136,7 +155,12 @@
      ]
     }
    ],
-   "vo": "Now they aren't comparing you to a stranger. They're choosing what they're willing to give up."
+   "vo": "Now they aren't comparing you to a stranger. They're choosing what they're willing to give up.",
+   "prop": {
+    "p": "person",
+    "label": "The client",
+    "mark": "✓"
+   }
   },
   {
    "k": "list",

@@ -48,7 +48,15 @@
      ]
     }
    ],
-   "vo": "Most beginners spend months getting ready. New logo, new site, one more course. Then they send nothing, and wonder why nothing happens."
+   "vo": "Most beginners spend months getting ready. New logo, new site, one more course. Then they send nothing, and wonder why nothing happens.",
+   "prop": {
+    "p": "slider",
+    "left": "Getting ready",
+    "right": "Sending",
+    "to": 0.9,
+    "from": 0.1
+   },
+   "note": "What beginners do"
   },
   {
    "k": "list",
@@ -65,7 +73,8 @@
     "Follow up on day 5"
    ],
    "numbered": true,
-   "vo": "Here's the week. Pick one niche in one town. Find sixteen businesses with weak or missing sites. Build one demo homepage. Send sixteen short emails. Follow up on day five."
+   "vo": "Here's the week. Pick one niche in one town. Find sixteen businesses with weak or missing sites. Build one demo homepage. Send sixteen short emails. Follow up on day five.",
+   "note": "The week"
   },
   {
    "k": "words",
@@ -90,7 +99,12 @@
      ]
     }
    ],
-   "vo": "Why one demo? Because a roofing homepage works for every roofer on your list. You only swap the name, the town and the photos."
+   "vo": "Why one demo? Because a roofing homepage works for every roofer on your list. You only swap the name, the town and the photos.",
+   "prop": {
+    "p": "people",
+    "a": "One demo",
+    "b": "Every roofer"
+   }
   },
   {
    "k": "dm",
@@ -128,7 +142,14 @@
      ]
     }
    ],
-   "vo": "No price, no pitch, no call to book. Just a question they can answer yes or no in two seconds."
+   "vo": "No price, no pitch, no call to book. Just a question they can answer yes or no in two seconds.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Yes",
+     "No"
+    ]
+   }
   },
   {
    "k": "versus",
@@ -140,7 +161,8 @@
     "label": "16 emails",
     "sub": "real replies to learn from"
    },
-   "vo": "Months of prep gives you zero conversations. Sixteen emails give you real replies, and even a no teaches you what to fix."
+   "vo": "Months of prep gives you zero conversations. Sixteen emails give you real replies, and even a no teaches you what to fix.",
+   "note": "Why it works"
   },
   {
    "k": "words",

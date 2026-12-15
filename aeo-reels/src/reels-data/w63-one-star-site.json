@@ -29,13 +29,19 @@
      "bad": true
     }
    ],
-   "vo": "Couldn't find a phone number. Wouldn't load on my phone. Most customers never write this review. They just hit back and call the next guy."
+   "vo": "Couldn't find a phone number. Wouldn't load on my phone. Most customers never write this review. They just hit back and call the next guy.",
+   "note": "The one-star review"
   },
   {
    "k": "quote",
    "who": "Then the owner says",
    "text": "“My website's fine. It works.”",
-   "vo": "Then you reach out, and the owner tells you, my website's fine. It works."
+   "vo": "Then you reach out, and the owner tells you, my website's fine. It works.",
+   "prop": {
+    "p": "person",
+    "label": "The owner",
+    "mark": "!"
+   }
   },
   {
    "k": "words",
@@ -51,7 +57,8 @@
     {
      "parts": [
       {
-       "t": "Show the"
+       "t": "Show the",
+       "style": "pill"
       },
       {
        "t": "experience.",
@@ -60,7 +67,12 @@
      ]
     }
    ],
-   "vo": "Don't argue. Arguing makes him defend it. Show him what his customer goes through instead."
+   "vo": "Don't argue. Arguing makes him defend it. Show him what his customer goes through instead.",
+   "prop": {
+    "p": "site",
+    "focus": 1
+   },
+   "note": "Don't argue"
   },
   {
    "k": "list",
@@ -111,7 +123,8 @@
    "title": "Call button first",
    "sub": "visible before any scrolling",
    "focus": 1,
-   "vo": "Now show the fix. One. A call button he can see before scrolling."
+   "vo": "Now show the fix. One. A call button he can see before scrolling.",
+   "note": "The fix"
   },
   {
    "k": "step",

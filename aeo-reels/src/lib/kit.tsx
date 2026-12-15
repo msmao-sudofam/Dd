@@ -11,61 +11,44 @@ export const useSpring = (delay: number, damping = 16, mass = 0.7) => {
 export const fade = (frame: number, a: number, b: number) =>
   interpolate(frame, [a, b], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
 
-/** Paper background with a faint dot grid and a slow light drift. */
+/** Paper background: warm paper, two faint concentric rings behind the centre, a slow light drift. */
 export const Paper: React.FC<{ children?: React.ReactNode; dark?: boolean }> = ({ children, dark }) => {
   const frame = useCurrentFrame();
-  const x = 50 + Math.sin(frame / 90) * 12;
-  const bg = dark ? C.night : C.paper;
-  const dot = dark ? "rgba(255,255,255,0.07)" : "rgba(16,19,28,0.07)";
+  const x = 50 + Math.sin(frame / 110) * 6;
+  const ring = dark ? "rgba(255,255,255,0.05)" : "rgba(16,19,28,0.035)";
   return (
-    <AbsoluteFill style={{ background: bg }}>
-      <AbsoluteFill
-        style={{
-          backgroundImage: `radial-gradient(${dot} 1.6px, transparent 1.6px)`,
-          backgroundSize: "36px 36px",
-          maskImage: "linear-gradient(to bottom, transparent 0%, black 25%, black 75%, transparent 100%)",
-        }}
-      />
-      <AbsoluteFill
-        style={{
-          background: `radial-gradient(60% 40% at ${x}% 35%, ${dark ? "rgba(61,59,243,0.28)" : "rgba(61,59,243,0.07)"}, transparent 70%)`,
-        }}
-      />
+    <AbsoluteFill style={{ background: dark ? C.night : C.paper }}>
+      <AbsoluteFill style={{ background: `radial-gradient(circle at ${x}% 46%, transparent 0 300px, ${ring} 301px 303px, transparent 304px 430px, ${ring} 431px 433px, transparent 434px)` }} />
+      <AbsoluteFill style={{ background: `radial-gradient(circle at ${x}% 46%, rgba(255,255,255,0.55), transparent 420px)` }} />
       {children}
     </AbsoluteFill>
   );
 };
 
-/** Series chrome: brand chip top-left, handle top-right, progress bar at the bottom. */
-export const Chrome: React.FC<{ dur: number; dark?: boolean; tag?: string; counter?: string }> = ({ dur, dark, tag, counter }) => {
+/** Series chrome: topic chip top-left, part counter top-right, a small note bottom-left whose rule fills as the reel plays. */
+export const Chrome: React.FC<{ dur: number; dark?: boolean; tag?: string; counter?: string; note?: string }> = ({ dur, dark, tag, counter, note }) => {
   const frame = useCurrentFrame();
   const p = Math.min(1, frame / (dur - 1));
-  const fg = dark ? "#fff" : C.ink;
+  const soft = dark ? "#9BA0B5" : C.muted;
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
-      <div style={{ position: "absolute", top: 120, left: 72, display: "flex", gap: 12, alignItems: "center" }}>
-        <div
-          style={{
-            fontFamily: sans, fontWeight: 800, fontSize: 30, letterSpacing: 2, color: C.ink,
-            background: C.citrus, padding: "10px 18px", borderRadius: 999,
-          }}
-        >
-          {tag ?? SERIES}
+      <div style={{ position: "absolute", top: 120, left: 72, fontFamily: sans, fontWeight: 800, fontSize: 28, letterSpacing: 2, color: C.ink, background: C.citrus, padding: "9px 18px", borderRadius: 10 }}>{tag ?? SERIES}</div>
+      {counter && <div style={{ position: "absolute", top: 128, right: 72, fontFamily: mono, fontSize: 28, color: soft }}>{counter.replace("/", " / ")}</div>}
+      <div style={{ position: "absolute", bottom: 150, left: 72, right: 72 }}>
+        {note && <div style={{ fontFamily: sans, fontWeight: 600, fontSize: 28, color: dark ? "#fff" : C.inkSoft, marginBottom: 14 }}>{note} <span style={{ color: soft, fontWeight: 400 }}>—</span></div>}
+        <div style={{ height: 3, background: dark ? "#ffffff1f" : "#10131c14" }}>
+          <div style={{ width: `${p * 100}%`, height: "100%", background: C.cobalt }} />
         </div>
-        <div style={{ fontFamily: mono, fontSize: 26, color: dark ? "#9BA0B5" : C.muted }}>{counter ? `/ ${counter}` : null}</div>
-      </div>
-      <div style={{ position: "absolute", bottom: 150, left: 72, right: 72, height: 6, borderRadius: 3, background: dark ? "#ffffff1f" : "#10131c14" }}>
-        <div style={{ width: `${p * 100}%`, height: "100%", borderRadius: 3, background: C.cobalt }} />
       </div>
     </AbsoluteFill>
   );
 };
 
-export type Part = { t: string; style?: "serif" | "bold" | "muted" | "hl" | "cobalt" };
+export type Part = { t: string; style?: "serif" | "bold" | "muted" | "hl" | "cobalt" | "pill" | "box" };
 
-/** Line of words that rise in one by one. Mixes italic serif with heavy sans. */
+/** Line of words that land one by one, each sharpening out of a blur. Light grey setup words, heavy keywords, italic serif for feeling. */
 export const Words: React.FC<{ parts: Part[]; delay: number; size: number; stagger?: number; align?: "center" | "left"; dark?: boolean; lh?: number }> = ({
-  parts, delay, size, stagger = 3, align = "center", dark, lh = 1.08,
+  parts, delay, size, stagger = 4, align = "center", dark, lh = 1.12,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -73,35 +56,48 @@ export const Words: React.FC<{ parts: Part[]; delay: number; size: number; stagg
   const fg = dark ? "#fff" : C.ink;
   return (
     <div style={{ textAlign: align, fontSize: size, lineHeight: lh, color: fg }}>
-      {parts.map((part, pi) =>
-        part.t.split(" ").map((w, wi) => {
+      {parts.map((part, pi) => {
+        const st = part.style;
+        const whole = st === "pill" || st === "box"; // these land as one unit
+        const words = whole ? [part.t] : part.t.split(" ");
+        return words.map((w, wi) => {
           const d = delay + i++ * stagger;
-          const s = spring({ frame: frame - d, fps, config: { damping: 15, mass: 0.6 } });
-          const st = part.style;
+          const s = spring({ frame: frame - d, fps, config: { damping: 18, mass: 0.6, stiffness: 160 } });
+          const serifish = st === "serif";
           const base: React.CSSProperties = {
-            display: "inline-block",
-            marginRight: "0.24em",
-            transform: `translateY(${(1 - s) * 40}px)`,
-            opacity: s,
-            fontFamily: st === "serif" || st === "muted" ? serif : sans,
-            fontStyle: st === "serif" || st === "muted" ? "italic" : "normal",
-            fontWeight: st === "serif" || st === "muted" ? 400 : 800,
-            letterSpacing: st === "serif" || st === "muted" ? 0 : "-0.035em",
+            display: "inline-block", marginRight: "0.24em", position: "relative",
+            transform: `translateY(${(1 - s) * 22}px)`, opacity: s, filter: `blur(${(1 - s) * 12}px)`,
+            fontFamily: serifish ? serif : sans,
+            fontStyle: serifish ? "italic" : "normal",
+            fontWeight: serifish ? 400 : st === "muted" ? 400 : 800,
+            letterSpacing: serifish ? 0 : st === "muted" ? "-0.02em" : "-0.035em",
             color: st === "muted" ? C.muted : st === "cobalt" ? C.cobalt : fg,
-            position: "relative",
           };
+          const k = `${pi}-${wi}`;
           if (st === "hl") {
             const hw = interpolate(frame, [d + 6, d + 16], [0, 100], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
             return (
-              <span key={`${pi}-${wi}`} style={{ ...base, color: C.ink }}>
+              <span key={k} style={{ ...base, color: C.ink }}>
                 <span style={{ position: "absolute", left: "-0.08em", right: "-0.08em", bottom: "0.06em", height: "0.5em", background: C.citrus, zIndex: -1, clipPath: `inset(0 ${100 - hw}% 0 0)`, borderRadius: 6 }} />
                 {w}
               </span>
             );
           }
-          return <span key={`${pi}-${wi}`} style={base}>{w}</span>;
-        }),
-      )}
+          if (st === "pill") return <span key={k} style={{ ...base, background: C.ink, color: "#fff", padding: "0.12em 0.55em 0.16em", borderRadius: 999, fontSize: "0.86em", boxShadow: shadow }}>{w}</span>;
+          if (st === "box") {
+            const o = fade(frame, d + 4, d + 14);
+            const c = (pos: React.CSSProperties, bw: string) => <span style={{ position: "absolute", width: "0.32em", height: "0.32em", border: `0.05em solid ${fg}`, borderWidth: bw, opacity: o, ...pos }} />;
+            return (
+              <span key={k} style={{ ...base, padding: "0 0.18em" }}>
+                {c({ left: "-0.1em", top: "-0.06em" }, "0.05em 0 0 0.05em")}{c({ right: "-0.1em", top: "-0.06em" }, "0.05em 0.05em 0 0")}
+                {c({ right: "-0.1em", bottom: "-0.02em" }, "0 0.05em 0.05em 0")}{c({ left: "-0.1em", bottom: "-0.02em" }, "0 0 0.05em 0.05em")}
+                {w}
+              </span>
+            );
+          }
+          return <span key={k} style={base}>{w}</span>;
+        });
+      })}
     </div>
   );
 };
@@ -203,11 +199,16 @@ export const Center: React.FC<{ children: React.ReactNode; top?: number }> = ({ 
   </AbsoluteFill>
 );
 
-/** Crossfade helper: visible between in and out frames. */
+/** One screen: sharpens in, drifts slightly closer while it holds, then greys out and blurs away. */
 export const Scene: React.FC<{ from: number; to: number; children: React.ReactNode }> = ({ from, to, children }) => {
   const frame = useCurrentFrame();
   if (frame < from - 1 || frame > to + 10) return null;
-  const o = Math.min(fade(frame, from, from + 8), 1 - fade(frame, to, to + 10));
-  const y = interpolate(frame, [to, to + 10], [0, -40], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  return <AbsoluteFill style={{ opacity: o, transform: `translateY(${y}px)` }}>{children}</AbsoluteFill>;
+  const inn = fade(frame, from, from + 7);
+  const out = fade(frame, to, to + 10);
+  const push = interpolate(frame, [from, to], [1, 1.035], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return (
+    <AbsoluteFill style={{ opacity: Math.min(inn, 1 - out), transform: `scale(${push - out * 0.02})`, filter: `blur(${(1 - inn) * 8 + out * 10}px) grayscale(${out})` }}>
+      {children}
+    </AbsoluteFill>
+  );
 };

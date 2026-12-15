@@ -19,7 +19,14 @@
      "style": "serif"
     }
    ],
-   "vo": "I need some time to think about it. And you say, sure, no rush. Then you never hear from them again."
+   "vo": "I need some time to think about it. And you say, sure, no rush. Then you never hear from them again.",
+   "prop": {
+    "p": "slider",
+    "left": "Sure, no rush",
+    "right": "Never hear back",
+    "from": 0.2,
+    "to": 0.9
+   }
   },
   {
    "k": "words",
@@ -37,7 +44,13 @@
      ]
     }
    ],
-   "vo": "Think about it is rarely about time. It's a polite way of saying something doesn't feel right yet."
+   "vo": "Think about it is rarely about time. It's a polite way of saying something doesn't feel right yet.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   },
+   "note": "What it really means"
   },
   {
    "k": "words",
@@ -58,13 +71,16 @@
       },
       {
        "t": "what.",
-       "style": "hl"
+       "style": "box"
       }
      ],
      "size": 100
     }
    ],
-   "vo": "Your job isn't to push. It's to find out what."
+   "vo": "Your job isn't to push. It's to find out what.",
+   "prop": {
+    "p": "arrow"
+   }
   },
   {
    "k": "chat",
@@ -79,7 +95,8 @@
      "text": "“Honestly? Whether it'll actually bring calls.”"
     }
    ],
-   "vo": "Say, of course. So I can help you think it through, is it the price, the timing, or whether it'll actually work? Now they tell you."
+   "vo": "Say, of course. So I can help you think it through, is it the price, the timing, or whether it'll actually work? Now they tell you.",
+   "note": "Ask which one"
   },
   {
    "k": "list",
@@ -128,7 +145,8 @@
      "value": "close the loop"
     }
    ],
-   "vo": "If they go quiet, day one, send proof. Day three, one short question. Day seven, close the loop politely."
+   "vo": "If they go quiet, day one, send proof. Day three, one short question. Day seven, close the loop politely.",
+   "note": "Follow-up timing"
   },
   {
    "k": "strike",
