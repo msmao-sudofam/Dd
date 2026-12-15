@@ -1,9 +1,9 @@
 // Web-design long reel (~80 s), built on the beat map of his top reel (58K views):
 // NEVER hook -> problem -> client story -> diagnosis -> 3 numbered steps on one mock
-// -> reframe -> A vs B contrast -> comment-keyword CTA. Silent by design; every line
-// stays on screen long enough to read without a voiceover.
+// -> reframe -> A vs B contrast -> comment-keyword CTA. Voiced with local Chatterbox Turbo (see vo/);
+// every line still stays on screen long enough to read with the sound off.
 import React from "react";
-import { interpolate, useCurrentFrame } from "remotion";
+import { Audio, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { Card, Center, Chrome, DrawX, Paper, Scene, Typed, Words, fade, useSpring } from "../lib/kit";
 import { C, mono, sans, serif } from "../lib/theme";
 
@@ -149,6 +149,18 @@ const CommentBox: React.FC<{ delay: number }> = ({ delay }) => {
   );
 };
 
+/** Voiceover: Chatterbox Turbo (local), one clip per scene, timed to the scene starts. */
+const VO: [string, number][] = [["01", 0.3], ["02", 5.2], ["03", 17.2], ["04", 29.2], ["05", 38.2], ["06", 46.2], ["07", 54.2], ["08", 62.2], ["09", 68.2], ["10", 74.2]];
+const Voice: React.FC = () => (
+  <>
+    {VO.map(([id, at]) => (
+      <Sequence key={id} from={Math.round(at * S)}>
+        <Audio src={staticFile(`vo/${id}.wav`)} />
+      </Sequence>
+    ))}
+  </>
+);
+
 export const NeverSellLooksLong: React.FC = () => (
   <Paper>
     {/* 1. Hook (0-5 s) */}
@@ -232,5 +244,6 @@ export const NeverSellLooksLong: React.FC = () => (
     </Scene>
 
     <Chrome dur={LOOKS_LONG_DUR} />
+    <Voice />
   </Paper>
 );

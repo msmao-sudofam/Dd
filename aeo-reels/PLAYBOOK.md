@@ -83,7 +83,7 @@ Type: **Inter Tight 800** for statements, **Instrument Serif Italic** for setup 
 | `ThreeCompetitors` | Process step | 12 s | AI answer that names 2 competitors and not your client: "That's the pitch." |
 | `Packages` | Pricing ladder | 12 s | $750 audit / $2,500 setup / $900 monthly, each with a screenshot-able deliverable |
 | `SearchBoxMorph` | Reframe / the shift | 11 s | "roofer tampa" becomes a full question, and ten links collapse into one answer |
-| **`NeverSellLooksLong`** | **His #1 reel's beat map**: NEVER hook → problem (1,240 visitors, 3 calls) → client story → diagnosis → 01/02/03 on one phone mock → reframe → pretty site vs booking site → "comment SITE" CTA | **80 s** | "You're selling booked jobs"; free homepage checklist as the comment-keyword offer (checklist not built yet). Silent; needs a voiceover to match his |
+| **`NeverSellLooksLong`** | **His #1 reel's beat map**: NEVER hook → problem (1,240 visitors, 3 calls) → client story → diagnosis → 01/02/03 on one phone mock → reframe → pretty site vs booking site → "comment SITE" CTA | **80 s** | "You're selling booked jobs"; free homepage checklist as the comment-keyword offer (checklist not built yet). Voiced: local Chatterbox Turbo, seed 7, lines in `vo/lines.json`, made with `scripts/vo_chatterbox.py` (run with talking-head/venv), mixed to -14 LUFS. OmniVoice was tested and lost (dropped a line, misread words) |
 
 The short four are hooks and payoffs. `NeverSellSeoLong` is the template for full-length reels (see "Inside his top reels" in the research file). All business names are made up. Prices are on-screen examples and labeled as such.
 
