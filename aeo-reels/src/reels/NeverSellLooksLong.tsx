@@ -1,14 +1,14 @@
-// Long version (~80 s) built on the beat map of his top reel (58K views):
+// Web-design long reel (~80 s), built on the beat map of his top reel (58K views):
 // NEVER hook -> problem -> client story -> diagnosis -> 3 numbered steps on one mock
 // -> reframe -> A vs B contrast -> comment-keyword CTA. Silent by design; every line
 // stays on screen long enough to read without a voiceover.
 import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
-import { AnswerCard, Card, Center, Chrome, DrawX, Paper, Scene, Typed, Words, fade, useSpring } from "../lib/kit";
+import { Card, Center, Chrome, DrawX, Paper, Scene, Typed, Words, fade, useSpring } from "../lib/kit";
 import { C, mono, sans, serif } from "../lib/theme";
 
 const S = 30; // frames per second, for readable timings below
-export const NEVER_LONG_DUR = 80 * S;
+export const LOOKS_LONG_DUR = 80 * S;
 
 const Brackets: React.FC<{ children: React.ReactNode; delay: number }> = ({ children, delay }) => {
   const frame = useCurrentFrame();
@@ -78,12 +78,32 @@ const SitePhone: React.FC<{ focus: number; delay: number }> = ({ focus, delay })
     <div style={{ width: 520, padding: 22, borderRadius: 64, background: C.ink, transform: `translateY(${(1 - s) * 120 + 90}px) scale(1.3)`, transformOrigin: "top center", opacity: s }}>
       <div style={{ borderRadius: 46, background: C.card, padding: 28, display: "flex", flexDirection: "column", gap: 18 }}>
         <div style={{ fontFamily: sans, fontWeight: 800, fontSize: 34, color: C.ink }}>⌂ Summit Roofing</div>
-        {box(1, 120, "“How much is a roof in Tampa?”")}
-        {box(2, 110, "★★★★★  212 reviews · replies")}
-        {box(3, 130, "Before / after: named by AI")}
+        {box(1, 110, "Tap to call · answers 24/7")}
+        {box(2, 120, "★★★★★  212 reviews · job photos")}
+        {box(3, 120, "Calls from site this month: 47")}
         <div style={{ height: 76, borderRadius: 38, background: C.cobalt, color: "#fff", display: "grid", placeItems: "center", fontFamily: sans, fontWeight: 700, fontSize: 30 }}>Get a quote</div>
       </div>
     </div>
+  );
+};
+
+/** Traffic without calls: the gap a pretty site leaves. */
+const StatCard: React.FC<{ delay: number }> = ({ delay }) => {
+  const s = useSpring(delay, 15);
+  const frame = useCurrentFrame();
+  const visits = Math.round(interpolate(frame, [delay, delay + 40], [0, 1240], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
+  const row = (label: string, value: string, bad?: boolean) => (
+    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", padding: "18px 0", borderTop: `1.5px solid ${C.line}` }}>
+      <span style={{ fontFamily: sans, fontSize: 40, color: C.inkSoft }}>{label}</span>
+      <span style={{ fontFamily: mono, fontWeight: 700, fontSize: 64, color: bad ? C.red : C.ink }}>{value}</span>
+    </div>
+  );
+  return (
+    <Card style={{ width: 860, padding: "30px 44px 16px", marginTop: 30, opacity: s, transform: `translateY(${(1 - s) * 60}px)` }}>
+      <div style={{ fontFamily: mono, fontSize: 28, color: C.muted, marginBottom: 10 }}>summitroofing.com · last 30 days</div>
+      {row("Visitors", visits.toLocaleString("en-US"))}
+      {row("Calls from the site", "3", true)}
+    </Card>
   );
 };
 
@@ -113,8 +133,8 @@ const Versus: React.FC<{ delay: number }> = ({ delay }) => {
   );
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 70 }}>
-      {row(a, "SEO", "rankings", false)}
-      {row(b, "AEO", "being named", true)}
+      {row(a, "a pretty site", "looks", false)}
+      {row(b, "a booking site", "calls", true)}
     </div>
   );
 };
@@ -124,12 +144,12 @@ const CommentBox: React.FC<{ delay: number }> = ({ delay }) => {
   return (
     <div style={{ width: 860, transform: `scale(${0.9 + s * 0.1})`, opacity: s, background: C.card, borderRadius: 999, border: `2px solid ${C.line}`, padding: "28px 44px", display: "flex", alignItems: "center", gap: 20 }}>
       <div style={{ fontFamily: sans, fontSize: 40, color: C.muted }}>comment</div>
-      <Typed text={"**AEO**"} start={delay + 12} size={44} cps={6} />
+      <Typed text={"**SITE**"} start={delay + 12} size={44} cps={6} />
     </div>
   );
 };
 
-export const NeverSellSeoLong: React.FC = () => (
+export const NeverSellLooksLong: React.FC = () => (
   <Paper>
     {/* 1. Hook (0-5 s) */}
     <Scene from={0} to={5 * S}>
@@ -137,29 +157,25 @@ export const NeverSellSeoLong: React.FC = () => (
         <Brackets delay={4}>
           <div style={{ fontFamily: sans, fontWeight: 800, fontSize: 250, letterSpacing: "-0.06em", color: C.cobalt, lineHeight: 0.9 }}>NEVER</div>
         </Brackets>
-        <Words delay={18} size={76} parts={[{ t: "sell a client", style: "muted" }, { t: "SEO" }, { t: "again.", style: "serif" }]} />
+        <Words delay={18} size={76} parts={[{ t: "sell a client a", style: "muted" }, { t: "pretty" }, { t: "website again.", style: "serif" }]} />
       </Center>
     </Scene>
 
     {/* 2. Problem (5-17 s) */}
     <Scene from={5 * S} to={17 * S}>
       <Center>
-        <Words delay={5 * S + 3} size={66} parts={[{ t: "Their customers", style: "muted" }, { t: "stopped" }, { t: "scrolling links.", style: "serif" }]} />
-        <Words delay={5 * S + 40} size={66} parts={[{ t: "They", style: "muted" }, { t: "ask AI", style: "hl" }, { t: "who to call:", style: "serif" }]} />
-        <AnswerCard
-          delay={5 * S + 70}
-          q="Best roofer near me in Tampa?"
-          a="I'd start with **Summit Roofing.** Strong reviews, clear pricing, and they answer storm-damage questions on their site."
-        />
+        <Words delay={5 * S + 3} size={66} parts={[{ t: "Owners don't buy", style: "muted" }, { t: "design.", style: "serif" }]} />
+        <Words delay={5 * S + 40} size={66} parts={[{ t: "They buy", style: "muted" }, { t: "the phone ringing.", style: "hl" }]} />
+        <StatCard delay={5 * S + 80} />
       </Center>
     </Scene>
 
     {/* 3. Client story (17-29 s) */}
     <Scene from={17 * S} to={29 * S}>
       <Center>
-        <Words delay={17 * S + 3} size={60} parts={[{ t: "Imagine you", style: "muted" }, { t: "sold them SEO", style: "bold" }, { t: "last year.", style: "serif" }]} />
+        <Words delay={17 * S + 3} size={60} parts={[{ t: "Imagine you", style: "muted" }, { t: "built them a gorgeous site", style: "bold" }, { t: "last spring.", style: "serif" }]} />
         <div style={{ width: 900, display: "flex", flexDirection: "column", gap: 34, marginTop: 20 }}>
-          <Bubble who="The owner" text="“We're on page one now.”" delay={17 * S + 50} />
+          <Bubble who="The owner" text="“Everyone says the site looks amazing.”" delay={17 * S + 50} />
           <Bubble who="The owner" text="“So why is the phone quiet?”" delay={17 * S + 130} />
           <Bubble who="You" text="“…”" delay={17 * S + 210} right />
         </div>
@@ -169,17 +185,17 @@ export const NeverSellSeoLong: React.FC = () => (
     {/* 4. Diagnosis (29-38 s) */}
     <Scene from={29 * S} to={38 * S}>
       <Center>
-        <Words delay={29 * S + 3} size={60} parts={[{ t: "You sold them a", style: "muted" }, { t: "ranking", style: "serif" }]} />
+        <Words delay={29 * S + 3} size={60} parts={[{ t: "You sold them a", style: "muted" }, { t: "design", style: "serif" }]} />
         <Words delay={29 * S + 50} size={60} parts={[{ t: "instead of", style: "muted" }]} />
-        <Words delay={29 * S + 75} size={104} parts={[{ t: "the answer.", style: "hl" }]} />
+        <Words delay={29 * S + 75} size={104} parts={[{ t: "more calls.", style: "hl" }]} />
       </Center>
     </Scene>
 
     {/* 5. Three steps on one mock (38-62 s) */}
     {[
-      { n: "01", title: "Ask AI their questions", sub: "the 20 their customers ask", from: 38 },
-      { n: "02", title: "Fix what AI quotes", sub: "FAQ, reviews, Google profile", from: 46 },
-      { n: "03", title: "Re-test in 30 days", sub: "send the before / after", from: 54 },
+      { n: "01", title: "Call button up top", sub: "one tap, on every screen", from: 38 },
+      { n: "02", title: "Proof before the pitch", sub: "reviews and real job photos", from: 46 },
+      { n: "03", title: "Count the calls", sub: "send them the number every month", from: 54 },
     ].map((st, i) => (
       <Scene key={st.n} from={st.from * S} to={(st.from + 8) * S}>
         <Center top={250}>
@@ -193,8 +209,8 @@ export const NeverSellSeoLong: React.FC = () => (
     <Scene from={62 * S} to={68 * S}>
       <Center>
         <Words delay={62 * S + 3} size={56} parts={[{ t: "You're no longer selling", style: "muted" }]} />
-        <Strike word="SEO." delay={62 * S + 30} size={150} />
-        <Words delay={62 * S + 70} size={84} parts={[{ t: "You're selling" }, { t: "being named.", style: "hl" }]} />
+        <Strike word="a website." delay={62 * S + 30} size={150} />
+        <Words delay={62 * S + 70} size={84} parts={[{ t: "You're selling" }, { t: "booked jobs.", style: "hl" }]} />
       </Center>
     </Scene>
 
@@ -208,13 +224,13 @@ export const NeverSellSeoLong: React.FC = () => (
     {/* 8. CTA (74-80 s) */}
     <Scene from={74 * S} to={80 * S + 10}>
       <Center>
-        <Words delay={74 * S + 3} size={58} parts={[{ t: "Want the free", style: "muted" }]} />
-        <Words delay={74 * S + 14} size={96} parts={[{ t: "AI visibility test?" }]} lh={1} />
-        <Words delay={74 * S + 34} size={44} parts={[{ t: "see who AI names in your client's town", style: "serif" }]} />
+        <Words delay={74 * S + 3} size={58} parts={[{ t: "Want my free", style: "muted" }]} />
+        <Words delay={74 * S + 14} size={96} parts={[{ t: "homepage checklist?" }]} lh={1} />
+        <Words delay={74 * S + 34} size={44} parts={[{ t: "the 9 things that make a site ring", style: "serif" }]} />
         <CommentBox delay={74 * S + 50} />
       </Center>
     </Scene>
 
-    <Chrome dur={NEVER_LONG_DUR} />
+    <Chrome dur={LOOKS_LONG_DUR} />
   </Paper>
 );

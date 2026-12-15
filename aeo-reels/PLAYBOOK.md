@@ -1,6 +1,6 @@
 # AEO Reels Playbook
 
-Goal: run the same content and funnel model as @aiwebsiteselling, pointed at AEO (getting businesses named in AI answers) instead of AI-built websites, with a sharper look and stronger motion.
+Goal: run the same content and funnel model as @aiwebsiteselling, pointed at **web design** (Dec 14 2026: Mo set the niche as web design, not AEO), with a sharper look and stronger motion. Sections below that still say AEO are from the first pass and get rewritten as each reel is redone.
 
 > **What this analysis is based on.** All 89 of his posts, read one by one in a signed-in Chrome on Dec 14 2026 (views, likes, comments, length, cover hook, caption), plus his public Skool page. Every post is in `research/aiwebsiteselling-posts.md` (raw data: `.tsv`). His story highlights were not opened, because that would list our account as a viewer.
 
@@ -83,7 +83,7 @@ Type: **Inter Tight 800** for statements, **Instrument Serif Italic** for setup 
 | `ThreeCompetitors` | Process step | 12 s | AI answer that names 2 competitors and not your client: "That's the pitch." |
 | `Packages` | Pricing ladder | 12 s | $750 audit / $2,500 setup / $900 monthly, each with a screenshot-able deliverable |
 | `SearchBoxMorph` | Reframe / the shift | 11 s | "roofer tampa" becomes a full question, and ten links collapse into one answer |
-| **`NeverSellSeoLong`** | **His #1 reel's beat map**: hook → problem → client story → diagnosis → 01/02/03 on one phone mock → reframe → SEO-vs-AEO contrast → "comment AEO" CTA | **80 s** | "You're selling being named" plus a free AI-visibility test as the comment-keyword offer. Silent; needs a voiceover to match his |
+| **`NeverSellLooksLong`** | **His #1 reel's beat map**: NEVER hook → problem (1,240 visitors, 3 calls) → client story → diagnosis → 01/02/03 on one phone mock → reframe → pretty site vs booking site → "comment SITE" CTA | **80 s** | "You're selling booked jobs"; free homepage checklist as the comment-keyword offer (checklist not built yet). Silent; needs a voiceover to match his |
 
 The short four are hooks and payoffs. `NeverSellSeoLong` is the template for full-length reels (see "Inside his top reels" in the research file). All business names are made up. Prices are on-screen examples and labeled as such.
 

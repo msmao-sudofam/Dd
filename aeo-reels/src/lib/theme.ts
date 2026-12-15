@@ -6,8 +6,8 @@ export const W = 1080;
 export const H = 1920;
 
 // Series identity: change these two and every reel updates.
-export const HANDLE = "@nocturne.aeo";
-export const SERIES = "AEO";
+export const HANDLE = "@nocturne.labs";
+export const SERIES = "WEB DESIGN";
 
 // Fonts ship in public/fonts so renders never depend on a network fetch.
 // Instrument Serif and Inter Tight / JetBrains Mono (variable) are SIL Open Font License.

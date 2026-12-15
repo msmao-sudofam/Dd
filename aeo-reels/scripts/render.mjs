@@ -1,7 +1,7 @@
 import { execSync } from "node:child_process";
 import { existsSync } from "node:fs";
 
-const all = ["NeverSellSeo", "ThreeCompetitors", "Packages", "SearchBoxMorph", "NeverSellSeoLong"];
+const all = ["NeverSellSeo", "ThreeCompetitors", "Packages", "SearchBoxMorph", "NeverSellLooksLong"];
 const ids = process.argv.slice(2).length ? process.argv.slice(2) : all;
 // Use a browser you already have when REMOTION_CHROME is set (cloud boxes, offline machines).
 const chrome = process.env.REMOTION_CHROME;
