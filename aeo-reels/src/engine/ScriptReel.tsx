@@ -243,6 +243,19 @@ const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = 
   }
 };
 
+/** Consecutive step beats on one phone: the label card and highlight change, the phone holds. */
+const StepRun: React.FC<{ s: ReelScript; first: number; starts: number[] }> = ({ s, first, starts }) => {
+  const frame = useCurrentFrame();
+  let cur = first;
+  while (s.beats[cur + 1]?.k === "step" && starts[cur + 1] <= frame) cur++;
+  const b = s.beats[cur] as Extract<Beat, { k: "step" }>;
+  return (
+    <Center>
+      <Site key={cur} site={s.phone ?? DEFAULT_SITE} d={starts[first] + 2} fd={starts[cur]} focus={b.focus} label={{ n: b.n, title: b.title, sub: b.sub }} />
+    </Center>
+  );
+};
+
 /** Footer note: the newest beat note so far, else the reel's title up to any colon. */
 const noteAt = (s: ReelScript, starts: number[], frame: number) => {
   let i = starts.filter((x) => x <= frame).length - 1;
@@ -254,12 +267,20 @@ export const ScriptReel: React.FC<{ script: ReelScript }> = ({ script }) => {
   const starts = fr.map((_, i) => fr.slice(0, i).reduce((a, b) => a + b, 0));
   const total = reelFrames(script);
   const frame = useCurrentFrame();
+  // A run of step beats shares one screen, so the phone stays put and only the highlight moves.
+  const runEnd = (i: number) => {
+    let j = i;
+    if (script.beats[i].k === "step") while (script.beats[j + 1]?.k === "step") j++;
+    return starts[j] + fr[j];
+  };
   return (
     <Paper>
       {script.beats.map((b, i) => (
-        <Scene key={i} from={starts[i]} to={starts[i] + fr[i] - 6}>
-          <BeatView b={b} s={script} f0={starts[i]} len={fr[i]} />
-        </Scene>
+        b.k === "step" && script.beats[i - 1]?.k === "step" ? null : (
+          <Scene key={i} from={starts[i]} to={runEnd(i) - 6}>
+            {b.k === "step" ? <StepRun s={script} first={i} starts={starts} /> : <BeatView b={b} s={script} f0={starts[i]} len={fr[i]} />}
+          </Scene>
+        )
       ))}
       {script.dur && script.beats.map((_, i) => (
         <Sequence key={`a${i}`} from={starts[i] + 2}>

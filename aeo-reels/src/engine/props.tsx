@@ -40,11 +40,11 @@ const MailIcon: React.FC<{ size: number; color: string }> = ({ size, color }) =>
 );
 
 /** A phone showing a small fictional business site. The focused block lifts and gets a numbered label card above the phone. */
-export const Site: React.FC<{ site: SiteData; d: number; focus?: number; label?: { n: string; title: string; sub?: string }; tint?: string }> = ({ site, d, focus = 0, label, tint }) => {
+export const Site: React.FC<{ site: SiteData; d: number; focus?: number; label?: { n: string; title: string; sub?: string }; tint?: string; fd?: number }> = ({ site, d, focus = 0, label, tint, fd }) => {
   const frame = useCurrentFrame();
   const hero = tint ?? "#2E3A2F";
   const blocks = site.rows;
-  const lo = fade(frame, d + 10, d + 20);
+  const lo = fade(frame, (fd ?? d) + 10, (fd ?? d) + 20);
   return (
     <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 26 }}>
       {label && (
@@ -76,7 +76,7 @@ export const Site: React.FC<{ site: SiteData; d: number; focus?: number; label?:
             <div style={{ display: "flex", flexDirection: "column", gap: 12, padding: "14px 18px 0" }}>
               {blocks.map((r, i) => {
                 const on = focus === i + 1;
-                const k = on ? fade(frame, d + 12, d + 22) : 0;
+                const k = on ? fade(frame, (fd ?? d) + 12, (fd ?? d) + 22) : 0;
                 return (
                   <div key={i} style={{ minHeight: 74, borderRadius: 16, background: on ? C.card : C.paperDeep, display: "flex", alignItems: "center", padding: "0 20px", fontFamily: sans, fontWeight: 600, fontSize: 21, color: C.inkSoft,
                     outline: on ? `4px solid ${C.cobalt}` : "none", outlineOffset: 4, transform: `scale(${1 + k * 0.05})`, boxShadow: on ? shadow : "none",
