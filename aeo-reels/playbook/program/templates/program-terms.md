@@ -48,7 +48,7 @@ These terms are between you ("Member", "you") and [NOCTURNE LEGAL ENTITY NAME], 
 
 2.2. Prices include [no / applicable] sales tax.
 
-2.3. [FOUNDING COHORT: Founding members pay $[1,197] for the Group tier. The discount is not conditional on a testimonial. If you later choose to give a review, it must be honest, and if we show it publicly we'll say it came from a discounted founding member.]
+2.3. [FOUNDING COHORT: Founding members pay $1,197 (or 3 payments of $419) for the Group tier. The discount is not conditional on a testimonial. If you later choose to give a review, it must be honest, and if we show it publicly we'll say it came from a discounted founding member.]
 
 ## 3. Payment plans
 

@@ -10,7 +10,7 @@ Nothing here needs money until the owner creates the group. Creating it does.
 
 1. **OWNER STEP:** decide the Skool plan (section 4). Creating a group needs a paid Skool plan on the owner's account and card.
 2. **OWNER STEP:** create the group with your own login. Skool asks for your name and photo on your profile. Faceless option: use the brand avatar (`brand/websiteclosers-avatar.png`) and first name only, which matches DECISION 3 in `PROGRAM.md`.
-3. **OWNER STEP:** decide who hosts calls and does reviews (DECISION 3). The posts below use [HOST FIRST NAME].
+3. Decided: the owner hosts, voice and screen share, camera off (DECISION 3). The posts below use [HOST FIRST NAME].
 
 ---
 
@@ -80,7 +80,7 @@ On `community_ends_on`, remove the member and send a one-line thank-you with the
 
 **Self-paced and the cohort calendar:** weeks unlock on cohort dates (section 9). A Self-paced member who joins during cohort 1 sees each week when the cohort does. After cohort 1 ends, every week stays open, so later Self-paced members get all of it on day one. Say this in the Self-paced checkout description.
 
-**Payment plans:** plan members see the same weeks as everyone else. A failed payment pauses access after 7 days (E11). This replaces "each payment unlocks the next stretch" in `PROGRAM.md` section 9, which Skool can't do without per-member manual work. **DECISION:** confirm this change.
+**Payment plans:** plan members see the same weeks as everyone else. A failed payment pauses access after 7 days (E11). This replaces "each payment unlocks the next stretch" in `PROGRAM.md` section 9, which Skool can't do without per-member manual work. Decided: yes.
 
 **Seat caps (real, set by review capacity):** Group 20 per cohort, Done-with-you 5 per cohort, Self-paced open. Count in the sheet before sending any payment link.
 

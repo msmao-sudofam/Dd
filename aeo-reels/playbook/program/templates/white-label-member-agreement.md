@@ -65,7 +65,7 @@ Program tier: [GROUP / DONE-WITH-YOU]
 
 ## 5. Monthly cap
 
-5.1. At the start, each member can place up to **2 Build Orders a month**.
+5.1. At the start, NOCTURNE accepts up to **2 Build Orders a month across all members**, first come, first served by the date the deposit clears. Orders past the cap go to the next month in the same order.
 
 5.2. NOCTURNE may raise or lower this cap with [14] days' notice, based on studio capacity. Build Orders already accepted aren't affected.
 
@@ -177,7 +177,7 @@ Program tier: [GROUP / DONE-WITH-YOU]
 
 ## 14. Care plans on white-label sites
 
-14.1. Care plans for white-label sites are [NOT AVAILABLE THROUGH NOCTURNE / AVAILABLE AT A WHOLESALE RATE OF $[AMOUNT]/MONTH PER SITE UNDER A SEPARATE AGREEMENT].
+14.1. Care plans for white-label sites are available at a wholesale rate of 60% of NOCTURNE's retail care price for that tier (example: basic care at $297 retail is $178/month wholesale), per site, under a separate agreement.
 
 14.2. If you run the care plan yourself, you're responsible for hosting, updates and support after the [30]-day bug-fix period.
 

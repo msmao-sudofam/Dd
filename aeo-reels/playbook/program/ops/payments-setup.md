@@ -133,7 +133,7 @@ Create one product per tier. Each product gets its prices.
 | CK-DWY-FULL | Done-with-you | $4,997 | One-time | 1 | $4,997 | None (seat count in sheet) |
 | CK-DWY-PLAN | Done-with-you | $1,749 / month | Recurring monthly | 3, then cancel | $5,247 | None (seat count in sheet) |
 
-**DECISION:** the founding plan price. `PROGRAM.md` doesn't set one. $419 x 3 keeps the same small plan markup as the other tiers (about 5%). Or offer founding seats as pay-in-full only.
+**Decided:** founding plan is 3 x $419.
 
 "Link limit" uses the Payment Link setting that stops accepting payments after a set number. The 10 founding seats are shared across the two founding links, so the sheet's `seats` tab is the real count. When `founding_sold` hits 10, or the founding deadline passes, deactivate both founding links that same day.
 

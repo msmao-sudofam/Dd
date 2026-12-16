@@ -430,19 +430,22 @@ Auto-reply after a "not right now" on question 13 or "under 3" on question 9: th
 
 ---
 
-## DECISION list (all in one place)
+## DECISIONS (locked Dec 15, owner said "go with your recommended defaults")
 
-1. Program name (default: Close & Keep).
-2. How much to show NOCTURNE publicly as proof.
-3. Who runs the calls and reviews, and on camera or not.
-4. Weekly call times.
-5. Monthly white-label build cap (suggest 2 to start).
-6. Territory overlap: registered-prospects rule (suggest yes, 90 days).
-7. Care plans on white-label sites through the studio, and at what wholesale monthly rate.
-8. Wholesale access for Self-paced (suggest no).
-9. Final prices (default $497 / $1,997 / $4,997).
-10. Founding cohort price and size (suggest $1,197 Group, first 10, no testimonial condition).
-11. Refund window and terms (default 14 days with attendance).
-12. Skool: separate paid group or one group with a paid area (suggest separate).
-13. Lawyer review of page, guarantee, member terms and white-label agreement.
-14. Finished on day one: record all 8 weeks before opening sales, or open the founding cohort with weeks 1 to 4 finished and 5 to 8 dated.
+1. Name: Close & Keep.
+2. Proof: the IG account stays faceless. Inside the program NOCTURNE is named as the studio behind white-label builds. Client sites are shown only with the client's written permission; otherwise fictional demo builds.
+3. Calls and reviews: the owner hosts, voice and screen share, camera off, first name and brand avatar only.
+4. Call times: Tuesday 5:00 pm PT lesson Q&A, Saturday 9:00 am PT hot seat, Sunday kickoff 10:00 am PT (see ops/skool-build-sheet.md).
+5. White-label cap: 2 builds a month across all members to start, first come by cleared deposit. Raised with 14 days' notice as capacity grows.
+6. Registered prospects: yes, 90 days, up to 20 active per member.
+7. Care plans on white-label sites: yes, at 60% of NOCTURNE retail care price per tier.
+8. Self-paced gets no wholesale access.
+9. Prices: $497 / $1,997 / $4,997. Plans 2 x $259, 3 x $697, 3 x $1,749.
+10. Founding cohort: Group at $1,197 (or 3 x $419), first 10 seats, no testimonial condition, a real dated deadline.
+11. Refund: 14 days, tied to attendance as written in templates/program-terms.md.
+12. Skool: a separate paid group.
+13. Lawyer review: required before the first payment link goes out. No exceptions.
+14. Launch: weeks 0 to 4 recorded before applications open; weeks 5 to 8 dated, each recorded at least 7 days before it unlocks, and the sales page says so.
+15. Payment plans: everyone sees the same weeks; a failed payment pauses access after 7 days.
+16. Guarantee details: replays don't count toward the 10 of 16 calls; members apply for the free next cohort within 14 days of week 8, reply within 5 business days.
+17. Fit call: 30 minutes everywhere.
