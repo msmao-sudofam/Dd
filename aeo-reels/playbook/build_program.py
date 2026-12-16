@@ -6,13 +6,22 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CH = [
     ("sales", "sales-page.md", "Sales page copy", ""),
     ("program", "PROGRAM.md", "The program + your decisions", ""),
+    ("wk1", "curriculum/weeks-0-4.md", "Lessons: weeks 0 to 4", ""),
+    ("wk2", "curriculum/weeks-5-8.md", "Lessons: weeks 5 to 8", ""),
+    ("tpl", "templates/*.md", "Contracts + templates", ""),
+    ("ops", ["ops/application.md", "ops/emails.md", "ops/skool-build-sheet.md", "ops/payments-setup.md", "ops/launch-plan.md"], "Funnel, Skool, payments, launch", ""),
     ("enroll", "call-script.md", "Enrollment call + DMs", ""),
     ("rival", "COMPETITOR-SKOOL.md", "What his Skool has", ""),
 ]
 
 def chapter(cid, fname, label, kw, n):
-    src = open(os.path.join(HERE, "program", fname), encoding="utf-8").read()
-    src = re.sub(r"^# .*\n", "", src, count=1)  # page supplies the title
+    import glob
+    files = fname if isinstance(fname, list) else sorted(glob.glob(os.path.join(HERE, "program", fname)))
+    parts = [open(os.path.join(HERE, "program", f), encoding="utf-8").read() for f in files]
+    if len(parts) == 1:
+        src = re.sub(r"^# .*\n", "", parts[0], count=1)  # page supplies the title
+    else:  # each file's own title becomes a sub-heading
+        src = "\n\n".join(re.sub(r"^# ", "## ", re.sub(r"^(#{2,5}) ", r"#\1 ", t, flags=re.M), count=1) for t in parts)
     body = markdown.markdown(src, extensions=["fenced_code", "tables", "sane_lists"])
     body = body.replace("<li>[ ] ", '<li class="todo"><input type="checkbox"> ').replace("<li>[x] ", '<li class="todo"><input type="checkbox" checked> ')
     body = re.sub(r"<h2>", f'<h2 class="h2">', body)
@@ -73,4 +82,4 @@ document.querySelectorAll('pre').forEach(p=>{{const b=document.createElement('bu
 </script></body></html>"""
 os.makedirs(os.path.join(HERE, "dist"), exist_ok=True)
 open(os.path.join(HERE, "dist", "program.html"), "w", encoding="utf-8").write(page)
-print("wrote dist/index.html", len(page) // 1024, "KB")
+print("wrote dist/program.html", len(page) // 1024, "KB")
