@@ -1,0 +1,239 @@
+{
+ "id": "w01-never-pretty",
+ "title": "Never sell a pretty website",
+ "tag": "WEB DESIGN",
+ "keyword": "SITE",
+ "phone": {
+  "name": "Summit Roofing",
+  "rows": [
+   "Tap to call · answers 24/7",
+   "★★★★★  212 reviews · job photos",
+   "Calls from site this month: 47"
+  ],
+  "button": "Get a quote"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "NEVER",
+   "line": [
+    {
+     "t": "sell a client a",
+     "style": "muted"
+    },
+    {
+     "t": "pretty"
+    },
+    {
+     "t": "website again.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Never sell a client a pretty website again."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Owners don't buy",
+       "style": "muted"
+      },
+      {
+       "t": "design.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "They buy",
+       "style": "muted"
+      },
+      {
+       "t": "the phone ringing.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Business owners don't buy design. They buy the phone ringing.",
+   "prop": {
+    "p": "slider",
+    "left": "Design",
+    "right": "Calls",
+    "from": 0.1,
+    "to": 0.9
+   },
+   "note": "Pretty site problem"
+  },
+  {
+   "k": "stat",
+   "title": "summitroofing.com · last 30 days",
+   "rows": [
+    {
+     "label": "Visitors",
+     "value": "1,240"
+    },
+    {
+     "label": "Calls from the site",
+     "value": "3",
+     "bad": true
+    }
+   ],
+   "vo": "This site had twelve hundred visitors last month, and three calls."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "You built it",
+     "style": "muted"
+    },
+    {
+     "t": "last spring.",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“Everyone says the site looks amazing.”"
+    },
+    {
+     "who": "The owner",
+     "text": "“So why is the phone quiet?”"
+    },
+    {
+     "who": "You",
+     "text": "“…”",
+     "right": true
+    }
+   ],
+   "vo": "You built it last spring. Now the owner says, everyone tells me the site looks amazing. So why is the phone so quiet? And you've got nothing."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "You sold them a",
+       "style": "muted"
+      },
+      {
+       "t": "design",
+       "style": "serif"
+      }
+     ],
+     "size": 60
+    },
+    {
+     "parts": [
+      {
+       "t": "instead of",
+       "style": "muted"
+      }
+     ],
+     "size": 60
+    },
+    {
+     "parts": [
+      {
+       "t": "more calls.",
+       "style": "hl"
+      }
+     ],
+     "size": 104
+    }
+   ],
+   "vo": "Because you sold them a design, instead of more calls.",
+   "prop": {
+    "p": "bars",
+    "values": [
+     3,
+     5,
+     9,
+     14
+    ],
+    "label": "calls per month"
+   }
+  },
+  {
+   "k": "step",
+   "n": "01",
+   "title": "Call button up top",
+   "sub": "one tap, on every screen",
+   "focus": 1,
+   "vo": "Here's the fix. One: put a call button at the top. One tap, on every screen.",
+   "note": "The fix"
+  },
+  {
+   "k": "step",
+   "n": "02",
+   "title": "Proof before the pitch",
+   "sub": "reviews and real job photos",
+   "focus": 2,
+   "vo": "Two: show proof before the pitch. Real reviews, and real photos of jobs you've done."
+  },
+  {
+   "k": "step",
+   "n": "03",
+   "title": "Count the calls",
+   "sub": "send them the number every month",
+   "focus": 3,
+   "vo": "Three: count the calls, and send them that number every single month."
+  },
+  {
+   "k": "strike",
+   "pre": "You're no longer selling",
+   "struck": "a website.",
+   "post": [
+    {
+     "t": "You're selling"
+    },
+    {
+     "t": "booked jobs.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Now you're not selling a website anymore. You're selling booked jobs."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "a pretty site",
+    "sub": "judged on looks"
+   },
+   "b": {
+    "label": "a booking site",
+    "sub": "judged on calls"
+   },
+   "vo": "A pretty site gets judged on looks. A booking site gets judged on calls."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "homepage checklist?",
+   "sub": "the 9 things that make a site ring",
+   "keyword": "SITE",
+   "vo": "Want my free homepage checklist? Comment site, and I'll send it over."
+  }
+ ],
+ "dur": [
+  2.06,
+  3.16,
+  3.31,
+  7.35,
+  2.58,
+  3.77,
+  4.54,
+  3.55,
+  3.42,
+  3.66,
+  3.61
+ ],
+ "caption": "A pretty site gets judged on looks. A booking site gets judged on calls. Owners don't buy design, they buy the phone ringing: a call button on every screen, proof before the pitch, and a monthly call count.\n\nComment SITE and I'll send my free homepage checklist."
+}

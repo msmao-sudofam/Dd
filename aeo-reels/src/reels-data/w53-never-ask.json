@@ -1,0 +1,159 @@
+{
+ "id": "w53-never-ask",
+ "title": "Never open a sales call with this",
+ "tag": "WEB DESIGN SALES",
+ "keyword": "CALL",
+ "caption": "“So, what are you looking for?” hands the owner a question they can't answer. Do ten minutes of homework and open with what you found instead. Comment CALL and I'll send my free sales call script.",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "NEVER",
+   "line": [
+    {
+     "t": "open a sales call with",
+     "style": "muted"
+    },
+    {
+     "t": "“So, what are you looking for?”",
+     "style": "serif"
+    }
+   ],
+   "vo": "Never start a sales call by asking, so, what are you looking for?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They don't know."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "That's why",
+       "style": "muted"
+      },
+      {
+       "t": "they called you.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "They don't know. That's why they're talking to you. Now they guess, you nod along, and the call goes nowhere.",
+   "prop": {
+    "p": "person",
+    "label": "Client",
+    "mark": "?"
+   },
+   "note": "The mistake"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Lead with",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "what you found.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "Instead, open with what you found. Spend ten minutes on their site and their Google profile before the call.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "10 min research",
+     "Call"
+    ]
+   },
+   "note": "The fix"
+  },
+  {
+   "k": "quote",
+   "who": "Open like this",
+   "text": "“I looked at your site on my phone. It took three scrolls to find a way to call you.”",
+   "vo": "Open like this. I looked at your site on my phone, and it took three scrolls to find a way to call you.",
+   "prop": {
+    "p": "tag",
+    "text": "3 scrolls",
+    "sub": "to find the call button"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“Huh. I never checked it on a phone.”"
+    },
+    {
+     "who": "You",
+     "text": "“That's where your customers are. Want to see the fix?”",
+     "right": true
+    }
+   ],
+   "vo": "Now they're curious, not guarded. They say, I never checked it on my phone. And you're already walking them toward the fix."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check before every call"
+    }
+   ],
+   "items": [
+    "Their site on your phone",
+    "Their Google reviews",
+    "Top 3 competitors",
+    "One thing that's broken"
+   ],
+   "numbered": true,
+   "vo": "Before every call, check four things. Their site on your phone. Their Google reviews. The top three competitors. And one specific thing that's broken.",
+   "note": "Before every call"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "“What are you looking for?”",
+    "sub": "you sound like a vendor"
+   },
+   "b": {
+    "label": "“Here's what I found”",
+    "sub": "you sound like the doctor"
+   },
+   "vo": "What are you looking for makes you sound like a vendor taking orders. Here's what I found makes you sound like the doctor."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "sales call script?",
+   "sub": "the opener + the 4-point check",
+   "keyword": "CALL",
+   "vo": "Want my free sales call script, opener included? Comment call and I'll send it."
+  }
+ ],
+ "dur": [
+  3.59,
+  6.08,
+  5.94,
+  5.32,
+  7.07,
+  9.51,
+  5.95,
+  4.47
+ ]
+}

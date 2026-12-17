@@ -1,0 +1,167 @@
+{
+ "id": "w46-no-portfolio",
+ "title": "No portfolio? Show them their own site",
+ "tag": "FIRST CLIENT",
+ "keyword": "DM",
+ "caption": "When a client asks for your portfolio and you have none, show them their own site, already redesigned. It takes an afternoon and it's the only example they care about. Comment DM and I'll send the demo message plus four follow-ups.",
+ "phone": {
+  "name": "Rivera Landscaping",
+  "rows": [
+   "Free estimate · tap to call",
+   "★★★★★  96 reviews · before & after",
+   "Serving Mesa, Gilbert, Chandler"
+  ],
+  "button": "Get an estimate"
+ },
+ "beats": [
+  {
+   "k": "quote",
+   "who": "The client asks",
+   "text": "“Can I see your portfolio?”",
+   "sub": [
+    {
+     "t": "and you have nothing to show",
+     "style": "muted"
+    }
+   ],
+   "vo": "The owner asks, can I see your portfolio? And you've got nothing. No past clients, no case studies.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't apologize."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Don't",
+       "style": "muted"
+      },
+      {
+       "t": "fake one.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Don't apologize, and please don't fake one with made-up companies. There's a better move.",
+   "prop": {
+    "p": "arrow"
+   },
+   "note": "The objection"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Show them",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "their own site,",
+       "style": "hl"
+      }
+     ],
+     "size": 96
+    },
+    {
+     "parts": [
+      {
+       "t": "already redesigned.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Show them their own website, already redesigned. A portfolio is someone else's business. This is theirs, and that's the only one they care about.",
+   "prop": {
+    "p": "site",
+    "focus": 2
+   },
+   "note": "The better move"
+  },
+  {
+   "k": "step",
+   "n": "01",
+   "title": "Grab their real details",
+   "sub": "name, reviews, photos, towns",
+   "focus": 3,
+   "vo": "Step one. Pull their real details. Business name, reviews, job photos and the towns they serve, all from their Google profile."
+  },
+  {
+   "k": "step",
+   "n": "02",
+   "title": "Lead with proof",
+   "sub": "their own reviews up top",
+   "focus": 2,
+   "vo": "Step two. Put their best reviews right near the top, so they see their customers' words on the page."
+  },
+  {
+   "k": "step",
+   "n": "03",
+   "title": "One clear button",
+   "sub": "call or estimate, nothing else",
+   "focus": 1,
+   "vo": "Step three. One clear button. Call for a free estimate. Build it fast with whatever tools you like. It takes an afternoon."
+  },
+  {
+   "k": "dm",
+   "app": "Instagram DM",
+   "from": "Rivera Landscaping",
+   "lines": [
+    "Hey, I rebuilt your homepage as a mockup.",
+    "Your reviews are up top now.",
+    "Want the link? No charge to look."
+   ],
+   "vo": "Then message them. I rebuilt your homepage as a mockup, with your reviews up top. Want the link? No charge to look."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "a portfolio",
+    "sub": "other people's businesses"
+   },
+   "b": {
+    "label": "a demo of theirs",
+    "sub": "they picture it live"
+   },
+   "vo": "A portfolio asks them to imagine. A demo of their own site lets them picture it live, with their name on it.",
+   "note": "Why it works"
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "cold DM pack?",
+   "sub": "the demo DM + 4 follow-ups",
+   "keyword": "DM",
+   "vo": "Want the full DM pack, with the demo message and four follow ups? Comment DM and I'll send it."
+  }
+ ],
+ "dur": [
+  5.72,
+  5.04,
+  8.38,
+  8.45,
+  6.13,
+  7.87,
+  7.43,
+  6.61,
+  5.7
+ ]
+}

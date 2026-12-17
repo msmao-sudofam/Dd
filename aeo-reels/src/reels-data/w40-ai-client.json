@@ -1,0 +1,215 @@
+{
+ "id": "w40-ai-client",
+ "title": "When the client says they'll use AI",
+ "tag": "OBJECTIONS",
+ "keyword": "SITE",
+ "caption": "Your client can build a site with AI in ten minutes. That was never the hard part. Sell the thinking that makes it ring. Comment SITE and I'll send my free homepage checklist.",
+ "beats": [
+  {
+   "k": "quote",
+   "who": "The client says",
+   "text": "“I'm just going to build my own site with AI.”",
+   "sub": [
+    {
+     "t": "Good. Let them.",
+     "style": "serif"
+    }
+   ],
+   "vo": "A client tells you, I'm just going to build my own website with AI. Most designers panic. Don't."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "AI can build a site",
+       "style": "muted"
+      },
+      {
+       "t": "in ten minutes.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "That was never",
+       "style": "muted"
+      },
+      {
+       "t": "the hard part.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "AI really can build a site in ten minutes. That's true. But building it was never the hard part.",
+   "prop": {
+    "p": "slider",
+    "left": "Building",
+    "right": "Calls",
+    "to": 0.9,
+    "from": 0.1
+   },
+   "note": "What most designers fear"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The hard part is",
+       "style": "muted"
+      }
+     ],
+     "size": 60
+    },
+    {
+     "parts": [
+      {
+       "t": "getting it to ring.",
+       "style": "hl"
+      }
+     ],
+     "size": 96
+    }
+   ],
+   "vo": "The hard part is making that site turn visitors into phone calls. And AI doesn't know their customers, their town, or why people pick them.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Visitor",
+     "Click",
+     "Call"
+    ]
+   },
+   "note": "The real job"
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Don't argue.",
+     "style": "muted"
+    },
+    {
+     "t": "Ask this:",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“Totally. Can I ask one thing?”",
+     "right": true
+    },
+    {
+     "who": "You",
+     "text": "“When someone lands on it, what should they do first?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“Uh… call us, I guess?”"
+    }
+   ],
+   "vo": "So don't argue. Say, totally, can I ask one thing? When someone lands on it, what should they do first? Most owners have never thought about it."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "What AI won't decide"
+    }
+   ],
+   "items": [
+    "Which service goes first",
+    "Where the call button sits",
+    "Which reviews to show",
+    "What to tell Google"
+   ],
+   "vo": "Then name what the AI won't decide. Which service goes first. Where the call button sits. Which reviews to show. And what to tell Google so locals find it."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "a site that exists",
+    "sub": "made by AI in minutes"
+   },
+   "b": {
+    "label": "a site that books jobs",
+    "sub": "made with you"
+   },
+   "vo": "A site that exists is cheap now. A site that books jobs still isn't."
+  },
+  {
+   "k": "strike",
+   "pre": "You're not competing with",
+   "struck": "a chatbot.",
+   "post": [
+    {
+     "t": "You're selling"
+    },
+    {
+     "t": "the thinking.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You're not competing with a chatbot. You're selling the thinking behind the page."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Use AI to build.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Charge for",
+       "style": "muted"
+      },
+      {
+       "t": "the strategy.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "So use AI yourself. Build faster, and charge for the part they can't type into a prompt. That's why a site can still cost three thousand dollars.",
+   "prop": {
+    "p": "tag",
+    "text": "$3,000",
+    "sub": "the thinking"
+   },
+   "note": "What to charge for"
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "homepage checklist?",
+   "sub": "what AI leaves off the page",
+   "keyword": "SITE",
+   "vo": "Want my free homepage checklist? Comment site and I'll send it over."
+  }
+ ],
+ "dur": [
+  5.94,
+  6.08,
+  7.96,
+  9.38,
+  10.51,
+  4.13,
+  4.2,
+  7.75,
+  3.61
+ ]
+}

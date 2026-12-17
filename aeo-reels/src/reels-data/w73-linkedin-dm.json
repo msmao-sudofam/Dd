@@ -1,0 +1,208 @@
+{
+ "id": "w73-linkedin-dm",
+ "title": "The LinkedIn DM I'd send a local owner",
+ "tag": "COLD OUTREACH",
+ "keyword": "DM",
+ "caption": "The best first LinkedIn message doesn't pitch. It asks one question that makes the owner check their own site. Swap the search phrase for any niche. Comment DM for the full pack.",
+ "beats": [
+  {
+   "k": "dm",
+   "app": "LinkedIn",
+   "from": "Carla · owner, Shore Law Group",
+   "lines": [
+    "Hi Carla, quick question.",
+    "When someone searches 'divorce lawyer' near you,",
+    "do they land on a page that makes them call?"
+   ],
+   "vo": "This is the LinkedIn message I'd send a local law firm owner. Short, specific, and all about her.",
+   "note": "The message"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No intro.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "No pitch.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "One question.",
+       "style": "pill"
+      }
+     ]
+    }
+   ],
+   "vo": "Notice what's missing. No intro about me. No pitch. Just one question she can answer in her head.",
+   "prop": {
+    "p": "person",
+    "label": "Law firm owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "It makes her",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "check.",
+       "style": "hl"
+      }
+     ],
+     "size": 110
+    }
+   ],
+   "vo": "The real goal is to make her pull out her phone and check her own site.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Carla",
+     "text": "“Not sure. Why?”"
+    },
+    {
+     "who": "You",
+     "text": "“I searched it. You're third, but there's no call button.”",
+     "right": true
+    },
+    {
+     "who": "Carla",
+     "text": "“Oh. Can you show me?”"
+    }
+   ],
+   "vo": "If she replies, not sure, why? You say, I searched it. You show up third, but there's no call button. Now she wants to see.",
+   "note": "If she replies"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Why it"
+    },
+    {
+     "t": "works",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Her name, her city",
+    "Her exact service",
+    "A question, not a claim",
+    "Nothing to click yet"
+   ],
+   "vo": "Why it works. Her name and her city. Her exact service. A question, not a claim. And no link to click yet.",
+   "note": "Why it works"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "a pitch",
+    "sub": "she defends her site"
+   },
+   "b": {
+    "label": "a question",
+    "sub": "she checks her site"
+   },
+   "vo": "A pitch makes her defend her site. A question makes her go check it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Swap the search",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "“emergency plumber”",
+       "style": "serif"
+      }
+     ],
+     "size": 64
+    },
+    {
+     "parts": [
+      {
+       "t": "“dentist near me”",
+       "style": "serif"
+      }
+     ],
+     "size": 64
+    }
+   ],
+   "vo": "Swap the search phrase for any niche. Emergency plumber. Dentist near me. Hair salon open Sunday.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Plumber",
+     "Dentist",
+     "Hair salon"
+    ]
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "The first message doesn't",
+   "struck": "sell.",
+   "post": [
+    {
+     "t": "It gets them to"
+    },
+    {
+     "t": "look.",
+     "style": "hl"
+    }
+   ],
+   "vo": "The first message doesn't sell anything. It just gets them to look."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "cold DM pack?",
+   "sub": "LinkedIn, Instagram and email",
+   "keyword": "DM",
+   "vo": "Want the full pack for LinkedIn, Instagram and email? Comment DM."
+  }
+ ],
+ "dur": [
+  6.04,
+  7.05,
+  3.73,
+  8.61,
+  8.35,
+  3.49,
+  6.62,
+  3.58,
+  3.82
+ ]
+}

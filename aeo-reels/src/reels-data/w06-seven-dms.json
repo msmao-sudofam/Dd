@@ -1,0 +1,212 @@
+{
+ "id": "w06-seven-dms",
+ "title": "7 DMs. The one that gets the reply",
+ "tag": "COLD OUTREACH",
+ "keyword": "DM",
+ "caption": "Most cold DMs are about you: your job, your portfolio, your calendar. The one that gets answered is about something the owner lost this week.\n\nComment DM and I'll send the four-part DM written out for six niches.",
+ "beats": [
+  {
+   "k": "bignum",
+   "value": "7",
+   "label": [
+    {
+     "t": "DMs.",
+     "style": "muted"
+    },
+    {
+     "t": "The one that"
+    },
+    {
+     "t": "gets the reply.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Seven cold DMs. Here's the one that actually gets a reply, and why the other six get ignored."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The ones that"
+    },
+    {
+     "t": "die",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Hi, I'm a web designer",
+    "Your site looks outdated",
+    "Need a new website?",
+    "Check out my portfolio",
+    "Can we hop on a call?"
+   ],
+   "vo": "Here's what gets ignored. I'm a web designer. Your site looks outdated. Need a website? Check my portfolio. Can we hop on a call? They all share one mistake.",
+   "note": "What gets ignored"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every one is",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "about you.",
+       "style": "hl"
+      }
+     ],
+     "size": 104
+    }
+   ],
+   "vo": "Every one of them is about you. Your job, your portfolio, your calendar. The owner doesn't care yet.",
+   "prop": {
+    "p": "slider",
+    "left": "Me",
+    "right": "Them",
+    "to": 0.1,
+    "from": 0.1
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The one that works is about",
+       "style": "muted"
+      }
+     ],
+     "size": 58
+    },
+    {
+     "parts": [
+      {
+       "t": "something they",
+       "style": "serif"
+      },
+      {
+       "t": "lost.",
+       "style": "hl"
+      }
+     ],
+     "size": 92
+    }
+   ],
+   "vo": "The one that works is about something they lost this week. A missed call, a broken form, a bad review left unanswered.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Missed call",
+     "Broken form",
+     "Bad review"
+    ],
+    "on": 1
+   },
+   "note": "What works"
+  },
+  {
+   "k": "dm",
+   "app": "Facebook Messenger",
+   "from": "Ridge Line Roofing",
+   "lines": [
+    "Hi Dan, I searched roofer in Mesa last night.",
+    "Your site came up, but the call button doesn't work on phones.",
+    "Anyone tapping it gets nothing.",
+    "Want me to send what I'm seeing?"
+   ],
+   "vo": "Like this. Hi Dan, I searched roofer in Mesa. Your call button doesn't work on phones. Anyone tapping it gets nothing. Want me to send what I'm seeing?"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The"
+    },
+    {
+     "t": "pattern",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Their first name",
+    "What you searched",
+    "One real problem",
+    "A yes-or-no question"
+   ],
+   "numbered": true,
+   "vo": "The pattern is four parts. Their first name. What you searched. One real problem. And a question they can answer with yes."
+  },
+  {
+   "k": "strike",
+   "pre": "Don't ask for",
+   "struck": "a call.",
+   "post": [
+    {
+     "t": "Ask for"
+    },
+    {
+     "t": "a tiny yes.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Don't ask for a call in the first message. Ask for a tiny yes. The call comes two messages later."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "7 real messages",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "beat 70 copy-paste ones.",
+       "style": "muted"
+      }
+     ],
+     "size": 60
+    }
+   ],
+   "vo": "Send seven of these a day, each one specific to that business. Seven real messages beat seventy copy and paste ones.",
+   "prop": {
+    "p": "grid",
+    "n": 7,
+    "on": 7,
+    "icon": "send"
+   },
+   "note": "The daily number"
+  },
+  {
+   "k": "cta",
+   "pre": "Want the",
+   "big": "cold DM pack?",
+   "sub": "the 4-part DM for 6 niches",
+   "keyword": "DM",
+   "vo": "Want the four part DM written out for six niches? Comment DM and it's yours."
+  }
+ ],
+ "dur": [
+  5.39,
+  10.24,
+  6.6,
+  6.87,
+  9.54,
+  8.31,
+  5.89,
+  7.86,
+  5.4
+ ]
+}
