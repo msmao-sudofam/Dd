@@ -1,7 +1,7 @@
 # Comment-to-DM flow (@thewebsiteclosers)
 
 Tool: ManyChat, Instagram "Comments" trigger (free plan works). One automation per keyword, applied to **all posts and reels**.
-Link base: `https://<playbook-url>/` (set after the playbook goes live). Each keyword opens its own chapter.
+Link base: `https://websiteclosers-playbook.vercel.app/` (live Dec 17). Each keyword opens its own chapter.
 
 | Keyword (any case, also inside a longer comment) | Asset | Link |
 |---|---|---|
