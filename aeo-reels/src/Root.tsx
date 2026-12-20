@@ -20,7 +20,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="NeverSellLooksLong" component={NeverSellLooksLong} durationInFrames={LOOKS_LONG_DUR} {...v} />
     <Composition id="SearchBoxMorph" component={SearchBoxMorph} durationInFrames={MORPH_DUR} {...v} />
     {REELS.map((r) => (
-      <Composition key={r.id} id={r.id} component={ScriptReel} defaultProps={{ script: r }} durationInFrames={reelFrames(r)} {...v} />
+      <Composition key={r.id} id={r.id} component={ScriptReel} defaultProps={{ script: r }} durationInFrames={reelFrames(r)} {...v} {...((r as any).wide ? { width: 1920, height: 1080 } : {})} />
     ))}
   </>
 );

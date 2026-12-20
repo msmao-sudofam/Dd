@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lesson: Close & Keep</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@800;900&family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to lesson</a>
+<header class="bar"><div class="wrap"><a class="brand" href="/learn/" style="color:var(--muted)"><i aria-hidden="true">C&amp;K</i>All lessons</a></div></header>
+<main id="main" class="wrap" style="padding:22px 20px 60px">
+  <noscript><p class="banner">The lesson player needs JavaScript. Turn it on, or go back to <a href="/learn/">all lessons</a>.</p></noscript>
+  <article id="lesson" hidden>
+    <p class="eyebrow" id="meta"></p>
+    <h1 id="title" style="font:900 clamp(28px,6.5vw,42px)/1.08 var(--disp);letter-spacing:-.02em;margin:8px 0 16px"></h1>
+    <div class="player" id="player"></div>
+    <p class="lede" id="summary"></p>
+    <div class="donow"><p class="eyebrow">Do this now</p><p id="donow" style="margin:6px 0 0;font-weight:600"></p></div>
+    <label class="chk" style="justify-content:flex-start;gap:12px;font-weight:700"><input type="checkbox" id="done"> Mark this lesson done</label>
+    <div id="files"></div>
+    <nav class="pager" aria-label="Lessons"><a id="prev" class="ghost" href="#"></a><a id="next" class="next ghost" href="#"></a></nav>
+  </article>
+  <p id="missing" hidden>That lesson doesn't exist. <a href="/learn/">See all lessons</a>.</p>
+</main>
+<script src="progress.js"></script>
+<script src="lesson.js"></script>
+</body>
+</html>
