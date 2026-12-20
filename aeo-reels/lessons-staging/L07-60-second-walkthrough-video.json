@@ -1,0 +1,629 @@
+{
+ "id": "L07-60-second-walkthrough-video",
+ "title": "The 60-second walkthrough video",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 2",
+ "counter": "L07",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "★★★★★ 4.8 · 212 reviews",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "60 s",
+   "line": [
+    {
+     "t": "one problem,",
+     "style": "muted"
+    },
+    {
+     "t": "one fix.",
+     "style": "serif"
+    }
+   ],
+   "vo": "This lesson is a sixty second screen video for one owner. It shows them one problem and one fix. Nothing else.",
+   "note": "The walkthrough"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The four beats",
+    "A sample, start to finish",
+    "What to leave out",
+    "How to record it"
+   ],
+   "vo": "Here's the order. The four beats. A sample walkthrough from start to finish. What to leave out. Then how to record it without overthinking it.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Why a video?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "It shows you looked.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why a video? A demo link on its own is easy to ignore. A short video in your voice, about their business, shows you actually looked."
+  },
+  {
+   "k": "bignum",
+   "value": "4",
+   "label": [
+    {
+     "t": "beats,",
+     "style": "muted"
+    },
+    {
+     "t": "about 15 seconds each.",
+     "style": "serif"
+    }
+   ],
+   "vo": "The walkthrough script is in your week two worksheets. Four beats, about fifteen seconds each. Their current site or listing. The problem. The demo. The question.",
+   "note": "The script"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Where they are · the problem",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the fix · the question",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Say the four out loud. Where they are, the problem, the fix, the question. Remember those four, and you won't need to read a script.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Where",
+     "Problem",
+     "Fix",
+     "Question"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "0 to 15 seconds:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "where they are.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Beat one, the first fifteen seconds. Where they are. Hi, this is a quick one for the business. When I search the service near their town, here's what shows up.",
+   "note": "Beat 1"
+  },
+  {
+   "k": "quote",
+   "who": "Sample · beat 1",
+   "text": "Hi, this is a quick one for Ridgeline Plumbing. When I search plumber near Fontana, your 212 reviews show up.",
+   "vo": "Here's a sample for our made up plumber. Hi, this is a quick one for Ridgeline Plumbing. When I search plumber near Fontana, your two hundred twelve reviews show up."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Start with",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "something true and good.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Notice it starts with something good and true. Their reviews. It shows you looked, and it isn't an insult. An owner keeps listening when you start there."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "15 to 30 seconds:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the problem.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Beat two, fifteen to thirty seconds. The one problem, and what it costs them, in plain words. Not a list of problems. One.",
+   "note": "Beat 2"
+  },
+  {
+   "k": "quote",
+   "who": "Sample · beat 2",
+   "text": "But there's no site to tap, so people call whoever's next.",
+   "vo": "But there's no site to tap, so people call whoever's next. That's the problem and the cost, in one sentence. No jargon, no blame."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "30 to 50 seconds:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the fix.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Beat three, thirty to fifty seconds. Here's a concept of what that could look like. Then show two or three things on your demo. No more than three.",
+   "note": "Beat 3",
+   "prop": {
+    "p": "site",
+    "focus": 1,
+    "label": {
+     "n": "3",
+     "title": "The fix",
+     "sub": "two or three things"
+    }
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Sample · beat 3",
+   "text": "Call button right at the top, your towns listed, your reviews front and centre.",
+   "vo": "In the sample, call button right at the top, your towns listed, your reviews front and centre. Three things, each one tied to the problem."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "50 to 60 seconds:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the question.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Beat four, the last ten seconds. One question. Want me to send you the link? Or, want me to walk you through it on a quick call?",
+   "note": "Beat 4"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "Want me to send you the link?",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "Sure, send it."
+    }
+   ],
+   "vo": "Pick the question that fits how you reached them. A yes or no question is easy to answer. It gives the owner one small step, not a big decision."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "That's it.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "About a minute.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That's the whole thing. About a minute, start to finish. Your self-check limit is seventy five seconds, so you have a little room, not a lot."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Leave"
+    },
+    {
+     "t": "out",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "A 20-second intro about you",
+    "Your price",
+    "A tour of every section",
+    "Music"
+   ],
+   "vo": "Now what to leave out. Don't introduce yourself for twenty seconds. Don't mention price. Don't tour every section. And don't add music.",
+   "note": "What to leave out"
+  },
+  {
+   "k": "strike",
+   "pre": "Not",
+   "struck": "\"I'm a web designer with five years' experience...\"",
+   "post": [
+    {
+     "t": "Start with"
+    },
+    {
+     "t": "their business.",
+     "style": "hl"
+    }
+   ],
+   "vo": "The owner doesn't care about your background yet. They care about their business. The first words they hear should be their business name."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every section?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "One problem, one fix.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Touring every section feels thorough, but it buries the one thing that matters. If they want to see more, they'll ask. That's a good sign."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No price.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Not yet.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Price comes later, on a call, after you understand their business. In a video, a price just gives them a reason to say no before they've seen anything."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Name one",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "real problem.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your week two self-check asks for one real problem with their current site, or the missing site. It has to be something they can check themselves.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Vague",
+    "sub": "\"your site could be better\""
+   },
+   "b": {
+    "label": "Real",
+    "sub": "\"no site to tap on your listing\""
+   },
+   "vo": "Your site could be better is vague, and a bit rude. There's no site to tap on your listing is real. They can open their phone and see it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "How to record:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a phone-sized window.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now recording. Make your browser window phone sized before you start. Owners will watch this on a phone, so show the demo the way they'll see it.",
+   "note": "Recording it"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Before you"
+    },
+    {
+     "t": "hit record",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Phone-sized browser window",
+    "Their listing and your demo in tabs",
+    "A quick mic check"
+   ],
+   "vo": "Before you hit record, three things. A phone sized window. Their listing and your demo open in tabs. And a quick mic check, so your voice is clear.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Any screen recorder",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "works.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Use any screen recorder you like, Loom or something similar. What matters is the link. Share it unlisted, so only people with the link can see it.",
+   "prop": {
+    "p": "tag",
+    "text": "Loom or similar",
+    "sub": "shared unlisted"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Unlisted,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not public.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Unlisted, not public. The video uses a real business's name, so nobody else should be able to find it. Same idea as hosting demos privately, which is the next lesson.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Public",
+     "Unlisted",
+     "Private"
+    ],
+    "on": 1
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "3",
+   "label": [
+    {
+     "t": "takes,",
+     "style": "muted"
+    },
+    {
+     "t": "then stop.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Expect three takes. Stop at the third, even if it isn't perfect. Done beats perfect here.",
+   "note": "Three takes max"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Stumbled on a word?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Keep going.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If you stumble on a word, keep going. Owners aren't judging your voice. A small stumble sounds human. A perfect read can sound like an ad."
+  },
+  {
+   "k": "bignum",
+   "value": "58 s",
+   "label": [
+    {
+     "t": "take two,",
+     "style": "muted"
+    },
+    {
+     "t": "example time.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Here's an example. Take two, fifty eight seconds on the timer. Under the limit, one problem, one fix, one question. That one ships."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Watch it back",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "once.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Watch it back once before you send. Check their name is right, the demo loads, and you end on the question. Then send it and move on."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Self-check"
+    },
+    {
+     "t": "walkthrough",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "75 seconds or less",
+    "Names one real problem",
+    "Shows 2 to 3 things on the demo",
+    "Ends with one question"
+   ],
+   "vo": "Here's your self-check for the walkthrough. Seventy five seconds or less. One real problem. Two or three things on the demo. One question at the end."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Pick one of your three demos",
+    "Fill in the walkthrough script",
+    "Record it, three takes maximum"
+   ],
+   "vo": "Do this now. Pick one of your three demos. Fill in the four beats on the walkthrough script. Then record one walkthrough. Three takes maximum.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ]
+}
