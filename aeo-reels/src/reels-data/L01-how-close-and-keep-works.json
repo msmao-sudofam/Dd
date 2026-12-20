@@ -27,28 +27,28 @@
      "style": "serif"
     }
    ],
-   "vo": "Welcome to Close and Keep. This first lesson is short. It shows you where everything lives, how each week runs, and how to send in work so it gets reviewed fast.",
+   "vo": "Welcome to Close and Keep. This first lesson shows you where everything lives, how to move through the weeks, and the one sheet you fill in today.",
    "note": "Welcome"
   },
   {
    "k": "list",
    "title": [
     {
-     "t": "In the next"
+     "t": "In this"
     },
     {
-     "t": "six minutes",
+     "t": "lesson",
      "style": "serif"
     }
    ],
    "items": [
     "Where everything lives",
-    "The weekly rhythm",
-    "How to submit work",
-    "How reviews come back",
+    "A pace that works",
+    "Do the step, tick it",
+    "Check your own work",
     "Your starting sheet"
    ],
-   "vo": "Here is the plan for the next six minutes. Where things live, the weekly rhythm, how to submit, how reviews come back, and the one sheet you fill in today.",
+   "vo": "Here is the plan. Where things live, a pace that works, the step at the end of every lesson, how to check your own work, and your starting sheet.",
    "numbered": true
   },
   {
@@ -57,7 +57,7 @@
     {
      "parts": [
       {
-       "t": "Every week has",
+       "t": "Start on",
        "style": "muted"
       }
      ]
@@ -65,35 +65,110 @@
     {
      "parts": [
       {
-       "t": "the same shape.",
+       "t": "the course home.",
        "style": "hl"
       }
      ]
     }
    ],
-   "vo": "Every week has the same shape. A few short lessons, one assignment, one thing you keep, and a review of that assignment from us.",
-   "note": "The weekly rhythm",
+   "vo": "Everything starts on the course home. It lists all thirty lessons, week by week, with a progress bar at the top that counts the lessons you've finished.",
+   "note": "Where everything lives",
+   "prop": {
+    "p": "tag",
+    "text": "0 of 30 lessons done",
+    "sub": "course home"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Tap a lesson.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "It opens its own page.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Tap any lesson to open its page. The video plays at the top. Under it, you'll find the do this now step and a box to mark the lesson done."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Worksheets for"
+    },
+    {
+     "t": "each week",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Week 0: Starting sheet",
+    "Week 1: Niche scorecard",
+    "Week 1: Market sheet",
+    "Week 1: Offer one-pager"
+   ],
+   "vo": "Under every week sits its worksheet list. Week zero has one, the starting sheet. Week one has three, a niche scorecard, a market sheet and an offer one pager."
+  },
+  {
+   "k": "bignum",
+   "value": "1",
+   "label": [
+    {
+     "t": "week of lessons",
+     "style": "muted"
+    },
+    {
+     "t": "each week.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Now the pace. We suggest one week of lessons each week. Eight weeks, plus this short kickoff.",
+   "note": "Suggested pace",
    "prop": {
     "p": "flow",
     "steps": [
-     "Lessons",
-     "Assignment",
-     "Keep",
-     "Review"
+     "Week 0",
+     "Weeks 1 to 8"
     ]
    }
   },
   {
+   "k": "bignum",
+   "value": "6 hrs",
+   "label": [
+    {
+     "t": "a week,",
+     "style": "muted"
+    },
+    {
+     "t": "about.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Plan on about six hours a week for that pace. The lessons are short. Most of the time goes into the worksheets and the real work."
+  },
+  {
    "k": "versus",
    "a": {
-    "label": "Watch twice",
-    "sub": "feels busy, changes little"
+    "label": "Fixed schedule",
+    "sub": "not how this works"
    },
    "b": {
-    "label": "Watch once, then do",
-    "sub": "where the learning happens"
+    "label": "Your own pace",
+    "sub": "slower is fine"
    },
-   "vo": "You don't need to watch everything twice. Watch each lesson once, then do the step at the end. Doing the step is where the learning happens."
+   "vo": "That's a suggestion, not a rule. Less time this month? Stretch one week into two. Just don't skip steps to catch up."
   },
   {
    "k": "words",
@@ -115,7 +190,8 @@
      ]
     }
    ],
-   "vo": "Every lesson ends with a do this now step. It is small on purpose. You should be able to pause the video, do it, and come back.",
+   "vo": "Every lesson ends with a do this now step. It's small on purpose. You should be able to pause the video, do it, and come back.",
+   "note": "Do this now",
    "prop": {
     "p": "tag",
     "text": "Do this now",
@@ -123,53 +199,16 @@
    }
   },
   {
-   "k": "strike",
-   "pre": "Don't",
-   "struck": "binge the lessons.",
-   "post": [
-    {
-     "t": "Do the"
-    },
-    {
-     "t": "step.",
-     "style": "hl"
-    }
-   ],
-   "vo": "So please don't binge five lessons in a row and plan to catch up later. One lesson, one step, then the next lesson."
-  },
-  {
-   "k": "bignum",
-   "value": "16",
-   "label": [
-    {
-     "t": "live calls,",
-     "style": "muted"
-    },
-    {
-     "t": "already on the calendar.",
-     "style": "serif"
-    }
-   ],
-   "vo": "Now the calendar. All sixteen live calls are already on it, from week one to week eight. You can plan your weeks around them today.",
-   "note": "Live calls",
-   "prop": {
-    "p": "grid",
-    "n": 16,
-    "on": 16,
-    "icon": "person"
-   }
-  },
-  {
    "k": "versus",
    "a": {
-    "label": "Call A",
-    "sub": "Q&A on the lessons"
+    "label": "Watch twice",
+    "sub": "feels busy, changes little"
    },
    "b": {
-    "label": "Call B",
-    "sub": "hot seat on real work"
+    "label": "Watch once, then do",
+    "sub": "where the learning happens"
    },
-   "vo": "There are two calls each week. Call A is questions and answers on that week's lessons. Call B is the hot seat."
+   "vo": "You don't need to watch everything twice. Watch each lesson once, then do the step. Doing the step is where the learning happens."
   },
   {
    "k": "words",
@@ -177,7 +216,7 @@
     {
      "parts": [
       {
-       "t": "Hot seat:",
+       "t": "Step done?",
        "style": "muted"
       }
      ]
@@ -185,206 +224,21 @@
     {
      "parts": [
       {
-       "t": "your real work,",
-       "style": "hl"
-      },
-      {
-       "t": "live.",
-       "style": "serif"
-      }
-     ]
-    }
-   ],
-   "vo": "On the hot seat, we work on two or three members' real stuff, live. Your offer, your demo, your messages. Everyone learns from watching that.",
-   "prop": {
-    "p": "people",
-    "a": "Member",
-    "b": "Host"
-   }
-  },
-  {
-   "k": "quote",
-   "who": "If a call moves",
-   "text": "It moves inside the same week. The calendar changes first.",
-   "vo": "If a call ever has to move, it moves inside the same week, and the calendar changes first. So check the calendar, not your memory."
-  },
-  {
-   "k": "list",
-   "title": [
-    {
-     "t": "Can't make it"
-    },
-    {
-     "t": "live?",
-     "style": "serif"
-    }
-   ],
-   "items": [
-    "Every call is recorded",
-    "The replay goes up the same day",
-    "Watch it before the next call"
-   ],
-   "vo": "Can't make a call live? Every call is recorded, and the replay goes up in the classroom the same day. Watch it before the next call.",
-   "note": "Missed a call"
-  },
-  {
-   "k": "words",
-   "lines": [
-    {
-     "parts": [
-      {
-       "t": "Submit as a post in",
-       "style": "muted"
-      }
-     ]
-    },
-    {
-     "parts": [
-      {
-       "t": "that week's thread.",
+       "t": "Tick the box.",
        "style": "hl"
       }
      ]
     }
    ],
-   "vo": "Now, how to submit. Every assignment goes in as a post in that week's thread. Not a direct message, not an email. A post in the thread.",
-   "note": "How to submit",
+   "vo": "When the step is done, tick the mark this lesson done box. The bar on the course home moves and points you to your next lesson.",
    "prop": {
-    "p": "tag",
-    "text": "Week 1 thread"
+    "p": "flow",
+    "steps": [
+     "Watch",
+     "Do",
+     "Tick"
+    ]
    }
-  },
-  {
-   "k": "dm",
-   "app": "Skool",
-   "from": "Your post",
-   "lines": [
-    "Week 1 · Offer + price page · [your name]",
-    "Links: scorecard · market sheet · one-pager",
-    "Look hardest at: my price page"
-   ],
-   "vo": "Title it like this. The week number, the name of the assignment, then your name. That way a reviewer can find it in seconds."
-  },
-  {
-   "k": "list",
-   "title": [
-    {
-     "t": "Inside"
-    },
-    {
-     "t": "the post",
-     "style": "serif"
-    }
-   ],
-   "items": [
-    "Your links, first",
-    "One line: what to check hardest"
-   ],
-   "vo": "Inside the post, put your links first. Then one line saying what you want us to look at hardest. That line makes your review far more useful.",
-   "numbered": true
-  },
-  {
-   "k": "words",
-   "lines": [
-    {
-     "parts": [
-      {
-       "t": "Specific ask,",
-       "style": "muted"
-      }
-     ]
-    },
-    {
-     "parts": [
-      {
-       "t": "specific review.",
-       "style": "hl"
-      }
-     ]
-    }
-   ],
-   "vo": "A specific ask gets a specific review. Write something like, look hardest at my price page, I'm not sure the middle tier makes sense.",
-   "prop": {
-    "p": "arrow"
-   }
-  },
-  {
-   "k": "versus",
-   "a": {
-    "label": "Short video",
-    "sub": "we walk through it on screen"
-   },
-   "b": {
-    "label": "Written notes",
-    "sub": "point by point"
-   },
-   "vo": "Reviews come back one of two ways. A short video where we walk through your work on screen, or written notes, point by point.",
-   "note": "How reviews work"
-  },
-  {
-   "k": "price",
-   "tiers": [
-    {
-     "name": "Group",
-     "price": "3 / week",
-     "items": [
-      "up to 3 reviews a week",
-      "back in 2 business days"
-     ]
-    },
-    {
-     "name": "Done-with-you",
-     "price": "6 / week",
-     "items": [
-      "up to 6 reviews a week",
-      "back in 1 business day"
-     ],
-     "pick": true
-    }
-   ],
-   "vo": "How fast depends on your tier. Group gets up to three reviews a week, back in two business days. Done with you gets up to six, back in one."
-  },
-  {
-   "k": "words",
-   "lines": [
-    {
-     "parts": [
-      {
-       "t": "A review on",
-       "style": "muted"
-      }
-     ]
-    },
-    {
-     "parts": [
-      {
-       "t": "Ridgeline Plumbing",
-       "style": "hl"
-      },
-      {
-       "t": "(concept)",
-       "style": "muted"
-      }
-     ]
-    }
-   ],
-   "vo": "Here is what a review looks like, on a made up demo called Ridgeline Plumbing. We point at the exact spot, say what to change, and why.",
-   "prop": {
-    "p": "site",
-    "label": {
-     "n": "1",
-     "title": "Call button",
-     "sub": "move it up"
-    }
-   }
-  },
-  {
-   "k": "step",
-   "n": "01",
-   "title": "Call button to the top",
-   "sub": "example review note",
-   "focus": 1,
-   "vo": "Each note is one change you can make today. For example, the call button is hidden low on a phone, so move it to the very top."
   },
   {
    "k": "list",
@@ -393,21 +247,21 @@
      "t": "Every week has a"
     },
     {
-     "t": "pass/fail list",
+     "t": "self-check list",
      "style": "serif"
     }
    ],
    "items": [
-    "Published in advance",
-    "Check your own work first",
-    "Then send it"
+    "Short yes or no lines",
+    "Check your own work",
+    "Fix anything that fails"
    ],
-   "vo": "Each week also has a pass or fail checklist. We publish it ahead of time, so you can check your own work before you send it.",
-   "note": "The checklist"
+   "vo": "Each week also comes with a self-check checklist of short yes or no lines. When the week's work is done, go down the list yourself.",
+   "note": "Check your own work"
   },
   {
    "k": "strike",
-   "pre": "A fail is not",
+   "pre": "A no is not",
    "struck": "a grade.",
    "post": [
     {
@@ -418,38 +272,7 @@
      "style": "hl"
     }
    ],
-   "vo": "A fail is never a grade. It just means fix these items, then send it again. That loop is how your work gets better each week."
-  },
-  {
-   "k": "words",
-   "lines": [
-    {
-     "parts": [
-      {
-       "t": "Check it",
-       "style": "muted"
-      }
-     ]
-    },
-    {
-     "parts": [
-      {
-       "t": "before you send it.",
-       "style": "hl"
-      }
-     ]
-    }
-   ],
-   "vo": "So before you post, open the checklist and tick every line yourself. Then the review can spend its time on the hard parts, not the basics.",
-   "prop": {
-    "p": "flow",
-    "steps": [
-     "Do",
-     "Check",
-     "Submit",
-     "Fix"
-    ]
-   }
+   "vo": "A no on that list is never a grade. It just tells you what to fix. Fix it, check again, then move on to the next week."
   },
   {
    "k": "quote",
@@ -463,7 +286,7 @@
     {
      "parts": [
       {
-       "t": "Last thing:",
+       "t": "Now:",
        "style": "muted"
       }
      ]
@@ -477,7 +300,7 @@
      ]
     }
    ],
-   "vo": "Last thing. This is your starting sheet. It is the one thing you fill in this week, and it is what you post in the week zero thread.",
+   "vo": "Now your starting sheet. It's in the week zero worksheet list, and it's the one thing you fill in this week.",
    "note": "Your starting sheet",
    "prop": {
     "p": "tag",
@@ -545,35 +368,13 @@
      ]
     }
    ],
-   "vo": "If a field is empty for you, write none yet. That counts as filled in. Zeros are an honest place to start, and honest is what we need."
+   "vo": "If a field is empty for you, write none yet. That counts as filled in. Zeros are an honest place to start."
   },
   {
    "k": "quote",
    "who": "Be exact",
    "text": "Write your offer sentence the way you'd say it today.",
-   "vo": "For the offer sentence, write your real one, exactly as you'd say it today. Not a new one you polish for the sheet. We work on it in week one."
-  },
-  {
-   "k": "bignum",
-   "value": "6+",
-   "label": [
-    {
-     "t": "hours a week",
-     "style": "muted"
-    },
-    {
-     "t": "for eight weeks.",
-     "style": "serif"
-    }
-   ],
-   "vo": "For hours, be honest about what you can give for eight weeks. The program is built around six or more hours a week.",
-   "prop": {
-    "p": "slider",
-    "left": "3 hrs",
-    "right": "6+ hrs",
-    "from": 0.2,
-    "to": 0.8
-   }
+   "vo": "For the offer sentence, write your real one, exactly as you'd say it today. Not a polished new one. You'll work on it in week one."
   },
   {
    "k": "words",
@@ -581,7 +382,7 @@
     {
      "parts": [
       {
-       "t": "Only 3 to 5 hours?",
+       "t": "Fewer hours?",
        "style": "muted"
       }
      ]
@@ -589,25 +390,32 @@
     {
      "parts": [
       {
-       "t": "Ask for the lighter plan.",
+       "t": "Write the real number.",
        "style": "hl"
       }
      ]
     }
    ],
-   "vo": "If you only have three to five hours, say so. Your reviewer will reply with a lighter plan, like halving the send targets in week three."
+   "vo": "For hours, write what you can really give each week. If it's less than six, that's fine. Plan to spread each week over two.",
+   "prop": {
+    "p": "slider",
+    "left": "1 week",
+    "right": "2 weeks",
+    "from": 0.2,
+    "to": 0.8
+   }
   },
   {
    "k": "versus",
    "a": {
     "label": "Your numbers",
-    "sub": "seen by reviewers only"
+    "sub": "for your eyes only"
    },
    "b": {
     "label": "Week 8",
     "sub": "compare your system"
    },
-   "vo": "Nobody sees your numbers except reviewers. In week eight you compare your system to this sheet. Your system, not your bank account. We never compare income.",
+   "vo": "This sheet is for you. Nobody else sees it. In week eight, you compare your system to this sheet. Your system, not your bank account.",
    "note": "Why it matters"
   },
   {
@@ -623,24 +431,41 @@
      "style": "hl"
     }
    ],
-   "vo": "So this is not a scorecard. It is a snapshot of your system today, so you can see what you built by the end."
+   "vo": "So this is not a scorecard. It's a snapshot of your system today, so you can see what you built by the end."
   },
   {
-   "k": "list",
-   "title": [
+   "k": "words",
+   "lines": [
     {
-     "t": "Also"
+     "parts": [
+      {
+       "t": "Lost access?",
+       "style": "muted"
+      }
+     ]
     },
     {
-     "t": "this week",
-     "style": "serif"
+     "parts": [
+      {
+       "t": "DM your receipt email.",
+       "style": "hl"
+      }
+     ]
     }
    ],
-   "items": [
-    "Set a profile photo or initials",
-    "Post one intro line"
-   ],
-   "vo": "Two small things while you're in there. Set a profile photo or your initials, and post one intro line so the group knows you've arrived."
+   "vo": "If you ever lose access, or switch devices, DM the website closers account with the email on your receipt. We'll send you a new access link.",
+   "note": "Getting help",
+   "prop": {
+    "p": "tag",
+    "text": "@thewebsiteclosers",
+    "sub": "access problems only"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "That DM is for",
+   "text": "Access problems only. Everything else is in the lessons.",
+   "vo": "That DM is for access problems only. This course doesn't include feedback on your work. The lessons, worksheets and checklists have what you need."
   },
   {
    "k": "list",
@@ -654,13 +479,41 @@
     }
    ],
    "items": [
-    "Make a copy of the starting sheet",
+    "Open the starting sheet",
+    "Make your own copy",
     "Fill in all nine fields",
-    "Post it in the Week 0 thread by Sunday night"
+    "Tick L01 as done"
    ],
-   "vo": "Do this now. Make a copy of the starting sheet, fill in all nine fields, and post it in the week zero thread by Sunday night.",
+   "vo": "Do this now. Open the starting sheet, make your own copy, and fill in all nine fields. Then tick this lesson done and start lesson two.",
    "numbered": true,
    "note": "Do this now"
   }
+ ],
+ "dur": [
+  7.6,
+  7.7,
+  7.96,
+  7.22,
+  8.53,
+  4.88,
+  6.79,
+  6.14,
+  6.36,
+  6.77,
+  6.59,
+  6.8,
+  6.03,
+  7.67,
+  5.53,
+  8.26,
+  8.81,
+  5.5,
+  6.8,
+  6.52,
+  7.02,
+  5.43,
+  7.55,
+  7.81,
+  7.24
  ]
 }
