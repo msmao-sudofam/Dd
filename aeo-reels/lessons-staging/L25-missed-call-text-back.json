@@ -206,7 +206,8 @@
     "label": "Bad",
     "sub": "\"10% off if you book today!\""
    },
-   "vo": "How can we help is about their call. Ten percent off if you book today is a promotion. They didn't ask for a promotion, and the rules for those are different."
+   "vo": "How can we help is about their call. Ten percent off if you book today is a promotion. They didn't ask for a promotion, and the rules for those are different.",
+   "win": "a"
   },
   {
    "k": "words",

@@ -737,7 +737,8 @@
     "A discount to save the call",
     "Pressure after a clear no"
    ],
-   "vo": "No fake urgency. No discount just to save the call. And no pressure after a clear no. Each one trades your reputation for a little short term hope."
+   "vo": "No fake urgency. No discount just to save the call. And no pressure after a clear no. Each one trades your reputation for a little short term hope.",
+   "bad": true
   },
   {
    "k": "strike",

@@ -533,7 +533,8 @@
     "label": "Errors",
     "sub": "fix and test again"
    },
-   "vo": "It either passes or shows errors. If it passes, you're done. If it shows errors, fix them and test again. Don't move on with errors showing."
+   "vo": "It either passes or shows errors. If it passes, you're done. If it shows errors, fix them and test again. Don't move on with errors showing.",
+   "win": "a"
   },
   {
    "k": "words",
@@ -589,7 +590,8 @@
     "label": "Their decision",
     "sub": "what Google or an AI shows"
    },
-   "vo": "Same line as your price page. You control the work. The page is readable, tested and accurate. What Google or an AI does with it is their decision."
+   "vo": "Same line as your price page. You control the work. The page is readable, tested and accurate. What Google or an AI does with it is their decision.",
+   "win": "a"
   },
   {
    "k": "words",
@@ -631,7 +633,8 @@
     "Awards",
     "Years in business"
    ],
-   "vo": "Never invent reviews. Never make up prices. No awards they didn't win. And no serving since nineteen ninety eight unless it's on their listing."
+   "vo": "Never invent reviews. Never make up prices. No awards they didn't win. And no serving since nineteen ninety eight unless it's on their listing.",
+   "bad": true
   },
   {
    "k": "words",

@@ -440,7 +440,8 @@
     "Use a quote they didn't approve",
     "Suggest others will get the same"
    ],
-   "vo": "Don't pick only the best week. Don't bury a big claim under small print. Don't use a quote they didn't approve. And don't suggest the next client will get the same."
+   "vo": "Don't pick only the best week. Don't bury a big claim under small print. Don't use a quote they didn't approve. And don't suggest the next client will get the same.",
+   "bad": true
   },
   {
    "k": "words",

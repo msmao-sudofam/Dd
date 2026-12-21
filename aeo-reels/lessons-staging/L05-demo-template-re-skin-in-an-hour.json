@@ -542,7 +542,8 @@
     "Rewriting whole sections",
     "Fiddling with design"
    ],
-   "vo": "The usual slowdowns are hunting for facts while you build, rewriting whole sections, and fiddling with design. The sheet fixes the first. More grey fixes the other two."
+   "vo": "The usual slowdowns are hunting for facts while you build, rewriting whole sections, and fiddling with design. The sheet fixes the first. More grey fixes the other two.",
+   "bad": true
   },
   {
    "k": "words",

@@ -14,9 +14,9 @@ export type Beat = { vo: string; prop?: Prop; note?: string } & (
   | { k: "chat"; intro?: Part[]; msgs: Msg[] }
   | { k: "stat"; title: string; rows: { label: string; value: string; bad?: boolean }[] }
   | { k: "step"; n: string; title: string; sub: string; focus: number }
-  | { k: "list"; title: Part[]; items: string[]; numbered?: boolean }
+  | { k: "list"; title: Part[]; items: string[]; numbered?: boolean; bad?: boolean }
   | { k: "strike"; pre: string; struck: string; post: Part[] }
-  | { k: "versus"; top?: string; a: { label: string; sub: string }; b: { label: string; sub: string } }
+  | { k: "versus"; top?: string; a: { label: string; sub: string }; b: { label: string; sub: string }; win?: "a" }
   | { k: "price"; tiers: { name: string; price: string; items: string[]; pick?: boolean }[] }
   | { k: "dm"; app?: string; from: string; lines: string[] }
   | { k: "bignum"; value: string; label: Part[] }
@@ -137,7 +137,7 @@ const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = 
             {b.items.map((it, i) => (
               <Rise key={i} delay={at(f0, len, i + 1, b.items.length + 1)}>
                 <Card style={{ padding: "26px 34px", display: "flex", gap: 24, alignItems: "center" }}>
-                  <div style={{ width: 64, height: 64, flex: "none", borderRadius: 64, background: b.numbered ? C.ink : C.citrus, color: b.numbered ? C.citrus : C.ink, display: "grid", placeItems: "center", fontFamily: mono, fontWeight: 700, fontSize: 30 }}>{b.numbered ? String(i + 1).padStart(2, "0") : "✓"}</div>
+                  <div style={{ width: 64, height: 64, flex: "none", borderRadius: 64, background: b.bad ? C.red : b.numbered ? C.ink : C.citrus, color: b.bad ? "#fff" : b.numbered ? C.citrus : C.ink, display: "grid", placeItems: "center", fontFamily: mono, fontWeight: 700, fontSize: 30 }}>{b.numbered ? String(i + 1).padStart(2, "0") : b.bad ? "✕" : "✓"}</div>
                   <div style={{ fontFamily: sans, fontWeight: 700, fontSize: 44, color: C.ink, lineHeight: 1.15 }}>{it}</div>
                 </Card>
               </Rise>
@@ -163,12 +163,12 @@ const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = 
       );
     }
     case "versus": {
-      const row = (x: { label: string; sub: string }, i: number) => (
+      const row = (x: { label: string; sub: string }, i: number) => { const on = i === (b.win === "a" ? 0 : 1); return (
         <Rise key={i} delay={at(f0, len, i, 2)} style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 16 }}>
-          <div style={{ fontFamily: sans, fontWeight: 800, fontSize: 62, padding: "14px 42px", borderRadius: 999, background: i ? C.ink : C.card, color: i ? "#fff" : C.ink, border: i ? "none" : `2px solid ${C.line}`, textAlign: "center" }}>{x.label}</div>
-          <div style={{ fontFamily: serif, fontStyle: "italic", fontSize: 54, color: i ? C.ink : C.muted, background: i ? C.citrus : "none", padding: "0 12px", borderRadius: 8, textAlign: "center" }}>{x.sub}</div>
+          <div style={{ fontFamily: sans, fontWeight: 800, fontSize: 62, padding: "14px 42px", borderRadius: 999, background: on ? C.ink : C.card, color: on ? "#fff" : C.ink, border: on ? "none" : `2px solid ${C.line}`, textAlign: "center" }}>{x.label}</div>
+          <div style={{ fontFamily: serif, fontStyle: "italic", fontSize: 54, color: on ? C.ink : C.muted, background: on ? C.citrus : "none", padding: "0 12px", borderRadius: 8, textAlign: "center" }}>{x.sub}</div>
         </Rise>
-      );
+      ); };
       return (
         <Center>
           {b.top && <Words delay={f0 + 2} size={52} parts={[{ t: b.top, style: "muted" }]} />}

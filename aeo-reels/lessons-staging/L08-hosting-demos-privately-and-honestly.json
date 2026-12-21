@@ -87,7 +87,8 @@
     "label": "Public lookalike",
     "sub": "customers get confused"
    },
-   "vo": "A private pitch is shown to one owner. A public lookalike confuses their customers. Same page, very different thing. The four rules keep yours on the right side."
+   "vo": "A private pitch is shown to one owner. A public lookalike confuses their customers. Same page, very different thing. The four rules keep yours on the right side.",
+   "win": "a"
   },
   {
    "k": "words",
@@ -207,7 +208,8 @@
     "Your sitemap",
     "Your portfolio page"
    ],
-   "vo": "So never link a demo from your own site, your sitemap or your portfolio page. Demos with a real business's name stay out of your public work entirely."
+   "vo": "So never link a demo from your own site, your sitemap or your portfolio page. Demos with a real business's name stay out of your public work entirely.",
+   "bad": true
   },
   {
    "k": "words",

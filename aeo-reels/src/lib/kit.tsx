@@ -203,16 +203,16 @@ export const Center: React.FC<{ children: React.ReactNode; top?: number }> = ({ 
   );
 };
 
-/** 16:9 lessons: shrinks a stack that is too tall so it stays above the bottom label (y 70 to 870). */
+/** 16:9 lessons: shrinks a stack that is too tall so it stays above the bottom label and below the week tag (y 175 to 870). */
 const WideFit: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const ref = React.useRef<HTMLDivElement>(null);
   const [scale, setScale] = React.useState(1);
   React.useLayoutEffect(() => {
-    const next = Math.min(1, 800 / (ref.current?.offsetHeight || 1));
+    const next = Math.min(1, 695 / (ref.current?.offsetHeight || 1));
     if (Math.abs(next - scale) > 0.001) setScale(next);
   });
   return (
-    <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", top: 70, height: 800 }}>
+    <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", top: 175, height: 695 }}>
       <div ref={ref} style={{ flex: "none", width: 1760, display: "flex", flexDirection: "column", alignItems: "center", gap: 40, transform: `scale(${scale})` }}>{children}</div>
     </AbsoluteFill>
   );

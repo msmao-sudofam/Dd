@@ -315,7 +315,8 @@
     "Music"
    ],
    "vo": "Now what to leave out. Don't introduce yourself for twenty seconds. Don't mention price. Don't tour every section. And don't add music.",
-   "note": "What to leave out"
+   "note": "What to leave out",
+   "bad": true
   },
   {
    "k": "strike",

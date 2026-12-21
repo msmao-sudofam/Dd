@@ -429,7 +429,8 @@
     "label": "Don't say",
     "sub": "\"This will pay for itself in a month.\""
    },
-   "vo": "Say, does that math feel right to you? Don't say, this will pay for itself in a month. One invites them in. The other is a promise you can't keep."
+   "vo": "Say, does that math feel right to you? Don't say, this will pay for itself in a month. One invites them in. The other is a promise you can't keep.",
+   "win": "a"
   },
   {
    "k": "words",

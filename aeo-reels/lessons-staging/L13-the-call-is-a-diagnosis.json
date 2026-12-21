@@ -91,7 +91,8 @@
     "label": "A salesman",
     "sub": "reads the brochure"
    },
-   "vo": "You want more blue than orange. Think of a doctor asking questions before writing anything down. Not a salesman reading a brochure."
+   "vo": "You want more blue than orange. Think of a doctor asking questions before writing anything down. Not a salesman reading a brochure.",
+   "win": "a"
   },
   {
    "k": "words",
@@ -410,7 +411,8 @@
     "label": "No consent",
     "sub": "can cost you a lot"
    },
-   "vo": "A lost recording costs you nothing. A recording without consent can cost you a lot. That's an easy trade."
+   "vo": "A lost recording costs you nothing. A recording without consent can cost you a lot. That's an easy trade.",
+   "win": "a"
   },
   {
    "k": "words",
@@ -576,7 +578,8 @@
     "Describing features",
     "Saying 'basically' three times"
    ],
-   "vo": "Explaining your process before they ask. Describing features. Saying basically three times in a row. Each one means the call has turned into your talk."
+   "vo": "Explaining your process before they ask. Describing features. Saying basically three times in a row. Each one means the call has turned into your talk.",
+   "bad": true
   },
   {
    "k": "words",
@@ -652,7 +655,8 @@
     "label": "Useless",
     "sub": "\"It went OK\""
    },
-   "vo": "Timestamps matter. Around minute nine I lost them is useful, because you can go back and listen. It went okay tells you nothing."
+   "vo": "Timestamps matter. Around minute nine I lost them is useful, because you can go back and listen. It went okay tells you nothing.",
+   "win": "a"
   },
   {
    "k": "words",

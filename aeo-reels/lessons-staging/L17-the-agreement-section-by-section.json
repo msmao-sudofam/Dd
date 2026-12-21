@@ -275,7 +275,8 @@
     "label": "Not one round",
     "sub": "14 texts over 9 days"
    },
-   "vo": "Without it, a round can turn into fourteen texts over nine days. With it, you can say, send me the full list and I'll do it all together."
+   "vo": "Without it, a round can turn into fourteen texts over nine days. With it, you can say, send me the full list and I'll do it all together.",
+   "win": "a"
   },
   {
    "k": "words",

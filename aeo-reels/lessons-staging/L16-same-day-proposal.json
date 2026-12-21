@@ -449,7 +449,8 @@
     "Promised revenue",
     "Promised AI mentions"
    ],
-   "vo": "Four things never go in. No promised rankings. No promised calls. No promised revenue. And no promise that an AI tool will mention them. You promise the work."
+   "vo": "Four things never go in. No promised rankings. No promised calls. No promised revenue. And no promise that an AI tool will mention them. You promise the work.",
+   "bad": true
   },
   {
    "k": "words",

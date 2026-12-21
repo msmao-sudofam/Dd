@@ -527,7 +527,8 @@
     "Pays for itself"
    ],
    "vo": "Now the most important part. Some lines never go on this page. Page one on Google. Guaranteed calls. Ranked in AI answers. Pays for itself.",
-   "note": "Never promise"
+   "note": "Never promise",
+   "bad": true
   },
   {
    "k": "words",
@@ -565,7 +566,8 @@
     "label": "You can't promise",
     "sub": "what Google or an AI does"
    },
-   "vo": "Here's the line. You can promise what you deliver and what you'll report. You can't promise what Google does, or what an AI does."
+   "vo": "Here's the line. You can promise what you deliver and what you'll report. You can't promise what Google does, or what an AI does.",
+   "win": "a"
   },
   {
    "k": "strike",
