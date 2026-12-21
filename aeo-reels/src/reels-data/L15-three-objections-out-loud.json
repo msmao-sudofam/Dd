@@ -1,0 +1,890 @@
+{
+ "id": "L15-three-objections-out-loud",
+ "title": "Your three objections, out loud",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 4",
+ "counter": "L15",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "★★★★★ 4.8 · 212 reviews",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "3",
+   "line": [
+    {
+     "t": "objections,",
+     "style": "muted"
+    },
+    {
+     "t": "said out loud.",
+     "style": "serif"
+    }
+   ],
+   "vo": "In one niche, the same three objections come up again and again. This lesson helps you find yours, write your own replies, and practise them until they sound like you.",
+   "note": "Your three"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Finding your three",
+    "The reply shape",
+    "Saying it out loud",
+    "Role-play practice",
+    "What you never do"
+   ],
+   "vo": "Here's the order. Finding your three. The shape every reply follows. Practising out loud. Role plays with a partner. And what you never do, even under pressure.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The free playbook",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "has 14.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The free playbook chapter called call lists fourteen objections with replies. You won't hear all fourteen. You'll hear the same three, over and over.",
+   "prop": {
+    "p": "tag",
+    "text": "Free playbook",
+    "sub": "call · objections"
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "14 → 3",
+   "label": [
+    {
+     "t": "objections that matter",
+     "style": "muted"
+    },
+    {
+     "t": "in your niche.",
+     "style": "serif"
+    }
+   ],
+   "vo": "So you don't need fourteen replies memorised. You need three, in your own words, ready to say without thinking. That's the job this week.",
+   "note": "Finding your three"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your first clue:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "last week's replies.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your first clue is the replies you logged last week. Open your tracker and filter the reply column to nurture and drop."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Exact words"
+    },
+    {
+     "t": "fictional",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "\"We already have a guy.\"",
+    "\"We get most work from referrals.\"",
+    "\"Too expensive.\"",
+    "\"We've got a guy for that.\""
+   ],
+   "vo": "Read the exact words. Group the ones that say the same thing in different ways. We already have a guy, and we've got a guy for that, are the same objection."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Most common",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is objection one.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Count each group. Whatever shows up most is objection one. Second most is two. Third is three. Write them down in their exact words."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Not enough replies yet?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Start from patterns.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Not enough replies yet? That's normal this early. Start from common patterns for your niche, then swap in real ones as they come in.",
+   "prop": {
+    "p": "tag",
+    "text": "Common patterns",
+    "sub": "check against your replies"
+   }
+  },
+  {
+   "k": "stat",
+   "title": "COMMON PATTERNS · CHECK AGAINST YOUR OWN REPLIES",
+   "rows": [
+    {
+     "label": "Trades",
+     "value": "We already have a guy"
+    },
+    {
+     "label": "Trades",
+     "value": "Referrals are enough"
+    },
+    {
+     "label": "Dental",
+     "value": "Our marketing company handles it"
+    },
+    {
+     "label": "Salons",
+     "value": "All our clients come from Instagram"
+    }
+   ],
+   "vo": "Trades often say, we already have a guy, or referrals are enough. Dental offices say, our marketing company handles it. Salons say, all our clients come from Instagram."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Patterns are",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a starting point.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "These are patterns, not facts about your market. Your own replies always win. Tick on your objection sheet where yours came from, so you know what to replace."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every reply",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "has the same shape.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the replies. Every reply you write follows the same three step shape. Once you know it, you can handle objections you've never heard before.",
+   "note": "The reply shape"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The"
+    },
+    {
+     "t": "shape",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Agree with what's true",
+    "Ask one question",
+    "Answer in two sentences"
+   ],
+   "vo": "Agree with what's true. Ask one question. Then answer in two sentences or less. In that order, every time.",
+   "numbered": true
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "We already have a guy."
+    },
+    {
+     "who": "You",
+     "text": "Good, it's worth having someone. When did he last change anything on the site?",
+     "right": true
+    }
+   ],
+   "vo": "Here's an example. We already have a guy. Good, it's worth having someone. When did he last change anything on the site? Agree first, then ask."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Agree first.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "It lowers the guard.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Agreeing first matters. The owner expects you to argue. When you agree with what's true, they relax, and they'll actually answer your question."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then listen",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "to the answer.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then listen to the answer. It tells you what to say next. He updated it last week is very different from he hasn't touched it in years."
+  },
+  {
+   "k": "quote",
+   "who": "Then answer short",
+   "text": "Got it. I'm not asking you to switch. I'd just show you what I found, and you can pass it to him if you like.",
+   "vo": "Then answer short. Got it. I'm not asking you to switch. I'd just show you what I found, and you can pass it to him if you like."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Two sentences,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "max.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Two sentences. Not a speech about why you're better than their guy. The shorter the answer, the more confident it sounds."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "argue.",
+   "post": [
+    {
+     "t": "Agree, ask,"
+    },
+    {
+     "t": "answer short.",
+     "style": "hl"
+    }
+   ],
+   "vo": "And never argue. You can't argue someone into trusting you. Agree, ask, answer short. That's the whole method."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Ask before",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you answer.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your week four self-check asks for at least one objection handled with a question before an answer. That question is the step people skip under pressure.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Write all three",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "on the objection sheet.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Write all three on the objection sheet in your week four worksheets. For each one, their exact words, your agree line, your question and your answer.",
+   "prop": {
+    "p": "tag",
+    "text": "Objection sheet",
+    "sub": "week four worksheets"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "One block"
+    },
+    {
+     "t": "on the sheet",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Their exact words",
+    "Agree: ____",
+    "Ask: ____?",
+    "Answer: 2 sentences max",
+    "Said out loud 10 times?"
+   ],
+   "vo": "Each block has the same lines. Their exact words. Agree. Ask. Answer. And a box that asks if you've said it out loud ten times."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Plus one line",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "for a clear no.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "At the bottom there's one more line. What you'll say if it's a clear no after one question. Write that too, so you're never caught without it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Written replies",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "sound stiff.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the part most people skip. Written replies sound stiff. They look fine on paper, then come out of your mouth like a script.",
+   "note": "Out loud"
+  },
+  {
+   "k": "bignum",
+   "value": "10×",
+   "label": [
+    {
+     "t": "out loud,",
+     "style": "muted"
+    },
+    {
+     "t": "each reply.",
+     "style": "serif"
+    }
+   ],
+   "vo": "So say each reply out loud ten times this week. In the car, in the shower, on a walk. Ten times each, three replies."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Change any word",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you'd never say.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "As you say it, change any word you'd never say in real life. If a phrase trips you up twice, it's the wrong phrase. Rewrite it until it flows."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Record yourself",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "once each.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then record yourself saying each one once. Your phone's voice memo app is fine. Listen back. Does it sound like you talking to an owner at their truck?",
+   "prop": {
+    "p": "tag",
+    "text": "Voice memo",
+    "sub": "your phone is fine"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Read",
+    "sub": "sounds like a script"
+   },
+   "b": {
+    "label": "Practised",
+    "sub": "sounds like you"
+   },
+   "vo": "A reply you read sounds like a script, and owners can hear it. A practised reply sounds like you. That difference is what the ten times are for."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then practise",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "with a partner.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then practise with a partner. The same partner from your role play calls. A friend or family member who'll play the owner.",
+   "note": "Role-plays",
+   "prop": {
+    "p": "people",
+    "a": "You",
+    "b": "Partner"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They use",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a brief card.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your partner uses one of the role play brief cards in your week four worksheets. Each card is a made up owner, with a business, numbers and a mood."
+  },
+  {
+   "k": "stat",
+   "title": "CARD A · FICTIONAL",
+   "rows": [
+    {
+     "label": "Owner",
+     "value": "Dana Ruiz, Ridgeline Plumbing"
+    },
+    {
+     "label": "Business",
+     "value": "4 trucks, 212 reviews, no site"
+    },
+    {
+     "label": "Mood",
+     "value": "Busy, a bit sceptical"
+    },
+    {
+     "label": "Objection",
+     "value": "Picks one, keeps it secret"
+    }
+   ],
+   "vo": "Here's card A. Dana Ruiz, the made up owner of Ridgeline Plumbing. Four trucks, two hundred twelve reviews, no site. Busy, and a bit sceptical."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One objection,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "kept secret.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here's the important part. Your partner picks one objection from the card and throws it at you, without telling you which. You don't get to prepare."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "That's the practice",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "that sticks.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That's the practice that sticks. A surprise objection, answered with the shape. Agree, ask, answer short. After a few rounds, it stops feeling like a test."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Other"
+    },
+    {
+     "t": "cards",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Card B · Copper Fern Dental, office manager",
+    "Card C · Bell & Daughter Roofing, owner"
+   ],
+   "vo": "There are other cards too. An office manager at a made up dental practice who has to run it by the dentist. And a made up roofer who's focused on price."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Now the",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "never list.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the never list. These are the moves that feel tempting when a call is slipping. Don't use any of them.",
+   "note": "What you never do"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "What you"
+    },
+    {
+     "t": "never do",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Fake urgency",
+    "A discount to save the call",
+    "Pressure after a clear no"
+   ],
+   "vo": "No fake urgency. No discount just to save the call. And no pressure after a clear no. Each one trades your reputation for a little short term hope.",
+   "bad": true
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "\"Price goes up Friday.\"",
+   "post": [
+    {
+     "t": "Unless"
+    },
+    {
+     "t": "it really does.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Price goes up Friday is fake urgency, unless it's really true. If it's not true, don't say it. Owners have heard every version of it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A discount says",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the price was wrong.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "A discount to save the call tells the owner your first price wasn't real. If the price is right, hold it. If it's wrong, fix your price page, not the call."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A clear no?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Thank them. End well.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If the answer is a clear no after one question, thank them and end it well. Use the line you wrote at the bottom of your objection sheet."
+  },
+  {
+   "k": "quote",
+   "who": "Remember",
+   "text": "A good no keeps the door open for next year.",
+   "vo": "A good no keeps the door open for next year. Businesses change, people move on, plans shift. The owner will remember how you left."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Self-check"
+    },
+    {
+     "t": "objections",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "3 objections, each in your own words",
+    "Each with one follow-up question",
+    "At least one handled with a question first"
+   ],
+   "vo": "Your week four self-check asks for three objections, each in your own words, each with one follow up question. And at least one handled with a question first."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Write your three objections on the objection sheet",
+    "Write a reply for each",
+    "Record yourself saying each reply once"
+   ],
+   "vo": "Do this now. Write your three objections on the objection sheet, with a reply for each. Then record yourself saying each reply once.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.91,
+  8.7,
+  8.12,
+  7.18,
+  6.46,
+  8.13,
+  7.27,
+  6.87,
+  9.39,
+  8.3,
+  7.72,
+  5.6,
+  7.73,
+  7.63,
+  6.88,
+  6.66,
+  6.44,
+  5.74,
+  8.34,
+  7.83,
+  6.72,
+  7.36,
+  6.7,
+  6.06,
+  7.28,
+  8.07,
+  7.49,
+  6.32,
+  7.67,
+  7.65,
+  8.02,
+  8.32,
+  7.97,
+  5.3,
+  7.92,
+  7.15,
+  8.02,
+  7.09,
+  6.96,
+  8.43,
+  7.01
+ ]
+}

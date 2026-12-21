@@ -1,0 +1,770 @@
+{
+ "id": "L05-demo-template-re-skin-in-an-hour",
+ "title": "One demo template you can re-skin in under an hour",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 2",
+ "counter": "L05",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "★★★★★ 4.8 · 212 reviews",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "< 1 hr",
+   "line": [
+    {
+     "t": "per new demo.",
+     "style": "muted"
+    },
+    {
+     "t": "Not a weekend.",
+     "style": "serif"
+    }
+   ],
+   "vo": "By the end of this lesson, a new demo takes you about an hour, not a weekend. The trick is one template, split into parts you never touch and parts you swap.",
+   "note": "One template"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Fixed parts and swap parts",
+    "The re-skin sheet",
+    "Swapping in order",
+    "Timing your third"
+   ],
+   "vo": "Here's the order. Fixed parts and swap parts. The re-skin sheet you fill in before building. Swapping in the same order every time. Then timing yourself.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "This week:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one template,",
+       "style": "hl"
+      },
+      {
+       "t": "three demos.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "This week you build one template for your niche, then use it for three real businesses from your market sheet. The template is what makes that possible.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Template",
+     "Demo 1",
+     "Demo 2",
+     "Demo 3"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Start from",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one finished demo.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Start with one finished demo. Here it's a made up business called Ridgeline Plumbing in Fontana, shown on a phone. We'll turn it into a template.",
+   "prop": {
+    "p": "site"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Grey is fixed.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Yellow is the swap.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now colour every part of the page. Grey for parts that stay the same for every business. Yellow for parts that change. Two colours, that's all.",
+   "note": "Grey and yellow"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Grey:"
+    },
+    {
+     "t": "set once",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Layout",
+    "Navigation",
+    "Section order",
+    "FAQ structure"
+   ],
+   "vo": "Grey is the layout, the navigation, the order of sections and the structure of the FAQ. You set those once for the whole niche, then stop thinking about them."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Yellow:"
+    },
+    {
+     "t": "the swap list",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Name and logo",
+    "Colours",
+    "Phone",
+    "Towns",
+    "Services",
+    "Photos",
+    "Reviews"
+   ],
+   "vo": "Yellow is the swap list. Name, logo, colours, phone number, towns, services, photos and reviews. These change every time, because they belong to that business."
+  },
+  {
+   "k": "bignum",
+   "value": "~12",
+   "label": [
+    {
+     "t": "swaps.",
+     "style": "muted"
+    },
+    {
+     "t": "Nothing else.",
+     "style": "serif"
+    }
+   ],
+   "vo": "A good template has about a dozen swaps and nothing else. If you find yourself rewriting whole sections for each business, too much of the page is yellow.",
+   "note": "The swap list"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Too much yellow",
+    "sub": "every demo is a rebuild"
+   },
+   "b": {
+    "label": "Mostly grey",
+    "sub": "every demo is a re-skin"
+   },
+   "vo": "Too much yellow and every demo turns into a rebuild. Mostly grey and every demo is a quick re-skin. You want the second one."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Why grey works:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one niche, same basics.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Grey works because businesses in one niche need the same basics. Every plumber needs a call button, their towns and their services. Only the details change."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Facts first.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Builder second.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Before you touch the builder, fill in the re-skin sheet. It's in your week two worksheets. The build goes fast when every fact is ready before you start.",
+   "note": "The re-skin sheet"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The re-skin"
+    },
+    {
+     "t": "sheet",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Exact name and phone",
+    "Exact address and hours",
+    "Towns served",
+    "Top 3 services, in their words",
+    "Colours and 3 photo picks"
+   ],
+   "vo": "It asks for the exact name, phone, address and hours. The towns they serve. Their top three services, in their own words. Their colours, and three photo picks."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every fact",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "from their public info.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Every fact comes from the business's public Google listing, their site or their social pages. You're not guessing. You're copying what they already show the world.",
+   "prop": {
+    "p": "tag",
+    "text": "Listing · site · social",
+    "sub": "public sources only"
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "15 min",
+   "label": [
+    {
+     "t": "to fill the sheet,",
+     "style": "muted"
+    },
+    {
+     "t": "example time.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Filling the sheet takes about fifteen minutes once you know where to look. That's an example time. Your first one might take longer, and that's normal."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Also on"
+    },
+    {
+     "t": "the sheet",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Real customer questions from reviews",
+    "Facts you could NOT verify",
+    "The one problem you'll mention"
+   ],
+   "vo": "Three more boxes matter. Real customer questions you found in their reviews. Facts you couldn't verify. And the one problem you'll mention when you reach out."
+  },
+  {
+   "k": "strike",
+   "pre": "Can't verify it?",
+   "struck": "Guess.",
+   "post": [
+    {
+     "t": "Leave a"
+    },
+    {
+     "t": "placeholder.",
+     "style": "hl"
+    }
+   ],
+   "vo": "If you can't verify a fact, don't guess it. Write it in the could not verify box and leave a placeholder on the demo. More on that in the next lesson."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Now the build.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Start the timer.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the build. Start a timer. Duplicate the template and rename it. In this example, a second made up business, Hollis Creek Plumbing in Rialto.",
+   "note": "Swap in order",
+   "prop": {
+    "p": "tag",
+    "text": "Hollis Creek Plumbing",
+    "sub": "Rialto · fictional"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Swap order"
+    },
+    {
+     "t": "example",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Name",
+    "Logo text",
+    "Colours",
+    "Phone",
+    "Services",
+    "Towns",
+    "Photos",
+    "Reviews"
+   ],
+   "vo": "Then swap in the same order every time. Name, logo text, colours, phone, services, towns, photos, reviews. Write your order down and never change it.",
+   "numbered": true
+  },
+  {
+   "k": "quote",
+   "who": "Why order matters",
+   "text": "You won't miss the phone number if it's always step four.",
+   "vo": "Order matters more than speed. You won't miss the phone number if it's always step four. Mistakes happen when you jump around."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Colours from",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "their sign or truck.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "For colours, use what the business already uses. Their sign, their truck, their logo. A demo in their own colours feels like theirs from the first second."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No logo file?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Use the name in text.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If there's no public logo, don't make one up. Use the business name in clean text. It looks fine, and you're not inventing their brand."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Photos:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "their public photos only.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Photos come from their public photos only, or clearly generic stock. Never an AI image shown as their real work or their real staff."
+  },
+  {
+   "k": "bignum",
+   "value": "41:00",
+   "label": [
+    {
+     "t": "example time",
+     "style": "muted"
+    },
+    {
+     "t": "for one re-skin.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Here's the stopwatch at forty one minutes, demo done. That's an example time, not a target you'll hit on day one.",
+   "note": "Example time"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your first one",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "will take longer.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your first re-skin will take longer. You're still learning where everything is. By your third, you should be near an hour."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Still slow by the third?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Make more of it grey.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If you're still well over an hour by the third, the template has too many custom parts. Don't try to work faster. Make more of the page grey."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Common"
+    },
+    {
+     "t": "slowdowns",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Hunting for facts mid-build",
+    "Rewriting whole sections",
+    "Fiddling with design"
+   ],
+   "vo": "The usual slowdowns are hunting for facts while you build, rewriting whole sections, and fiddling with design. The sheet fixes the first. More grey fixes the other two.",
+   "bad": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Time your third.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Write it down.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Time your third re-skin and write the number down. That's on your week two self-check. Sixty minutes or less, or a short list of what slowed you down.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "stat",
+   "title": "RE-SKIN TIMES · EXAMPLE",
+   "rows": [
+    {
+     "label": "Demo 1",
+     "value": "95 min"
+    },
+    {
+     "label": "Demo 2",
+     "value": "70 min"
+    },
+    {
+     "label": "Demo 3",
+     "value": "52 min"
+    }
+   ],
+   "vo": "Here's how that can look, with example times. Ninety five minutes, then seventy, then fifty two. Each one faster, because the template did more of the work."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Build with"
+    },
+    {
+     "t": "anything",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Hand-coded",
+    "WordPress",
+    "Webflow",
+    "Framer",
+    "An AI builder"
+   ],
+   "vo": "Use whatever you build with. Hand coded, WordPress, Webflow, Framer, or an AI builder. The method is the same. Grey parts, yellow parts, a sheet, an order.",
+   "note": "Your tools"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Duplicate.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Never edit the master.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One habit helps in every tool. Keep the template as a master copy and always duplicate it. Never build a demo on top of the master itself."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "A demo",
+    "sub": "a sales tool"
+   },
+   "b": {
+    "label": "A client build",
+    "sub": "the real thing, after a yes"
+   },
+   "vo": "Remember what a demo is. It's a sales tool, not a client build. Even if someone else builds client sites for you later, you still make your own demos."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Good enough",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "to start a conversation.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "So a demo only needs to be good enough to start a conversation. It doesn't need every page. It needs the first screens an owner sees on a phone."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Check it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "on a phone.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When you finish a demo, open it on your phone, not your laptop. Owners will see it on a phone. That's where it has to look right.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Week two self-check,"
+    },
+    {
+     "t": "in part",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "3 demos, each a business on your sheet",
+    "Third re-skin timed",
+    "60 minutes or less, or what slowed you"
+   ],
+   "vo": "Here are the lines from your week two self-check that this lesson covers. Three demos from your market sheet. Your third re-skin timed. An hour or less, or the reasons."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Open your demo, or plan a blank page",
+    "Colour it grey and yellow",
+    "Write your swap list"
+   ],
+   "vo": "Do this now. Take your current demo, or a blank page plan if you don't have one yet. Colour it grey and yellow. Then write your swap list, in order.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.22,
+  8.21,
+  8.0,
+  7.96,
+  7.5,
+  8.41,
+  8.42,
+  8.34,
+  6.7,
+  8.62,
+  8.03,
+  8.51,
+  8.56,
+  8.11,
+  8.66,
+  7.97,
+  7.78,
+  8.03,
+  6.57,
+  8.36,
+  7.04,
+  7.15,
+  5.91,
+  6.41,
+  7.36,
+  9.14,
+  7.97,
+  8.42,
+  8.21,
+  7.32,
+  7.71,
+  7.44,
+  6.52,
+  9.09,
+  7.88
+ ]
+}

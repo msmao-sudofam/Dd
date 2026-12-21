@@ -1,0 +1,814 @@
+{
+ "id": "L13-the-call-is-a-diagnosis",
+ "title": "The call is a diagnosis (and how to record it legally)",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 4",
+ "counter": "L13",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "★★★★★ 4.8 · 212 reviews",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "ASK.",
+   "line": [
+    {
+     "t": "Don't pitch.",
+     "style": "muted"
+    },
+    {
+     "t": "Diagnose.",
+     "style": "serif"
+    }
+   ],
+   "vo": "A good sales call is a diagnosis. The owner talks most, and you ask questions. This lesson is the shape of that call, plus the consent step that starts every recording.",
+   "note": "The call"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "What a good call looks like",
+    "The call map",
+    "Consent to record",
+    "Finding the gap",
+    "Talking too much",
+    "Your self-review"
+   ],
+   "vo": "Here's the order. What a good call looks like. The call map. How to record legally. Finding the gap. Signs you're talking too much. And your self review.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "From above,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the owner fills most of it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Picture a twenty two minute role play from above. Two colours. Blue is the owner talking. Orange is you. In a good call, blue takes up most of it.",
+   "prop": {
+    "p": "slider",
+    "left": "You talk",
+    "right": "Owner talks",
+    "from": 0.5,
+    "to": 0.72
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "A doctor",
+    "sub": "asks questions first"
+   },
+   "b": {
+    "label": "A salesman",
+    "sub": "reads the brochure"
+   },
+   "vo": "You want more blue than orange. Think of a doctor asking questions before writing anything down. Not a salesman reading a brochure.",
+   "win": "a"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They talk more.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "You learn more.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Every minute they talk, you learn what's actually going on. Every minute you talk, you're guessing. Questions find the real problem. Guesses don't."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The script",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is in the free playbook.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The call script and the question list are in the free playbook chapter called call. Use them as written. What you get here is the timing.",
+   "note": "The call map",
+   "prop": {
+    "p": "tag",
+    "text": "Free playbook",
+    "sub": "call"
+   }
+  },
+  {
+   "k": "stat",
+   "title": "CALL MAP · ABOUT 20 MINUTES",
+   "rows": [
+    {
+     "label": "Open",
+     "value": "1 min"
+    },
+    {
+     "label": "Their business",
+     "value": "5 to 8 min"
+    },
+    {
+     "label": "The gap",
+     "value": "3 to 5 min"
+    },
+    {
+     "label": "The math",
+     "value": "3 min"
+    },
+    {
+     "label": "The fix + price",
+     "value": "3 min"
+    },
+    {
+     "label": "Next step",
+     "value": "1 min"
+    }
+   ],
+   "vo": "Here's the map. Open, one minute. Their business, five to eight. The gap, three to five. The math, three. The fix and price, three. Next step, one."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Their business",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is the biggest part.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Look where the time goes. Their business is the biggest part of the call. You don't show a solution until you understand what's going on."
+  },
+  {
+   "k": "bignum",
+   "value": "5+",
+   "label": [
+    {
+     "t": "open questions",
+     "style": "muted"
+    },
+    {
+     "t": "before any solution.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Aim for at least five open questions before you show anything. Open means they can't answer with yes or no. Your week four self-check asks for that."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Closed",
+    "sub": "\"Do you get calls from Google?\""
+   },
+   "b": {
+    "label": "Open",
+    "sub": "\"How do people find you now?\""
+   },
+   "vo": "Do you get calls from Google gets a yes or a no. How do people find you now gets a story. Stories are where the gap shows up."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Running long?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Check the map.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Keep the map next to you. If you're ten minutes in and still on small talk, you're running long. Move to their business."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Now:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "recording, legally.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now recording. You'll record practice calls, and real calls if you have them, so you can review yourself afterwards. But recording has rules.",
+   "note": "Consent to record"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Laws differ",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "by state and country.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Recording laws differ by state and country. Some states require everyone on the call to agree before you record. You won't always know which rules apply."
+  },
+  {
+   "k": "quote",
+   "who": "One rule, everywhere",
+   "text": "Ask everyone, every time, and get the yes on the recording itself.",
+   "vo": "So use one rule everywhere. Ask everyone, every time, and get the yes on the recording itself. Then you never have to wonder."
+  },
+  {
+   "k": "quote",
+   "who": "The consent line",
+   "text": "Mind if I record this so I can take notes properly? It stays with me.",
+   "vo": "Here's the line. Mind if I record this so I can take notes properly? It stays with me. Then wait. Don't start talking business until you hear a yes."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Wait",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "for the yes.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "A clear yes from every person on the call. Not a shrug, not silence. If you can't hear a yes on the tape, you don't have one.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "✓"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your tool shows a notice?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Ask out loud anyway.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Some tools, like Zoom, show a recording notice. Ask out loud anyway. A pop up isn't the same as a person saying yes.",
+   "prop": {
+    "p": "tag",
+    "text": "Recording notice",
+    "sub": "not enough on its own"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "On the phone?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Same rule.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "On a phone call, the same rule applies. Ask before you record, get the yes, then start."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They said no?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Take notes by hand.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If anyone says no, don't record. Take notes by hand. Say no problem, and mean it. Then run the call just as well."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "No recording",
+    "sub": "costs you nothing"
+   },
+   "b": {
+    "label": "No consent",
+    "sub": "can cost you a lot"
+   },
+   "vo": "A lost recording costs you nothing. A recording without consent can cost you a lot. That's an easy trade.",
+   "win": "a"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Real recordings",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "stay with you.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If you record a real call, it stays with you. It's for your own review. Don't post it, don't share it, and delete it when you're done with it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Role-plays too.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Build the habit.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Ask for consent at the start of role plays too, even with a friend. When the line is a habit, you'll never forget it on a real call."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Now the moment",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "that matters.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the moment that matters most in the whole call. Here's a short role play with a made up plumber.",
+   "note": "Finding the gap"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "Walk me through what happens when someone needs a water heater replaced. How do they find you?",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "Mostly word of mouth. Some from Google. Honestly I don't know."
+    }
+   ],
+   "vo": "Walk me through what happens when someone needs a water heater replaced. How do they find you? Mostly word of mouth. Some from Google. Honestly, I don't know."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "\"I don't know\"",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is the gap.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Honestly, I don't know. That's the gap. The owner can't see where their customers come from. And that's something you can help with."
+  },
+  {
+   "k": "strike",
+   "pre": "Don't",
+   "struck": "pounce.",
+   "post": [
+    {
+     "t": "Ask"
+    },
+    {
+     "t": "one more question.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Don't pounce. Don't start pitching websites and tracking. Ask one more question first, and let them keep thinking out loud."
+  },
+  {
+   "k": "quote",
+   "who": "One more",
+   "text": "If you had to guess, how many calls a week come from Google?",
+   "vo": "Like this. If you had to guess, how many calls a week come from Google? Now they're putting a number on their own gap. That beats any pitch."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Talking too much?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Here are the signs.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the signs you're talking too much. You'll spot them fast once you know them, especially on a recording.",
+   "note": "Talking too much"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The"
+    },
+    {
+     "t": "signs",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Explaining your process before they ask",
+    "Describing features",
+    "Saying 'basically' three times"
+   ],
+   "vo": "Explaining your process before they ask. Describing features. Saying basically three times in a row. Each one means the call has turned into your talk.",
+   "bad": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Caught yourself?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Stop and ask.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When you catch yourself explaining, stop, even mid sentence, and ask a question. It feels awkward the first time. Then it becomes a habit."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "After every call:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the self-review sheet.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "After every call, real or practice, fill in the call recording self review sheet. It's in your week four worksheets. Do it within the hour.",
+   "note": "Your self-review"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The sheet"
+    },
+    {
+     "t": "asks",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "When consent happened on tape",
+    "First time you described a solution",
+    "Your talk split, rough guess",
+    "Where you lost them, and why"
+   ],
+   "vo": "It asks when consent happened on the tape. When you first described a solution. Your rough talk split. And where you lost them, with a timestamp."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Useful",
+    "sub": "\"Around minute 9 I lost them\""
+   },
+   "b": {
+    "label": "Useless",
+    "sub": "\"It went OK\""
+   },
+   "vo": "Timestamps matter. Around minute nine I lost them is useful, because you can go back and listen. It went okay tells you nothing.",
+   "win": "a"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "First solution:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "later than 8:00 is good.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One line asks when you first described a solution. Later than minute eight is good. Earlier usually means you rushed past their business."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Practise with",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a partner.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "This week, you'll run two role play calls with a partner. A friend, a family member, anyone willing to play the owner for about twenty minutes.",
+   "note": "Role-plays",
+   "prop": {
+    "p": "people",
+    "a": "You",
+    "b": "Partner"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They play",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a made-up owner.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "They use one of the role play brief cards in your week four worksheets. Each card is a made up owner, with numbers and a mood. More on those in lesson fifteen."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Week four self-check,"
+    },
+    {
+     "t": "in part",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Consent asked and given on tape",
+    "5+ open questions first",
+    "The owner talks more than you",
+    "Ends with a dated next step"
+   ],
+   "vo": "Here's part of your week four self-check. Consent asked and given on tape. Five open questions first. The owner talks more than you. A dated next step at the end.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Ask a partner for two role-play calls",
+    "Book both this week",
+    "Add the consent line to your call notes"
+   ],
+   "vo": "Do this now. Book your two role play calls with your partner this week. Then write the consent line at the top of your call notes, so it's there every time.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  9.07,
+  8.28,
+  7.78,
+  7.03,
+  7.88,
+  7.31,
+  7.66,
+  7.04,
+  7.86,
+  6.33,
+  6.28,
+  7.59,
+  8.21,
+  6.55,
+  7.84,
+  6.37,
+  6.26,
+  4.48,
+  5.85,
+  5.39,
+  7.14,
+  6.67,
+  5.28,
+  8.34,
+  6.79,
+  6.5,
+  7.18,
+  5.5,
+  8.19,
+  7.31,
+  7.48,
+  7.75,
+  6.93,
+  7.22,
+  7.51,
+  8.16,
+  8.76,
+  8.02
+ ]
+}

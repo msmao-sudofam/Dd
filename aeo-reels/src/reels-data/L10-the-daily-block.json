@@ -1,0 +1,673 @@
+{
+ "id": "L10-the-daily-block",
+ "title": "The daily block",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 3",
+ "counter": "L10",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "★★★★★ 4.8 · 212 reviews",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "60-90",
+   "line": [
+    {
+     "t": "minutes a day,",
+     "style": "muted"
+    },
+    {
+     "t": "in a fixed order.",
+     "style": "serif"
+    }
+   ],
+   "vo": "This lesson fits your whole pipeline into sixty to ninety minutes a day. Sends, follow ups and calls, done in the same order every time.",
+   "note": "The daily block"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Book the block",
+    "The order inside it",
+    "What one send takes",
+    "The weekly math",
+    "The daily tracker",
+    "Phone hours"
+   ],
+   "vo": "Here's the order. Booking the block. The order inside it. How long one good message takes. The weekly math. Your daily tracker. And phone hours.",
+   "numbered": true
+  },
+  {
+   "k": "quote",
+   "who": "The truth",
+   "text": "Outreach that happens when I have time doesn't happen.",
+   "vo": "Here's the truth about outreach. If it happens when you have time, it doesn't happen. Something else always fills the time."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Book a block.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Same time, every day.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "So book a block on your calendar. A recurring one. Same time each day, at least four days a week. Treat it like a client meeting.",
+   "note": "Book the block"
+  },
+  {
+   "k": "stat",
+   "title": "CALENDAR · EXAMPLE",
+   "rows": [
+    {
+     "label": "Block",
+     "value": "Pipeline"
+    },
+    {
+     "label": "Time",
+     "value": "8:00 to 9:15"
+    },
+    {
+     "label": "Repeats",
+     "value": "Mon to Fri"
+    },
+    {
+     "label": "Length",
+     "value": "75 min"
+    }
+   ],
+   "vo": "Here's an example. A block called pipeline, eight to nine fifteen in the morning, Monday to Friday. Seventy five minutes. Yours can be any time that fits."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Pick a time",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you can keep.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Pick a time you can actually keep. Early morning, lunch, after work. Look at the hours you wrote on your starting sheet. Honest beats ambitious."
+  },
+  {
+   "k": "bignum",
+   "value": "4+",
+   "label": [
+    {
+     "t": "days a week,",
+     "style": "muted"
+    },
+    {
+     "t": "minimum.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Four days a week is the minimum. Fewer than that, and follow ups start slipping past their dates before you notice."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Inside the block:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a fixed order.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now what happens inside the block. Always the same order. You don't decide each day. You just start at the top.",
+   "note": "The order"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Example"
+    },
+    {
+     "t": "split",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "10 min: replies",
+    "15 min: follow-ups due today",
+    "40 min: new sends",
+    "10 min: update the tracker"
+   ],
+   "vo": "Here's an example split. Ten minutes on replies. Fifteen on follow ups due today. Forty on new sends. Ten to update the tracker. Seventy five minutes.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Replies first.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Always.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Replies come first, always. A warm reply that waits a day goes cold. Someone who said yes this morning might have forgotten you by tomorrow.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "follow-ups due today.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then follow ups that are due today. Your morning filter already lists them. The free playbook has the follow up messages. Send the ones that are due, and only those."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "new sends.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then new sends. It's the biggest piece, and it's the one that gets skipped when you're busy. That's why it sits inside the block, not after it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Last:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "update every row you touched.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Last, update every row you touched. New status, new next step, new date. Skip this and tomorrow's filter is wrong, and the whole system breaks."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Same order,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "every day.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Replies, follow ups, new sends, update. Same order every day. After a week or two, you won't even think about it.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Replies",
+     "Follow-ups",
+     "New sends",
+     "Update"
+    ]
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "3-5",
+   "label": [
+    {
+     "t": "minutes for",
+     "style": "muted"
+    },
+    {
+     "t": "one good message.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Now, how long does one new message take? About three to five minutes. That surprises people. But a good message means actually looking at the business.",
+   "note": "One send"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "One"
+    },
+    {
+     "t": "send",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Open their site or listing on your phone",
+    "Note the problem",
+    "Write the message",
+    "Log it"
+   ],
+   "vo": "Here's one send. Open their site or listing on your phone. Note the problem. Write the message. Log it in the tracker. About four minutes, start to finish.",
+   "numbered": true
+  },
+  {
+   "k": "bignum",
+   "value": "7-10",
+   "label": [
+    {
+     "t": "new sends",
+     "style": "muted"
+    },
+    {
+     "t": "a day.",
+     "style": "serif"
+    }
+   ],
+   "vo": "That's why it's seven to ten new sends a day, not seventy. Each one is about a real problem at a real business. That takes a few minutes, and it should."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "70 a day",
+    "sub": "copy-paste, about nobody"
+   },
+   "b": {
+    "label": "7 to 10 a day",
+    "sub": "each about their business"
+   },
+   "vo": "Seventy copy pasted messages say nothing about anyone. Seven to ten real ones each say something true. The free playbook chapter called DMs explains why fewer works."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The weekly math",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "(example).",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the weekly math, with example numbers. Seven a day, five days a week, is thirty five new sends.",
+   "note": "The weekly math"
+  },
+  {
+   "k": "stat",
+   "title": "WEEKLY MATH · EXAMPLE",
+   "rows": [
+    {
+     "label": "Per day",
+     "value": "7"
+    },
+    {
+     "label": "Days",
+     "value": "5"
+    },
+    {
+     "label": "New sends",
+     "value": "35"
+    },
+    {
+     "label": "Week 3 target",
+     "value": "50"
+    }
+   ],
+   "vo": "But this week's target is fifty sends. So thirty five isn't quite enough. You'll need to adjust the plan a little."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Option one",
+    "sub": "a couple of longer days"
+   },
+   "b": {
+    "label": "Option two",
+    "sub": "six days at eight"
+   },
+   "vo": "Two ways to get there. A couple of longer days. Or six days at eight sends each. Pick what fits the hours on your starting sheet."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Fit the plan",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "to your hours.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Fit the plan to your hours, not the other way round. If your hours are short, stretch the week, like lesson one said. Fifty good sends beat fifty rushed ones."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "End of the block:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one row, thirty seconds.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "At the end of every block, fill in one row of your daily outreach tracker. It's in your week three worksheets. It takes about thirty seconds.",
+   "note": "The daily tracker"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The daily"
+    },
+    {
+     "t": "row",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Sends and follow-ups",
+    "Replies, by pile",
+    "Calls booked",
+    "Opt-outs honoured",
+    "Minutes"
+   ],
+   "vo": "You log new sends and follow ups. Replies, sorted into call, nurture and drop. Calls booked. Opt outs honoured. And minutes spent. Just numbers."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "It shows you",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "where the routine leaks.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why bother? Because it shows you where your routine leaks. Maybe you skip Thursdays. Maybe follow ups pile up. You can't fix what you can't see."
+  },
+  {
+   "k": "quote",
+   "who": "End of the week",
+   "text": "Where the block leaked this week, in one line. One change for next week.",
+   "vo": "At the end of the week, fill in the two lines at the bottom. Where the block leaked, in one line. And one change for next week. Just one."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Self-check:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "at least 4 days worked.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your week three self-check asks for at least four days worked on the daily tracker, and fifty sends logged with channel and date. The tracker shows it.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Calling?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Their business hours.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One last rule if you use the phone. Call between nine and five, in the business's own time zone. Never early morning. Never evening.",
+   "note": "Phone hours",
+   "prop": {
+    "p": "tag",
+    "text": "9 to 5, their time"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Check",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "their time zone.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Calling a business in another state? Check their time first. Your eight in the morning might be their five in the morning. Nobody wants that call."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Keep calls",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "inside the block.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Phone time sits inside the new sends part of the block. Same order, same tracker, same rules. The next lesson covers each channel in detail."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Pick a time you can keep",
+    "Book a recurring pipeline block",
+    "Repeat it for the next 4 weeks"
+   ],
+   "vo": "Do this now. Pick a time you can keep. Put a recurring pipeline block on your calendar, at least four days a week, for the next four weeks.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  7.17,
+  7.73,
+  6.57,
+  6.67,
+  8.31,
+  7.85,
+  6.01,
+  5.84,
+  8.23,
+  7.45,
+  8.93,
+  7.4,
+  7.62,
+  5.83,
+  8.05,
+  8.37,
+  7.98,
+  9.23,
+  5.17,
+  5.83,
+  6.83,
+  8.48,
+  7.46,
+  7.78,
+  7.44,
+  7.0,
+  8.17,
+  7.08,
+  7.78,
+  7.66,
+  7.43
+ ]
+}

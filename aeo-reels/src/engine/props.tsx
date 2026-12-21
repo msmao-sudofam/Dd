@@ -195,7 +195,7 @@ export const PropView: React.FC<{ prop: Prop; d: number; len: number; site?: Sit
           <div style={{ transform: `rotate(${sw - 4}deg)`, transformOrigin: "50% 0" }}>
             <div style={{ width: 400, padding: "90px 30px 50px", background: C.ink, color: "#fff", clipPath: "polygon(50% 0, 100% 18%, 100% 100%, 0 100%, 0 18%)", borderRadius: 18, textAlign: "center", position: "relative" }}>
               <div style={{ position: "absolute", left: "50%", top: 40, width: 34, height: 34, marginLeft: -17, borderRadius: 34, background: C.paper }} />
-              <div style={{ fontFamily: serif, fontStyle: "italic", fontSize: 64, lineHeight: 1 }}>{prop.text}</div>
+              <div style={{ fontFamily: serif, fontStyle: "italic", fontSize: Math.min(64, 832 / Math.max(...prop.text.split(" ").map((w) => w.length))), lineHeight: 1 }}>{prop.text}</div>
               {prop.sub && <div style={{ fontFamily: mono, fontSize: 26, opacity: 0.6, marginTop: 14 }}>{prop.sub}</div>}
             </div>
           </div>

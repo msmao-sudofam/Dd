@@ -1,0 +1,677 @@
+{
+ "id": "L14-job-value-math-live",
+ "title": "Running the job-value math live",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 4",
+ "counter": "L14",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "★★★★★ 4.8 · 212 reviews",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "$?",
+   "line": [
+    {
+     "t": "What's one customer",
+     "style": "muted"
+    },
+    {
+     "t": "worth to them?",
+     "style": "serif"
+    }
+   ],
+   "vo": "This lesson is one short piece of math you run live on the call. What is one new customer worth to this owner? Using their numbers, not yours.",
+   "note": "The job-value math"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Where the math comes from",
+    "Asking for their numbers",
+    "The calculator",
+    "The summary line",
+    "When they won't share"
+   ],
+   "vo": "Here's the order. Where the math comes from. Asking for their numbers. Filling the calculator. Saying the summary line. And what to do when they won't share.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The math",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is in the free playbook.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The job value math is in the free playbook chapter called price. On the call, you run it out loud with the owner, so they see where every number comes from.",
+   "prop": {
+    "p": "tag",
+    "text": "Free playbook",
+    "sub": "price"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Out loud,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "where they can see it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why out loud? Because a number they helped build is a number they believe. A number you bring with you is just your opinion."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "On video?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Share the sheet.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "On a video call, share the job value calculator on screen. It's in your week four worksheets. They watch it fill in as you talk.",
+   "note": "The calculator",
+   "prop": {
+    "p": "tag",
+    "text": "Job-value calculator",
+    "sub": "week four worksheets"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "On the phone?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Say it and write it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "On a phone call, say each number back to them and write it down as you go. The math works the same. They just hear it instead of seeing it."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The"
+    },
+    {
+     "t": "calculator",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "A. Average job value",
+    "B. Jobs per customer per year",
+    "C. One customer's value, A × B",
+    "D. Share who come back or refer",
+    "E. Price of the tier",
+    "F. Customers to cover it, E ÷ C"
+   ],
+   "vo": "Here's the sheet. Average job value. Jobs per customer per year. One customer's value. The share who come back or refer. Your tier's price. Then customers needed to cover it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Ask,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "don't assume.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the rule for every line. Ask, don't assume. You might know roughly what a water heater job costs. That doesn't matter. Their number matters.",
+   "note": "Their numbers"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "What's a typical water heater job for you?",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "Around six-fifty, usually."
+    }
+   ],
+   "vo": "Like this. What's a typical water heater job for you? Around six fifty, usually. That's line A. Write down their answer, exactly as they said it."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "How often does a customer call you back in a year?",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "Maybe one and a half times?"
+    }
+   ],
+   "vo": "Then line B. How often does a customer call you back in a year? Maybe one and a half times. Again, their number, not yours."
+  },
+  {
+   "k": "stat",
+   "title": "EXAMPLE NUMBERS FROM A ROLE-PLAY",
+   "rows": [
+    {
+     "label": "Average job",
+     "value": "$650"
+    },
+    {
+     "label": "Jobs per customer per year",
+     "value": "1.5"
+    },
+    {
+     "label": "One customer, year one",
+     "value": "about $975"
+    },
+    {
+     "label": "Come back or refer",
+     "value": "1 in 3"
+    }
+   ],
+   "vo": "Here's how it fills in, with example numbers from a role play. Six fifty a job, one and a half jobs a year, and one in three come back or refer.",
+   "note": "Example numbers"
+  },
+  {
+   "k": "bignum",
+   "value": "$975",
+   "label": [
+    {
+     "t": "one new customer,",
+     "style": "muted"
+    },
+    {
+     "t": "year one · example.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Six fifty times one and a half is about nine hundred seventy five dollars. Say it out loud as you write it. One new customer, about nine seventy five, in year one."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Line D:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "guess it together.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Line D is the share who come back next year or refer someone. Owners rarely know this exactly, so guess it together. One in three is the example here."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Now",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the price.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now bring in the price of the tier you're recommending. In this example, the Growth tier at twenty five hundred dollars, from the example price page in lesson three."
+  },
+  {
+   "k": "stat",
+   "title": "COVER IT · EXAMPLE",
+   "rows": [
+    {
+     "label": "Growth tier",
+     "value": "$2,500"
+    },
+    {
+     "label": "One customer, year one",
+     "value": "$975"
+    },
+    {
+     "label": "Customers to cover it",
+     "value": "about 2.6"
+    }
+   ],
+   "vo": "Twenty five hundred divided by nine seventy five is about two point six. Call it about three. That's line F."
+  },
+  {
+   "k": "quote",
+   "who": "The summary line",
+   "text": "So the site covers itself if it brings in about three new customers, ever.",
+   "vo": "Then one plain line. So the site covers itself if it brings in about three new customers, ever. Say it slowly. Then stop talking.",
+   "note": "The summary line"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Ever,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not per month.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Notice the word ever. Not per month, not this year. About three new customers, at any point. That's their own math, in one sentence."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A statement about",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "their math.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "This is a statement about their own math. It is not a promise. You're showing what the numbers say, not what will happen.",
+   "prop": {
+    "p": "tag",
+    "text": "Not a promise"
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "\"You'll get three customers.\"",
+   "post": [
+    {
+     "t": "You don't know that."
+    },
+    {
+     "t": "Neither do they.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Never say you'll get three customers. You don't know that, and neither do they. The math shows what would cover it, not what will come."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "End with",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a question.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now end the math with a question, not a pitch. Let them agree with their own numbers, in their own words.",
+   "note": "End with a question"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Say",
+    "sub": "\"Does that math feel right to you?\""
+   },
+   "b": {
+    "label": "Don't say",
+    "sub": "\"This will pay for itself in a month.\""
+   },
+   "vo": "Say, does that math feel right to you? Don't say, this will pay for itself in a month. One invites them in. The other is a promise you can't keep.",
+   "win": "a"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "wait.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then wait. Let the silence sit for a few seconds. They're thinking about their own business. Don't fill the gap with more reasons.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Feels wrong to them?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Fix the numbers together.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If they say it doesn't feel right, that's useful. Ask which number feels off, and change it together. The math only counts if they agree with it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Won't share numbers?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Use a range.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Some owners won't share numbers. That's fine. Give them a range and ask which end they're closer to.",
+   "note": "No numbers?"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "Are most of your jobs closer to three hundred or closer to a thousand?",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "Closer to the low end."
+    }
+   ],
+   "vo": "For example. Are most of your jobs closer to three hundred or closer to a thousand? Closer to the low end. Now you have a number to work with."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "fill in big numbers.",
+   "post": [
+    {
+     "t": "Big numbers"
+    },
+    {
+     "t": "hide a big price.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Never fill in big numbers to make the price look small. If you inflate their job value, the math lies, and the owner will feel it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Unsure?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Use the low end.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When in doubt, use the lower number. If the math still works with modest numbers, it's honest. If it only works with big ones, don't use it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then price.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Once, plainly.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Right after the math is where price fits on the call. Say it once, plainly. No apology. No instant discount. Then let them respond."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Week four self-check,"
+    },
+    {
+     "t": "in part",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Math run with the owner's own numbers",
+    "Shown on screen or written down",
+    "Price said once, after the math",
+    "No promise of calls or revenue"
+   ],
+   "vo": "Here's what your week four self-check asks about this part. Their numbers, out loud. Shown or written down. Price said once, after the math. And no promises.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Practise the line",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "until it's yours.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The summary line will feel stiff the first few times. Say it until it sounds like you talking to an owner, not reading off a sheet."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Make up a business in your niche",
+    "Run the calculator with its numbers",
+    "Say the summary line out loud three times"
+   ],
+   "vo": "Do this now. Make up a business in your niche. Run the calculator with its numbers. Then say the summary line out loud, three times.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  7.59,
+  8.52,
+  8.26,
+  6.7,
+  6.61,
+  6.94,
+  9.42,
+  7.55,
+  7.66,
+  6.48,
+  7.52,
+  8.77,
+  7.87,
+  8.78,
+  5.77,
+  6.95,
+  7.03,
+  6.24,
+  6.93,
+  5.32,
+  7.65,
+  7.08,
+  7.49,
+  5.29,
+  7.52,
+  6.73,
+  7.27,
+  7.07,
+  8.43,
+  6.88,
+  7.2
+ ]
+}

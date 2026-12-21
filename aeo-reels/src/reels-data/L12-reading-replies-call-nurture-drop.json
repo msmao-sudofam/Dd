@@ -1,0 +1,697 @@
+{
+ "id": "L12-reading-replies-call-nurture-drop",
+ "title": "Reading replies: call, nurture or drop",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 3",
+ "counter": "L12",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "★★★★★ 4.8 · 212 reviews",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "3",
+   "line": [
+    {
+     "t": "piles.",
+     "style": "muted"
+    },
+    {
+     "t": "One move each.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Every reply you get fits into one of three piles. Call, nurture or drop. Each pile has one next move. This lesson teaches you to sort fast and answer the same day.",
+   "note": "Three piles"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The call pile",
+    "The nurture pile",
+    "The drop pile",
+    "Logging exact words",
+    "The tricky one"
+   ],
+   "vo": "Here's the order. The call pile. The nurture pile. The drop pile. How to log what they said. Then one reply that looks like a yes but usually isn't.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Decide fast.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Answer the same day.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The rule for all three. Decide fast and answer the same day. That's why replies come first in your daily block. A reply that waits goes cold."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Six replies"
+    },
+    {
+     "t": "fictional",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Yeah, send it over",
+    "How much would that cost?",
+    "Not right now",
+    "My nephew does our site",
+    "Stop messaging me",
+    "Not interested"
+   ],
+   "vo": "Here are six replies, all made up. Yeah, send it over. How much would that cost? Not right now. My nephew does our site. Stop messaging me. Not interested."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Pile one:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "call.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Pile one is the call pile. Any reply that asks a question or says yes goes here. Even a short one. Even a grumpy one.",
+   "note": "The call pile",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Call",
+     "Nurture",
+     "Drop"
+    ],
+    "on": 1
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Call pile"
+    },
+    {
+     "t": "examples",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Yeah, send it over",
+    "How much does something like that cost?",
+    "Who are you with?"
+   ],
+   "vo": "Yeah, send it over. How much does something like that cost? Who are you with? Each of those is a door opening, so each goes in the call pile."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Send what you promised.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Ask for 15 minutes.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The move is the same every time. Send what you promised, like the demo link. Then ask for fifteen minutes on a call. Same day."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "How much does something like that cost?"
+    },
+    {
+     "who": "You",
+     "text": "Depends on what you need. Got 15 minutes Thursday so I can ask a few questions?",
+     "right": true
+    }
+   ],
+   "vo": "Here's a price question. You don't quote a price in a DM. You say it depends on what they need, and you ask for fifteen minutes to find out."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The replies",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "are in the free playbook.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "You don't need to invent these replies. The free playbook chapter called DMs has a section called every reply. Use those scripts as written.",
+   "prop": {
+    "p": "tag",
+    "text": "Free playbook",
+    "sub": "DMs · Every reply"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "\"Who are you with?\"",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Just answer it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Who are you with sounds like suspicion, but it's a question, and questions mean interest. Answer it plainly. Your name, what you do, and why you messaged."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Pile two:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "nurture.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Pile two is nurture. Not now, but not no. The owner isn't ready, but they didn't close the door either.",
+   "note": "The nurture pile",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Call",
+     "Nurture",
+     "Drop"
+    ],
+    "on": 2
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Nurture pile"
+    },
+    {
+     "t": "examples",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Not right now, busy season",
+    "My nephew does our site",
+    "Maybe next year"
+   ],
+   "vo": "Not right now, it's busy season. My nephew does our site. Maybe next year. None of those is a no. They're a not yet."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Thank them.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Set a date 60 to 90 days out.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The move. Thank them. Set a next step date sixty to ninety days out in your tracker. Change the status to nurture. Then let it go."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One check-in,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not a drip.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When the date comes, send one check in, using the not now follow ups from the free playbook. One message. Not a drip of weekly reminders."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "A drip",
+    "sub": "a message every week"
+   },
+   "b": {
+    "label": "One check-in",
+    "sub": "in 60 to 90 days"
+   },
+   "vo": "A message every week turns a maybe into an annoyed no. One friendly check in a couple of months later shows you remembered them. Because you did."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "\"My nephew",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "does our site.\"",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "About my nephew does our site. Don't argue with family. Thank them. If the nephew moves on, or gets busy, you could be the one they remember."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Pile three:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "drop.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Pile three is drop. Any no. Clear, polite or rude, it doesn't matter. A no is a no.",
+   "note": "The drop pile",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Call",
+     "Nurture",
+     "Drop"
+    ],
+    "on": 3
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Drop pile"
+    },
+    {
+     "t": "examples",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Stop messaging me",
+    "Not interested",
+    "Remove me"
+   ],
+   "vo": "Stop messaging me. Not interested. Remove me. Each one gets the same treatment, and it's quick."
+  },
+  {
+   "k": "quote",
+   "who": "Your reply",
+   "text": "Got it, I won't reach out again.",
+   "vo": "Reply once. Got it, I won't reach out again. That's all. No just one thing. No are you sure. Then you're done."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then mark",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Do not contact",
+       "style": "pill"
+      }
+     ]
+    }
+   ],
+   "vo": "Then mark them do not contact, across every channel. Grey out the row. Leave it there so they never land on your list again."
+  },
+  {
+   "k": "strike",
+   "pre": "No",
+   "struck": "\"just one more thing.\"",
+   "post": [
+    {
+     "t": "A clean no"
+    },
+    {
+     "t": "keeps your name clean.",
+     "style": "hl"
+    }
+   ],
+   "vo": "It's tempting to try one last line. Don't. Owners in a local trade talk to each other. A clean, polite exit keeps your name clean."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Log",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the exact words.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now logging. For every reply, copy their exact words into the tracker's reply column. Don't summarize. Don't tidy it up.",
+   "note": "Log the exact words"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Summary",
+    "sub": "\"not interested\""
+   },
+   "b": {
+    "label": "Exact words",
+    "sub": "\"we get all our work from referrals\""
+   },
+   "vo": "A summary like not interested loses the reason. The exact words, we get all our work from referrals, tell you what they really think."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Week four",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "uses these words.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That matters next week. In week four, you'll group these exact words to predict the objections you'll hear most. Real words beat guesses."
+  },
+  {
+   "k": "stat",
+   "title": "ONE ROW · FICTIONAL",
+   "rows": [
+    {
+     "label": "Reply",
+     "value": "Not right now, busy season"
+    },
+    {
+     "label": "Pile",
+     "value": "Nurture"
+    },
+    {
+     "label": "Next step",
+     "value": "Check in by DM"
+    },
+    {
+     "label": "Date",
+     "value": "in 75 days"
+    }
+   ],
+   "vo": "Here's one row for a made up business. The reply, word for word. The pile. The next step. And a date. Every reply ends up looking like this."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Looks like a yes.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Usually isn't.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the tricky one. A reply that looks like a yes, but usually isn't.",
+   "note": "The tricky one"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "Cool, send me some info."
+    }
+   ],
+   "vo": "Cool, send me some info. It feels like progress. But usually it's a polite way of saying no without the awkward part."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Send one short thing.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Ask one question.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "So don't send a long brochure. Send one short thing, like the demo link, and ask one question. The free playbook chapter called call, objection one, covers it."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "Here's the link. Quick question: is this something you'd want to fix this year?",
+     "right": true
+    }
+   ],
+   "vo": "Something like, here's the link. Quick question, is this something you'd want to fix this year? A real answer tells you which pile they belong in."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Their answer",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "picks the pile.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If they answer with interest, it's the call pile. If they go quiet, follow up as normal. If they say no, drop. Their answer decides, not your hope."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Quick check"
+    },
+    {
+     "t": "replies",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Every reply in one pile",
+    "Answered the same day",
+    "Exact words in the tracker",
+    "Every no marked do not contact"
+   ],
+   "vo": "A quick check for replies. Every reply in exactly one pile. Answered the same day. Exact words logged. And every no marked do not contact, everywhere.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Gather every reply you've had",
+    "From any past outreach",
+    "Sort each one: call, nurture or drop"
+   ],
+   "vo": "Do this now. Gather every reply you've had so far, from any past outreach. Sort each one into call, nurture or drop, with the exact words next to it.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.64,
+  7.97,
+  7.51,
+  8.24,
+  6.02,
+  7.26,
+  6.58,
+  7.33,
+  7.73,
+  8.19,
+  5.35,
+  5.83,
+  6.85,
+  7.27,
+  7.73,
+  7.22,
+  4.31,
+  5.1,
+  5.58,
+  6.47,
+  6.81,
+  6.33,
+  7.16,
+  7.3,
+  7.25,
+  3.51,
+  6.22,
+  8.56,
+  7.9,
+  7.56,
+  8.1,
+  8.04
+ ]
+}

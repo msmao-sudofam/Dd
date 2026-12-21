@@ -1,0 +1,682 @@
+{
+ "id": "L18-getting-paid",
+ "title": "Getting paid: links, plans and failed payments",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 5",
+ "counter": "L18",
+ "phone": {
+  "name": "Hollis Creek Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "★★★★★ 4.8 · 212 reviews",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "10 s",
+   "line": [
+    {
+     "t": "from yes",
+     "style": "muted"
+    },
+    {
+     "t": "to payment link.",
+     "style": "serif"
+    }
+   ],
+   "vo": "The owner says, okay, how do I pay? You should be able to paste a link in ten seconds. This lesson sets that up before you need it.",
+   "note": "Getting paid"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Set up your payment tool",
+    "The deposit link",
+    "Launch payment and plans",
+    "What an invoice shows",
+    "When a payment fails",
+    "Where the links live"
+   ],
+   "vo": "Here's the order. Your payment tool. The deposit link. The launch payment and payment plans. What an invoice shows. What to do when a payment fails. And where your links live.",
+   "numbered": true
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Without a link",
+    "sub": "\"I'll send you something later\""
+   },
+   "b": {
+    "label": "With a link",
+    "sub": "\"Here it is.\""
+   },
+   "vo": "Without a link, you say, I'll send you something later, and the moment passes. With one, you say, here it is, and they can pay while you're still talking."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One tool:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "links, invoices, monthly.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Use a payment tool that does links, invoices and monthly payments. Stripe is one, and there are others. The button names differ, but the steps are much the same.",
+   "note": "Your payment tool",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Links",
+     "Invoices",
+     "Monthly"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Set it up",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "before the first yes.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Open the account in your business name, and connect the bank account you want to be paid into. Setup checks can take time, so don't leave it until your first yes."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Start in",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Test mode",
+       "style": "pill"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, find test mode. Test mode lets you try a whole payment with a test card, so no real money moves. Build everything there first."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Track it on",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the setup sheet.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Keep Worksheet five E open as you go. It's the payment setup sheet, and it has a blank line for every link you're about to make.",
+   "prop": {
+    "p": "tag",
+    "text": "5E",
+    "sub": "payment setup sheet"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Link one:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the deposit.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Link one is the deposit. In the two part schedule, that's half to start. Our example is the Growth option for Hollis Creek Plumbing, a made up client.",
+   "note": "The deposit link"
+  },
+  {
+   "k": "stat",
+   "title": "GROWTH · EXAMPLE PRICE",
+   "rows": [
+    {
+     "label": "Total",
+     "value": "$2,500"
+    },
+    {
+     "label": "Deposit, 50%",
+     "value": "$1,250"
+    },
+    {
+     "label": "At launch, 50%",
+     "value": "$1,250"
+    }
+   ],
+   "vo": "The example price is twenty five hundred dollars. So the deposit is twelve hundred fifty, and the other twelve hundred fifty is due at launch."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Link"
+    },
+    {
+     "t": "settings",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Name says what it's for",
+    "Collects name and email",
+    "Collects business name",
+    "Quantity is turned off"
+   ],
+   "vo": "Check four settings. The name says what it's for. It collects their name and email. It collects the business name. And quantity is off, so nobody pays for two by accident."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Confusing",
+    "sub": "\"Payment 1\""
+   },
+   "b": {
+    "label": "Clear",
+    "sub": "\"Growth website: deposit\""
+   },
+   "vo": "Payment one means nothing on a receipt. Growth website, deposit, tells them exactly what they paid for."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One deposit link",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "for each option.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now make one deposit link for each option on your price page. Starter, Growth and Pro. Then you're ready for whichever one they pick.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Starter",
+     "Growth",
+     "Pro"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Link two:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the launch payment.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Link two is the launch payment. Same settings, different name. You send it when the owner has approved the final draft in writing.",
+   "note": "Launch and plans"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Or three parts.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Start. Draft. Launch.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Some owners would rather split it in three. One payment at the start, one at first draft, one at launch. That's the other box in section seven of your agreement.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Start",
+     "First draft",
+     "Launch"
+    ]
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Fixed-length plan",
+    "sub": "charges on set dates, then stops"
+   },
+   "b": {
+    "label": "Three invoices",
+    "sub": "each with its own due date"
+   },
+   "vo": "There are two ways to do that. A plan with a fixed length, that charges on set dates and then stops. Or three separate invoices, each with a due date."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Not sure?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Use three invoices.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Payment tools change their options, so check what yours can do right now. If the plan can't stop on its own, use three invoices. They're easy to understand."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Care plans:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "monthly links.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Care plans are different. They're monthly, and they keep going until someone cancels. The setup sheet has a line for each one. We'll build the plans in week seven."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Never take",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "card details yourself.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One more rule. Never take card details over the phone, by text or by email. Send the link and let the payment tool handle the card."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They want",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "an invoice?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Some owners want an invoice for their books. That's normal. Your tool can make one, and it should answer every question without a phone call.",
+   "note": "The invoice"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "An invoice"
+    },
+    {
+     "t": "shows",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Your business name",
+    "What it's for, in one line",
+    "The amount",
+    "The due date",
+    "Your payment terms"
+   ],
+   "vo": "It shows your business name. What the money is for, in one line. The amount. The due date. And your payment terms, the same ones that are in the agreement."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Sales tax?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Ask an accountant.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Taxes on services differ by place. Ask an accountant whether you need to add any, before you send your first real invoice."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Payment failed?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Stay friendly.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now, sometimes a payment fails. Don't panic, and don't assume the worst. Often it's just a card that expired or got replaced.",
+   "note": "When it fails",
+   "prop": {
+    "p": "person",
+    "label": "Client",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Hollis Creek Plumbing",
+   "lines": [
+    "Subject: Quick one on your payment",
+    "Your payment didn't go through, probably an expired or changed card.",
+    "Here's a fresh link. Your site keeps running as normal."
+   ],
+   "vo": "Send Template five F the same day. Your payment didn't go through, probably an expired or changed card. Here's a fresh link. Your site keeps running as normal."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Day 5:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one more note.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If nothing changes by day five, send the same note with one more line. Per our agreement, work pauses after day seven until it's sorted. And offer a quick call."
+  },
+  {
+   "k": "stat",
+   "title": "LATE PAYMENT · TEMPLATE",
+   "rows": [
+    {
+     "label": "Day 0",
+     "value": "friendly email"
+    },
+    {
+     "label": "Day 5",
+     "value": "second email"
+    },
+    {
+     "label": "After day 7",
+     "value": "work pauses"
+    },
+    {
+     "label": "The site",
+     "value": "stays up"
+    }
+   ],
+   "vo": "So the timeline is short. Same day, a friendly email. Day five, a second one. After day seven, work pauses. The site stays up, and nothing gets deleted."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "pull the site down.",
+   "post": [
+    {
+     "t": "Talk to a lawyer"
+    },
+    {
+     "t": "first.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Never take a client's site down over a late payment without checking your agreement and talking to a lawyer first. Their customers are using that site."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One pinned note:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "payment links.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Last piece. Put every link in one note called payment links. Pin it on your phone. That's where the ten seconds comes from.",
+   "note": "Where links live",
+   "prop": {
+    "p": "tag",
+    "text": "Links",
+    "sub": "one pinned note"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "Let's do Growth. How do I pay?"
+    },
+    {
+     "who": "You",
+     "text": "Great. Here's the deposit link. I'll send the welcome email once it's in.",
+     "right": true
+    }
+   ],
+   "vo": "Then it sounds like this. Let's do Growth. How do I pay? Great, here's the deposit link. I'll send the welcome email once it's in."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Sign. Pay.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Then start.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Signed agreement first, then the deposit, then the work. Keep that order every time, even with friends.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Signed",
+     "Paid",
+     "Start"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Week five self-check,"
+    },
+    {
+     "t": "payments",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Deposit link opens",
+    "Second payment or plan is set up",
+    "Both show the right amounts",
+    "Failed payment email saved"
+   ],
+   "vo": "From your week five self check. The deposit link opens. The second payment or plan is set up. Both show the right amounts. And the failed payment email is saved.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Create deposit and plan links",
+    "Build them in test mode",
+    "Pay one with a test card",
+    "Switch to live"
+   ],
+   "vo": "Do this now. Create your deposit and plan links in test mode. Pay one yourself with a test card. Check the receipt. Then switch to live.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ]
+}

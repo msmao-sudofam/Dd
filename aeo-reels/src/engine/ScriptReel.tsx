@@ -111,12 +111,12 @@ const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = 
       return (
         <Center>
           <Rise delay={f0 + 3}>
-            <Card style={{ width: 880, padding: "30px 44px 16px" }}>
+            <Card style={{ width: (s as any).wide ? 1160 : 880, padding: "30px 44px 16px" }}>
               <div style={{ fontFamily: mono, fontSize: 28, color: C.muted, marginBottom: 10 }}>{b.title}</div>
               {b.rows.map((r, i) => (
-                <Rise key={i} delay={at(f0, len, i, b.rows.length)} style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", padding: "18px 0", borderTop: `1.5px solid ${C.line}` }}>
-                  <span style={{ fontFamily: sans, fontSize: 40, color: C.inkSoft }}>{r.label}</span>
-                  <span style={{ fontFamily: mono, fontWeight: 700, fontSize: 60, color: r.bad ? C.red : C.ink }}>{r.value}</span>
+                <Rise key={i} delay={at(f0, len, i, b.rows.length)} style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 32, padding: "18px 0", borderTop: `1.5px solid ${C.line}` }}>
+                  <span style={{ fontFamily: sans, fontSize: 40, color: C.inkSoft, flex: (s as any).wide ? "none" : undefined }}>{r.label}</span>
+                  <span style={{ fontFamily: mono, fontWeight: 700, fontSize: (s as any).wide ? Math.min(60, 1560 / (r.value.length + r.label.length * 0.55 + 2)) : 60, textAlign: (s as any).wide ? "right" : undefined, color: r.bad ? C.red : C.ink }}>{r.value}</span>
                 </Rise>
               ))}
             </Card>
@@ -152,7 +152,7 @@ const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = 
         <Center>
           <Words delay={f0 + 3} size={56} parts={[{ t: b.pre, style: "muted" }]} />
           <Rise delay={f0 + 10}>
-            <span style={{ position: "relative", fontFamily: serif, fontStyle: "italic", fontSize: 140, color: C.muted }}>
+            <span style={{ position: "relative", fontFamily: serif, fontStyle: "italic", fontSize: (s as any).wide ? Math.min(140, 4500 / b.struck.length) : 140, whiteSpace: (s as any).wide ? "nowrap" : undefined, color: C.muted }}>
               {b.struck}
               <span style={{ position: "absolute", left: -8, top: "54%", height: 8, width: `calc(${w}% + 16px)`, background: C.red, borderRadius: 4 }} />
             </span>

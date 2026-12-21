@@ -1,0 +1,605 @@
+{
+ "id": "L26-review-requests-and-estimate-follow-up",
+ "title": "Review requests and estimate follow-up",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 7",
+ "counter": "L26",
+ "phone": {
+  "name": "Hollis Creek Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "★★★★★ 4.8 · 212 reviews",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "2",
+   "line": [
+    {
+     "t": "asks for a review.",
+     "style": "muted"
+    },
+    {
+     "t": "Then stop.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Two small automations. One asks every customer for a review. The other follows up on quotes that went quiet. Both are a few short messages with a clear stopping point.",
+   "note": "Reviews and quotes"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Ask everyone the same way",
+    "The review request",
+    "Finding the review link",
+    "Replying to reviews",
+    "Quote follow-up",
+    "Setting it up"
+   ],
+   "vo": "Here's the order. Asking everyone the same way. The review request itself. Finding the review link. Replying to reviews. Following up on quotes. And setting it all up.",
+   "numbered": true
+  },
+  {
+   "k": "quote",
+   "who": "The rule",
+   "text": "Ask everyone. Same message. Same link.",
+   "vo": "The rule for reviews is, ask everyone. Same message, same link. Not only the customers you think are happy.",
+   "note": "Ask everyone"
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "filter the unhappy.",
+   "post": [
+    {
+     "t": "Everyone gets"
+    },
+    {
+     "t": "the same link.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You may see tools that ask, were you happy? Then the happy ones go to Google, and the unhappy ones go to a private form. Don't use that. It's called review gating."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Read the rules",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "before you build.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Google's review policies don't allow it. The FTC also has rules about hiding negative reviews. Read both before you set anything up, and have a lawyer review it if you're unsure.",
+   "prop": {
+    "p": "tag",
+    "text": "Read",
+    "sub": "Google + FTC"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No rewards.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "No writing it for them.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Don't pay for reviews either. No discount, no gift card, no entry in a draw. And don't write one for a customer, even if they say you can."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Hollis Creek Plumbing",
+     "text": "Hi Sam, thanks for choosing Hollis Creek Plumbing. If you have a minute, a Google review helps other people find us: [link] Reply STOP to opt out."
+    }
+   ],
+   "vo": "Here's the message. Thanks for choosing Hollis Creek Plumbing. If you have a minute, a Google review helps other people find us. Then the link, and an opt out.",
+   "note": "The review request"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Ask for a review.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Not a good one.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Notice it says a review. It doesn't say a five star review, or a good review. You're asking for their opinion, whatever it is."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Send it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the same day.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Send it the day the job is finished. That's when they remember the person who came, and what they fixed."
+  },
+  {
+   "k": "stat",
+   "title": "REVIEW REQUEST · TEMPLATE",
+   "rows": [
+    {
+     "label": "Job done",
+     "value": "first ask"
+    },
+    {
+     "label": "Day 3",
+     "value": "one reminder"
+    },
+    {
+     "label": "After that",
+     "value": "nothing"
+    }
+   ],
+   "vo": "Three days later, one gentle reminder, only if they haven't left one. Then nothing. Two asks, then you stop for good."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "It's still a text.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Same texting rules.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "It's a text, so last lesson's rules apply here too. The registration, the business name, the opt out. Check with your provider that review requests are covered by what you registered."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Can't text them?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Email or a card.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "No consent to text a customer? Ask by email, or put a card with the link on the invoice. The words can stay almost the same.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Email",
+     "Card",
+     "Invoice"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Look for",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Ask for reviews",
+       "style": "pill"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the link. In the Google Business Profile, look for the option to ask for reviews, and copy the link it gives you. The wording of that button changes now and then.",
+   "note": "The review link"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Test the link.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Right business?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Open it on your own phone before you use it. It should go straight to the review box for the right business. Businesses with similar names get mixed up."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every review",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "gets a reply.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then the owner's replies. Every review gets one, good or bad. Template seven D has starting points for both.",
+   "note": "Replying to reviews",
+   "prop": {
+    "p": "tag",
+    "text": "7D",
+    "sub": "messages"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "A good one",
+   "text": "Thanks, Sam. Glad the water heater went well. We appreciate you.",
+   "vo": "For a good one, keep it short, and name the job. Thanks, Sam. Glad the water heater went well. We appreciate you."
+  },
+  {
+   "k": "quote",
+   "who": "A bad one",
+   "text": "Thanks for telling us. That's not what we want. Please call me so we can sort it out.",
+   "vo": "For a bad one, stay calm. Thanks for telling us. That's not what we want. Please call me so we can sort it out. Then add the owner's name and number."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "You're writing for",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the next reader.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That reply isn't really for the angry customer. It's for the next person reading. They want to see how the business acts when something goes wrong.",
+   "prop": {
+    "p": "people",
+    "a": "Reviewer",
+    "b": "Next reader"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Dental or legal?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Share no details.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Careful in a dental office, a clinic or a law firm. Even confirming someone is a patient can be a privacy problem. Keep it general, and have a lawyer review it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Quote sent.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Then silence.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now part two. The owner sends a quote, and it goes quiet. Often nobody follows up, because they're on the next job.",
+   "note": "Quote follow-up",
+   "prop": {
+    "p": "person",
+    "label": "Customer",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Three messages.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Then stop.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "So you set up three short messages. Day two, day five and day ten. They come from the owner, in the owner's voice.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Day 2",
+     "Day 5",
+     "Day 10"
+    ]
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Day 2",
+     "text": "Hi Sam, it's Rob from Hollis Creek. Any questions on the quote for the repipe? Happy to walk through it."
+    }
+   ],
+   "vo": "Day two. Hi Sam, it's Rob from Hollis Creek. Any questions on the quote for the repipe? Happy to walk through it."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Day 5",
+     "text": "Just checking in on the repipe quote. If timing's the issue, we can pencil in a date and move it if needed."
+    }
+   ],
+   "vo": "Day five. Just checking in on the repipe quote. If timing's the issue, we can pencil in a date, and move it if needed."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Day 10",
+     "text": "Last note from me on this one. If you go another way, no hard feelings. The quote's good until the 30th."
+    }
+   ],
+   "vo": "Day ten. Last note from me on this one. If you go another way, no hard feelings. The quote's good until the thirtieth. Use a real date, or leave that line out."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "It stops"
+    },
+    {
+     "t": "when",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "They reply, anything at all",
+    "They book",
+    "They say STOP"
+   ],
+   "vo": "The stop rules matter more than the words. Any reply, any booking, or a stop, and the rest never goes out. Nobody should get a checking in text after they've booked."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They replied?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Now it's a person.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "After that, a person takes over. The automation starts the conversation. The owner finishes it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Any tool.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Even a calendar.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "You can build both in an automation tool, or in the owner's booking software. Or run them by hand, with calendar reminders. By hand is a fine way to start.",
+   "note": "Setting it up"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One setup sheet",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "for each one.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Fill in a setup sheet, Worksheet seven C, for each one. Trigger, delay, exact message, stop rules, consent. Then test it on yourself, from start to stop.",
+   "prop": {
+    "p": "tag",
+    "text": "7C",
+    "sub": "one per automation"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Week seven self-check,"
+    },
+    {
+     "t": "messages",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Every customer asked the same way",
+    "No sorting by happy or unhappy",
+    "Name and opt-out in the texts",
+    "One automation works, end to end"
+   ],
+   "vo": "From your week seven self check. Every customer asked the same way. No sorting by happy or unhappy. Name and opt out in every text. One automation working, end to end.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Write your review request",
+    "Write your 3 follow-up messages",
+    "Set one up on a test contact"
+   ],
+   "vo": "Do this now. Write your review request and your follow up messages, for your niche. Then set one of them up to fire on a test contact.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ]
+}

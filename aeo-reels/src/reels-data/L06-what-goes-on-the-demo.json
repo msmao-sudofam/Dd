@@ -1,0 +1,793 @@
+{
+ "id": "L06-what-goes-on-the-demo",
+ "title": "What goes on the demo, including AI-search basics",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 2",
+ "counter": "L06",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "★★★★★ 4.8 · 212 reviews",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "9 + 3",
+   "line": [
+    {
+     "t": "homepage items,",
+     "style": "muted"
+    },
+    {
+     "t": "plus three for search.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Your template needs nine homepage items you already know, plus three new things that help Google and AI assistants understand the business. This lesson is those three.",
+   "note": "Nine plus three"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Service text in real sentences",
+    "An FAQ with real questions",
+    "LocalBusiness schema",
+    "What you can and can't say",
+    "No invented facts"
+   ],
+   "vo": "Here's the order. Service text in real sentences. An FAQ with real questions. Schema. Then what you can say about it, and the rule about invented facts.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The 9 items",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "are in the free playbook.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The nine items are in the free playbook chapter called homepage checklist. We won't go through them again here. Your template needs all nine.",
+   "prop": {
+    "p": "tag",
+    "text": "Free playbook",
+    "sub": "homepage checklist"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The 9,"
+    },
+    {
+     "t": "as a reminder",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "What + where",
+    "Call on every screen",
+    "Proof before pitch",
+    "Real photos",
+    "Towns served",
+    "Price or starting point",
+    "Booking or quote",
+    "Fast on a phone",
+    "Hours match Google"
+   ],
+   "vo": "They're also on your demo build checklist. What and where, a call button, proof, real photos, towns, a starting price, booking, speed, and hours that match Google."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Now the new part:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "help machines read it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the new part. Search engines and AI assistants read pages too. Three simple things make it easier for them to understand what the business does and where."
+  },
+  {
+   "k": "quote",
+   "who": "Weak",
+   "text": "Plumbing, drains, water heaters, Fontana, Rialto, Upland.",
+   "vo": "First, service and area text. Here's a weak version. Plumbing, drains, water heaters, Fontana, Rialto, Upland. Just a list of words.",
+   "note": "1 · Real sentences"
+  },
+  {
+   "k": "quote",
+   "who": "Strong",
+   "text": "We repair and replace water heaters in Fontana, Rialto and Upland, usually the same day you call.",
+   "vo": "Here's a strong version. We repair and replace water heaters in Fontana, Rialto and Upland, usually the same day you call. A real sentence."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "A good service"
+    },
+    {
+     "t": "line says",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "What they do",
+    "Where",
+    "How fast, if it's true"
+   ],
+   "vo": "A good service line says what they do, where they do it, and how fast, the way a customer would ask about it. Keyword lists help nobody."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Same day?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Only if their info says so.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Careful with details like same day. On a demo for a real business, only use it if their own listing or site says so. Otherwise leave it out."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Keyword list",
+    "sub": "written for a robot"
+   },
+   "b": {
+    "label": "Real sentence",
+    "sub": "written for a customer"
+   },
+   "vo": "A keyword list is written for a robot, and it reads badly. A real sentence is written for a customer. It's also easier for machines to understand."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One sentence",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "per main service.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Write one sentence like that for each main service. Three services, three sentences. For a demo, that's usually plenty."
+  },
+  {
+   "k": "bignum",
+   "value": "4+",
+   "label": [
+    {
+     "t": "real customer",
+     "style": "muted"
+    },
+    {
+     "t": "questions.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Second, an FAQ. At least four questions that customers actually ask. Not questions that sound good to you. Questions real people type or say.",
+   "note": "2 · The FAQ"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "FAQ"
+    },
+    {
+     "t": "example",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Do you charge to come out?",
+    "Do you work weekends?",
+    "How fast can you replace a water heater?",
+    "Which towns do you cover?"
+   ],
+   "vo": "Here's an example for a plumber. Do you charge to come out? Do you work weekends? How fast can you replace a water heater? Which towns do you cover?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Where to find them:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "their reviews.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Where do you find real questions? Start with the business's reviews. Customers often mention what they worried about, like price, timing or weekend work.",
+   "prop": {
+    "p": "tag",
+    "text": "Reviews",
+    "sub": "what customers asked about"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "And Google's",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "People also ask.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then search the service on Google and look at the people also ask box. Those are questions people are typing. Pick the ones that fit this business.",
+   "prop": {
+    "p": "tag",
+    "text": "People also ask",
+    "sub": "on the search page"
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "Don't know the answer?",
+   "struck": "Guess.",
+   "post": [
+    {
+     "t": "Leave a"
+    },
+    {
+     "t": "placeholder.",
+     "style": "hl"
+    }
+   ],
+   "vo": "If you don't know the answer for a real business, leave a placeholder. Never guess a price, a policy or a guarantee on their behalf."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Placeholder,",
+     "style": "muted"
+    },
+    {
+     "t": "not a guess.",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "FAQ",
+     "text": "Do you charge to come out?"
+    },
+    {
+     "who": "Answer",
+     "text": "[Your call-out fee policy here]",
+     "right": true
+    }
+   ],
+   "vo": "It can look like this. The question, then an answer that says your call out fee policy here. The owner fills it in. That's honest, and it's easy."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Placeholders are",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a reason to talk.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Placeholders help you too. When an owner sees one, they want to fill it in. That's a natural reason to get on a call together."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Third:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "LocalBusiness schema.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Third, LocalBusiness schema. It sounds technical, but it's just a short block of code in the page. Visitors never see it. Machines do.",
+   "note": "3 · Schema"
+  },
+  {
+   "k": "stat",
+   "title": "LOCALBUSINESS SCHEMA · FICTIONAL",
+   "rows": [
+    {
+     "label": "name",
+     "value": "Ridgeline Plumbing"
+    },
+    {
+     "label": "telephone",
+     "value": "(909) 555-0142"
+    },
+    {
+     "label": "address",
+     "value": "Fontana, CA"
+    },
+    {
+     "label": "areaServed",
+     "value": "Fontana, Rialto, Upland"
+    },
+    {
+     "label": "openingHours",
+     "value": "Mo-Fr 07:00-18:00"
+    }
+   ],
+   "vo": "It tells machines the name, the phone, the address, the hours and the area served. Here it is for our made up business, Ridgeline Plumbing."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "It must match",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the Google listing exactly.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The one rule. It must match the Google listing exactly. Same name, same phone, same address. If the listing says suite four, the schema says suite four."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Listing says",
+    "sub": "Ste 4"
+   },
+   "b": {
+    "label": "Schema says",
+    "sub": "Ste 4, exactly"
+   },
+   "vo": "Not suite number four, not unit four. Exactly what the listing says. Matching it letter for letter keeps the facts about the business consistent everywhere."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Copy the facts",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "from your re-skin sheet.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "You already have these facts on your re-skin sheet. Copy them across. Don't retype them from memory. That's where small mistakes sneak in."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Grey: the code.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Yellow: the values.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Add the schema block to your template once. The code is grey. The values inside it are yellow. Put them on your swap list, so they change with every demo.",
+   "prop": {
+    "p": "tag",
+    "text": "Schema values",
+    "sub": "on your swap list"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Test it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "with Google's free tool.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then test it. Google has a free tool called the Rich Results Test. Paste in your page or your code, and run it.",
+   "note": "Run the test",
+   "prop": {
+    "p": "tag",
+    "text": "Rich Results Test",
+    "sub": "free, from Google"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Pass",
+    "sub": "you're done"
+   },
+   "b": {
+    "label": "Errors",
+    "sub": "fix and test again"
+   },
+   "vo": "It either passes or shows errors. If it passes, you're done. If it shows errors, fix them and test again. Don't move on with errors showing.",
+   "win": "a"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Passing the test",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is not a promise.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Be clear on what passing means. The code is readable. It doesn't mean Google will show anything special, or that an AI will mention the business."
+  },
+  {
+   "k": "quote",
+   "who": "You can say",
+   "text": "The page is set up so Google and AI assistants can read what you do and where.",
+   "vo": "Here's what you can say on a call. The page is set up so Google and AI assistants can read what you do and where. That's true, and you can show it.",
+   "note": "What you can say"
+  },
+  {
+   "k": "strike",
+   "pre": "You can't say",
+   "struck": "\"This will get you into ChatGPT.\"",
+   "post": [
+    {
+     "t": "Nobody"
+    },
+    {
+     "t": "controls that.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Here's what you can't say. This will get you into ChatGPT. Or, this will rank you on Google. Nobody controls that. Not you, not anyone."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Your work",
+    "sub": "readable, tested, accurate"
+   },
+   "b": {
+    "label": "Their decision",
+    "sub": "what Google or an AI shows"
+   },
+   "vo": "Same line as your price page. You control the work. The page is readable, tested and accurate. What Google or an AI does with it is their decision.",
+   "win": "a"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The rule that",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "protects you.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the rule that protects you and the owner. A demo for a real business only uses facts from that business's public information. Nothing invented.",
+   "note": "No invented facts"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Never"
+    },
+    {
+     "t": "invent",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Reviews",
+    "Prices",
+    "Awards",
+    "Years in business"
+   ],
+   "vo": "Never invent reviews. Never make up prices. No awards they didn't win. And no serving since nineteen ninety eight unless it's on their listing.",
+   "bad": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't know it?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "\"Your price here.\"",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Anything you don't know stays a placeholder. Your price here. Your years here. The owner can fill those in. An invented fact can't be unseen."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No AI photos",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "shown as their work.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Same with images. Generic stock is fine if it's clearly generic. An AI image shown as their real truck, their real job or their real staff is not."
+  },
+  {
+   "k": "quote",
+   "who": "Why it matters",
+   "text": "If one fact is fake, the owner wonders what else is.",
+   "vo": "Why so strict? If an owner spots one fake detail, they start wondering what else is fake. Every true detail does the opposite. It shows you did the work."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Demo build"
+    },
+    {
+     "t": "checklist",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Service + area text in full sentences",
+    "FAQ with 4+ real questions",
+    "Schema matches the listing exactly",
+    "Schema test passed",
+    "No invented reviews, prices, awards or years"
+   ],
+   "vo": "These all sit on your demo build checklist, under AI search basics and honesty. Tick them on a phone, for every demo, before it goes anywhere."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your self-check",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "asks the same things.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your week two self-check asks the same things. Full sentences, four real questions, schema that matches, and nothing invented. If one is a no, fix it first.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Add a 4-question FAQ to your template",
+    "Add LocalBusiness schema",
+    "Run the schema test"
+   ],
+   "vo": "Do this now. Add a four question FAQ to your template. Add LocalBusiness schema with your swap values. Then run the schema test and fix anything it flags.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  9.13,
+  8.35,
+  7.48,
+  8.61,
+  8.5,
+  7.08,
+  7.57,
+  7.09,
+  7.57,
+  7.98,
+  6.11,
+  7.87,
+  7.83,
+  8.46,
+  7.78,
+  6.88,
+  7.52,
+  6.45,
+  7.34,
+  7.29,
+  8.25,
+  8.51,
+  7.44,
+  8.24,
+  5.98,
+  7.25,
+  7.61,
+  7.63,
+  7.22,
+  7.97,
+  7.97,
+  7.59,
+  7.52,
+  7.87,
+  8.32,
+  7.41,
+  8.43,
+  8.4
+ ]
+}
