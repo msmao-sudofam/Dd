@@ -193,11 +193,30 @@ export const BizCard: React.FC<{ name: string; delay: number; rotate?: number; d
   );
 };
 
-export const Center: React.FC<{ children: React.ReactNode; top?: number }> = ({ children, top }) => (
-  <AbsoluteFill style={{ alignItems: "center", justifyContent: top === undefined ? "center" : "flex-start", paddingTop: top, paddingLeft: 80, paddingRight: 80, flexDirection: "column", gap: 40 }}>
-    {children}
-  </AbsoluteFill>
-);
+export const Center: React.FC<{ children: React.ReactNode; top?: number }> = ({ children, top }) => {
+  const { width, height } = useVideoConfig();
+  if (width > height && top === undefined) return <WideFit>{children}</WideFit>;
+  return (
+    <AbsoluteFill style={{ alignItems: "center", justifyContent: top === undefined ? "center" : "flex-start", paddingTop: top, paddingLeft: 80, paddingRight: 80, flexDirection: "column", gap: 40 }}>
+      {children}
+    </AbsoluteFill>
+  );
+};
+
+/** 16:9 lessons: shrinks a stack that is too tall so it stays above the bottom label (y 70 to 870). */
+const WideFit: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const ref = React.useRef<HTMLDivElement>(null);
+  const [scale, setScale] = React.useState(1);
+  React.useLayoutEffect(() => {
+    const next = Math.min(1, 800 / (ref.current?.offsetHeight || 1));
+    if (Math.abs(next - scale) > 0.001) setScale(next);
+  });
+  return (
+    <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", top: 70, height: 800 }}>
+      <div ref={ref} style={{ flex: "none", width: 1760, display: "flex", flexDirection: "column", alignItems: "center", gap: 40, transform: `scale(${scale})` }}>{children}</div>
+    </AbsoluteFill>
+  );
+};
 
 /** One screen: sharpens in, drifts slightly closer while it holds, then greys out and blurs away. */
 export const Scene: React.FC<{ from: number; to: number; children: React.ReactNode }> = ({ from, to, children }) => {

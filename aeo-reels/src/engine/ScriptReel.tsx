@@ -133,7 +133,7 @@ const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = 
       return (
         <Center>
           <Words delay={f0 + 3} size={66} parts={b.title} />
-          <div style={{ width: 900, display: "flex", flexDirection: "column", gap: 22 }}>
+          <div style={(s as any).wide && b.items.length > 4 ? { width: 1640, display: "grid", gridTemplateColumns: "1fr 1fr", gap: 22 } : { width: 900, display: "flex", flexDirection: "column", gap: 22 }}>
             {b.items.map((it, i) => (
               <Rise key={i} delay={at(f0, len, i + 1, b.items.length + 1)}>
                 <Card style={{ padding: "26px 34px", display: "flex", gap: 24, alignItems: "center" }}>

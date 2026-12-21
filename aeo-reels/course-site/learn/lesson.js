@@ -39,7 +39,7 @@
 
   function player(el, l) {
     var v = (l.video || "").trim();
-    if (!/^https:\/\//.test(v)) {
+    if (!/^(https:\/\/|\/learn\/video\/)/.test(v)) {
       el.innerHTML = '<div class="poster" role="img" aria-label="Video coming soon"><div><span></span><b>Video coming soon</b><p>The notes and the "do this now" step below work already.</p></div></div>';
       el.querySelector("span").textContent = l.id + " · " + l.minutes + " min";
       return;
