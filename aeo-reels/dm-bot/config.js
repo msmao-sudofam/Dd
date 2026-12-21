@@ -2,7 +2,7 @@
 const BASE = 'https://websiteclosers-playbook.vercel.app/';
 
 // PLACEHOLDER: not a real page yet. Replace with the real course URL before going live.
-export const COURSE_URL = 'https://closeandkeep.example/';
+export const COURSE_URL = 'https://closeandkeep.vercel.app/';
 
 const QUESTION = 'Quick question: are you already selling websites, or getting ready to land your first client?';
 
