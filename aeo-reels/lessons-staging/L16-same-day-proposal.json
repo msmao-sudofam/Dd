@@ -1,0 +1,648 @@
+{
+ "id": "L16-same-day-proposal",
+ "title": "Same-day proposal: from call notes to sent in 90 minutes",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 5",
+ "counter": "L16",
+ "phone": {
+  "name": "Hollis Creek Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "★★★★★ 4.8 · 212 reviews",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "90",
+   "line": [
+    {
+     "t": "minutes,",
+     "style": "muted"
+    },
+    {
+     "t": "call to sent.",
+     "style": "serif"
+    }
+   ],
+   "vo": "The call went well. The owner said, sounds good, send me something. This lesson gets a real proposal into their inbox about ninety minutes later.",
+   "note": "Same day"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Why the same day",
+    "The call notes sheet",
+    "Notes into proposal",
+    "Three options, one pick",
+    "The cover email",
+    "The follow-up date"
+   ],
+   "vo": "Here's the order. Why the same day. The notes sheet you fill on the call. Moving notes into the proposal. Your three options. The cover email. And the follow up date.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Right now",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "they still feel it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Speed matters for a simple reason. Right after the call, the owner still remembers what you said, and still feels the problem you talked about."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Next week",
+    "sub": "\"Remind me who you are?\""
+   },
+   "b": {
+    "label": "Same day",
+    "sub": "\"Right, the plan we talked about.\""
+   },
+   "vo": "Send it next week, and they have to remember who you are. Send it the same day, and it lands as the next part of the same conversation."
+  },
+  {
+   "k": "strike",
+   "pre": "Don't write it",
+   "struck": "after the call.",
+   "post": [
+    {
+     "t": "Write it"
+    },
+    {
+     "t": "during the call.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Most people treat the proposal as homework for later. Do most of it during the call, in your notes. Afterwards, you're only tidying up."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your tool:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the call notes sheet.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The tool is Worksheet five A, the call notes sheet, in your week five worksheets. One page, eleven boxes. Keep it open next to the call.",
+   "note": "The notes sheet",
+   "prop": {
+    "p": "tag",
+    "text": "5A",
+    "sub": "call notes sheet"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Four boxes feed"
+    },
+    {
+     "t": "the proposal",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Their goal, in their words",
+    "What's happening now",
+    "Job value, their number",
+    "What they reacted to"
+   ],
+   "vo": "Four boxes feed straight into the proposal. Their goal, in their words. What's happening now. What one job is worth. And what they reacted to on the demo."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "What would make this worth doing?",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "I want to stop losing the Saturday calls."
+    }
+   ],
+   "vo": "Here's the made up owner of Hollis Creek Plumbing. What would make this worth doing? I want to stop losing the Saturday calls."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Copy it exactly.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Don't improve it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Write that sentence down exactly. Don't improve it. Stop losing the Saturday calls is better than anything you'd write, because it's theirs."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Your words",
+    "sub": "\"Boost your online presence\""
+   },
+   "b": {
+    "label": "Their words",
+    "sub": "\"Stop losing the Saturday calls\""
+   },
+   "vo": "Boost your online presence could be about anybody. Stop losing the Saturday calls could only be about them. Use theirs."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Job value:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "their number only.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The job value box has one rule printed under it. Their numbers only. If they didn't give you one, leave it blank and ask before you hang up."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Must-haves now.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Nice-to-haves later.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "There's also a box for must haves, and one for nice to haves. Nice to haves go in phase two. You'll use that list again in lesson nineteen."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Who decides?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Who pays?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Don't skip who decides and who pays. If a spouse or a partner has to say yes, you want to know that before you send a price.",
+   "prop": {
+    "p": "people",
+    "a": "Owner",
+    "b": "Partner"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Box 11 · before you hang up",
+   "text": "I'll have a plan in your inbox by four today. Can you get back to me by Thursday?",
+   "vo": "The last box is the next step. I'll have a plan in your inbox by four today. Can you get back to me by Thursday? Now you've both agreed on a time."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Notes on the left.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Proposal on the right.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now open the proposal template from your course files. Put your notes on the left side of the screen, and the proposal on the right.",
+   "note": "Notes into proposal"
+  },
+  {
+   "k": "stat",
+   "title": "NOTES → PROPOSAL",
+   "rows": [
+    {
+     "label": "Their goal",
+     "value": "section 1"
+    },
+    {
+     "label": "What's happening",
+     "value": "section 1"
+    },
+    {
+     "label": "Job value",
+     "value": "section 2"
+    },
+    {
+     "label": "Demo reactions",
+     "value": "the plan"
+    },
+    {
+     "label": "Must-haves",
+     "value": "the options"
+    }
+   ],
+   "vo": "Each note has a home. Their goal and what's happening now are section one. Job value is section two. Demo reactions shape the plan. Must haves shape the options."
+  },
+  {
+   "k": "quote",
+   "who": "Section 2 · example",
+   "text": "One job is worth about $450 to you (your number from our call).",
+   "vo": "Section two says where the number came from. One job is worth about four hundred fifty dollars to you, your number from our call. That's an example, from a made up owner."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Not their number?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Label it \"example\".",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Any other number gets the word example next to it. If it isn't theirs and it isn't labelled, take it out."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your options",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "are already built.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then your three options. You built these in week one. Starter, Growth and Pro. Don't invent a new price for this owner.",
+   "note": "Three options"
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "Starter",
+     "price": "$1,500",
+     "items": [
+      "example price"
+     ]
+    },
+    {
+     "name": "Growth",
+     "price": "$2,500",
+     "items": [
+      "example price",
+      "my recommendation for you"
+     ],
+     "pick": true
+    },
+    {
+     "name": "Pro",
+     "price": "$4,500",
+     "items": [
+      "example price"
+     ]
+    }
+   ],
+   "vo": "Using the free playbook's example prices, that's fifteen hundred, twenty five hundred, and forty five hundred. One of them is marked as your recommendation."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Recommend",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Always mark one. Owners want to be told what you'd do. Three options with no recommendation just hands them more work."
+  },
+  {
+   "k": "quote",
+   "who": "Say why",
+   "text": "I'd go with Growth, because you said drain and water heater jobs matter most.",
+   "vo": "And say why in one line. I'd go with Growth, because you said drain and water heater jobs matter most. The reason comes from their notes, not from your price."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Never"
+    },
+    {
+     "t": "in a proposal",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "A promised ranking",
+    "A promised number of calls",
+    "Promised revenue",
+    "Promised AI mentions"
+   ],
+   "vo": "Four things never go in. No promised rankings. No promised calls. No promised revenue. And no promise that an AI tool will mention them. You promise the work."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Read it as the owner.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Then save a PDF.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Read it once as if you were the owner. Cut anything they wouldn't understand. Then save it as a P D F, so it looks the same on their phone."
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Hollis Creek Plumbing",
+   "lines": [
+    "Subject: Hollis Creek website plan, as promised",
+    "Thanks for the time today. Plan attached.",
+    "Short version: you said you want to stop losing the Saturday calls. I'd recommend Growth."
+   ],
+   "vo": "Template five B is the cover email. Thanks for today, plan attached. Then the short version. You said you want to stop losing the Saturday calls. I'd recommend Growth.",
+   "note": "The cover email"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The email",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "has to stand alone.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That short version matters. They may read the email on their phone and open the P D F later. So the email has to make sense alone."
+  },
+  {
+   "k": "quote",
+   "who": "The last line",
+   "text": "Reply with the option you want and I'll send the agreement and a start date.",
+   "vo": "End with one easy action. Reply with the option you want, and I'll send the agreement and a start date. They don't have to book anything or fill in a form."
+  },
+  {
+   "k": "stat",
+   "title": "THE CLOCK · EXAMPLE",
+   "rows": [
+    {
+     "label": "Notes done",
+     "value": "2:15"
+    },
+    {
+     "label": "Proposal filled",
+     "value": "3:10"
+    },
+    {
+     "label": "Read as the owner",
+     "value": "3:25"
+    },
+    {
+     "label": "Sent",
+     "value": "3:40"
+    }
+   ],
+   "vo": "Here's how an afternoon can look. Notes done at two fifteen. Proposal filled by ten past three. Read it once as the owner. Sent at three forty."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Late call?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Agree on a time. Keep it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If the call ends late in the day, agree on a time next morning before you hang up. A time you keep is better than a rushed plan."
+  },
+  {
+   "k": "stat",
+   "title": "TRACKER ROW · FICTIONAL",
+   "rows": [
+    {
+     "label": "Business",
+     "value": "Hollis Creek"
+    },
+    {
+     "label": "Status",
+     "value": "Proposal sent"
+    },
+    {
+     "label": "Next step",
+     "value": "Follow up"
+    },
+    {
+     "label": "Date",
+     "value": "+2 work days"
+    }
+   ],
+   "vo": "Before you close the laptop, update the tracker. Status, proposal sent. Next step, follow up. Date, two business days from now.",
+   "note": "The follow-up date"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They named a day?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Follow up on that day.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If they gave you a day, use their day. When it comes, call or write once and ask if they have questions. Don't resend the whole thing."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Week five self-check,"
+    },
+    {
+     "t": "proposal",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Goal is in the owner's own words",
+    "Three options, one recommended",
+    "Every number theirs or \"example\"",
+    "No promised results anywhere"
+   ],
+   "vo": "Here's the proposal part of your week five self check. The goal in the owner's own words. Three options, one recommended. Every number theirs, or labelled example. No promised results.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Copy 5A into your call folder",
+    "Fill it live on your next call",
+    "Send the proposal within 2 hours"
+   ],
+   "vo": "Do this now. Copy Worksheet five A into your call folder. On your next call, real or role play, fill it in while you talk. Then send the proposal within two hours.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ]
+}
