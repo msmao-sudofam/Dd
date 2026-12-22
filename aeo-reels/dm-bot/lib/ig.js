@@ -1,7 +1,10 @@
-// Tiny Instagram API (Instagram Login) client. Docs and limits: NOTES.md.
+// Tiny Instagram API client. New Meta apps use Unified login: graph.facebook.com + a system-user token
+// that never expires. Old Instagram-login apps can set IG_GRAPH=https://graph.instagram.com/v27.0.
 import { kvEnabled, kvGet } from './kv.js';
 
-export const GRAPH = 'https://graph.instagram.com/v27.0';
+export const GRAPH = process.env.IG_GRAPH || 'https://graph.facebook.com/v27.0';
+// Only Instagram-login tokens expire (60 days); read at call time so tests can flip it.
+export const needsRefresh = () => (process.env.IG_GRAPH || '').includes('graph.instagram.com');
 export const TOKEN_KEY = 'ig:token';
 
 // Token lives in KV once the refresh job has run; the env var is the starting value.

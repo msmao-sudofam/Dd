@@ -93,7 +93,7 @@ test('keyword comment: exact private reply then public reply request bodies', as
 
   const [dm, pub] = calls;
   assert.equal(dm.method, 'POST');
-  assert.equal(dm.url, `https://graph.instagram.com/v27.0/${process.env.IG_USER_ID}/messages`);
+  assert.equal(dm.url, `https://graph.facebook.com/v27.0/${process.env.IG_USER_ID}/messages`);
   assert.equal(dm.headers.Authorization, 'Bearer SECRET_TOKEN_123');
   assert.deepEqual(dm.body, {
     recipient: { comment_id: `c${n}` },
@@ -104,7 +104,7 @@ test('keyword comment: exact private reply then public reply request bodies', as
     } } },
   });
 
-  assert.equal(pub.url, `https://graph.instagram.com/v27.0/c${n}/replies`);
+  assert.equal(pub.url, `https://graph.facebook.com/v27.0/c${n}/replies`);
   assert.deepEqual(Object.keys(pub.body), ['message']);
   assert.ok(PUBLIC_REPLIES.includes(pub.body.message));
   assert.ok(logs.some((l) => l.startsWith(`dm_sent c${n} @fan PRICE`)));
@@ -181,7 +181,19 @@ test('flat entry shape (field/value on the entry) also works', async () => {
   assert.equal(calls[0].body.recipient.comment_id, 'flat1');
 });
 
+test('token refresh: system-user token (Unified login) is never refreshed', async () => {
+  const res = await refresh.GET(new Request('https://x.test/api/ig-token-refresh', { headers: { authorization: 'Bearer cronsecret' } }));
+  assert.deepEqual(await res.json(), { refreshed: false, reason: 'system_user_token_never_expires' });
+  assert.equal(calls.length, 0);
+});
+
+test('Unified-login payload names the comment comment_id', async () => {
+  await post({ object: 'instagram', entry: [{ id: process.env.IG_USER_ID, changes: [{ field: 'comments', value: { comment_id: 'u1', text: 'niche', from: { id: '7', username: 'x' } } }] }] });
+  assert.equal(calls[0].body.recipient.comment_id, 'u1');
+});
+
 test('token refresh: needs CRON_SECRET, skips without KV', async () => {
+  process.env.IG_GRAPH = 'https://graph.instagram.com/v27.0';
   const no = await refresh.GET(new Request('https://x.test/api/ig-token-refresh'));
   assert.equal(no.status, 401);
   const res = await refresh.GET(new Request('https://x.test/api/ig-token-refresh', { headers: { authorization: 'Bearer cronsecret' } }));
@@ -209,4 +221,4 @@ test('token refresh with KV: calls refresh endpoint and stores the new token', a
   }
 });
 
-test.after(() => { console.log = realLog; });
+test.after(() => { console.log = realLog; delete process.env.IG_GRAPH; });

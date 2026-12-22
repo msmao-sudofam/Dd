@@ -91,7 +91,7 @@ async function release(id) {
 }
 
 async function handleComment(v, entryId) {
-  const id = v?.id;
+  const id = v?.id ?? v?.comment_id; // Unified-login payloads name it comment_id
   const fromId = v?.from?.id;
   const who = v?.from?.username ?? fromId ?? '-';
   if (!id) return console.log('skip no_comment_id');

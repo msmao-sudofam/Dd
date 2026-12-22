@@ -1,6 +1,6 @@
 // Monthly cron: refresh the 60-day Instagram token. See README "Keeping the token alive".
 // Vercel env vars can't be rewritten by running code, so a refreshed token is only kept if KV is set up.
-import { getToken, scrub, TOKEN_KEY } from '../lib/ig.js';
+import { getToken, scrub, TOKEN_KEY, needsRefresh } from '../lib/ig.js';
 import { kvEnabled, kvSet } from '../lib/kv.js';
 
 export async function GET(request) {
@@ -9,6 +9,8 @@ export async function GET(request) {
   if (!secret || request.headers.get('authorization') !== `Bearer ${secret}`) {
     return new Response('Unauthorized', { status: 401 });
   }
+
+  if (!needsRefresh()) return Response.json({ refreshed: false, reason: 'system_user_token_never_expires' });
 
   if (!kvEnabled()) {
     // Refreshing here would mint a token we can't save. Remind instead.

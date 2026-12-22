@@ -2,7 +2,7 @@
 
 Our own comment-to-DM bot for **@thewebsiteclosers**, in place of ManyChat. Someone comments a keyword (WEB, SITE, CALL, PRICE, DM, CLIENT, OFFER, NICHE, CLOSE) on any post or reel. The bot sends them one DM with a button to that part of the playbook, then replies under their comment with one of 5 short lines (no links).
 
-It uses Meta's official Instagram API with Instagram Login. No npm packages, Node 22, runs as two Vercel functions. What the docs say, with links and open questions: [NOTES.md](NOTES.md).
+It uses Meta's official Instagram API. **Since Dec 22 2026 it defaults to Unified login** (graph.facebook.com, a business system-user token that never expires), because new Meta apps no longer get Instagram Login. Set `IG_GRAPH=https://graph.instagram.com/v27.0` only for an old Instagram-login app. No npm packages, Node 22, runs as two Vercel functions. What the docs say, with links and open questions: [NOTES.md](NOTES.md).
 
 ## Files
 
@@ -32,7 +32,7 @@ It uses Meta's official Instagram API with Instagram Login. No npm packages, Nod
 | `VERIFY_TOKEN` | Any long random string you make up. Type the same one into Meta's webhook form. |
 | `IG_APP_SECRET` | Instagram app secret (App Dashboard, Instagram, API setup with Instagram login, under the app ID). |
 | `IG_USER_ID` | The Instagram professional account ID of @thewebsiteclosers (the `user_id` field from `GET https://graph.instagram.com/v27.0/me?fields=user_id,username`). |
-| `IG_ACCESS_TOKEN` | The long-lived token you generate in the dashboard. |
+| `IG_ACCESS_TOKEN` | Unified login: the system-user token from Business Settings > System users (assets: the Instagram account; permissions: instagram_basic, instagram_manage_comments, instagram_manage_messages, instagram_content_publish). Never expires, so the monthly refresh job does nothing. |
 | `CRON_SECRET` | Any long random string. Vercel sends it with the monthly cron so nobody else can trigger it. |
 | `KV_REST_API_URL` and `KV_REST_API_TOKEN` | Optional. Added for you when you connect an Upstash Redis store in Vercel. Turns on lasting dedupe and automatic token refresh. |
 
