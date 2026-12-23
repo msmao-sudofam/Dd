@@ -13,3 +13,16 @@ Group: "AI WEBSITE SELLING" (url slug the-webdesign-scale-club-5880), private, f
 - No paid product is live yet. "Lifetime Free Membership" and "Inner Circle" mean a paid membership and a higher paid tier are planned.
 - He's building the list first: free group, about 40 joins a day, then turn on paid.
 - Gaps we can beat: unfinished modules, no live calls, no feedback at scale, an LinkedIn/X only outreach method, beginners who need someone to build for them, and a founder who can't answer DMs.
+
+## Full classroom pass (Dec 22 2026, view only)
+Every lesson in every course opened. What's really there:
+- **Module 1 Foundation:** 4 videos (5.6, 8, 6.9, 6.6 min): what makes an agency work, niche + positioning, offer + pricing, high vs low ticket. Attachment: a "Niche Finder" prompt.
+- **Module 2 Presence:** 3 videos (7.1, 7.5, 8.6 min): why presence matters, personal brand, LinkedIn profile. Attachments: branding and LinkedIn prompts.
+- **Module 3 Cold DMs:** 4 videos (16.6, 14.6, 16.6, 6.9 min): LinkedIn posting, how outreach works, DMs + follow-up, finding leads daily. Attachments: LinkedIn post prompt, DM tracker prompt.
+- **Module 4 Cold Calls:** 17 lessons by title (mindset, framework, finding businesses, 11 objection scripts, gatekeepers, scaling, live examples, tracker). **All empty**: no video, no text. Only the tracker prompt exists.
+- **Module 5 Sales Call:** 7 lessons, **text outlines only** (4 bullet headings each, e.g. "Why people buy, Building trust..."). No videos, no scripts.
+- **Module 6 Creating Website:** 9 lessons by title (builder choice, briefing to structure, Framer + Codex/Claude, converting site, templates, sections, AI build, domain, on-page SEO). **All empty.**
+- **E-Books & Prompts:** 7 generic e-books (Meta ads, attention, money habits, money psychology, landing pages, YouTube ads, LinkedIn ads), 8 prompt packs (mostly generic marketing, one "Web Design Agency Promptbook"), 5 Notion templates (finance, content, CRM, freelancer, tasks). Files are attachments; not downloaded.
+
+Real taught content = 11 videos, about 105 minutes, all on offer/positioning/LinkedIn DMs. Videos are hosted on Skool (no transcripts); not watched or downloaded.
+Our course already covers everything he lists and the parts he left empty (calls, sales call scripts, building the site, delivery, care plans).
