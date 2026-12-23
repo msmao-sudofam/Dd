@@ -14,7 +14,8 @@ Short notes: COMPETITOR-SKOOL.md. Raw pull (posts, comments, classroom, About da
 | Calendar | Empty |
 | Leaderboard | Levels only (96% of members at level 1) |
 | Notion templates | All 5 read |
-| **Not got** | What he says in his 11 videos (no transcripts) and the 21 attached files (prompt packs, e-books, trackers). Both need a download. |
+| Attached files | All 21 downloaded and read (Dec 22, with Mo's OK). Kept off git in `C:\Users\Moqui\Projects\closeandkeep-research\skool-files\` |
+| **Not got** | What he says in his 11 videos. Skool's video links only play inside Skool's own page, and we did not get around that. |
 
 ## The numbers
 - Created May 2 2026. **1,001 members** on Dec 22 (766 on Dec 15, so about 33 joins a day).
@@ -39,6 +40,16 @@ Short notes: COMPETITOR-SKOOL.md. Raw pull (posts, comments, classroom, About da
 - Module 6 Creating Website: 9 lessons, **empty** (builder choice, brief to structure, Framer + Codex/Claude, converting site, templates, sections, AI build, domain, on-page SEO).
 - E-Books and Prompts: 7 generic e-books (Meta ads, attention, money habits, money psychology, landing pages, YouTube ads, LinkedIn ads), 8 prompt packs (mostly general marketing; one "Web Design Agency Promptbook"), 5 Notion templates.
 - Notion templates are generic planners with 2024 sample data (CRM, freelancer planner, finance tracker with affirmations, content planner, task board). They look like resold stock templates, not his own system.
+
+## His attached files (all 21 read)
+Only 7 are about selling websites. The rest look like stock marketing packs.
+- **Niche Finder prompt** (best one): pick a city; the AI screens 15+ niches and ranks 5 by weighted score (30% reachable buyers, 25% client economics, 20% website opportunity from 5 real sites per niche, 15% demand and competition, 10% recurring revenue). Asks for one winner, its biggest risk, an offer, how many clients make $10k MRR, and a 7-day test to check people will pay; cite dated sources, under 800 words.
+- **Branding prompt**: "act like a $25,000 branding agency"; fill-in company details, then phases (strategy, visual direction, colours, type, logo, voice...).
+- **LinkedIn profile prompt**: banner lines, 15 headlines (WHO + RESULT + METHOD), about section; bans buzzwords like "passionate about" and "results-driven".
+- **LinkedIn post prompt**: 5 story ideas and 5 expert ideas; says plainly "do not create fake stories or invent client results". Rates each idea and ranks them.
+- **Cold DM tracker and cold call tracker**: these are not trackers. They are prompts that tell an AI to build a small Supabase web app (dashboard, log, add form, follow-ups grouped today / upcoming / overdue). Call statuses: no answer, voicemail, spoke, interested, not interested, call back, appointment booked.
+- **"The Web Design Agency Promptbook"** (his own branding, 105 prompts in 7 chapters): foundations, offers and pricing, niche, outreach and leads (incl. "Google Maps lead scraping workflow", cold email, LinkedIn, Instagram DMs, phone and walk-in scripts, free mini-audit as lead magnet), briefing and onboarding, objections, upsells (incl. care plans). All one-paragraph prompts, no worked answers.
+- **7 e-books** (Meta ads, attention, money habits, money psychology, landing page persuasion, YouTube ads, LinkedIn ads) and **7 other prompt packs** (brand building, e-commerce social proof, ADHD productivity, paid ads, money psychology, Google ads, content marketing): generic, not about web design. Same look across them; likely bought-in material.
 
 ## His plan (from his own posts)
 - **"AI Website Selling 2.0", promised "all by Jan 2027"** (posted Dec 21):
