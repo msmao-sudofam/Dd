@@ -15,7 +15,8 @@ Short notes: COMPETITOR-SKOOL.md. Raw pull (posts, comments, classroom, About da
 | Leaderboard | Levels only (96% of members at level 1) |
 | Notion templates | All 5 read |
 | Attached files | All 21 downloaded and read (Dec 22, with Mo's OK). Kept off git in `C:\Users\Moqui\Projects\closeandkeep-research\skool-files\` |
-| **Not got** | What he says in his 11 videos. Skool's video links only play inside Skool's own page, and we did not get around that. |
+| Videos | All 12 (welcome + 11 lessons, ~105 min) read from the English captions Skool's own player shows members, about 11,600 words. Full text off git in `skool-raw\video-captions.md` (it names people from his DMs, so it stays private). |
+| **Not got** | Nothing readable is left. Pictures inside the videos (his screen) were not captured, only what he says. |
 
 ## The numbers
 - Created May 2 2026. **1,001 members** on Dec 22 (766 on Dec 15, so about 33 joins a day).
@@ -40,6 +41,32 @@ Short notes: COMPETITOR-SKOOL.md. Raw pull (posts, comments, classroom, About da
 - Module 6 Creating Website: 9 lessons, **empty** (builder choice, brief to structure, Framer + Codex/Claude, converting site, templates, sections, AI build, domain, on-page SEO).
 - E-Books and Prompts: 7 generic e-books (Meta ads, attention, money habits, money psychology, landing pages, YouTube ads, LinkedIn ads), 8 prompt packs (mostly general marketing; one "Web Design Agency Promptbook"), 5 Notion templates.
 - Notion templates are generic planners with 2024 sample data (CRM, freelancer planner, finance tracker with affirmations, content planner, task board). They look like resold stock templates, not his own system.
+
+## What he teaches in the videos (all 12, from captions)
+**Welcome video (7.8 min).** Says the group costs **$9 a month** "to filter out people who are not committed", locked forever for early members; promises his roadmap "to scale my agencies to over 20k per month", weekly calls, a 30-day first-client challenge, giveaways (1:1 coaching, books), and "I paid over $9,000 and I'll give it to you for free". DMs open. (The group is free today, so the $9 talk is old.)
+
+**Module 1, Foundation (27 min).**
+- 7 pillars: positioning, offer, lead generation, sales ability, trust and authority, systems, consistency ("you don't need motivation, you need discipline").
+- Positioning formula: "I help [niche] get [result] through high-converting websites." Pick builder (Framer, WordPress, Shopify), a country or state, one of contractors / service providers / doctors (doctors pay most but need the most trust), a sub-niche (electricians, plumbers, roofers), and ONE outcome: more contracts or more employees. Cross-sell the other later.
+- Offer: sell outcomes, not features; explain every add-on in plain words ("SEO so people nearby find you without paying for ads"). Stack: custom site + SEO setup, contact forms, speed, analytics. Says one of his 4-hour basic sites gets a client "around 20 emails per week".
+- Pricing he gives: $500 to $1,500 until 5 case studies, then $1,500 to $2,500 (5 pages) and $2,500 to $5,000 (5 to 10 pages); $150 per extra page. Upsell listings, social content, n8n/AI automations; outsource them and "don't tell your customer".
+- High vs low ticket: math slide (1,000 DMs, 50 calls, 20 sales at low price vs 3 at high price for $10k). Start around $500 to $3,000, never $100 to $200.
+
+**Module 2, Presence (23 min).**
+- Look professional: face photo, dress well on calls, no eating, eye contact. Comment on other people's posts, never negative.
+- Personal brand = 1 logo, 3 colours, 2 fonts (Inter is fine), same tone everywhere; a Canva brand-guideline template plus his branding prompt.
+- LinkedIn profile: photo with background removed on a brand colour, banner with a niche line plus a few hero-section screenshots, headline and about written by his prompt, Featured links to a Calendly/Cal.com booking and a "free website analysis" lead magnet. "I sold two websites without even a profile picture."
+
+**Module 3, Cold DMs (55 min).**
+- First 7 days "jab, jab, right hook": 50 connection requests, 50 comments, 3 posts (one story, one expert, one **redesign of a real bad local website** shown old vs new). Images in the same brand style; AI prompts for ideas and images. LinkedIn Premium free month recommended.
+- Finding leads: LinkedIn search "roofer USA", connect with people in that circle, their followers and commenters, check if their company has a site (Google them).
+- DM 1 (his best): "Hey [name], I was looking for your website but couldn't find it on your profile. Do you have a website?" If no, never pitch; ask "Why not?" Then branch: no time → "if I could show you a site that turns more visitors into customers, would you invest?"; no value → "your competitors all have one"; too many clients → a site that filters bad leads; past bad offers → pitch a better one.
+- DM 2 (bad site): compliment, then "your strengths could be communicated clearer and faster". DM 3 ("I can't help checking websites... I noticed X") he says never worked for him.
+- Closing moves: offer two specific call times, never a calendar link, then ask which email to send the invite to. No portfolio: "I'll build it for free; if you love it we move forward". Pay-only-if-you-like-it guarantee; payment plans ($500 a month); "I'm looking for a case study, big discount".
+- Follow-ups: day 2 a GIF (their hobby or country), day 3 "why you ghost me?" or a short reminder, day 7 a sad GIF, then drop. One story of a reply after 1.5 months and 3 follow-ups.
+- Numbers he quotes: 20 DMs + 20 requests + 10 comments a day in the first 2 hours; about 600 DMs a month; "3 to 5%" become calls, "3 to 8 sales" (caveated "I don't want to promise that"). Don't judge until 1,000 DMs. Gives 3 real DM screenshots (names left out here).
+
+**What he does not cover anywhere:** building the site, the sales call itself, contracts, delivery, hosting, care plans, getting paid. Those are Modules 4 to 6 (empty).
 
 ## His attached files (all 21 read)
 Only 7 are about selling websites. The rest look like stock marketing packs.
