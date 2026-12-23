@@ -1,0 +1,376 @@
+{
+ "id": "E01-start-here-extra-module",
+ "title": "Start here: how to use these extra lessons",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E01",
+ "keyword": "CLIENT",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "★★★★★ 4.8 · 212 reviews",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "12",
+   "line": [
+    {
+     "t": "extra lessons,",
+     "style": "muted"
+    },
+    {
+     "t": "one job each.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Welcome to the extra module. Twelve short lessons that go deeper on parts of the business the main course moves through fast. This one shows you how to use them.",
+   "note": "Start here"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "What the twelve cover",
+    "How they fit the main 30",
+    "What to do after each",
+    "Where to get help"
+   ],
+   "vo": "Here's the order. What the twelve lessons cover. How they fit with the main thirty. What to do after each one. And where to get help.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Four groups,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "twelve lessons.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The twelve fall into four groups. The foundation, your offer, trust, and finding owners to talk to. Here's each group in one breath.",
+   "note": "What they cover",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Foundation",
+     "Offer",
+     "Trust",
+     "Leads"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The"
+    },
+    {
+     "t": "foundation",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "E02 · Seven parts of the business",
+    "E03 · Niche and one outcome"
+   ],
+   "vo": "The foundation. E two is the seven parts a web design business runs on. E three is picking your niche and the one result you sell first."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Your"
+    },
+    {
+     "t": "offer",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "E04 · Offer and price ladder",
+    "E05 · High vs low ticket"
+   ],
+   "vo": "Your offer. E four turns features into outcomes and builds your price ladder. E five looks at high ticket and low ticket, and which one fits where you are now."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Earning"
+    },
+    {
+     "t": "trust",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "E06 · Trust before the pitch",
+    "E07 · Your brand kit",
+    "E08 · Your LinkedIn profile"
+   ],
+   "vo": "Trust. E six is about earning trust before you ever pitch. E seven builds a small brand kit. E eight sets up a LinkedIn profile an owner can check quickly."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Finding"
+    },
+    {
+     "t": "leads",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "E09 · First 7 days on LinkedIn",
+    "E10 · How outreach really works",
+    "E11 · DMs and follow-ups",
+    "E12 · Finding leads daily"
+   ],
+   "vo": "And leads. E nine is your first seven days on LinkedIn. E ten, how outreach really works. E eleven, DMs and follow ups. E twelve, a daily habit for finding leads."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Extras go deeper.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "The main 30 still lead.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "These don't replace the main thirty lessons. The main course is still the path. Each extra takes one topic and gives it more room.",
+   "note": "How they fit"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every extra names",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "its main lesson.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Every extra tells you which main lesson it connects to. E three points back to lessons two and three. E four points to three, fourteen and thirty.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Extra",
+     "Main lesson",
+     "Your sheet"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Two ways"
+    },
+    {
+     "t": "in",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "New? E02 to E04 before week 1",
+    "Already moving? Match your week"
+   ],
+   "vo": "You can use them two ways. New to selling? Watch E two to E four before week one. Already moving? Jump to the extra that matches the week you're on."
+  },
+  {
+   "k": "strike",
+   "pre": "Don't",
+   "struck": "binge all twelve.",
+   "post": [
+    {
+     "t": "One lesson,"
+    },
+    {
+     "t": "one step.",
+     "style": "hl"
+    }
+   ],
+   "vo": "What you shouldn't do is binge all twelve in one night. Knowing more doesn't move anything. One lesson, then its step, then the next one."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every extra ends",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "with one step.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Every extra ends with a do this now step, same as the main course. It's small on purpose. Pause, do it, and come back.",
+   "note": "After each one"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "After every"
+    },
+    {
+     "t": "extra",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Do the step",
+    "Tick it done",
+    "Update the sheet it touches"
+   ],
+   "vo": "So after each one. Do the step. Tick the lesson done. Then open the sheet it touches, like your offer one pager, and update it if something changed.",
+   "numbered": true
+  },
+  {
+   "k": "quote",
+   "who": "A good sign",
+   "text": "Your sheets change a little after every extra.",
+   "vo": "A good sign is that your sheets change a little after every extra. If nothing on them ever changes, you're watching, not doing."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Stuck? Ask in",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the community.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Stuck? Post your question in the course community. Say which lesson, what you tried, and where it broke. A clear question gets a clear answer.",
+   "note": "Getting help",
+   "prop": {
+    "p": "person",
+    "label": "You",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "1×",
+   "label": [
+    {
+     "t": "open Q&A call,",
+     "style": "muted"
+    },
+    {
+     "t": "every month.",
+     "style": "serif"
+    }
+   ],
+   "vo": "There's also an open Q and A call once a month. Check the community for the date. Bring one question, ideally one you've already posted."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Bring your sheet,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not just a question.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Bring the sheet you're working on, not just the question. Help is faster when someone can see exactly what you wrote."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Pick your route",
+    "Put the next extra on your calendar",
+    "Start E02"
+   ],
+   "vo": "Do this now. Pick your route, E two to E four before week one, or one extra per matching week. Put the next one on your calendar. Then start E two.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ]
+}

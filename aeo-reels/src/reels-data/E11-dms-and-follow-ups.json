@@ -1,0 +1,677 @@
+{
+ "id": "E11-dms-and-follow-ups",
+ "title": "DMs and follow-ups that don't pitch",
+ "keyword": "DM",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E11",
+ "phone": {
+  "name": "Juniper Lane Electric",
+  "rows": [
+   "Electrician · Ontario",
+   "★★★★★ 4.9 · 64 reviews",
+   "Same-week service"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "ASK",
+   "line": [
+    {
+     "t": "one question.",
+     "style": "muted"
+    },
+    {
+     "t": "Don't pitch.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Your first message shouldn't sell anything. It should ask one easy question. This lesson gives you the opener, the replies, and the follow ups, in your own voice.",
+   "note": "The opener"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Lesson eleven's rules",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "still apply.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Quick note. Every channel rule from lesson eleven still applies. Platform rules, your real identity, no spam. This is general information, not legal advice."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The question opener",
+    "The why-not follow-up",
+    "Short honest replies",
+    "Two call times",
+    "No portfolio yet",
+    "When to nudge and stop"
+   ],
+   "vo": "Here's the order. The opener. The why not question. Short replies to common answers. Two call times. What to say with no portfolio. And when to nudge, and when to stop.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A pitch asks",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "for a decision.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "A pitch asks a stranger to decide something big. A question asks them for five seconds. People answer questions. They skip pitches.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "dm",
+   "app": "LinkedIn DM",
+   "from": "Marcus, Juniper Lane Electric",
+   "lines": [
+    "Hi Marcus, saw your crew's",
+    "panel upgrade post.",
+    "Your page doesn't link a website.",
+    "Is there one I'm missing?"
+   ],
+   "vo": "Here's an opener to a made up electrician. Saw your crew's panel upgrade post. Your page doesn't link a website. Is there one I'm missing?"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Why it"
+    },
+    {
+     "t": "works",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Something real you saw",
+    "Under forty words",
+    "A yes or no question",
+    "No link, no pitch"
+   ],
+   "vo": "Why it works. It mentions something real. It's under forty words. It ends in a yes or no question. And there's no link and no pitch. Same rules as lesson eleven."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Check first.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Ask second.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Before you send it, actually check. Search their name and town. If they do have a site, don't ask. Mention something real about it instead, or skip them."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No site?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Ask why not.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If they reply, no, we don't have one, resist the urge to offer. Don't say I can build it. Ask one more question first. Why not?",
+   "note": "The why-not",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Marcus",
+     "text": "Nope, never got round to it."
+    },
+    {
+     "who": "You",
+     "text": "Fair enough. Mind if I ask why not?",
+     "right": true
+    }
+   ],
+   "vo": "Like this. Nope, never got round to it. Fair enough. Mind if I ask why not? Their answer tells you what they actually care about."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Their reason",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is your next line.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Whatever they say becomes your next line. You're not guessing what matters to them anymore. They just told you."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Four common",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "answers.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Four answers come up a lot. No time. Don't see the value. Already too busy. And we got bad offers before. Here's a short, honest reply to each.",
+   "note": "Short, honest replies",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "No time",
+     "No value",
+     "Too busy",
+     "Bad offers"
+    ]
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "No time to deal with it."
+    },
+    {
+     "who": "You",
+     "text": "Makes sense. That's the part I'd take off your plate. Want to see what it could look like?",
+     "right": true
+    }
+   ],
+   "vo": "No time. Makes sense. That's the part I'd take off your plate. Want to see what it could look like? You agree, then you make it easy."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "Don't really see the point."
+    },
+    {
+     "who": "You",
+     "text": "Totally fair. Where do most new jobs come from right now?",
+     "right": true
+    }
+   ],
+   "vo": "Don't see the point. Totally fair. Where do most new jobs come from right now? Don't argue the value. Ask, and let their answer show you if there's a gap."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "We're booked out already."
+    },
+    {
+     "who": "You",
+     "text": "Good problem. Some busy shops use a site so the phone rings less with the same questions. Useful, or not for you?",
+     "right": true
+    }
+   ],
+   "vo": "Already too busy. Good problem. Some busy shops use a site so the phone rings less with the same questions. Useful, or not for you? If not, leave it."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "Last guy wanted a big monthly fee."
+    },
+    {
+     "who": "You",
+     "text": "That's a lot to commit to. I'd show you a free demo first, so you can judge before paying anything.",
+     "right": true
+    }
+   ],
+   "vo": "Got bad offers before. Say they mention a big monthly fee. That's a lot to commit to. I'd show you a free demo first, so you can judge before paying anything."
+  },
+  {
+   "k": "strike",
+   "pre": "Don't",
+   "struck": "trash the last guy.",
+   "post": [
+    {
+     "t": "Be the clear,"
+    },
+    {
+     "t": "honest option.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Don't trash whoever pitched them before. You don't know the whole story. Just be the clear, honest option, and let them compare."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Something new?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Agree, ask, answer short.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "You won't have a script for every reply. When something new comes up, use the shape from lesson fifteen. Agree with what's true, ask one question, answer short."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Two times,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not a booking link.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When they show interest, don't send a booking link. Offer two specific times. A link is a chore. Two times is one tap.",
+   "note": "Two call times",
+   "prop": {
+    "p": "tag",
+    "text": "Tue 10am or Thu 3pm",
+    "sub": "two clear options"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "Easiest is a 15-minute call. Tuesday at 10 or Thursday at 3?",
+     "right": true
+    },
+    {
+     "who": "Marcus",
+     "text": "Thursday works."
+    },
+    {
+     "who": "You",
+     "text": "Great. Best number to reach you?",
+     "right": true
+    }
+   ],
+   "vo": "Easiest is a fifteen minute call. Tuesday at ten or Thursday at three? Thursday works. Great, best number to reach you? Then log it in the tracker straight away."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Their business hours,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "their time zone.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Pick both times inside business hours, in their time zone, like lesson ten said. And pick times you'll really keep. Missing your own call ends it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No portfolio?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Show a demo.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Sooner or later someone asks, got any examples? With no clients yet, that can feel like a trap. It isn't. You show them a demo built for their business.",
+   "note": "No portfolio yet",
+   "prop": {
+    "p": "site",
+    "focus": 1,
+    "label": {
+     "n": "Demo",
+     "title": "Built for them"
+    }
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Marcus",
+     "text": "Do you have examples?"
+    },
+    {
+     "who": "You",
+     "text": "I'm newer, so I'll be straight with you. I put together a quick demo for your business. Want the link?",
+     "right": true
+    }
+   ],
+   "vo": "Do you have examples? I'm newer, so I'll be straight with you. I put together a quick demo for your business. Want the link? Honest and specific."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "That's the plan",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "from lessons 5 to 8.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "This is the course's approach. Lessons five to eight show you how to build the demo, what goes on it, the walkthrough video, and how to host it privately."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "fake experience.",
+   "post": [
+    {
+     "t": "No borrowed work."
+    },
+    {
+     "t": "Owners check.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Never pretend to have experience you don't have. No fake clients, no borrowed portfolio. Owners check, and one lie ends the conversation."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No reply?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Nudge once, lightly.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now follow ups. No reply doesn't mean no. Owners are busy. A light nudge a few days later is polite, not pushy.",
+   "note": "Follow-ups"
+  },
+  {
+   "k": "stat",
+   "title": "FOLLOW-UP TIMING · EXAMPLE",
+   "rows": [
+    {
+     "label": "Day 1",
+     "value": "Your opener"
+    },
+    {
+     "label": "Day 3",
+     "value": "A light nudge"
+    },
+    {
+     "label": "About a week later",
+     "value": "One last note"
+    },
+    {
+     "label": "After that",
+     "value": "Stop · mark the tracker",
+     "bad": true
+    }
+   ],
+   "vo": "Here's an example. Your opener on day one. A light nudge two or three days later. One last note about a week after that. Then stop."
+  },
+  {
+   "k": "dm",
+   "app": "LinkedIn DM",
+   "from": "Marcus, Juniper Lane Electric",
+   "lines": [
+    "Hi Marcus, floating this back up",
+    "in case it got buried.",
+    "Is there a site I'm missing,",
+    "or not yet?"
+   ],
+   "vo": "The nudge. Hi Marcus, floating this back up in case it got buried. Is there a site I'm missing, or not yet? Short, friendly, no guilt."
+  },
+  {
+   "k": "dm",
+   "app": "LinkedIn DM",
+   "from": "Marcus, Juniper Lane Electric",
+   "lines": [
+    "Last one from me, Marcus.",
+    "If a site's ever on your list,",
+    "I'm around.",
+    "Good luck with the busy season."
+   ],
+   "vo": "The last note. Last one from me. If a site's ever on your list, I'm around. Good luck with the busy season. It closes the loop politely."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then stop.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Update the tracker.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then stop. Update the tracker to follow up two, done. Set a next step months out, like the nurture pile in lesson twelve, or close the row.",
+   "prop": {
+    "p": "tag",
+    "text": "Follow up two · done",
+    "sub": "nurture date or close"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Pushy",
+    "sub": "\"Did you see my message??\""
+   },
+   "b": {
+    "label": "Friendly",
+    "sub": "short, warm, easy to answer"
+   },
+   "vo": "Keep every follow up friendly and professional. No guilt trips, no did you see my message. Easy to answer, and easy to ignore."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Any no",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "ends it everywhere.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And if they say no at any point, stop on every channel. Reply once. Thanks, I won't reach out again. Then mark them do not contact."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Opener ends in a question",
+    "No link or pitch first",
+    "Two times, not a link",
+    "Two follow-ups max",
+    "Every no marked"
+   ],
+   "vo": "A quick check. Opener under forty words, ending in a question. No link or pitch in message one. Two call times, not a link. Two follow ups at most. Every no marked.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Write your own opener",
+    "Write a reply to each answer",
+    "Date follow-ups on ten rows"
+   ],
+   "vo": "Do this now. Write your own opener. Write a short reply for each of the four common answers. Then add follow up dates to your next ten rows in the tracker.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ]
+}

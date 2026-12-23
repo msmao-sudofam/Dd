@@ -1,0 +1,726 @@
+{
+ "id": "E07-brand-kit-in-an-afternoon",
+ "title": "Your brand kit in one afternoon",
+ "keyword": "OFFER",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E07",
+ "phone": {
+  "name": "Bell & Daughter Roofing",
+  "rows": [
+   "Tap to call · Riverside",
+   "★★★★★ 4.7 · 96 reviews",
+   "Free roof check"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "ONE",
+   "line": [
+    {
+     "t": "page.",
+     "style": "muted"
+    },
+    {
+     "t": "Your whole brand.",
+     "style": "serif"
+    }
+   ],
+   "vo": "You don't need a big brand to land clients. You need one page that makes everything you send look like it came from the same person. You'll build it in an afternoon.",
+   "note": "One afternoon"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Why a kit, not a brand",
+    "One simple logo",
+    "Your colours",
+    "Two fonts",
+    "One tone of voice",
+    "One page, used everywhere"
+   ],
+   "vo": "Here's the order. Why you want a kit, not a big brand. A simple logo. Your colours. Two fonts. One tone of voice. Then one page you use everywhere.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Mixed styles",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "look messy.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here's the problem it solves. Your proposal is blue, your invoice is green, your posts use five fonts. Each piece is fine on its own. Together they look messy.",
+   "note": "Why a kit"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "You sell design.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Everything you send is a sample.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And you sell design. Owners judge your eye by everything you send them, not just your demo. A tidy, matching proposal quietly says you'll do tidy work.",
+   "prop": {
+    "p": "tag",
+    "text": "Proposal",
+    "sub": "a design sample too"
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "Not",
+   "struck": "a brand strategy.",
+   "post": [
+    {
+     "t": "Just a kit"
+    },
+    {
+     "t": "you reuse.",
+     "style": "hl"
+    }
+   ],
+   "vo": "This isn't a brand strategy. You're selling websites, not branding. A kit is a handful of decisions, made once, so you stop making them every time."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One afternoon.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Then back to outreach.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Give it one afternoon, then stop. Lesson four already said it. Don't let a logo or a perfect brand hold up your messages. The kit should speed you up.",
+   "prop": {
+    "p": "slider",
+    "left": "Quick kit",
+    "right": "Brand project",
+    "from": 0.7,
+    "to": 0.15
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The"
+    },
+    {
+     "t": "kit",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "1 logo",
+    "1 main colour + 2 accents",
+    "2 fonts",
+    "1 tone of voice",
+    "All on 1 page"
+   ],
+   "vo": "Here's the whole kit. One logo. One main colour and two accents. Two fonts. One tone of voice. All written down on one page.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Simple",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "beats clever.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Start with the logo. Simple beats clever. It has to work tiny, as a profile picture, and large, on a proposal cover. Fine detail disappears at small sizes.",
+   "note": "The logo"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Easy"
+    },
+    {
+     "t": "logo options",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Your name in your heading font",
+    "Your initials in a simple shape",
+    "A wordmark plus one mark"
+   ],
+   "vo": "The easy options. Your studio name set in your heading font. Your initials inside a simple shape. Or a wordmark with one small mark in your main colour."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Test it at",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "thumbnail size.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Test it at thumbnail size. Shrink it to a profile picture and look at it on your phone. If you can't read it, simplify it.",
+   "prop": {
+    "p": "person",
+    "label": "Tiny logo",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Use only what",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you have the right to use.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Use only what you own or have the right to use. No clip art from a search result. Nothing that looks like a famous company's mark. Check every font's licence too."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One main colour.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Two accents.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now colours. One main colour people remember you by. Two accents that support it. Plus a text colour and a background, usually near black and near white.",
+   "note": "Your colours"
+  },
+  {
+   "k": "stat",
+   "title": "EXAMPLE KIT · FICTIONAL STUDIO",
+   "rows": [
+    {
+     "label": "Main colour",
+     "value": "Deep green #1F4D3A"
+    },
+    {
+     "label": "Accent one",
+     "value": "Warm sand #E8D9B5"
+    },
+    {
+     "label": "Accent two",
+     "value": "Coral #E4664A"
+    },
+    {
+     "label": "Text on background",
+     "value": "#111111 on #FAFAF7"
+    }
+   ],
+   "vo": "Here's a made up example. Deep green as the main colour. Warm sand and coral as accents. Near black text on an off white background. Write down the exact codes."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Main colour",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "does most of the work.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Use the main colour most. Accents are for small things. A button, a highlight, one word. If everything is coral, nothing stands out.",
+   "prop": {
+    "p": "bars",
+    "values": [
+     10,
+     20,
+     70
+    ],
+    "label": "how much of each · rough"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Check it's",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "easy to read.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Check your text is easy to read on your background. Light grey on white looks elegant, and nobody can read it. Use a free contrast checker if you're unsure."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One for headings.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "One for everything else.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, fonts. Two is enough. One for headings, one for body text. Any more than two and your pages start to look like a ransom note.",
+   "note": "Two fonts"
+  },
+  {
+   "k": "stat",
+   "title": "EXAMPLE FONT PAIR",
+   "rows": [
+    {
+     "label": "Headings",
+     "value": "Inter Bold"
+    },
+    {
+     "label": "Body text",
+     "value": "Inter Regular"
+    },
+    {
+     "label": "Cost",
+     "value": "Free, from Google Fonts"
+    }
+   ],
+   "vo": "The simplest choice is one free family in two weights. For example, Inter Bold for headings and Inter Regular for body text. Clean, readable and free to use."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Body text",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "must read easily on a phone.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Want two different fonts? Give the heading font a bit of character and keep the body font plain. Body text has to read easily on a phone.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Heading: some character",
+     "Body: plain"
+    ],
+    "on": 2
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One way",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "of talking.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now tone of voice. That's how your words sound in messages, proposals and posts. Owners notice when your DM sounds like one person and your proposal like another.",
+   "note": "Tone of voice"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Write"
+    },
+    {
+     "t": "three rules",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Plain words, no jargon",
+    "Short sentences",
+    "Say what you'll do for them"
+   ],
+   "vo": "Write three short rules. For example. Plain words, no jargon. Short sentences. And say what you'll do for them, not how creative you are.",
+   "numbered": true
+  },
+  {
+   "k": "strike",
+   "pre": "Not",
+   "struck": "\"We craft bespoke digital experiences.\"",
+   "post": [
+    {
+     "t": "Say"
+    },
+    {
+     "t": "\"I make it easy to call you.\"",
+     "style": "hl"
+    }
+   ],
+   "vo": "Compare. We craft bespoke digital experiences. Or, I make it easy for your customers to call you. The second one is the tone you want.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Write it all",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "on one page.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now put it all on one page. Logo files, colour codes, font names, your three tone rules. Save it somewhere you can open in five seconds.",
+   "note": "One page"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Your"
+    },
+    {
+     "t": "brand sheet",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Logo, light and dark versions",
+    "Colour codes",
+    "Font names and sizes",
+    "Three tone rules",
+    "Link to the files"
+   ],
+   "vo": "Your sheet holds the logo in a light and a dark version, the colour codes, the font names and sizes, the tone rules, and a link to the files."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "AI can draft it.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "You decide.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Using AI to draft the sheet is fine. Describe your niche and the feel you want, and ask for a one page brand sheet with colour codes and a font pair.",
+   "prop": {
+    "p": "tag",
+    "text": "Draft",
+    "sub": "you make the calls"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "A prompt to try",
+   "text": "Draft a one-page brand sheet for a small web design studio that builds sites for roofers. Calm, trustworthy, plain. One main colour, two accents, two free fonts, three tone rules.",
+   "vo": "Something like this. Draft a one page brand sheet for a small web design studio that builds sites for roofers. Calm, trustworthy, plain. Then list what you want back."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then check",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "every choice.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then check what it gives you. Are the colours readable? Are the fonts free to use? Does the tone sound like you? Change anything that doesn't."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Same kit,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "every place.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now use it everywhere. Your own site. Your proposal template. Your invoice. Your social posts and banners. Same logo, same colours, same fonts.",
+   "note": "Use it everywhere",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Site",
+     "Proposal",
+     "Invoice",
+     "Posts"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Make templates",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "once.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The fastest way is templates. Set up your proposal, invoice and post designs once, with the kit already in them. After that you only change the words."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Four tools, four looks",
+    "sub": "owners see a beginner"
+   },
+   "b": {
+    "label": "One kit, every page",
+    "sub": "owners see a studio"
+   },
+   "vo": "Four tools with four different looks says beginner. One kit on every page says studio, even if the studio is just you at a kitchen table."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Once it's set,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "leave it alone.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Once it's set, leave it alone for months. Changing colours every few weeks undoes the whole point. Owners should recognise you the second time they see you.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "✓"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Kit"
+    },
+    {
+     "t": "check",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Logo readable at thumbnail size",
+    "Main colour + 2 accents, with codes",
+    "2 fonts, both free to use",
+    "3 tone rules",
+    "Kit on proposal and invoice"
+   ],
+   "vo": "Quick check. A logo readable at thumbnail size. Main colour and two accents, with codes. Two fonts you're allowed to use. Three tone rules. The kit on your proposal and invoice.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Pick your colours and fonts",
+    "Write your three tone rules",
+    "Save the one-page sheet",
+    "Apply it to your proposal"
+   ],
+   "vo": "Do this now. Pick your colours and fonts. Write your three tone rules. Save it all on one page. Then apply it to your proposal template before you close this tab.",
+   "note": "Do this now",
+   "numbered": true
+  }
+ ]
+}

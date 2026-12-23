@@ -1,0 +1,678 @@
+{
+ "id": "E08-linkedin-profile-that-sells",
+ "title": "A LinkedIn profile that does some selling",
+ "keyword": "CLIENT",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E08",
+ "phone": {
+  "name": "Hartwell Estate Law",
+  "rows": [
+   "Tap to call · Riverside",
+   "★★★★★ 4.9 · 64 reviews",
+   "Free consult"
+  ],
+  "button": "Book a consult"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "5",
+   "line": [
+    {
+     "t": "parts of your profile.",
+     "style": "muted"
+    },
+    {
+     "t": "Each one has a job.",
+     "style": "serif"
+    }
+   ],
+   "vo": "When an owner gets your LinkedIn message, or spots your comment, they open your profile. This lesson sets up the five parts they see, so it does some selling for you.",
+   "note": "Five parts"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Your photo",
+    "Your banner",
+    "Your headline",
+    "Your About section",
+    "Your Featured links",
+    "Why views can wait"
+   ],
+   "vo": "Here's the order. Your photo. Your banner. Your headline. Your About section. Your Featured links. And why views and impressions don't matter yet.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Only if",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "your owners are there.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "First, a reminder from lesson eleven. This is worth the effort only if your niche's owners use LinkedIn. Law firms, some dental offices, some business to business trades.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Law",
+     "Dental",
+     "B2B trades"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Roofers?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Do the basics, move on.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If you sell to roofers or salons, most won't look here. Do the basics so the profile isn't empty, then spend your time where your owners actually are."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your face,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "brand colour behind.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Start with the photo. Your face, looking at the camera, on a clean background. Make that background one of the colours from your brand kit.",
+   "note": "Your photo",
+   "prop": {
+    "p": "person",
+    "label": "You",
+    "mark": "✓"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Photo"
+    },
+    {
+     "t": "in ten minutes",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Phone photo, facing a window",
+    "Remove the background",
+    "Fill it with your main colour",
+    "Crop to head and shoulders"
+   ],
+   "vo": "Ten minutes is enough. Take a phone photo facing a window. Remove the background with a free tool. Fill it with your main colour. Crop to head and shoulders.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "You,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "on a good day.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "It should look like you on a good day, not someone else. When an owner meets you on video, the face should match. Skip heavy filters and AI face edits."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The banner",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "says what you do.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, the banner. It's the wide image behind your photo. Most people leave it blank or use a city skyline. Yours will say what you do.",
+   "note": "Your banner"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Your banner"
+    },
+    {
+     "t": "holds",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Your niche line",
+    "2 or 3 demo screenshots",
+    "Your kit's colours and fonts"
+   ],
+   "vo": "Your banner holds three things. Your niche line. Two or three screenshots of your own work. And the colours and fonts from your brand kit."
+  },
+  {
+   "k": "quote",
+   "who": "Banner line · example",
+   "text": "Websites for Riverside County estate law firms.",
+   "vo": "The line is your offer sentence, cut short. For example, websites for Riverside County estate law firms. Big enough to read on a phone."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Screenshots of",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "your own concepts.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The screenshots come from your own concept sites or demos, built for made up businesses. The top of the page is enough. Label them as concepts.",
+   "prop": {
+    "p": "tag",
+    "text": "Concept",
+    "sub": "made-up law firm"
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "a real firm's site.",
+   "post": [
+    {
+     "t": "Only your"
+    },
+    {
+     "t": "made-up concepts.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Never put a real business's site on your banner without their written permission. Demos you made for real prospects stay private, the way you set them up in week two."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Who, result,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "how.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the headline. It's the line under your name, and it follows you into every comment and message. Build it from three parts. Who, result, how.",
+   "note": "Your headline"
+  },
+  {
+   "k": "stat",
+   "title": "HEADLINE · EXAMPLE",
+   "rows": [
+    {
+     "label": "Who",
+     "value": "Estate law firms, Riverside County"
+    },
+    {
+     "label": "Result",
+     "value": "More consult requests"
+    },
+    {
+     "label": "How",
+     "value": "Fast, clear websites"
+    }
+   ],
+   "vo": "Who you help. The result you work toward. And how you do it. In this example, Riverside County estate law firms, more consult requests, fast and clear websites."
+  },
+  {
+   "k": "quote",
+   "who": "Put together",
+   "text": "Fast, clear websites that help Riverside County estate law firms get more consult requests.",
+   "vo": "Put together, it reads like this. Fast, clear websites that help Riverside County estate law firms get more consult requests. One sentence. No job title soup."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Web Designer | Creative | Freelancer",
+    "sub": "about you"
+   },
+   "b": {
+    "label": "Who + result + how",
+    "sub": "about their firm"
+   },
+   "vo": "Compare that with web designer, creative, freelancer. That one's about you. The new one is about their firm, just like your bio from lesson four."
+  },
+  {
+   "k": "strike",
+   "pre": "Help them get",
+   "struck": "\"50 consults a month.\"",
+   "post": [
+    {
+     "t": "Name the result."
+    },
+    {
+     "t": "Skip the number.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Name the result, never a number. No guaranteed consults, no page one. The rules from your price page apply to every word on this profile.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "About:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "their problem first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, the About section. Most people write their life story here. Yours starts with the owner's problem, because that's what they're reading for.",
+   "note": "About section"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "About,"
+    },
+    {
+     "t": "in four parts",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Their problem, in their words",
+    "What you build",
+    "How it works",
+    "How to start"
+   ],
+   "vo": "Four short parts. Their problem, in words they'd use. What you build for them. How working with you goes. And how to start, which points to your Featured links.",
+   "numbered": true
+  },
+  {
+   "k": "quote",
+   "who": "Opening line · example",
+   "text": "When someone needs an estate lawyer, they usually check a few firms online first. Your site should make calling you the easy choice.",
+   "vo": "An opening could sound like this. When someone needs an estate lawyer, they usually check a few firms online first. Your site should make calling you the easy choice."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Short paragraphs.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Plain words.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Keep it short, with plain words and short paragraphs. Use the tone rules from your brand kit. If it wouldn't sound right said out loud to a lawyer, rewrite it.",
+   "prop": {
+    "p": "person",
+    "label": "Lawyer",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "AI can draft it.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "You check every claim.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "You can ask AI to draft your headline and About section from your offer sentence. Then check every claim. Cut anything you can't back up, or that doesn't sound like you."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Featured:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "two easy next steps.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the Featured section. It sits near the top and shows clickable cards. Use it for two easy next steps, so an interested owner knows exactly what to do.",
+   "note": "Featured links",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Profile",
+     "Featured",
+     "Booked call"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Two"
+    },
+    {
+     "t": "cards",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Book a call",
+    "Free site check"
+   ],
+   "vo": "Card one, book a call, linked to your booking page. Card two, a free site check, linked to a short form. Each card gets a simple image in your brand colours.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One short line",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "on each card.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Add a short line to each. For the call, fifteen minutes, no pressure, we look at your site together. For the check, say what they get and when."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Test both links",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "on your phone.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then test both links on your phone, logged out. A broken booking link on a profile an owner finally opened is the worst kind of lost lead.",
+   "prop": {
+    "p": "tag",
+    "text": "Tested",
+    "sub": "phone · logged out"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Low views?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Doesn't matter yet.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Last, the thing beginners worry about. Your posts get a handful of views. Your follower count barely moves. Right now, that doesn't matter.",
+   "note": "Views can wait"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Waiting to be found",
+    "sub": "needs reach and time"
+   },
+   "b": {
+    "label": "Outreach first",
+    "sub": "you go to them"
+   },
+   "vo": "You're not waiting to be found. You're doing outreach. You send the message, then the owner checks your profile. That's the moment the profile has to work."
+  },
+  {
+   "k": "bignum",
+   "value": "1",
+   "label": [
+    {
+     "t": "owner you messaged,",
+     "style": "muted"
+    },
+    {
+     "t": "checking you out.",
+     "style": "serif"
+    }
+   ],
+   "vo": "So judge the profile by one thing. When an owner you messaged opens it, does it make them more likely to reply? Reach can come later, if you want it.",
+   "prop": {
+    "p": "grid",
+    "n": 10,
+    "on": 1,
+    "icon": "person"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Everything",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "by hand.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One firm rule. Everything on LinkedIn, you do by hand. No tools that send connection requests, messages or comments for you. They break LinkedIn's rules.",
+   "note": "Manual only"
+  },
+  {
+   "k": "strike",
+   "pre": "No",
+   "struck": "auto-connect tools.",
+   "post": [
+    {
+     "t": "Real messages,"
+    },
+    {
+     "t": "sent by you.",
+     "style": "hl"
+    }
+   ],
+   "vo": "LinkedIn can restrict accounts that use them, and one restricted account can undo months of work. Real messages and real comments, sent by you."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Profile"
+    },
+    {
+     "t": "check",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Photo: face, brand colour behind",
+    "Banner: niche line + concepts",
+    "Headline: who + result + how",
+    "About: their problem first",
+    "2 Featured links, tested"
+   ],
+   "vo": "Quick check. Photo with a brand colour behind it. Banner with your niche line and concepts. Headline with who, result and how. About that starts with their problem. Two tested links.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Swap in your new photo",
+    "Write your headline",
+    "Add your two Featured links",
+    "Test them on your phone"
+   ],
+   "vo": "Do this now. Swap in your new photo. Write your who, result, how headline. Add your two Featured links. Then test both on your phone before you send your next message.",
+   "note": "Do this now",
+   "numbered": true
+  }
+ ]
+}

@@ -1,0 +1,676 @@
+{
+ "id": "E12-finding-leads-every-day",
+ "title": "Finding 20 leads every day",
+ "keyword": "NICHE",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E12",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "★★★★★ 4.8 · 212 reviews",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "20",
+   "line": [
+    {
+     "t": "owners worth messaging,",
+     "style": "muted"
+    },
+    {
+     "t": "every day.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Every day, you find twenty owners worth messaging. Not twenty random names. Twenty businesses where you can point to something real. This lesson is the routine.",
+   "note": "The routine"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "When to do it",
+    "Where to search",
+    "The website check",
+    "Tracker first",
+    "Mixing your touches"
+   ],
+   "vo": "Here's the order. When to do it. Where to search. Checking for a working site. Adding them to the tracker before you message. And mixing your touches.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Use the",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "first hour.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Do it in the first hour of your day, before email, before anything else. Lead finding is the first thing to get skipped once the day fills up.",
+   "note": "The first hour",
+   "prop": {
+    "p": "tag",
+    "text": "First hour",
+    "sub": "before anything else"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No ad budget.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Just your time.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "This is how you find clients without an ad budget. You pay in time instead of money. So protect that hour like it costs you something, because it does."
+  },
+  {
+   "k": "bignum",
+   "value": "~40 min",
+   "label": [
+    {
+     "t": "for twenty leads,",
+     "style": "muted"
+    },
+    {
+     "t": "once you're quick.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Lesson two had ten rows taking about twenty minutes. So twenty leads is around forty, once you're quick. Your first mornings will be slower, and that's fine."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "This hour feeds",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "your daily block.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "This hour feeds your daily block from lesson ten. Here you find and log leads. The block is where you send, follow up and update."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your trade",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "plus your area.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Two places to search. Google Maps and LinkedIn. Same words on both. Your trade plus your area, like plumber Fontana or roofer Riverside.",
+   "note": "Where to search",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Google Maps",
+     "LinkedIn"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Maps:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the lesson two method.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "On Maps, use the method from lesson two. Open each listing by hand. Reviews, rating, website, and any sign they pay for leads. No scraping, ever."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "LinkedIn:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "owners and their circle.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "On LinkedIn, search the same words, then filter to people. Look for owners. Then check who comments on their posts. Other owners in the trade show up there too.",
+   "prop": {
+    "p": "people",
+    "a": "Owner",
+    "b": "Their circle"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Owners not on LinkedIn?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Maps does the work.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If your niche's owners aren't really on LinkedIn, that's fine. Lesson eleven said most local trades aren't. Maps does the whole job alone."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No company page?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Look closer.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "A small business with no company page and a thin profile is worth a closer look. It can mean nobody's handling their online presence. Can, not always. Check."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Do they have",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a working site?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "For every owner, check one thing. Do they have a working website? Search the business name and town on Google. Tap through to whatever comes up.",
+   "note": "The website check",
+   "prop": {
+    "p": "site",
+    "focus": 1,
+    "label": {
+     "n": "?",
+     "title": "Is there a site?"
+    }
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Three"
+    },
+    {
+     "t": "outcomes",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "No site at all",
+    "A broken site",
+    "A site that works"
+   ],
+   "vo": "You'll find one of three things. No site at all. A site that's broken or painful on a phone. Or a site that works fine."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Broken means",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you can name it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Broken means something you can name. No call button. A dead link. Old hours. Run the sixty second phone test from the homepage checklist, and write down the exact problem."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Check it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "on your phone.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Always check the site on your phone, not a laptop. That's where their customers look. A site can seem fine on a big screen and fall apart on a small one."
+  },
+  {
+   "k": "strike",
+   "pre": "A working site is",
+   "struck": "a lead.",
+   "post": [
+    {
+     "t": "It's a skip."
+    },
+    {
+     "t": "Move on.",
+     "style": "hl"
+    }
+   ],
+   "vo": "If the site works fine, skip them. Don't invent a problem to justify a message. Plenty of owners have a real gap. Spend your time on them."
+  },
+  {
+   "k": "quote",
+   "who": "The rule",
+   "text": "If you can't name the problem, it's not a lead.",
+   "vo": "Here's the rule for the whole hour. If you can't name the problem in one line, it's not a lead yet. Keep looking, or move on."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Tracker first.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Message second.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Before you message anyone, add them to the tracker. One row. Name, town, channel, the problem you found, and a next step date. Then you message.",
+   "note": "Tracker first",
+   "prop": {
+    "p": "tag",
+    "text": "New row",
+    "sub": "status: researched"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Message, then log",
+    "sub": "rows go missing"
+   },
+   "b": {
+    "label": "Log, then message",
+    "sub": "nothing slips"
+   },
+   "vo": "If you message first and log later, rows go missing. You forget who you wrote to, and you message the same owner twice. Log first and nothing slips."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Already a no?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "The row tells you.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Adding the row first also catches repeats. If that business already said no, the tracker shows a grey row marked do not contact. You stop right there."
+  },
+  {
+   "k": "stat",
+   "title": "ONE ROW · FICTIONAL",
+   "rows": [
+    {
+     "label": "Business",
+     "value": "Ridgeline Plumbing, Fontana"
+    },
+    {
+     "label": "Found on",
+     "value": "Google Maps + LinkedIn"
+    },
+    {
+     "label": "Problem",
+     "value": "No site, 212 reviews"
+    },
+    {
+     "label": "Next step",
+     "value": "Connect + comment · Tue"
+    }
+   ],
+   "vo": "Here's a row for our made up plumber. Found on Maps and LinkedIn. Two hundred twelve reviews and no site. Next step, connect and comment on Tuesday."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Not every lead",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "gets a DM today.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Not every lead gets a DM on day one. Mix your touches. Some get a connection request. Some get a useful comment on a post. Some get a DM.",
+   "note": "Mix your touches",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Connect",
+     "Comment",
+     "DM"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "A mixed"
+    },
+    {
+     "t": "day",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Invites to new owners",
+    "A few useful comments",
+    "DMs to accepted invites",
+    "Follow-ups due today"
+   ],
+   "vo": "A mixed day could look like this. Connection requests to new owners. A few useful comments. DMs to people who already accepted. And any follow ups due today."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Warm first,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "then message.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "A DM lands better when they've already seen your name. A comment last week, an accepted request yesterday. That's why the mix matters."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Same rules",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "on every touch.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Same rules on every touch. Manual only, no automation tools. Respect LinkedIn's weekly invite limits. Comments that add something, never a pitch under someone's post."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Twenty a day",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "adds up quietly.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Twenty leads a day doesn't feel like much. After one working week, it's a hundred rows, each with a real reason to reach out.",
+   "prop": {
+    "p": "bars",
+    "values": [
+     20,
+     40,
+     60,
+     80,
+     100
+    ],
+    "label": "Example rows after 5 days"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Ran out of owners",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "in your town?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Run out of owners in your town? Move to the next town over, like you did for your market sheet. Same trade, same checks, one row at a time."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Public business",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "info only.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And one rule from lesson two. Public business information only. The business phone, the email they publish, their public profile. Never a personal cell or home address."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Twenty leads, each with a reason",
+    "A website check on each",
+    "A row before any message",
+    "Connects, comments and DMs"
+   ],
+   "vo": "A quick check. Twenty leads a day, each with a real reason. A website check on every one. A tracker row before any message. And a mix of connects, comments and DMs.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Block tomorrow's first hour",
+    "Search trade plus town",
+    "Add twenty rows first"
+   ],
+   "vo": "Do this now. Block the first hour of tomorrow morning. Search your trade plus your town on Maps and LinkedIn. Add your first twenty rows before you message anyone.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ]
+}

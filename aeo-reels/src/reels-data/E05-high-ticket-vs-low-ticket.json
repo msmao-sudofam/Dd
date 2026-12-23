@@ -1,0 +1,710 @@
+{
+ "id": "E05-high-ticket-vs-low-ticket",
+ "title": "What a cheap price really costs you",
+ "keyword": "PRICE",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E05",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "★★★★★ 4.8 · 212 reviews",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "CHEAP",
+   "line": [
+    {
+     "t": "isn't the safe",
+     "style": "muted"
+    },
+    {
+     "t": "place to start.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Charging less feels like the safe way to land your first clients. It usually isn't. This lesson shows what a cheap price really costs, and where to start instead.",
+   "note": "Cheap vs priced right"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "What cheap costs you",
+    "What a real price buys",
+    "An example, side by side",
+    "Where to start with no proof",
+    "When to raise it"
+   ],
+   "vo": "Here's the order. What a cheap price costs you. What a real price gets you. An example, side by side. Where to start with no proof. And when to raise it.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Cheap feels",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "easier to sell.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The thinking goes like this. If I'm cheaper, more owners will say yes. A few might. But a low price changes everything that happens after the yes.",
+   "note": "What cheap costs you",
+   "prop": {
+    "p": "slider",
+    "left": "$",
+    "right": "$$$$",
+    "from": 0.6,
+    "to": 0.15
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Cost one:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "more clients needed.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Cost one is volume. At a low price you need far more clients to earn the same amount. More clients means more calls, more proposals and more builds at once."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Every client"
+    },
+    {
+     "t": "brings the same work",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "A call to book",
+    "A proposal to write",
+    "An onboarding to run",
+    "An inbox to answer"
+   ],
+   "vo": "Every client brings the same overhead, whatever they paid. A call. A proposal. An onboarding. Questions in your inbox. A cheap client brings all of it for less money."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Cost two:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "more revisions.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Cost two is revisions. An owner who picked you because you were cheapest often isn't sure about the decision. That doubt turns into round after round of small changes.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "A cheap client · fictional",
+   "text": "Can we try the logo bigger? Maybe blue? Actually, go back to the first one.",
+   "vo": "It sounds like this. Can we try the logo bigger? Maybe blue? Actually, go back to the first one. Every one of those rounds is time nobody pays for."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Cost three:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "stress.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Cost three is stress. When the margin is thin, every extra hour hurts. You start rushing the work, resenting the client, and dreading your own inbox."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Cost four:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "weaker clients.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Cost four is who you attract. A business shopping for the lowest price often has the smallest budget, the least patience, and the least time to give you what you need.",
+   "prop": {
+    "p": "tag",
+    "text": "Lowest bid",
+    "sub": "smallest budget"
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "Cheap doesn't mean",
+   "struck": "more yeses.",
+   "post": [
+    {
+     "t": "It means"
+    },
+    {
+     "t": "more of everything else.",
+     "style": "hl"
+    }
+   ],
+   "vo": "So cheap doesn't really buy you more yeses. It buys more of everything else. More clients to find, more changes, more stress, for less money."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A real price",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "changes who says yes.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the other side. A price that matches the work changes who says yes. Owners who pay a real number tend to take the project seriously.",
+   "note": "What a real price buys",
+   "prop": {
+    "p": "slider",
+    "left": "Cheap",
+    "right": "Priced right",
+    "from": 0.2,
+    "to": 0.8
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "What it"
+    },
+    {
+     "t": "tends to buy",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Faster decisions",
+    "Clearer feedback",
+    "Time to do it well",
+    "Room for a care plan"
+   ],
+   "vo": "Here's what it tends to buy you. Owners who decide faster. Feedback that's clearer. Time to do the job properly. And room to offer a care plan after launch."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Tends to.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Not always.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Notice the words tends to. A higher price doesn't guarantee a good client. It just shifts the odds toward owners who value the work."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Owners compare it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "to one customer.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Remember the job value math from lesson fourteen. Owners weigh your price against what one new customer is worth. In that example, about nine hundred seventy five dollars a year.",
+   "prop": {
+    "p": "tag",
+    "text": "$975",
+    "sub": "one customer · L14 example"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Cheap",
+    "sub": "many small, stressful jobs"
+   },
+   "b": {
+    "label": "Priced right",
+    "sub": "fewer jobs, done properly"
+   },
+   "vo": "Cheap gives you many small, stressful jobs. Priced right gives you fewer jobs, done properly, with time left over to find the next client."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "An example,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "made-up numbers.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Let's put it side by side. Everything here is a made up example. Not a forecast, not a promise. Just simple math so you can see the shape.",
+   "note": "Example · made-up numbers",
+   "prop": {
+    "p": "tag",
+    "text": "Example",
+    "sub": "made-up numbers"
+   }
+  },
+  {
+   "k": "stat",
+   "title": "EXAMPLE · $500 SITES · MADE-UP NUMBERS",
+   "rows": [
+    {
+     "label": "Price per site",
+     "value": "$500"
+    },
+    {
+     "label": "Hours per site, all in",
+     "value": "25"
+    },
+    {
+     "label": "Sites to reach $5,000",
+     "value": "10"
+    },
+    {
+     "label": "Hours in total",
+     "value": "250",
+     "bad": true
+    }
+   ],
+   "vo": "Say you charge five hundred dollars a site, and each takes twenty five hours with calls and changes. Five thousand dollars means ten sites and about two hundred fifty hours."
+  },
+  {
+   "k": "stat",
+   "title": "EXAMPLE · GROWTH TIER · MADE-UP NUMBERS",
+   "rows": [
+    {
+     "label": "Price per site",
+     "value": "$2,500"
+    },
+    {
+     "label": "Hours per site, all in",
+     "value": "35"
+    },
+    {
+     "label": "Sites to reach $5,000",
+     "value": "2"
+    },
+    {
+     "label": "Hours in total",
+     "value": "70"
+    }
+   ],
+   "vo": "Now the Growth tier from the example price page, twenty five hundred dollars. Say it takes thirty five hours, because you do more. Two sites, about seventy hours."
+  },
+  {
+   "k": "bignum",
+   "value": "250 vs 70",
+   "label": [
+    {
+     "t": "hours for the same $5,000",
+     "style": "muted"
+    },
+    {
+     "t": "· example only.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Same five thousand dollars in this example. Two hundred fifty hours against seventy. And ten clients to find instead of two.",
+   "prop": {
+    "p": "grid",
+    "n": 10,
+    "on": 2,
+    "icon": "person"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your numbers",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "will be different.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your hours and prices will be different, so run it with your own. The exact figures don't matter. What matters is how fast a low price eats your time."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "New, with",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "no proof yet?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the honest part. You're new. No case studies, no client reviews yet. Should you really open at twenty five hundred dollars?",
+   "note": "Where to start",
+   "prop": {
+    "p": "person",
+    "label": "You",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Not ultra cheap.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Not your top tier.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here's a fair middle. Don't go ultra cheap, and don't open with your top tier either. Start at the bottom of your own price page."
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "Starter",
+     "price": "$1,500",
+     "items": [
+      "5 pages",
+      "call button",
+      "mobile ready"
+     ],
+     "pick": true
+    },
+    {
+     "name": "Growth",
+     "price": "$2,500",
+     "items": [
+      "everything in Starter",
+      "Google Business setup",
+      "review requests"
+     ]
+    },
+    {
+     "name": "Pro",
+     "price": "$4,500",
+     "items": [
+      "everything in Growth",
+      "online booking",
+      "monthly call report"
+     ]
+    }
+   ],
+   "vo": "On the example price page from lesson three, that's Starter at fifteen hundred. Growth at twenty five hundred and Pro at forty five hundred stay on the page."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your demo is",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "your proof for now.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your proof for now is the demo you built for their business, plus the job value math you run on the call. That's more than most beginners ever show."
+  },
+  {
+   "k": "strike",
+   "pre": "Don't",
+   "struck": "work for free to get proof.",
+   "post": [
+    {
+     "t": "Charge a real price."
+    },
+    {
+     "t": "Do it well.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Don't work for free to get proof. Free work brings the same revisions and stress, and owners value it less. Charge a real price and do the job well."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every early job",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is a future case study.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Treat every early job as a future case study. Ask permission to show it, note what changed, and write it up honestly. Lesson twenty eight shows you how.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Raise it when"
+    },
+    {
+     "t": "any two are true",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Booked out 3+ weeks",
+    "3 proposals, no price pushback",
+    "New proof or value"
+   ],
+   "vo": "Then raise it with a rule, not a feeling. It's in lesson thirty. Raise when any two are true. Booked out over three weeks. No price pushback. New proof or value.",
+   "note": "When to raise",
+   "numbered": true
+  },
+  {
+   "k": "stat",
+   "title": "EXAMPLE STEP · NEXT PROPOSAL ONLY",
+   "rows": [
+    {
+     "label": "Starter now",
+     "value": "$1,500"
+    },
+    {
+     "label": "Next proposal",
+     "value": "about $1,700"
+    }
+   ],
+   "vo": "Take one step, not a leap. About ten to fifteen percent. In this example, Starter goes from fifteen hundred to about seventeen hundred, on the next proposal only."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Signed clients",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "keep their price.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Clients who already signed keep the price in their agreement. And change the number everywhere on the same day. Price page, proposal template and payment links.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Price page",
+     "Proposal",
+     "Links"
+    ]
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Remember",
+   "text": "Price for the work you want to do well, not the client you're scared to lose.",
+   "vo": "Price for the work you want to do well, not for the client you're scared to lose. A fair price protects the work, and good work wins the next client."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check"
+    },
+    {
+     "t": "your pricing",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Real hours per site, written down",
+    "Starting tier picked",
+    "No free work on offer",
+    "Raise rule copied from L30"
+   ],
+   "vo": "Quick check. Your real hours per site, written down. Your starting tier picked. No free work on offer. And the raise rule from lesson thirty copied where you'll see it.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Write your real hours per site",
+    "Run the example with your numbers",
+    "Circle your starting tier",
+    "Copy the raise rule from L30"
+   ],
+   "vo": "Do this now. Write down your real hours per site. Run the example with your own numbers. Circle your starting tier. Then copy the raise rule from lesson thirty.",
+   "note": "Do this now",
+   "numbered": true
+  }
+ ]
+}

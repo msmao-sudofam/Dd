@@ -1,0 +1,770 @@
+{
+ "id": "E04-offer-and-price-ladder",
+ "title": "Your offer and your price ladder",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E04",
+ "keyword": "PRICE",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "★★★★★ 4.8 · 212 reviews",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "SELL",
+   "line": [
+    {
+     "t": "the result,",
+     "style": "muted"
+    },
+    {
+     "t": "not the parts.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Owners don't buy pages, plugins or speed scores. They buy what those things do for their week. This lesson turns your features into an offer and puts a price ladder under it.",
+   "note": "Outcomes, not features"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Features vs outcomes",
+    "Add-ons in plain words",
+    "The offer stack",
+    "Your price ladder",
+    "Pricing before and after proof",
+    "Extra pages and payment plans"
+   ],
+   "vo": "Here's the order. Features versus outcomes. Every add on in plain words. The offer stack. Your price ladder. Pricing before and after proof. Then extra pages and payment plans.",
+   "numbered": true
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Feature",
+    "sub": "mobile responsive"
+   },
+   "b": {
+    "label": "Outcome",
+    "sub": "customers call you in one tap"
+   },
+   "vo": "Here's the difference. Mobile responsive is a feature. Customers can call you in one tap from their phone is what it does. Owners only care about the second one."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Owners don't speak",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "web design.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Most owners have never heard the words we use every day. When they hear SEO or schema, they don't feel impressed. They feel sold to."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every feature gets",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a \"so that.\"",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "So every feature gets a so that. I add a call button, so that customers can reach you from a flooded kitchen. If you can't finish the so that, cut the feature.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "stat",
+   "title": "FEATURE → WHAT YOU SAY",
+   "rows": [
+    {
+     "label": "Local search work",
+     "value": "helps people nearby find you"
+    },
+    {
+     "label": "Speed work",
+     "value": "the page opens before they give up"
+    },
+    {
+     "label": "Contact form",
+     "value": "jobs come in while you're on a roof"
+    },
+    {
+     "label": "Analytics",
+     "value": "I show you which page brought calls"
+    }
+   ],
+   "vo": "Plain words sound like this. Local search work helps people nearby find you. Speed work, the page opens before they give up. A form takes jobs while you're on a roof.",
+   "note": "Add-ons in plain words"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every add-on:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one sentence about their week.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And analytics? I can show you each month which page brought the calls. Each line is one sentence about their week, not about your tools."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Plain words are",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not promises.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Careful here. Helps people nearby find you is not page one on Google. Say what the work does, never what Google or an AI will do."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Never on"
+    },
+    {
+     "t": "the page",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Page one on Google",
+    "Guaranteed calls",
+    "Pays for itself"
+   ],
+   "vo": "So no page one on Google. No guaranteed calls. No pays for itself. You don't control any of them, so they never go on the page. Lesson three has the full list.",
+   "bad": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One core offer,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a few clear extras.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the offer stack. One core offer at the top. Under it, the extras that make the core work better. Not a menu of twenty things. A short stack.",
+   "note": "The offer stack"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Example"
+    },
+    {
+     "t": "stack",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Core: a site built for calls",
+    "Google Business setup",
+    "Review requests",
+    "Call tracking + monthly report"
+   ],
+   "vo": "Here's an example stack for a plumber. The core is a site built to turn visitors into calls. Then Google Business setup. Review requests. And call tracking with a short monthly report."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Each extra answers",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a worry they have.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Each line answers a worry the owner already has. Will anyone find it? Will people trust it? How will I know it's working? That's why it's on the stack."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The worries come",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "from your calls.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Where do those worries come from? Your calls and your replies. Every objection you log hints at what the stack is missing. Lesson fifteen showed you how to find them."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Three tiers,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one care plan.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the price ladder, same as lesson three. Three site tiers and one care plan, on one page. Your stack gets spread across the tiers.",
+   "note": "Your price ladder"
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "Starter",
+     "price": "$1,500",
+     "items": [
+      "5 pages",
+      "call button",
+      "mobile ready"
+     ]
+    },
+    {
+     "name": "Growth",
+     "price": "$2,500",
+     "items": [
+      "everything in Starter",
+      "Google Business setup",
+      "review requests"
+     ],
+     "pick": true
+    },
+    {
+     "name": "Pro",
+     "price": "$4,500",
+     "items": [
+      "everything in Growth",
+      "online booking",
+      "monthly call report"
+     ]
+    }
+   ],
+   "vo": "Here it is with the free playbook's example prices. Starter at fifteen hundred. Growth at twenty five hundred. Pro at forty five hundred. Your numbers depend on your market and skill.",
+   "note": "Example prices"
+  },
+  {
+   "k": "bignum",
+   "value": "$197/mo",
+   "label": [
+    {
+     "t": "example care plan",
+     "style": "muted"
+    },
+    {
+     "t": "after launch.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Then a care plan, here an example of one hundred ninety seven dollars a month. Hosting, small changes and the monthly report. It keeps you working together after launch."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Each step up",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "changes their week.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Each step up adds something the owner will feel. Starter gets them found and called. Growth helps them look trusted. Pro lets customers book while they're on a job."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Growth is",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the one you want to sell.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Build Growth as the one you most want to sell. Starter shows the floor, Pro shows what's possible. The tiers on either side make the middle easy to choose.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Starter",
+     "Growth",
+     "Pro"
+    ],
+    "on": 2
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No case studies yet?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "That's normal.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the question every beginner asks. What do I charge with no case studies? First, that's normal. Everyone starts at zero.",
+   "note": "Pricing before proof"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Start where",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you can deliver.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Start at a price you can deliver well and say without flinching. For some that's the example ladder. In a smaller market it may be lower. Both are fine.",
+   "prop": {
+    "p": "slider",
+    "left": "Lower",
+    "right": "Example ladder",
+    "to": 0.7
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "\"It's cheap because I'm new.\"",
+   "post": [
+    {
+     "t": "Fair scope,"
+    },
+    {
+     "t": "plain price.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Just don't price as an apology. Never say it's cheap because you're new. Pick a fair price for the scope, and say it plainly, once."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A lower price",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "should buy you proof.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If you do start lower, ask for something in return. Permission to write an honest case study, with the numbers you track. That proof is what lets you raise prices later."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Raise it on a rule,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not a feeling.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then raise prices on a rule, not a feeling. Lesson thirty has it. When two of three signs are true, take one step up.",
+   "note": "Pricing after proof"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Two of"
+    },
+    {
+     "t": "three",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Booked out more than 3 weeks",
+    "Last 3 proposals: no pushback",
+    "You've added proof or value"
+   ],
+   "vo": "You're booked out more than three weeks. Your last three proposals got no pushback on price. Or you've added proof or value, like a real case study. Any two."
+  },
+  {
+   "k": "stat",
+   "title": "ONE STEP · EXAMPLE",
+   "rows": [
+    {
+     "label": "Growth now",
+     "value": "$2,500"
+    },
+    {
+     "label": "Next proposal",
+     "value": "about $2,800"
+    }
+   ],
+   "vo": "One step, about ten to fifteen percent. In the example, Growth goes from twenty five hundred to about twenty eight hundred. And only on the next proposal."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "raise a signed client.",
+   "post": [
+    {
+     "t": "Their agreement"
+    },
+    {
+     "t": "is their price.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Never for a client who's already signed. Their agreement is their price. To change a care plan price, give sixty days' notice in writing, and check your agreement allows it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Set a page rate",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "before anyone asks.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, extra pages. Owners will ask for more. Set your page rate now. Work out how long one extra page takes you, and price that time.",
+   "note": "Extra pages"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Mid-build?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "That's a change order.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If the build has already started, extra pages go on a change order. What's added, what it costs, how much time it adds. Lesson nineteen has the template."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "More pages isn't",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a better tier.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One warning. Don't build your tiers on page count. Two extra pages is a weak step up. Online booking is a strong one, because the owner feels it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Make paying",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "easy to say yes to.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Last, payment plans. A bigger price is easier to agree to when it's split into parts. Lesson eighteen sets up two ways to do it.",
+   "note": "Payment plans"
+  },
+  {
+   "k": "stat",
+   "title": "TWO WAYS TO SPLIT · GROWTH EXAMPLE",
+   "rows": [
+    {
+     "label": "Two parts",
+     "value": "$1,250 start · $1,250 at launch"
+    },
+    {
+     "label": "Three parts",
+     "value": "start · first draft · launch"
+    }
+   ],
+   "vo": "Half to start and half at launch. On the Growth example, that's twelve fifty and twelve fifty. Or three parts. Start, first draft, and launch."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Agreement, deposit,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "then the work.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Whatever the split, keep the order. Signed agreement, then the deposit, then the work. Every time, even with friends."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "If someone helps,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "it's in the agreement.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One more thing about the stack. If someone else delivers part of it, like ads or a build team, put that in the agreement. And tell the client who touches their accounts."
+  },
+  {
+   "k": "quote",
+   "who": "If they ask who builds it",
+   "text": "I run the project, and I work with a build team.",
+   "vo": "If they ask who does the work, be straight. I run the project, and I work with a build team. Lesson twenty three covers the rest."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Every add-on has a \"so that\"",
+    "No promises on the page",
+    "3 tiers + 1 care plan",
+    "A page rate, written down",
+    "A split payment option"
+   ],
+   "vo": "Check it yourself. Every add on has a so that. No promises on the page. Three tiers and a care plan. A page rate, written down. And a split payment option.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Write a \"so that\" for every feature",
+    "Put them on your price page",
+    "Write your page rate down"
+   ],
+   "vo": "Do this now. Write a so that line for every feature you offer. Put them on your price page. Then write your page rate at the bottom, ready before anyone asks.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ]
+}

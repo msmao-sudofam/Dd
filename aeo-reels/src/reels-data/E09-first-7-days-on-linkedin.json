@@ -1,0 +1,673 @@
+{
+ "id": "E09-first-7-days-on-linkedin",
+ "title": "Your first 7 days on LinkedIn",
+ "keyword": "CLIENT",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E09",
+ "phone": {
+  "name": "Kestrel Roofing",
+  "rows": [
+   "Roof repair · Riverside",
+   "★★★★★ 4.7 · 96 reviews",
+   "Free inspection"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "7",
+   "line": [
+    {
+     "t": "days",
+     "style": "muted"
+    },
+    {
+     "t": "before your first DM.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Before you send a single message on LinkedIn, give your account seven days. Owners check your profile before they reply. This week makes sure there's something worth seeing.",
+   "note": "Week one"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One check first.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Are your owners there?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One check first. LinkedIn only makes sense if your niche's owners actually use it. Law firms, some dental, some trades. Search a few and see if they post.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Why you warm up first",
+    "Joining their circle",
+    "Comments that help",
+    "Three posts in week one",
+    "Rules that keep you safe"
+   ],
+   "vo": "Here's the order. Why you warm up first. Getting into your niche's circle. Comments that actually help. Three posts for week one. And the rules that keep your account safe.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A stranger taps",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "your name first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here's what happens when your message lands. The owner doesn't read it first. They tap your name to see who you are.",
+   "note": "Why warm up"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Empty profile",
+    "sub": "no posts, 12 connections"
+   },
+   "b": {
+    "label": "Warm profile",
+    "sub": "posts, comments, a real circle"
+   },
+   "vo": "An empty profile with a dozen connections looks like a bot. A profile with a few useful posts and real comments looks like a person who knows the trade."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "That's the whole goal",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "of week one.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That's the whole goal of these seven days. Not followers. Not going viral. A profile that makes a stranger think, this person is real, and knows my world."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Connect with",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the owners' circle.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Start with connections. Not random people. The circle around your niche. Owners, and the people who comment on their posts.",
+   "note": "Join their circle",
+   "prop": {
+    "p": "people",
+    "a": "You",
+    "b": "Owners"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Who to"
+    },
+    {
+     "t": "connect with",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Owners in your trade",
+    "Owners in your area",
+    "People who comment on them",
+    "Suppliers and trade groups"
+   ],
+   "vo": "Search your trade and your area. Connect with owners. Then open their posts and look at who comments. Suppliers, other owners, trade groups. Same circle."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Why the commenters?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Owners follow owners.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why the commenters? Because owners follow owners. Once you're connected to that crowd, your posts start showing up for the people you'll message later."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Add a short,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "honest note.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Add a short note to each request. Keep it under three hundred characters, and don't pitch. Just say who you are and why you're connecting."
+  },
+  {
+   "k": "dm",
+   "app": "LinkedIn invite note",
+   "from": "Dana, Kestrel Roofing",
+   "lines": [
+    "Hi Dana, I build websites for roofers",
+    "around Riverside.",
+    "Liked your post on storm season prep.",
+    "Happy to connect."
+   ],
+   "vo": "Here's one, to a made up roofer. Hi Dana, I build websites for roofers around Riverside. Liked your post on storm season prep. Happy to connect. True, short, no pitch."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "LinkedIn caps",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "weekly invites.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "LinkedIn limits how many invites you can send each week, and that limit can change. Spread yours across the week. If you get a warning, stop for the day.",
+   "note": "Mind the limits",
+   "prop": {
+    "p": "tag",
+    "text": "Weekly invite limit",
+    "sub": "set by LinkedIn"
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "No",
+   "struck": "automation tools.",
+   "post": [
+    {
+     "t": "Every click"
+    },
+    {
+     "t": "is yours.",
+     "style": "hl"
+    }
+   ],
+   "vo": "And no automation tools. Nothing that sends invites, comments or messages for you. They break LinkedIn's rules and can get your account restricted. Every click is yours."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Comment like",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a helpful neighbour.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, comments. Each day, leave a few on posts from owners in your niche. Not great post. Something that adds to what they said.",
+   "note": "Comments that help"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "\"Great post!\"",
+    "sub": "says nothing"
+   },
+   "b": {
+    "label": "A useful add",
+    "sub": "one real point"
+   },
+   "vo": "Great post says nothing, and everyone can tell. A useful comment adds one real point. A tip, a question, or something you noticed that fits their post."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Owner's post",
+     "text": "Storm season is here. Phones haven't stopped."
+    },
+    {
+     "who": "You",
+     "text": "Busy weeks like this, pinning your emergency number to the top of your page saves people hunting for it.",
+     "right": true
+    }
+   ],
+   "vo": "Say a made up roofer posts that the phones haven't stopped since the storm. You suggest pinning the emergency number where people see it first. Useful, and about them."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No links. No pitch.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Not under their post.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "In comments, no links and no pitching. You're not selling under someone's post. You're showing up as someone who gets their trade."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Three posts",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "in week one.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now posts. Three in your first week, and each one has a different job. A lesson you learned, an expert tip, and a before and after.",
+   "note": "Three posts",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Lesson",
+     "Tip",
+     "Before/after"
+    ],
+    "on": 1
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Post one:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a lesson learned.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Post one is a lesson you learned. Something real from your own work, even if it's small. What surprised you, what you got wrong, what you'd change."
+  },
+  {
+   "k": "quote",
+   "who": "An opener like this",
+   "text": "I timed how long it took to find the phone number on my own demo. Too long. Here's what I changed.",
+   "vo": "An opener like this. I timed how long it took to find the phone number on my own demo. Too long. Here's what I changed. Use something that really happened."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Post two:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one expert tip.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Post two is one tip an owner can use today, without hiring you. One idea. Something they can check on their own phone in a minute.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Lesson",
+     "Tip",
+     "Before/after"
+    ],
+    "on": 2
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Tip"
+    },
+    {
+     "t": "ideas",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Call button at the top",
+    "Service area in plain words",
+    "Hours that match Google",
+    "Photos of real jobs"
+   ],
+   "vo": "Some tip ideas. Put a call button at the top. Say your service area in plain words. Make your hours match your Google listing. Show photos of real jobs."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Post three:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "before and after.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Post three is a before and after. A plain page on one side, a cleaner version on the other. It shows what you do faster than any sentence.",
+   "note": "Before and after",
+   "prop": {
+    "p": "site",
+    "focus": 1,
+    "label": {
+     "n": "After",
+     "title": "Concept site",
+     "sub": "made-up business"
+    }
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Whose site"
+    },
+    {
+     "t": "can you use?",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "A business you made up",
+    "Your own concept site",
+    "A real one, with written OK"
+   ],
+   "vo": "Whose site goes in it? A business you made up. Your own concept site. Or a real business, but only with the owner's OK in writing.",
+   "numbered": true
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "roast a real business.",
+   "post": [
+    {
+     "t": "Not in public."
+    },
+    {
+     "t": "Not once.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Never roast a real business in public. Not blurred, not as a joke. Owners in a local trade talk to each other, and the one you mock could be your next lead."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every image",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "in your brand style.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Keep every post image in your brand style. Same fonts, same colours, same layout. By post three, people should know it's you before they read the name.",
+   "prop": {
+    "p": "tag",
+    "text": "Your brand style",
+    "sub": "same fonts, same colours"
+   }
+  },
+  {
+   "k": "stat",
+   "title": "WEEK ONE · EXAMPLE PLAN",
+   "rows": [
+    {
+     "label": "Every day",
+     "value": "Connections + a few comments"
+    },
+    {
+     "label": "Day 2",
+     "value": "Post one · a lesson"
+    },
+    {
+     "label": "Day 4",
+     "value": "Post two · a tip"
+    },
+    {
+     "label": "Day 6",
+     "value": "Post three · before/after"
+    }
+   ],
+   "vo": "Here's one way to lay out the week. Connections and a few comments every day. A lesson on day two. A tip on day four. The before and after on day six."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Twenty minutes a day",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is enough.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "This doesn't take long. Twenty or thirty minutes a day is enough. Book it on your calendar like your daily block, so it actually happens."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Day eight:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "start your DMs.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "On day eight, start your DMs, using the channel rules from lesson eleven and the DMs and follow ups lesson in this module. Keep commenting and posting as you go.",
+   "note": "Then start",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Connections in your niche's circle",
+    "Comments that add a real point",
+    "Three posts, one of each",
+    "No real business without OK",
+    "No automation, ever"
+   ],
+   "vo": "A quick check. Connections in your niche's circle. Comments that add something. Three posts, one of each kind. No real business in the before and after without a written OK. No automation.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Search your trade and town",
+    "Send your first invites",
+    "Draft post one tonight"
+   ],
+   "vo": "Do this now. Search your trade and your town on LinkedIn. Send your first few connection requests with a short note. Then draft post one, your lesson learned, tonight.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ]
+}
