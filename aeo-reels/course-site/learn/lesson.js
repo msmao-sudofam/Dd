@@ -6,7 +6,7 @@
     if (i < 0) { $("missing").hidden = false; return; }
     var l = d.lessons[i], week = d.weeks.find(function (w) { return w.n === l.week; });
     document.title = l.id + " " + l.title + ": Close & Keep";
-    $("meta").textContent = l.id + " · Week " + l.week + " · " + week.title + " · " + l.minutes + " min";
+    $("meta").textContent = l.id + " · " + (l.week > 8 ? "" : "Week " + l.week + " · ") + week.title + " · " + l.minutes + " min";
     $("title").textContent = l.title;
     $("summary").textContent = l.summary;
     $("donow").textContent = l.doNow;

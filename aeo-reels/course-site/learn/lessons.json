@@ -35,6 +35,10 @@
   {
    "n": 8,
    "title": "Proof, referrals, next 90 days"
+  },
+  {
+   "n": 9,
+   "title": "Extra · Foundations and outreach"
   }
  ],
  "lessons": [
@@ -307,6 +311,114 @@
    "video": "/learn/video/L30.mp4",
    "summary": "When your next proposal should go up a tier, and how to build a 90-day plan from weekly actions you control.",
    "doNow": "Fill Worksheet 8D and 8E and practise your 5-minute presentation once out loud with a timer."
+  },
+  {
+   "id": "E01",
+   "week": 9,
+   "title": "Start here: how to use these extra lessons",
+   "minutes": 2,
+   "video": "/learn/video/E01.mp4",
+   "summary": "Welcome to the extra module. Twelve short lessons that go deeper on parts of the business the main course moves through fast. This one shows you how to use them.",
+   "doNow": "Pick your route. Put the next extra on your calendar. Start E02."
+  },
+  {
+   "id": "E02",
+   "week": 9,
+   "title": "The seven parts a web design business runs on",
+   "minutes": 4,
+   "video": "/learn/video/E02.mp4",
+   "summary": "A web design business runs on seven parts. Design skill is only a small piece of one of them. This lesson walks through all seven, with plain examples.",
+   "doNow": "Score all seven, 1 to 5. Circle the lowest. Do its main lesson step this week."
+  },
+  {
+   "id": "E03",
+   "week": 9,
+   "title": "Your niche and the one outcome you sell first",
+   "minutes": 4,
+   "video": "/learn/video/E03.mp4",
+   "summary": "Most beginners try to sell everything to everyone. This lesson narrows you to one kind of business, one area and one result. Then it shows how the rest comes later.",
+   "doNow": "Write your four choices. Fill in the sentence. Say it out loud three times."
+  },
+  {
+   "id": "E04",
+   "week": 9,
+   "title": "Your offer and your price ladder",
+   "minutes": 5,
+   "video": "/learn/video/E04.mp4",
+   "summary": "Owners don't buy pages, plugins or speed scores. They buy what those things do for their week. This lesson turns your features into an offer and puts a price ladder under it.",
+   "doNow": "Write a \"so that\" for every feature. Put them on your price page. Write your page rate down."
+  },
+  {
+   "id": "E05",
+   "week": 9,
+   "title": "What a cheap price really costs you",
+   "minutes": 5,
+   "video": "/learn/video/E05.mp4",
+   "summary": "Charging less feels like the safe way to land your first clients. It usually isn't. This lesson shows what a cheap price really costs, and where to start instead.",
+   "doNow": "Write your real hours per site. Run the example with your numbers. Circle your starting tier. Copy the raise rule from L30."
+  },
+  {
+   "id": "E06",
+   "week": 9,
+   "title": "Give them a reason to trust you first",
+   "minutes": 4,
+   "video": "/learn/video/E06.mp4",
+   "summary": "Before an owner answers your message, they wonder one thing. Who is this? This lesson is about giving them a good answer before you ever pitch.",
+   "doNow": "Put one clear photo everywhere. Leave three useful comments. Write your five answers. Rerun the L04 profile checklist."
+  },
+  {
+   "id": "E07",
+   "week": 9,
+   "title": "Your brand kit in one afternoon",
+   "minutes": 4,
+   "video": "/learn/video/E07.mp4",
+   "summary": "You don't need a big brand to land clients. You need one page that makes everything you send look like it came from the same person. You'll build it in an afternoon.",
+   "doNow": "Pick your colours and fonts. Write your three tone rules. Save the one-page sheet. Apply it to your proposal."
+  },
+  {
+   "id": "E08",
+   "week": 9,
+   "title": "A LinkedIn profile that does some selling",
+   "minutes": 5,
+   "video": "/learn/video/E08.mp4",
+   "summary": "When an owner gets your LinkedIn message, or spots your comment, they open your profile. This lesson sets up the five parts they see, so it does some selling for you.",
+   "doNow": "Swap in your new photo. Write your headline. Add your two Featured links. Test them on your phone."
+  },
+  {
+   "id": "E09",
+   "week": 9,
+   "title": "Your first 7 days on LinkedIn",
+   "minutes": 4,
+   "video": "/learn/video/E09.mp4",
+   "summary": "Before you send a single message on LinkedIn, give your account seven days. Owners check your profile before they reply. This week makes sure there's something worth seeing.",
+   "doNow": "Search your trade and town. Send your first invites. Draft post one tonight."
+  },
+  {
+   "id": "E10",
+   "week": 9,
+   "title": "How outreach really works",
+   "minutes": 4,
+   "video": "/learn/video/E10.mp4",
+   "summary": "Outreach isn't a lottery ticket. You don't send ten messages and wait for a win. It's a business process, and this lesson shows you how to run it like one.",
+   "doNow": "Count sends, replies, calls daily. Book a 15-minute weekly review. Write down your first test."
+  },
+  {
+   "id": "E11",
+   "week": 9,
+   "title": "DMs and follow-ups that don't pitch",
+   "minutes": 4,
+   "video": "/learn/video/E11.mp4",
+   "summary": "Your first message shouldn't sell anything. It should ask one easy question. This lesson gives you the opener, the replies, and the follow ups, in your own voice.",
+   "doNow": "Write your own opener. Write a reply to each answer. Date follow-ups on ten rows."
+  },
+  {
+   "id": "E12",
+   "week": 9,
+   "title": "Finding 20 leads every day",
+   "minutes": 4,
+   "video": "/learn/video/E12.mp4",
+   "summary": "Every day, you find twenty owners worth messaging. Not twenty random names. Twenty businesses where you can point to something real. This lesson is the routine.",
+   "doNow": "Block tomorrow's first hour. Search trade plus town. Add twenty rows first."
   }
  ],
  "files": [
