@@ -39,6 +39,10 @@
   {
    "n": 9,
    "title": "Extra · Foundations and outreach"
+  },
+  {
+   "n": 10,
+   "title": "Extra · Build, calls and growth"
   }
  ],
  "lessons": [
@@ -419,6 +423,168 @@
    "video": "/learn/video/E12.mp4",
    "summary": "Every day, you find twenty owners worth messaging. Not twenty random names. Twenty businesses where you can point to something real. This lesson is the routine.",
    "doNow": "Block tomorrow's first hour. Search trade plus town. Add twenty rows first."
+  },
+  {
+   "id": "E13",
+   "week": 10,
+   "title": "Pick your build tool, and who owns it",
+   "minutes": 5,
+   "video": "/learn/video/E13.mp4",
+   "summary": "Framer, Webflow, WordPress, or code you write with Claude. Designers argue about this all day. Owners don't care. This lesson helps you pick one tool and set up who owns it.",
+   "doNow": "Fill the build tool picker. Circle one default tool. Add a fee line to proposals."
+  },
+  {
+   "id": "E14",
+   "week": 10,
+   "title": "From call notes to a page plan",
+   "minutes": 5,
+   "video": "/learn/video/E14.mp4",
+   "summary": "The fastest builds start with a plan, not a blank canvas. This lesson turns your diagnosis call notes into a page plan and a one page brief the owner signs.",
+   "doNow": "Fill the page plan worksheet. Give each page one job. Send the brief for approval."
+  },
+  {
+   "id": "E15",
+   "week": 10,
+   "title": "The sections that turn a visit into a call",
+   "minutes": 5,
+   "video": "/learn/video/E15.mp4",
+   "summary": "A local homepage has one job. Turn a visit into a call or a text. This lesson walks the page top to bottom, on a phone, and shows you what to cut.",
+   "doNow": "Open your demo on a phone. Tick the section checklist. Cut one section that doesn't help."
+  },
+  {
+   "id": "E16",
+   "week": 10,
+   "title": "Build it with AI, without the AI look",
+   "minutes": 5,
+   "video": "/learn/video/E16.mp4",
+   "summary": "You've probably heard that AI built sites look cheap. Some do. But the tool isn't the problem. The defaults are. This lesson shows you how to build fast without the AI look.",
+   "doNow": "Copy the section prompt. Rebuild your demo hero with it. Run the seven-tell check."
+  },
+  {
+   "id": "E17",
+   "week": 10,
+   "title": "Your build kit: reusable sections and a style sheet",
+   "minutes": 5,
+   "video": "/learn/video/E17.mp4",
+   "summary": "If you rebuild the header, the FAQ and the footer for every client, you're redoing finished work. This lesson sets up a build kit and a one page style sheet.",
+   "doNow": "Save five sections to a kit. Rename them type-variant-version. Fill one style sheet."
+  },
+  {
+   "id": "E18",
+   "week": 10,
+   "title": "Domain, DNS and email, set up in the client's name",
+   "minutes": 5,
+   "video": "/learn/video/E18.mp4",
+   "summary": "The domain is the address of the business. Their website and their email both hang off it. This lesson sets all three up in the owner's name, without breaking anything.",
+   "doNow": "Look up one client's domain. Screenshot its current records. Fill in the record sheet."
+  },
+  {
+   "id": "E19",
+   "week": 10,
+   "title": "On-page SEO for a local business site",
+   "minutes": 5,
+   "video": "/learn/video/E19.mp4",
+   "summary": "On page SEO isn't a trick. It's a list of plain jobs you do on every page, so people and search engines understand the business. This lesson is the whole list.",
+   "doNow": "Rewrite one site's titles. Run the on-page checklist. Submit the sitemap, note the date."
+  },
+  {
+   "id": "E20",
+   "week": 10,
+   "title": "Google Business Profile: the listing that sends calls",
+   "minutes": 5,
+   "video": "/learn/video/E20.mp4",
+   "summary": "When someone nearby searches for a plumber, the map and its listings often show up before any website. For a lot of local calls, that listing is the front door.",
+   "doNow": "Look up a client on Maps. Run the profile checklist. Add a tagged website link."
+  },
+  {
+   "id": "E21",
+   "week": 10,
+   "title": "Cold calling: the first ten seconds",
+   "minutes": 4,
+   "video": "/learn/video/E21.mp4",
+   "summary": "A cold call is decided in the first ten seconds. Not by your pitch. By whether you sound like a real person with a real reason. This lesson is those ten seconds.",
+   "doNow": "Write your opener on a card. Pick ten checked phone rows. Make five calls tomorrow."
+  },
+  {
+   "id": "E22",
+   "week": 10,
+   "title": "A cold call script that sounds like a person",
+   "minutes": 4,
+   "video": "/learn/video/E22.mp4",
+   "summary": "A good cold call script has seven short steps. Said right, it doesn't sound like a script at all. This lesson gives you all seven, two branches, and a voicemail.",
+   "doNow": "Fill in the script worksheet. Run it twice with a partner. Record and time your voicemail."
+  },
+  {
+   "id": "E23",
+   "week": 10,
+   "title": "Gatekeepers: getting to the owner, politely",
+   "minutes": 4,
+   "video": "/learn/video/E23.mp4",
+   "summary": "The person who answers isn't a wall between you and the owner. They decide whether the owner ever hears about you. This lesson is how to treat them.",
+   "doNow": "Write your front desk opener. Write your honest \"regarding\" line. Log names on 10 calls."
+  },
+  {
+   "id": "E24",
+   "week": 10,
+   "title": "The objection bank: eleven answers you can say out loud",
+   "minutes": 4,
+   "video": "/learn/video/E24.mp4",
+   "summary": "Owners say the same few things on cold calls and sales calls. Here are eleven of the most common, each with a short honest answer and the question to ask next.",
+   "doNow": "Pick the five for your niche. Rewrite them in your words. Say each out loud ten times."
+  },
+  {
+   "id": "E25",
+   "week": 10,
+   "title": "Your call log, voicemails and the numbers to watch",
+   "minutes": 5,
+   "video": "/learn/video/E25.mp4",
+   "summary": "Plenty of dials end with no answer. That's not wasted if you log it. This lesson turns every call into a row you learn from, and a next step you won't forget.",
+   "doNow": "Print the call log sheet. Write your test size on top. Book a weekly call review."
+  },
+  {
+   "id": "E26",
+   "week": 10,
+   "title": "After the call: the recap and the follow-ups to a yes",
+   "minutes": 5,
+   "video": "/learn/video/E26.mp4",
+   "summary": "The call ended well. Now comes the part most people rush. This lesson covers the recap email, the deposit link, and the follow ups that turn a maybe into a clear answer.",
+   "doNow": "Save the recap email template. Date 4 follow-ups per proposal. Save the one-page summary."
+  },
+  {
+   "id": "E27",
+   "week": 10,
+   "title": "Add-ons worth selling, and when to say no",
+   "minutes": 5,
+   "video": "/learn/video/E27.mp4",
+   "summary": "Once the site is live, owners ask what else you can do. This lesson is the menu beyond the site, and the rule for when to say no to an add on.",
+   "doNow": "Mark each add-on: do, partner, refer. Price the ones you'll do. Find one person to refer ads to."
+  },
+  {
+   "id": "E28",
+   "week": 10,
+   "title": "Past solo: checklists, a builder you pay, and keeping quality",
+   "minutes": 5,
+   "video": "/learn/video/E28.mp4",
+   "summary": "Getting help feels like the next level. Done too early, it costs money and quality. This lesson is when to get help, who comes first, and how to keep the work good.",
+   "doNow": "Turn one checklist into an SOP. Write your margin floor. Plan one paid trial job."
+  },
+  {
+   "id": "E29",
+   "week": 10,
+   "title": "Your AI prompt kit, with worked answers",
+   "minutes": 5,
+   "video": "/learn/video/E29.mp4",
+   "summary": "AI can save you hours in this business. It can also put made up facts in front of a client. This lesson gives you prompts that do real work, with good answers.",
+   "doNow": "Run the niche finder on your tally. Draft your so-that lines. Save the prompts that worked."
+  },
+  {
+   "id": "E30",
+   "week": 10,
+   "title": "The free mini-audit that opens doors",
+   "minutes": 5,
+   "video": "/learn/video/E30.mp4",
+   "summary": "The easiest way into a conversation with an owner is to give them something useful first. A ten minute check of their site and listing, sent free. This lesson is the method.",
+   "doNow": "Check 3 leads in 10 min each. Write one 3-finding note. Offer it after the next reply."
   }
  ],
  "files": [
@@ -651,6 +817,114 @@
    "week": 7,
    "name": "Care plan agreement",
    "path": "/learn/files/care-plan-agreement.html"
+  },
+  {
+   "week": 10,
+   "lesson": "E13",
+   "name": "Build tool picker",
+   "path": "/learn/files/e13-build-tool-picker.html"
+  },
+  {
+   "week": 10,
+   "lesson": "E14",
+   "name": "Page plan and one-page brief",
+   "path": "/learn/files/e14-page-plan-and-brief.html"
+  },
+  {
+   "week": 10,
+   "lesson": "E15",
+   "name": "Homepage section checklist",
+   "path": "/learn/files/e15-homepage-section-checklist.html"
+  },
+  {
+   "week": 10,
+   "lesson": "E16",
+   "name": "AI build prompts and tell check",
+   "path": "/learn/files/e16-ai-build-prompts-and-tell-check.html"
+  },
+  {
+   "week": 10,
+   "lesson": "E17",
+   "name": "Build kit and style sheet",
+   "path": "/learn/files/e17-build-kit-and-style-sheet.html"
+  },
+  {
+   "week": 10,
+   "lesson": "E18",
+   "name": "Domain, DNS and email record",
+   "path": "/learn/files/e18-domain-dns-email-record.html"
+  },
+  {
+   "week": 10,
+   "lesson": "E19",
+   "name": "Local on-page SEO checklist",
+   "path": "/learn/files/e19-local-on-page-seo-checklist.html"
+  },
+  {
+   "week": 10,
+   "lesson": "E20",
+   "name": "Google Business Profile checklist",
+   "path": "/learn/files/e20-google-business-profile-checklist.html"
+  },
+  {
+   "week": 10,
+   "lesson": "E21",
+   "name": "Call opener card",
+   "path": "/learn/files/e21-call-opener-card.html"
+  },
+  {
+   "week": 10,
+   "lesson": "E22",
+   "name": "Cold call script",
+   "path": "/learn/files/e22-cold-call-script.html"
+  },
+  {
+   "week": 10,
+   "lesson": "E23",
+   "name": "Gatekeeper lines",
+   "path": "/learn/files/e23-gatekeeper-lines.html"
+  },
+  {
+   "week": 10,
+   "lesson": "E24",
+   "name": "Objection bank",
+   "path": "/learn/files/e24-objection-bank.html"
+  },
+  {
+   "week": 10,
+   "lesson": "E25",
+   "name": "Call log and weekly review",
+   "path": "/learn/files/e25-call-log-and-weekly-review.html"
+  },
+  {
+   "week": 10,
+   "lesson": "E26",
+   "name": "Recap and follow-up emails",
+   "path": "/learn/files/e26-recap-and-follow-up-emails.html"
+  },
+  {
+   "week": 10,
+   "lesson": "E27",
+   "name": "Add-on menu",
+   "path": "/learn/files/e27-add-on-menu.html"
+  },
+  {
+   "week": 10,
+   "lesson": "E28",
+   "name": "First hire and SOP sheet",
+   "path": "/learn/files/e28-first-hire-and-sop-sheet.html"
+  },
+  {
+   "week": 10,
+   "lesson": "E29",
+   "name": "AI prompt kit",
+   "path": "/learn/files/e29-ai-prompt-kit.html"
+  },
+  {
+   "week": 10,
+   "lesson": "E30",
+   "name": "Free mini-audit template",
+   "path": "/learn/files/e30-mini-audit-template.html"
   }
  ]
 }

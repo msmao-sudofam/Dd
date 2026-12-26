@@ -1,0 +1,88 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Build kit and style sheet | Close &amp; Keep</title><link rel="icon" href="/assets/favicon.svg"><style>
+body{margin:0;background:#F6F1E7;color:#10131C;font:17px/1.6 Inter,system-ui,sans-serif}main{max-width:820px;margin:0 auto;padding:20px 18px 70px}h1{font-size:clamp(28px,6vw,42px);line-height:1.1;letter-spacing:-.03em;margin:18px 0}h2,h3,h4{line-height:1.25;margin:28px 0 8px}
+pre{background:#fff;border:1px solid #ddd6c8;border-radius:14px;padding:18px;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 "JetBrains Mono",ui-monospace,Consolas,monospace}.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff;font-size:15px}td,th{border:1px solid #ddd6c8;padding:9px;text-align:left;vertical-align:top;min-width:90px}ul.t{list-style:none;padding:0}
+.bar{display:flex;gap:10px;flex-wrap:wrap}.bar a,.bar button{min-height:46px;padding:0 20px;border-radius:99px;border:2px solid #10131C;background:none;color:#10131C;font-family:inherit;font-weight:700;font-size:16px;line-height:1;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}.bar button.p{background:#D8FF3E}
+@media print{.bar{display:none}body{background:#fff}main{padding:0;max-width:none}pre{border:0;padding:0}}</style></head><body><main><div class="bar"><a href="/learn/">Back to the course</a><button class="p" id="c">Copy it all</button><button onclick="print()">Print or save PDF</button></div><h1>Build kit and style sheet</h1><div id="b"><pre><code class="language-text">BUILD KIT AND STYLE SHEET · build each section once, make every site theirs
+
+PART A · THE CORE KIT (save a section only after it passes a phone test)
+Section                  Variants I have        Name                  Tested  Last fix
+Header with call button  ____________________   header-v__            [ ]     ______
+Hero                     [ ] A photo [ ] B split [ ] C proof first
+                                                hero-A-photo-v__      [ ]     ______
+Service grid             ____________________   services-grid-__-v__  [ ]     ______
+Review strip             ____________________   reviews-strip-v__     [ ]     ______
+FAQ block                ____________________   faq-accordion-v__     [ ]     ______
+Contact block            ____________________   contact-v__           [ ]     ______
+Footer                   ____________________   footer-v__            [ ]     ______
+Sticky mobile call bar   ____________________   callbar-v__           [ ]     ______
+
+Hero variants:
+  A · Photo        one big real photo, text below
+  B · Split        text beside the photo
+  C · Proof first  headline, then a strip of real reviews
+
+NAMING: type-variant-version, lowercase, hyphens.
+  hero-A-photo-v2 · services-grid-3col-v1 · reviews-strip-v3 · faq-accordion-v1
+Fixed a bug on a client site? Fix it in the kit too and bump the version.
+
+HOW IT LINKS TO LESSON 5
+Your demo template = kit sections picked for your niche.
+  Gray parts   -&gt; come from the kit
+  Yellow parts -&gt; come from the style sheet and the business's facts
+Demo: a few sections for the first screens of a pitch.
+Client build: every page, from the same kit, after the brief is approved.
+
+WHO OWNS WHAT
+[ ] The kit stays in MY account
+[ ] Each client gets a copy inside their own site, in their name
+[ ] My agreement says I can reuse my general sections
+    (never their content, photos, logo or brand)
+
+PART B · STYLE SHEET (one page per client, filled before assembling)
+STYLE SHEET: [Business name]                Date: ________
+This writes down the brand they already have. It is not a rebrand.
+Colors come from: [ ] sign  [ ] logo  [ ] truck or uniforms  [ ] current site
+
+COLORS (exact hex codes)
+  Primary #______   Secondary #______   Accent / buttons #______
+  Text    #______   Background #______
+  [ ] Text on background is easy to read (contrast checked)
+  [ ] Button text on button is easy to read (contrast checked)
+FONTS (two, no more; common and fast to load)
+  Headings: ______________ weight ___
+  Body:     ______________ weight ___   Body size on phone: ___px
+SPACING SCALE (every gap uses one of these)
+  8 · 16 · 24 · 48 · 96 px    or mine: ___ ___ ___ ___ ___
+BUTTONS (one main style, used everywhere)
+  Color ______  Text color ______  Corners ___px
+  Height on phone at least 48px [ ]   Full width on phone [ ] yes [ ] no
+PHOTOS
+  Real photos only for crew, work and office. Notes: ______________
+WORDS
+  Their words to use: ______________________________
+  Words to avoid: elevate, seamless, solutions, ______________
+KIT PICKS FOR THIS CLIENT
+  Hero: [ ] A  [ ] B  [ ] C    Services: ________   Reviews: ________
+  Another client competing in the same town? [ ] no  [ ] yes
+  If yes, use different variants and layouts: ______________
+
+WHERE THE STYLE SHEET GOES IN EACH TOOL
+  Framer: color styles + text styles
+  Webflow: variables + classes
+  WordPress: the theme's global styles
+  Code: CSS variables, e.g.  :root { --primary: #1F3A5F; --space-2: 16px; }
+
+PART C · TIME IT
+Made-up example: a five-page site from blank about 20 h, from the kit about 6 h.
+Your numbers will differ.
+  Build 1 from kit: ___ h   Build 2 from kit: ___ h
+  Where the time went: ______________________________
+Faster does not mean a lower price. The owner pays for a site that works.
+
+PART D · THE SAMENESS TEST
+Put your last three sites side by side on a phone, logos covered.
+[ ] I can tell whose is whose
+If not, in this order: stronger style sheet -&gt; more real photos -&gt;
+their own words -&gt; a different hero variant.
+</code></pre></div></main><script>
+document.getElementById("c").onclick=function(){var e=this;navigator.clipboard.writeText(document.getElementById("b").innerText).then(function(){e.textContent="Copied"},function(){e.textContent="Select the text and copy"})}</script></body></html>

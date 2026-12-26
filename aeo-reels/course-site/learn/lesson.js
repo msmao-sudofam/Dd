@@ -16,9 +16,9 @@
     box.checked = CK.load().indexOf(l.id) > -1;
     box.addEventListener("change", function () { CK.set(l.id, box.checked); });
 
-    var files = d.files.filter(function (f) { return f.week === l.week; });
+    var files = d.files.filter(function (f) { return f.week === l.week && (!f.lesson || f.lesson === l.id); });
     if (files.length) {
-      var h = document.createElement("h2"); h.textContent = "Worksheets and templates for week " + l.week; h.style.fontSize = "22px";
+      var h = document.createElement("h2"); h.textContent = files[0].lesson ? "Worksheet for this lesson" : "Worksheets and templates for week " + l.week; h.style.fontSize = "22px";
       var ul = document.createElement("ul"); ul.className = "plain";
       files.forEach(function (f) { var a = document.createElement("a"); a.href = f.path; a.textContent = f.name; var li = document.createElement("li"); li.appendChild(a); ul.appendChild(li); });
       $("files").append(h, ul);

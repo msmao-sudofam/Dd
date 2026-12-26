@@ -8,7 +8,7 @@
   "name": "Ridgeline Plumbing",
   "rows": [
    "Tap to call · Fontana",
-   "★★★★★ 4.8 · 212 reviews",
+   "Free estimates · Licensed",
    "Free estimate"
   ],
   "button": "Call now"
@@ -458,14 +458,14 @@
    "prop": {
     "p": "tag",
     "text": "@thewebsiteclosers",
-    "sub": "access problems only"
+    "sub": "access help"
    }
   },
   {
    "k": "quote",
-   "who": "That DM is for",
-   "text": "Access problems only. Everything else is in the lessons.",
-   "vo": "That DM is for access problems only. This course doesn't include feedback on your work. The lessons, worksheets and checklists have what you need."
+   "who": "Stuck on something?",
+   "text": "Ask in the community, or bring it to the monthly Q&A call.",
+   "vo": "Stuck on something? Ask in the community, or bring it to the monthly open Q and A call. Reviews of your own work are part of the Group tier, when it opens."
   },
   {
    "k": "list",
@@ -513,7 +513,7 @@
   7.02,
   5.43,
   7.55,
-  7.81,
+  8.41,
   7.24
  ]
 }

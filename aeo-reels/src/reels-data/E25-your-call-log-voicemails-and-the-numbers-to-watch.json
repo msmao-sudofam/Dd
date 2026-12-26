@@ -1,0 +1,734 @@
+{
+ "id": "E25-your-call-log-voicemails-and-the-numbers-to-watch",
+ "title": "Your call log, voicemails and the numbers to watch",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E25",
+ "keyword": "CALL",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "LOG",
+   "line": [
+    {
+     "t": "every dial,",
+     "style": "muted"
+    },
+    {
+     "t": "even the unanswered ones.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Plenty of dials end with no answer. That's not wasted if you log it. This lesson turns every call into a row you learn from, and a next step you won't forget.",
+   "note": "Log every call"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Logging every call",
+    "A daily call block",
+    "When to call again",
+    "The numbers to watch",
+    "Review, then switch?"
+   ],
+   "vo": "Here's the order. Logging every call. A daily call block. When to call again. The numbers to watch. Reviewing your own calls. And when to switch channel.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One row, one status,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "still.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "First, lesson nine's rule still holds. One row, one status, one next step with a date. Calls don't get their own messy system. They go in the same tracker."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Eight call"
+    },
+    {
+     "t": "outcomes",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "No answer · Voicemail",
+    "Spoke · Interested",
+    "Not interested · Call back",
+    "Booked · Do not call"
+   ],
+   "vo": "But a call can end eight ways. No answer. Voicemail. Spoke. Interested. Not interested. Call back. Booked. And do not call. You log which one, every time."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Outcome first,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "in the reply column.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Where does it go? Start the reply column with the outcome and the time. Like, voicemail one, Tuesday ten forty. Then anything they said, word for word.",
+   "prop": {
+    "p": "tag",
+    "text": "VM 1 · Tue 10:40",
+    "sub": "reply column"
+   }
+  },
+  {
+   "k": "stat",
+   "title": "OUTCOME → LESSON NINE STATUS",
+   "rows": [
+    {
+     "label": "No answer · voicemail",
+     "value": "status stays · call again"
+    },
+    {
+     "label": "Interested",
+     "value": "Replied · send demo today"
+    },
+    {
+     "label": "Call back",
+     "value": "Replied · their date"
+    },
+    {
+     "label": "Booked",
+     "value": "Call booked"
+    }
+   ],
+   "vo": "Then set the status. No answer or voicemail, the status stays where it was. Interested, it's replied, and the demo goes today. Call back gets their date. Booked is call booked."
+  },
+  {
+   "k": "stat",
+   "title": "THE TWO THAT END IT",
+   "rows": [
+    {
+     "label": "Not interested",
+     "value": "Do not contact",
+     "bad": true
+    },
+    {
+     "label": "\"Don't call again\"",
+     "value": "Do not contact · every channel",
+     "bad": true
+    }
+   ],
+   "vo": "Two outcomes end it. Not interested is a no, so it's do not contact, like lesson twelve. Don't call again is the same, logged at once. Every channel, forever."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Log it before",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the next dial.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Log each call before you dial the next one. Ten seconds of typing. Wait until the end of the block, and calls blur together. You'll forget who said Thursday.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Calls live inside",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "your daily block.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the daily block from lesson ten. Replies, follow ups, new sends, update. Calls just fill the new sends part. Same order, same seventy five minutes as the example.",
+   "note": "Your daily call block"
+  },
+  {
+   "k": "stat",
+   "title": "A CALL DAY · EXAMPLE",
+   "rows": [
+    {
+     "label": "Replies",
+     "value": "10 min"
+    },
+    {
+     "label": "Callbacks due today",
+     "value": "15 min"
+    },
+    {
+     "label": "New calls",
+     "value": "40 min"
+    },
+    {
+     "label": "Update tracker",
+     "value": "10 min"
+    }
+   ],
+   "vo": "Here's an example call day. Ten minutes for replies. Fifteen for callbacks due today. Forty for new calls. Ten to update. Callbacks someone gave you always come before new dials."
+  },
+  {
+   "k": "bignum",
+   "value": "10 to 15",
+   "label": [
+    {
+     "t": "dials in forty minutes,",
+     "style": "muted"
+    },
+    {
+     "t": "as an example.",
+     "style": "serif"
+    }
+   ],
+   "vo": "How many dials fit in forty minutes? As an example, about ten to fifteen, when every row is already researched. Your own number will show up in your log."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Dial in",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one sitting.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Do them in one sitting, phone in hand, rows filtered. Dialling one, then checking email, then dialling another is how forty minutes turns into four calls."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No answer?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Try a different time.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now follow up timing. No answer isn't a no. Owners are on jobs. Call again two business days later, at a different time of day than the first.",
+   "note": "When to call again",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Mon AM",
+     "Wed PM",
+     "Next Mon"
+    ]
+   }
+  },
+  {
+   "k": "stat",
+   "title": "CALL ATTEMPTS · EXAMPLE",
+   "rows": [
+    {
+     "label": "Call 1 · Mon morning",
+     "value": "Sent one"
+    },
+    {
+     "label": "Call 2 · Wed afternoon",
+     "value": "Follow up one"
+    },
+    {
+     "label": "Call 3 · next Mon",
+     "value": "Follow up two"
+    },
+    {
+     "label": "Then",
+     "value": "stop · switch or nurture",
+     "bad": true
+    }
+   ],
+   "vo": "Here's one example. First call Monday morning. Second, Wednesday afternoon. Third, the next Monday. They match lesson nine's sent one, follow up one and follow up two. Then you stop."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Two voicemails,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "then quiet.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Leave a voicemail on two of those three at most. Not three. Three voicemails in a week from a stranger feels like pressure, even when every one is polite.",
+   "prop": {
+    "p": "grid",
+    "n": 3,
+    "on": 2,
+    "icon": "mail"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They gave you a time?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "That's a promise.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If they gave you a callback time, that's different. Call at that exact time, not ten minutes late. Missing a time you were given is the fastest way to lose them.",
+   "prop": {
+    "p": "tag",
+    "text": "Thu 3:00 sharp",
+    "sub": "the time they gave"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Pick your test size",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "before you start.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the numbers. As the extra lesson on how outreach works said, small samples lie. So decide your test size before you start, and don't judge before you reach it.",
+   "note": "The numbers to watch"
+  },
+  {
+   "k": "bignum",
+   "value": "100",
+   "label": [
+    {
+     "t": "dials",
+     "style": "muted"
+    },
+    {
+     "t": "as your own test.",
+     "style": "serif"
+    }
+   ],
+   "vo": "As an example, a hundred dials over two or three weeks. That's a test you set yourself, not a promise of results. Your niche and your town change everything."
+  },
+  {
+   "k": "stat",
+   "title": "YOUR WEEK · MADE-UP NUMBERS",
+   "rows": [
+    {
+     "label": "Dials",
+     "value": "40"
+    },
+    {
+     "label": "Owner conversations",
+     "value": "9"
+    },
+    {
+     "label": "Demo yes or call booked",
+     "value": "3"
+    },
+    {
+     "label": "Do not contact",
+     "value": "2"
+    }
+   ],
+   "vo": "At the end of each week, count four things. Dials. Real conversations with the decision maker. Yeses, to a demo or a call. And do not contacts. These are made up numbers."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Where it"
+    },
+    {
+     "t": "breaks",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Few talks: timing or niche",
+    "Talks, no yeses: your opener",
+    "Yeses, no calls: follow-through"
+   ],
+   "vo": "Each gap points to a fix. Few conversations means your timing or the niche. Conversations but no yeses means your opener or reason. Yeses but no calls means your follow through."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Change one thing,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "then test again.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then change one thing, like that lesson said. A new call time. A new reason line. Note the change in the tracker with the date, and run the next batch.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Review calls",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "while they're fresh.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now reviewing your calls. Once a day, right after the block, look back at the calls where you actually spoke to someone. Those teach you the most.",
+   "note": "Review, then switch"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No recording",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "without a yes.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Lesson thirteen's rule applies. No recording without a clear yes from everyone. On cold calls, asking feels odd, so skip the recording. Write notes straight after instead.",
+   "prop": {
+    "p": "tag",
+    "text": "Notes, not recordings",
+    "sub": "on cold calls"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Three notes"
+    },
+    {
+     "t": "per call",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "How the first ten seconds went",
+    "Where it turned, good or bad",
+    "Their exact words"
+   ],
+   "vo": "Three short notes per conversation. How the first ten seconds went. Where it turned, good or bad. And their exact words, pasted into the reply column."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Same objection",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "three times?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Once a week, read those notes together. The same objection three times is a pattern. Add it to your objection bank, and practise the answer out loud."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Switch the row,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "or switch the niche.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Last, switching channel. There are two kinds. Switching one row, because that owner never picks up. And switching a whole niche, because the phone isn't working for it.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Phone",
+     "Email",
+     "DM",
+     "Walk-in"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Three tries,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "then one other channel.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "For one row, after three calls with no conversation, try one channel they actually use. A short email if they publish one, mentioning you called. Then nurture."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Whole niche quiet?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Check your test first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "For a whole niche, decide from your test, not a bad afternoon. If you finish your hundred dials and rarely reach a decision maker, the phone may not suit that niche.",
+   "prop": {
+    "p": "slider",
+    "left": "One bad day",
+    "right": "Full test",
+    "to": 0.9
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Switch after a bad day",
+    "sub": "you learn nothing"
+   },
+   "b": {
+    "label": "Switch after your test",
+    "sub": "you know why"
+   },
+   "vo": "Switching after one bad day teaches you nothing. Switching after your test, with numbers, tells you why. Then email, DMs or walk ins pick up where calls stopped."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Every call logged",
+    "Outcome and time first",
+    "Two voicemails at most",
+    "Four numbers every week",
+    "No call after a no"
+   ],
+   "vo": "Check it yourself. Every call logged before the next dial. Outcome and time in the reply column. Two voicemails at most. Four numbers counted every week. And no calls after a no.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Print the call log sheet",
+    "Write your test size on top",
+    "Book a weekly call review"
+   ],
+   "vo": "Do this now. Print the call log worksheet. Write your test size at the top, like a hundred dials. Then put a fifteen minute weekly call review on your calendar.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.18,
+  8.44,
+  8.36,
+  8.38,
+  8.04,
+  9.61,
+  8.36,
+  8.28,
+  8.98,
+  9.78,
+  8.09,
+  8.08,
+  7.51,
+  10.03,
+  8.09,
+  8.43,
+  8.61,
+  8.24,
+  9.16,
+  9.65,
+  8.12,
+  7.84,
+  9.43,
+  8.13,
+  7.99,
+  8.89,
+  8.81,
+  8.97,
+  8.95,
+  9.71,
+  8.58
+ ]
+}
