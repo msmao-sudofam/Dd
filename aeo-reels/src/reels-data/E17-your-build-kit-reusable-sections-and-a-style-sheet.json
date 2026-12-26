@@ -1,0 +1,764 @@
+{
+ "id": "E17-your-build-kit-reusable-sections-and-a-style-sheet",
+ "title": "Your build kit: reusable sections and a style sheet",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E17",
+ "keyword": "SITE",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "KIT",
+   "line": [
+    {
+     "t": "build it once,",
+     "style": "muted"
+    },
+    {
+     "t": "use it on every site.",
+     "style": "serif"
+    }
+   ],
+   "vo": "If you rebuild the header, the FAQ and the footer for every client, you're redoing finished work. This lesson sets up a build kit and a one page style sheet.",
+   "note": "Build it once"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "What goes in the kit",
+    "Section variants",
+    "The one-page style sheet",
+    "Naming",
+    "How it links to lesson 5",
+    "Fast, not the same"
+   ],
+   "vo": "Here's the order. What goes in the kit. Section variants. The one page style sheet. Naming. How it links to lesson five. And going fast without every site looking the same.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A kit is",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "sections you trust.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "A build kit is a folder of sections you've already built, tested on a phone, and trust. You don't start a client site from blank. You assemble it, then make it theirs.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Header",
+     "Hero",
+     "Services",
+     "Reviews",
+     "FAQ"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The core"
+    },
+    {
+     "t": "kit",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Header with call button",
+    "Hero, three variants",
+    "Service grid",
+    "Review strip",
+    "FAQ block",
+    "Contact and footer"
+   ],
+   "vo": "Here's the core kit. A header with the call button. A hero, in three variants. A service grid. A review strip. An FAQ block. And a contact block with a footer.",
+   "note": "The kit"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every piece passes",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the phone test once.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Each piece gets built once, properly. Phone first, real buttons, readable text, tested at three hundred ninety pixels. Then every client gets a section that already works.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Build",
+     "Test",
+     "Reuse"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Start the kit",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "from your last build.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "You don't need to build the kit all at once. Start with your demo template from lesson five. Each time you build a section you like, save a copy to the kit."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Variants stop",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "every site matching.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If every site uses the same kit, won't they all look the same? Not if each section comes in a few variants. Three heroes, two service grids, two review strips.",
+   "prop": {
+    "p": "grid",
+    "n": 3,
+    "on": 1
+   }
+  },
+  {
+   "k": "stat",
+   "title": "HERO · THREE VARIANTS",
+   "rows": [
+    {
+     "label": "A · Photo",
+     "value": "one big real photo, text below"
+    },
+    {
+     "label": "B · Split",
+     "value": "text beside the photo"
+    },
+    {
+     "label": "C · Proof first",
+     "value": "headline, then real reviews"
+    }
+   ],
+   "vo": "Three heroes, for example. A, one big real photo, text below. B, a split, text beside the photo. C, the headline, then a strip of real reviews."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The style sheet",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "changes everything else.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then the style sheet does the rest. Same structure, but their colors, their fonts, their photos and their words. A dentist and a roofer on the same kit shouldn't look related.",
+   "prop": {
+    "p": "slider",
+    "left": "Same kit",
+    "right": "Their brand",
+    "to": 0.8
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One page",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "per client.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "So every client gets a one page style sheet before you assemble anything. It's the brand sheet from the last lesson, the one your AI prompts use. One page, decided once.",
+   "note": "The style sheet"
+  },
+  {
+   "k": "stat",
+   "title": "STYLE SHEET · MAPLE ROW DENTAL",
+   "rows": [
+    {
+     "label": "Colors",
+     "value": "navy #1F3A5F, cream, one accent"
+    },
+    {
+     "label": "Fonts",
+     "value": "one for headings, one for body"
+    },
+    {
+     "label": "Spacing",
+     "value": "8 · 16 · 24 · 48 · 96"
+    },
+    {
+     "label": "Buttons",
+     "value": "one style, full width on phone"
+    }
+   ],
+   "vo": "Here's a made up one for Maple Row Dental. Three colors, with exact codes. Two fonts, one for headings and one for body text. A spacing scale. And one button style."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Colors from",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "their sign and logo.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Colors come from what the business already uses. Their sign, their logo, their uniforms. Then check the text color against the background so it's easy to read.",
+   "prop": {
+    "p": "tag",
+    "text": "#1F3A5F",
+    "sub": "from their sign"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Two fonts.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "That's the limit.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Two fonts, no more. One for headings, one for body text. Pick common, readable fonts that load fast. A third font almost never helps, and it slows the page down.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Heading font",
+     "Body font"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A spacing scale",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "ends the guessing.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "A spacing scale means you use a few gap sizes, like eight, sixteen, twenty four, forty eight. Every gap on the site comes from that list. It's why kit pages look calm.",
+   "prop": {
+    "p": "bars",
+    "values": [
+     8,
+     16,
+     24,
+     48
+    ],
+    "label": "gap sizes, px"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One button style,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "used everywhere.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then one main button style. Same color, same corners, same size, everywhere on the site. On a phone, the call button is big enough for a thumb. Visitors learn it once."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Same sheet,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "every tool.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The style sheet works in any tool. In Framer or Webflow, set them as styles and color variables. In code, they're CSS variables. Same values, one source."
+  },
+  {
+   "k": "strike",
+   "pre": "The style sheet is",
+   "struck": "a rebrand.",
+   "post": [
+    {
+     "t": "It's"
+    },
+    {
+     "t": "their brand, written down.",
+     "style": "hl"
+    }
+   ],
+   "vo": "This isn't a rebrand. You're not changing their logo or picking a trendy palette. You're writing down the brand they already have, so every section matches it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Name it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "so you can find it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now naming. A kit is only fast if you can find things in seconds. Name every section the same way. Type, then variant, then version. Hero A, version two.",
+   "note": "Naming",
+   "prop": {
+    "p": "tag",
+    "text": "hero-A-v2"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Naming"
+    },
+    {
+     "t": "examples",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "hero-A-photo-v2",
+    "services-grid-3col-v1",
+    "reviews-strip-v3",
+    "faq-accordion-v1",
+    "footer-v2"
+   ],
+   "vo": "Like this. Hero A photo, version two. Services grid, three columns, version one. Reviews strip, version three. FAQ, version one. Short, boring, and you'll never hunt for it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Fix it once,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "fix it in the kit.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When you fix a bug in a client site, like an overlapping menu, fix it in the kit too and bump the version. The next client never gets it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Lesson five's template",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is built from the kit.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here's the link to lesson five. Your demo template is kit sections, picked for your niche. Gray parts come from the kit. Yellow parts come from the style sheet and their facts.",
+   "note": "The kit and lesson five",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Kit",
+     "Demo",
+     "Client site"
+    ]
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Demo",
+    "sub": "a few sections, for a pitch"
+   },
+   "b": {
+    "label": "Client build",
+    "sub": "every page, same kit"
+   },
+   "vo": "So the kit does two jobs. A demo pulls a few sections for the first screens of a pitch. The client build uses the same kit for every page.",
+   "top": "Same kit, two jobs"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Days of building",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "become hours.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here's the payoff. Without a kit, a five page site can take days of building. With one, assembly can take hours, and your time goes into copy and photos instead.",
+   "prop": {
+    "p": "slider",
+    "left": "Days",
+    "right": "Hours",
+    "to": 0.85
+   }
+  },
+  {
+   "k": "stat",
+   "title": "ONE BUILD · MADE-UP EXAMPLE",
+   "rows": [
+    {
+     "label": "From blank",
+     "value": "about 20 hours"
+    },
+    {
+     "label": "From the kit",
+     "value": "about 6 hours"
+    },
+    {
+     "label": "Kit time goes to",
+     "value": "copy, photos, checks"
+    }
+   ],
+   "vo": "In a made up example, a five page site from blank takes about twenty hours. From the kit, about six. Your numbers will differ. Time yourself on your next two builds."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Faster isn't",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a lower price.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And don't drop your price because you got faster. The owner is paying for a site that works, not for your hours. The kit just gives you room to do it well.",
+   "prop": {
+    "p": "tag",
+    "text": "Same price",
+    "sub": "more room to do it well"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Fast is fine.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Same-looking isn't.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One last check on sameness. Put your last three sites side by side on a phone. If you can't tell whose is whose without the logo, the style sheet wasn't strong enough.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Site 1",
+     "Site 2",
+     "Site 3"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "What makes"
+    },
+    {
+     "t": "each one theirs",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Their real photos",
+    "Their colors and fonts",
+    "Their words from the call",
+    "A different hero variant"
+   ],
+   "vo": "What makes each one theirs? Their real photos first. Their colors and fonts. Their words, from your call notes. And a different hero variant when two clients are in the same niche."
+  },
+  {
+   "k": "quote",
+   "who": "If two clients compete",
+   "text": "Rivals in one town never share a look.",
+   "vo": "And if two of your clients compete in the same town, give them clearly different variants and layouts. Neither should ever open the other's site and see their own."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The kit is yours.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Their site is theirs.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One ownership note. The kit stays in your own account. Each client gets a copy inside their site, in their name. Your agreement should say you can reuse your general sections.",
+   "prop": {
+    "p": "people",
+    "a": "Your kit",
+    "b": "Their site"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Core kit, phone-tested",
+    "Three hero variants",
+    "A style sheet per client",
+    "One naming pattern",
+    "Last three sites look different"
+   ],
+   "vo": "Check it yourself. A core kit, tested on a phone. Three hero variants. A one page style sheet for every client. One naming pattern. And your last three sites look different.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Save five sections to a kit",
+    "Rename them type-variant-version",
+    "Fill one style sheet"
+   ],
+   "vo": "Do this now. Save five sections from your demo into a kit folder. Rename them type, variant, version. Then fill in one style sheet for your practice client.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.35,
+  9.45,
+  8.62,
+  8.52,
+  9.37,
+  8.14,
+  8.32,
+  7.57,
+  9.38,
+  9.14,
+  8.86,
+  8.55,
+  8.78,
+  8.9,
+  8.87,
+  8.26,
+  8.35,
+  8.01,
+  9.3,
+  7.13,
+  9.45,
+  7.17,
+  8.76,
+  8.93,
+  8.02,
+  8.77,
+  9.58,
+  8.72,
+  9.4,
+  9.51,
+  8.51
+ ]
+}

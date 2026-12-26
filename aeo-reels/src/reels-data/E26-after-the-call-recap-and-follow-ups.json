@@ -1,0 +1,765 @@
+{
+ "id": "E26-after-the-call-recap-and-follow-ups",
+ "title": "After the call: the recap and the follow-ups to a yes",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E26",
+ "keyword": "CALL",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "IN WRITING",
+   "line": [
+    {
+     "t": "The call isn't done",
+     "style": "muted"
+    },
+    {
+     "t": "until it's written down.",
+     "style": "serif"
+    }
+   ],
+   "vo": "The call ended well. Now comes the part most people rush. This lesson covers the recap email, the deposit link, and the follow ups that turn a maybe into a clear answer."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The same-day recap",
+    "Sending the deposit link",
+    "Follow-ups after a proposal",
+    "When they go quiet",
+    "The partner conversation",
+    "Closing the file kindly"
+   ],
+   "vo": "Here's the order. The same day recap. Sending the deposit link. Follow ups after a proposal. What to do when they go quiet. The partner conversation. And closing the file kindly.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Lesson sixteen",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "got the plan out.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Lesson sixteen got your proposal out the same day. This lesson starts where that one stops. Everything between sent and signed, or sent and no.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Call",
+     "Recap",
+     "Proposal",
+     "Answer"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Memory fades.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Email doesn't.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why a recap? By tomorrow, the owner remembers how the call felt, not the details. Their partner wasn't there at all. A recap puts the whole call in one place.",
+   "note": "The same-day recap"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Four"
+    },
+    {
+     "t": "parts",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "What you heard",
+    "What you'll do",
+    "The price, once",
+    "The next step, dated"
+   ],
+   "vo": "A recap has four parts. What you heard, in their words. What you'll do. The price, said once. And the next step, with a date. Nothing else.",
+   "numbered": true
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Rob, Hollis Creek Plumbing",
+   "lines": [
+    "You said: stop losing Saturday calls.",
+    "I'd build: the Growth site.",
+    "Price: $2,500 (example).",
+    "Next: your yes or no by Thursday."
+   ],
+   "vo": "Here's one for a made up plumber. You said, stop losing the Saturday calls. I'd build the Growth site. Example price, twenty five hundred. Next step, an answer by Thursday."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Their words,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not yours.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Copy the first line straight from your call notes. Stop losing the Saturday calls. Rewrite it as improve your online presence, and it stops sounding like them.",
+   "prop": {
+    "p": "person",
+    "label": "Rob's words"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Say what's",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not included, too.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Under what you'll do, add one line about what's not in it. Ads, logo work and photography are quoted separately. One line now saves an argument in week three.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Ads",
+     "Logo",
+     "Photos"
+    ]
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "\"This will pay for itself.\"",
+   "post": [
+    {
+     "t": "Promise the work,"
+    },
+    {
+     "t": "not a result.",
+     "style": "hl"
+    }
+   ],
+   "vo": "The promise rule holds in email too. No rankings, no number of calls, no pays for itself. You promise the work and the dates. Nothing you can't control."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Send it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the same day.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Send it the same day. If a proposal is going out, it's one email. The recap goes on top, and the cover note from lesson sixteen goes under it.",
+   "prop": {
+    "p": "tag",
+    "text": "Same day"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They said yes",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "on the call?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the best case. They said yes on the call. Then the recap carries two more things. The agreement to sign, and the deposit link.",
+   "note": "Yes on the call"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Two steps,"
+    },
+    {
+     "t": "in order",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Sign the agreement",
+    "Pay the deposit link",
+    "Work starts when both are in"
+   ],
+   "vo": "Write it as two steps, in order. Sign the agreement. Then pay the deposit. Work starts when both are in. Same order as lesson eighteen, even with friends.",
+   "numbered": true
+  },
+  {
+   "k": "bignum",
+   "value": "$1,250",
+   "label": [
+    {
+     "t": "example deposit,",
+     "style": "muted"
+    },
+    {
+     "t": "half of Growth.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Name the amount and what it's for. Growth website, deposit, twelve hundred fifty dollars. The other half is due at launch. That's the example split from lesson eighteen."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Signed, but",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "no deposit yet?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Signed, but no deposit after two days? Send one short note. Just checking the deposit link worked for you. Here it is again. That's all."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Proposal out,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "follow-up dates set.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the more common case. The proposal is out, and you're waiting. Lesson sixteen set your first follow up at two business days. Here's the full schedule.",
+   "note": "Follow-ups to a yes",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Day 2",
+     "Day 5",
+     "Day 10",
+     "Close"
+    ]
+   }
+  },
+  {
+   "k": "stat",
+   "title": "FOLLOW-UPS · BUSINESS DAYS AFTER SENDING",
+   "rows": [
+    {
+     "label": "Day 2",
+     "value": "Any questions?"
+    },
+    {
+     "label": "Day 5",
+     "value": "Something useful"
+    },
+    {
+     "label": "Day 10",
+     "value": "A straight question"
+    },
+    {
+     "label": "About day 15",
+     "value": "Close the file"
+    }
+   ],
+   "vo": "Four touches. Day two, any questions. Day five, something useful. Day ten, a straight question. Around day fifteen, you close the file. Then you stop."
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Rob, Hollis Creek Plumbing",
+   "lines": [
+    "Hi Rob, any questions on the plan?",
+    "Happy to walk through it.",
+    "Ten minutes, whenever suits you."
+   ],
+   "vo": "Day two. Hi Rob, any questions on the plan? Happy to walk through it on a ten minute call. Short, friendly, and easy to answer."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Day five:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "give, don't nudge.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Day five, bring something useful instead of a nudge. Answer a question they raised on the call. Or send the one page summary you'll see in a minute.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Day ten",
+   "text": "Is this still on your list, or should I close the file?",
+   "vo": "Day ten, ask it straight. Is this still on your list, or should I close the file? It's polite, and it's easy to answer in one word.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Just checking in",
+    "sub": "gives them nothing to answer"
+   },
+   "b": {
+    "label": "One real question",
+    "sub": "gets a one-word reply"
+   },
+   "vo": "Notice none of these say just checking in. That line gives them nothing to answer. Every follow up should be one question they can reply to in a word."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Quiet isn't",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "always no.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now silence. It feels like a no. Often it isn't. The owner is on a roof, at a wedding, or waiting on a partner. Treat silence as timing, not a verdict.",
+   "prop": {
+    "p": "slider",
+    "left": "No",
+    "right": "Busy",
+    "to": 0.75
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Keep it"
+    },
+    {
+     "t": "light",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Use the channel they used",
+    "No guilt lines",
+    "No fake deadlines",
+    "One question each time"
+   ],
+   "vo": "So keep it light. Use the channel they used with you. If they never texted you, don't start now. No guilt, no fake deadlines, one question each time."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "\"Price goes up Friday.\"",
+   "post": [
+    {
+     "t": "Unless it's"
+    },
+    {
+     "t": "really true.",
+     "style": "hl"
+    }
+   ],
+   "vo": "And no invented urgency. Price goes up Friday is only fine if it's true and already decided. Lesson fifteen's never list still applies after the call."
+  },
+  {
+   "k": "quote",
+   "who": "The owner says",
+   "text": "I need to run it by my wife.",
+   "vo": "Then the line you'll hear a lot. I need to run it by my wife. Or my partner, or the dentist. That's not a brush off. It's how many small businesses decide.",
+   "note": "The partner conversation"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Help them",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "make the case.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "So help. Would it help if I sent a one page summary for that conversation? It's an easy yes, and it means your words reach the room you're not in.",
+   "prop": {
+    "p": "people",
+    "a": "Owner",
+    "b": "Partner"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The one-page"
+    },
+    {
+     "t": "summary",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Their goal, their words",
+    "What you'll build",
+    "Price and payment split",
+    "What's not promised",
+    "Timeline and next step"
+   ],
+   "vo": "Keep it to one page. Their goal, in their words. What you'll build. The price and the payment split. What you don't promise. And the timeline and next step."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Write it for someone",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "who wasn't there.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Write it for someone who wasn't on the call. No jargon, no website terms. If the partner reads it in two minutes and gets it, it's done.",
+   "prop": {
+    "p": "person",
+    "label": "Partner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Offer one call",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "with both of them.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then offer a short call with both of them, to answer the partner's questions. Never go around the owner, and never push for a decision that night."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No is",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a fine answer.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Last, closing the file. Some will say no, and some will never answer. Both are fine. How you end it is what they remember next year.",
+   "note": "Closing the file kindly",
+   "prop": {
+    "p": "tag",
+    "text": "Closed",
+    "sub": "kindly"
+   }
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Rob, Hollis Creek Plumbing",
+   "lines": [
+    "Hi Rob, I'll close this one for now.",
+    "No hard feelings at all.",
+    "If timing changes, I'm a reply away.",
+    "Good luck with the busy season."
+   ],
+   "vo": "Here's the close out. Hi Rob, I'll close this one for now. No hard feelings. If timing changes, I'm a reply away. Good luck with the busy season."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One question",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "worth asking.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If they did say no, you can ask one thing. Was it the price, the timing, or something else? Take the answer as it comes. Don't argue with it.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Price",
+     "Timing",
+     "Something else"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every no",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "teaches the next call.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then log it. Close the tracker row with a nurture date a few months out. Put the reason on your objection sheet from lesson fifteen. That's how your replies get better.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Reason",
+     "Tracker",
+     "Objections"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Recap sent the same day",
+    "Their words on line one",
+    "Price once, no promises",
+    "Agreement before deposit",
+    "Four follow-ups, then stop"
+   ],
+   "vo": "Check it yourself. Recap sent the same day. Their words on line one. Price said once, with no promises. Agreement before deposit. Four follow ups, then you stop.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Save the recap email template",
+    "Date 4 follow-ups per proposal",
+    "Save the one-page summary"
+   ],
+   "vo": "Do this now. Save the recap email from your worksheet as a template. Add four follow up dates to every open proposal in your tracker. Then save the one page summary.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  9.17,
+  9.73,
+  7.57,
+  8.35,
+  7.24,
+  9.3,
+  8.68,
+  8.39,
+  8.01,
+  7.64,
+  6.72,
+  8.25,
+  9.3,
+  7.27,
+  8.3,
+  8.23,
+  6.52,
+  7.93,
+  6.59,
+  7.88,
+  7.92,
+  8.12,
+  8.07,
+  7.83,
+  7.88,
+  8.43,
+  7.06,
+  7.65,
+  6.72,
+  7.69,
+  7.17,
+  8.9,
+  8.76,
+  9.06
+ ]
+}

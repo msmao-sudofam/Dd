@@ -1,0 +1,161 @@
+{
+ "id": "w30-first-ten-seconds",
+ "title": "The first 10 seconds",
+ "tag": "COLD OUTREACH",
+ "keyword": "CALL",
+ "caption": "On a cold call or a cold DM, the first line decides everything. Don't open with who you are. Open with a real problem you found on their site, and ask for thirty seconds. Comment CALL and I'll send the full call script.",
+ "beats": [
+  {
+   "k": "bignum",
+   "value": "10 sec",
+   "label": [
+    {
+     "t": "is all you get on a",
+     "style": "muted"
+    },
+    {
+     "t": "cold call.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You get about ten seconds on a cold call before they decide to hang up.",
+   "prop": {
+    "p": "tag",
+    "text": "10 sec",
+    "sub": "before they hang up"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "How most designers open",
+   "text": "“Hi, my name is Jake, I'm a web designer and I help...”",
+   "sub": [
+    {
+     "t": "click.",
+     "style": "muted"
+    }
+   ],
+   "vo": "And most designers burn it like this. Hi, my name is Jake, I'm a web designer and I help local businesses. Click.",
+   "note": "How most calls start",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Lead with",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "something about",
+       "style": "muted"
+      },
+      {
+       "t": "them.",
+       "style": "hl"
+      }
+     ],
+     "size": 96
+    }
+   ],
+   "vo": "Nobody cares who you are yet. Lead with something about them.",
+   "prop": {
+    "p": "people",
+    "a": "You",
+    "b": "Them"
+   },
+   "note": "Start with them"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“Is this Sam? Quick one. I tried to book on your site and couldn't find how.”",
+     "right": true
+    },
+    {
+     "who": "Sam",
+     "text": "“Huh. Really?”"
+    },
+    {
+     "who": "You",
+     "text": "“Got 30 seconds? I'll tell you what I saw.”",
+     "right": true
+    }
+   ],
+   "vo": "Try this. Hey, is this Sam? Quick one. I tried to book on your site and couldn't find how. Got thirty seconds? I'll tell you what I saw.",
+   "note": "Try this"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Why it",
+     "style": "muted"
+    },
+    {
+     "t": "works",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Their name, not yours",
+    "A real problem you found",
+    "A tiny ask: 30 seconds"
+   ],
+   "vo": "It uses their name, not yours. It points at a real problem you actually found. And it asks for thirty seconds, not a meeting."
+  },
+  {
+   "k": "dm",
+   "app": "Instagram DM",
+   "from": "Sam · Sam's Auto Detail",
+   "lines": [
+    "Hey Sam, tried to book a detail on your site.",
+    "Couldn't find the button on my phone.",
+    "Want a screenshot of where I got stuck?"
+   ],
+   "vo": "Same rule in a DM. Their problem first, then a tiny question. Want a screenshot of where I got stuck?"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "open about you",
+    "sub": "sounds like a pitch"
+   },
+   "b": {
+    "label": "open about them",
+    "sub": "sounds like help"
+   },
+   "vo": "Open about you, and it sounds like a pitch. Open about them, and it sounds like help."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "sales call script?",
+   "sub": "the opener, the questions, the close",
+   "keyword": "CALL",
+   "vo": "Want the full script, from the first ten seconds to the close? Comment call and I'll send it."
+  }
+ ],
+ "dur": [
+  3.42,
+  7.07,
+  4.2,
+  8.99,
+  7.7,
+  6.45,
+  5.22,
+  5.03
+ ]
+}

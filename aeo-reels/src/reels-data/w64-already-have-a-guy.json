@@ -1,0 +1,211 @@
+{
+ "id": "w64-already-have-a-guy",
+ "title": "When they say 'we already have a guy'",
+ "tag": "OBJECTIONS",
+ "keyword": "CALL",
+ "caption": "\"We already have a guy\" isn't a no. Don't compete with him and don't trash him. Ask who's tracking what the site brings in, then offer to work beside him. Comment CALL for my objection replies.",
+ "beats": [
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Halfway through",
+     "style": "muted"
+    },
+    {
+     "t": "the sales call",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“We already have a guy who does our website.”"
+    },
+    {
+     "who": "You",
+     "text": "“…”",
+     "right": true
+    }
+   ],
+   "vo": "You're halfway through a sales call and the owner says, we already have a guy who does our website.",
+   "note": "The objection"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Most designers",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "fold right here.",
+       "style": "serif"
+      }
+     ],
+     "size": 96
+    }
+   ],
+   "vo": "Most designers either fold right there, or start trashing the other guy. Both lose the deal.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Fold",
+     "Trash the other guy"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't compete.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Get",
+       "style": "pill"
+      },
+      {
+       "t": "curious.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "Don't compete with him. Get curious instead.",
+   "prop": {
+    "p": "person",
+    "label": "You",
+    "mark": "?"
+   },
+   "note": "Get curious"
+  },
+  {
+   "k": "quote",
+   "who": "Ask this",
+   "text": "“Great. When did he last send you numbers on calls from the site?”",
+   "sub": [
+    {
+     "t": "calls, forms, searches",
+     "style": "muted"
+    }
+   ],
+   "vo": "Say, great, that's good to have. When's the last time he sent you numbers on calls from the site?"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“Numbers? He just fixes stuff when I ask.”"
+    },
+    {
+     "who": "You",
+     "text": "“So nobody's tracking what it brings in?”",
+     "right": true
+    }
+   ],
+   "vo": "Usually the answer is, he just fixes stuff when I ask. Then you say, so nobody's tracking what it actually brings in?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "He's the",
+       "style": "muted"
+      },
+      {
+       "t": "fix-it guy.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "You're the"
+      },
+      {
+       "t": "growth guy.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now you're not replacing him. He's the fix it guy. You're the one who grows the phone calls.",
+   "prop": {
+    "p": "people",
+    "a": "Fix-it guy",
+    "b": "Growth guy"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Offer"
+    },
+    {
+     "t": "this",
+     "style": "hl"
+    }
+   ],
+   "numbered": true,
+   "items": [
+    "Keep your guy for fixes",
+    "I handle calls and leads",
+    "Numbers sent every month",
+    "Judge me after 90 days"
+   ],
+   "vo": "Then offer this. Keep your guy for small fixes. I'll handle calls and leads, send you numbers monthly, and you judge me after ninety days.",
+   "note": "The offer"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "replace their guy",
+    "sub": "a loyalty fight"
+   },
+   "b": {
+    "label": "work beside him",
+    "sub": "an easy yes"
+   },
+   "vo": "Trying to replace their guy is a loyalty fight. Working beside him is an easy yes."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "sales call script?",
+   "sub": "with replies to 10 objections",
+   "keyword": "CALL",
+   "vo": "Want my call script with replies to ten common objections? Comment call."
+  }
+ ],
+ "dur": [
+  4.98,
+  5.42,
+  2.73,
+  5.23,
+  6.94,
+  4.97,
+  8.31,
+  5.41,
+  3.99
+ ]
+}

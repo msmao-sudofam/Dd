@@ -1,0 +1,740 @@
+{
+ "id": "E03-niche-and-one-outcome",
+ "title": "Your niche and the one outcome you sell first",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E03",
+ "keyword": "NICHE",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "1",
+   "line": [
+    {
+     "t": "niche,",
+     "style": "muted"
+    },
+    {
+     "t": "one outcome.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Most beginners try to sell everything to everyone. This lesson narrows you to one kind of business, one area and one result. Then it shows how the rest comes later.",
+   "note": "Narrow on purpose"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Builder and area",
+    "Trade and sub-niche",
+    "One outcome first",
+    "Your sentence",
+    "The rest, later"
+   ],
+   "vo": "Here's the order. Your builder and your area. Your trade and sub niche. The one outcome you sell first. Your positioning sentence. And how the rest comes later.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Narrow feels risky.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Wide is riskier.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Narrowing down feels like turning people away. It works the other way. When you talk to everyone, nobody feels like you're talking to them."
+  },
+  {
+   "k": "versus",
+   "top": "Two messages, one plumber",
+   "a": {
+    "label": "Web designer",
+    "sub": "for any small business"
+   },
+   "b": {
+    "label": "Plumbing sites",
+    "sub": "in your area, built for booked calls"
+   },
+   "vo": "A plumber gets two messages. One from a web designer for any small business. One from someone who builds plumbing sites in their area. Guess which one gets opened."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Four"
+    },
+    {
+     "t": "choices",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Your builder",
+    "Your area",
+    "Your trade and sub-niche",
+    "Your one outcome"
+   ],
+   "vo": "You'll make four choices, in order. The tool you build with. The area you work in. The trade, plus a sub niche if you have one. And the outcome you sell first.",
+   "numbered": true,
+   "note": "Four choices"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Pick one builder",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "and stay with it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "First, your builder. WordPress, Webflow, Framer, whatever you're fastest in. Pick one and stay with it while you find your first clients.",
+   "note": "1 · Your builder"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Speed comes from",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "repeating one tool.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why just one? Every demo you build makes the next one faster. Switch tools every month and you're always a beginner. Lesson five shows the one hour re skin."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Pick an area",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you can name.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Second, your area. A city, a county or a region you can name out loud. Local owners trust someone who knows their towns.",
+   "note": "2 · Your area"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Start close,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "then widen.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Start where you live, or where you'd like to work. If it runs out of businesses, add the next town over. That's what lesson two had you do on your market sheet.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Your town",
+     "Next town",
+     "The region"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Three broad groups",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "to start from.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Third, the trade. Most local service businesses fall into three broad groups. Home services. Health and personal care. And professional offices.",
+   "note": "3 · Trade and sub-niche",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Home services",
+     "Health",
+     "Professional"
+    ],
+    "on": 1
+   }
+  },
+  {
+   "k": "stat",
+   "title": "GROUP → TRADE → SUB-NICHE · EXAMPLES",
+   "rows": [
+    {
+     "label": "Home services",
+     "value": "Plumbing → water heaters"
+    },
+    {
+     "label": "Health",
+     "value": "Dental → family practices"
+    },
+    {
+     "label": "Professional",
+     "value": "Law → estate planning"
+    }
+   ],
+   "vo": "Then go one level down. Home services, plumbing, then a sub niche like water heaters. Health, dental, then family practices. Professional, law, then estate planning."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Each group",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "has a trade-off.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Each group has a trade off. Home service owners often decide fast but are hard to reach. Dental and law offices may pay more, but they need more trust and more time."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Sub-niche is",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "optional at first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "A sub niche is optional at first. Plumbers in one region is already narrow. Go tighter later, once you know which jobs these owners care about most."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Let the data pick,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not your gut.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Don't pick the trade on a feeling. Lesson two has you tally ten Maps listings for each of three finalists. The trade with the most gaps is usually your pick.",
+   "prop": {
+    "p": "tag",
+    "text": "L02",
+    "sub": "the Maps tally"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Now the part",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "most people skip.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Fourth, the outcome. This is the part most people skip. You pick one result the owner wants, and that's what you sell first.",
+   "note": "4 · One outcome"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Two results",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "owners ask for.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "For most local businesses, it comes down to two things. More booked jobs, or more good people to hire. Both are real problems. Pick one to start.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "More booked jobs",
+     "More hires"
+    ],
+    "on": 1
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Two outcomes,"
+    },
+    {
+     "t": "two sites",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Jobs: call button, reviews, area",
+    "Hiring: roles, pay, quick apply"
+   ],
+   "vo": "They're different sites. A jobs site puts the call button, reviews and service area first. A hiring site puts open roles, pay and a short apply form first."
+  },
+  {
+   "k": "strike",
+   "pre": "Not",
+   "struck": "\"jobs and hires.\"",
+   "post": [
+    {
+     "t": "One result,"
+    },
+    {
+     "t": "said clearly.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Don't offer both in one breath. Two results in one sentence is twice as hard to remember. Lesson three had the same rule for your offer sentence."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Which one?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Look at the market.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "How do you choose? Look at your niche on Maps. Lots of thin listings with no site points to jobs. Job posts that stay up for months point to hiring."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Not sure?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Start with jobs.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Still not sure? Start with booked jobs. It's easy to see, easy to count, and the main course is built around it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Now put it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "in one sentence.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now put all four choices into one sentence. Here's the shape. Fill in the blanks for your own niche.",
+   "note": "Your sentence"
+  },
+  {
+   "k": "quote",
+   "who": "The shape",
+   "text": "I help [trade] in [area] get [outcome] with a site built to turn visitors into calls.",
+   "vo": "I help, your trade, in, your area, get, your outcome, with a site built to turn visitors into calls. That's the whole thing. One sentence."
+  },
+  {
+   "k": "quote",
+   "who": "Filled in · made up",
+   "text": "I help plumbers in the Inland Empire get more booked jobs with a site built to turn visitors into calls.",
+   "vo": "Filled in, it sounds like this. I help plumbers in the Inland Empire get more booked jobs with a site built to turn visitors into calls."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Run the",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "lesson three tests.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then run the tests from lesson three. Under twenty five words. No jargon. Says it in one breath. A stranger gets it on the first read."
+  },
+  {
+   "k": "strike",
+   "pre": "It's",
+   "struck": "a promise.",
+   "post": [
+    {
+     "t": "It's"
+    },
+    {
+     "t": "a direction.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Remember, the sentence names what you build toward. It doesn't promise a number. More booked jobs is a direction, not a guarantee."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Win one result.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Then offer the next.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "So what about the other outcome? You keep it for later. Once you've delivered the first result, the second one is an easy conversation.",
+   "note": "The rest, later"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Jobs first,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "then hires.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here's how it can play out. A plumber gets busier after the new site. Now the crew is stretched. That's when you offer a hiring page, and you've already earned the trust.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "More jobs",
+     "Busy crew",
+     "Hiring page"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "It works",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the other way too.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "It works the other way too. Help someone hire, and soon they need more work for the new people. Either way, one result opens the door to the next."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Add-ons"
+    },
+    {
+     "t": "later",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Google Business Profile upkeep",
+    "Review requests",
+    "Missed-call text-back",
+    "Monthly report"
+   ],
+   "vo": "The same goes for add ons. Profile upkeep, review requests, missed call text back and a monthly report. The main course covers each one in week seven."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "If someone helps,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "say so up front.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If someone else does part of the work later, say ads or a hiring board, that's fine. Put it in the agreement, and tell the client who will touch their accounts."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "\"they don't need to know.\"",
+   "post": [
+    {
+     "t": "Say it"
+    },
+    {
+     "t": "plainly.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Never hide it. You don't have to name the company, but don't claim you did it alone. Lesson twenty three has the exact line to use."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "One builder",
+    "One named area",
+    "One trade, sub-niche optional",
+    "One outcome, not two",
+    "Sentence under 25 words"
+   ],
+   "vo": "Check it yourself. One builder. One area you can name. One trade, with a sub niche if you have one. One outcome, not two. And a sentence under twenty five words.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Write your four choices",
+    "Fill in the sentence",
+    "Say it out loud three times"
+   ],
+   "vo": "Do this now. Write down your four choices. Fill in the sentence. Then say it out loud three times, and change any word you'd never say to an owner.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.77,
+  8.69,
+  7.37,
+  8.86,
+  8.43,
+  7.59,
+  8.32,
+  6.53,
+  8.56,
+  7.96,
+  8.98,
+  8.86,
+  7.87,
+  8.45,
+  6.64,
+  7.87,
+  8.29,
+  7.8,
+  7.86,
+  5.94,
+  5.19,
+  7.16,
+  7.26,
+  7.01,
+  6.96,
+  6.91,
+  8.98,
+  7.76,
+  8.22,
+  8.36,
+  6.8,
+  8.63,
+  7.8
+ ]
+}

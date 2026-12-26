@@ -1,0 +1,191 @@
+{
+ "id": "w57-cut-scope",
+ "title": "Never cut the price. Cut the scope.",
+ "tag": "PRICING",
+ "keyword": "PRICE",
+ "caption": "When a client asks for half price, dropping it tells them your number was made up. Keep the price per piece and move the scope, then let them choose. Comment PRICE and I'll send my free pricing sheet with both tiers.",
+ "beats": [
+  {
+   "k": "quote",
+   "who": "The client says",
+   "text": "“Can you do it for $1,500 instead?”",
+   "vo": "You quote three thousand. The owner says, can you do it for fifteen hundred instead?"
+  },
+  {
+   "k": "hook",
+   "big": "NEVER",
+   "line": [
+    {
+     "t": "just say",
+     "style": "muted"
+    },
+    {
+     "t": "“okay.”",
+     "style": "serif"
+    }
+   ],
+   "vo": "Whatever you do, never just say okay.",
+   "note": "The trap"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Half price, same work",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "means your price was",
+       "style": "muted"
+      },
+      {
+       "t": "made up.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If you drop to half for the same work, you just told them your first price was made up. And they'll push on every invoice after.",
+   "prop": {
+    "p": "tag",
+    "text": "Half price",
+    "sub": "same work"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Keep the price."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Move",
+       "style": "muted"
+      },
+      {
+       "t": "the scope.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "So keep the price per piece. Move the scope instead.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Price",
+     "Scope"
+    ],
+    "on": 2
+   },
+   "note": "The fix"
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "Starter",
+     "price": "$1,500",
+     "items": [
+      "1-page site",
+      "Call button + reviews",
+      "No extra pages"
+     ]
+    },
+    {
+     "name": "Full",
+     "price": "$3,000",
+     "items": [
+      "5 service pages",
+      "Google profile setup",
+      "Call tracking"
+     ],
+     "pick": true
+    }
+   ],
+   "vo": "Say, I can do fifteen hundred. That's a one page site with the call button and reviews. The full three thousand adds five service pages and Google setup."
+  },
+  {
+   "k": "quote",
+   "who": "Then ask",
+   "text": "“Which one fits where you are right now?”",
+   "vo": "Then ask, which one fits where you are right now? Now they're choosing between your options, not haggling over one number."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Seeing what disappears",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "changes",
+       "style": "muted"
+      },
+      {
+       "t": "the choice.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Seeing what disappears often changes their mind about the full one. And if they pick starter, you're still paid fairly for the work.",
+   "prop": {
+    "p": "person",
+    "label": "Client",
+    "mark": "✓"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "discount",
+    "sub": "same work, less money"
+   },
+   "b": {
+    "label": "rescope",
+    "sub": "less work, fair money"
+   },
+   "vo": "A discount is the same work for less money. A rescope is less work for fair money. Only one keeps your business alive.",
+   "note": "Why it works"
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "pricing sheet?",
+   "sub": "starter and full, ready to send",
+   "keyword": "PRICE",
+   "vo": "Want my free pricing sheet with both tiers ready to send? Comment price and I'll send it."
+  }
+ ],
+ "dur": [
+  4.44,
+  2.28,
+  7.15,
+  3,
+  9.13,
+  6.33,
+  6.9,
+  7.44,
+  4.51
+ ]
+}

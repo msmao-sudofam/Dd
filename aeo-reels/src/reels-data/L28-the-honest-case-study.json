@@ -1,0 +1,612 @@
+{
+ "id": "L28-the-honest-case-study",
+ "title": "The honest case study",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 8",
+ "counter": "L28",
+ "phone": {
+  "name": "Hollis Creek Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "1",
+   "line": [
+    {
+     "t": "real story,",
+     "style": "muted"
+    },
+    {
+     "t": "told straight.",
+     "style": "serif"
+    }
+   ],
+   "vo": "A case study is one of the strongest things you can show an owner. It's also the easiest thing to ruin, with one exaggeration. Here's how to do it honestly.",
+   "note": "The honest case study"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Permission first",
+    "The six parts",
+    "The numbers rule",
+    "What not to do",
+    "The owner's approval",
+    "If you have no client yet"
+   ],
+   "vo": "Here's the order. Permission first. The six parts of the page. The rule for numbers. What not to do. The owner's approval. And what to do with no client yet.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Before you write:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "get permission.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Start with permission, before you write a word. It's Template eight B in your week eight worksheets. One page, a few boxes, and a signature.",
+   "note": "Permission first",
+   "prop": {
+    "p": "tag",
+    "text": "8B",
+    "sub": "permission form"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Ask at",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a good moment.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Ask at a good moment. The site is live, they're happy with it, and the first report just went out. Then send the form with a short message."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "I'd love to share how this project went. Would you be OK with that? You pick what I can show, and you see it before anyone else does.",
+     "right": true
+    }
+   ],
+   "vo": "Something like this. I'd love to share how this project went. Would you be okay with that? You pick what I can show, and you see it before anyone else does."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "They choose"
+    },
+    {
+     "t": "how they appear",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Business name and logo",
+    "First name and city only",
+    "Anonymous"
+   ],
+   "vo": "They choose how they appear. Business name and logo. First name and city only. Or anonymous, like a dental practice in the Midwest. All three can work.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They choose where.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Tick by tick.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "They also choose where. Your website, social posts, sales calls, proposals. A yes to one of those isn't a yes to all of them.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Website",
+     "Social",
+     "Calls",
+     "Proposals"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They can",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "change their mind.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And they can change their mind. The form says they can withdraw by email, and you'll take it down from places you control within fourteen days."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They said no?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Thank them.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If they say no, that's fine. Thank them, and leave it there. A client who trusts you is worth more than a page about them."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Six short parts.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "One page.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the page itself, Template eight A. It has a banner and six parts, and most of them are a line or two.",
+   "note": "The six parts",
+   "prop": {
+    "p": "tag",
+    "text": "8A",
+    "sub": "case study"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The"
+    },
+    {
+     "t": "six parts",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Who they are",
+    "What was happening",
+    "What we did",
+    "What changed",
+    "In their words",
+    "Where the numbers came from"
+   ],
+   "vo": "Who they are. What was happening before. What we did. What changed. Their own words about it. And where the numbers came from.",
+   "numbered": true
+  },
+  {
+   "k": "quote",
+   "who": "Who they are · fictional",
+   "text": "Hollis Creek Plumbing is a four-truck plumber.",
+   "vo": "Here's a made up one. Who they are is one sentence. Hollis Creek Plumbing is a four truck plumber. If you need three sentences, you're writing an advert."
+  },
+  {
+   "k": "quote",
+   "who": "What was happening · fictional",
+   "text": "We were losing the Saturday calls. Nobody could find our number.",
+   "vo": "What was happening should be in the owner's words. We were losing the Saturday calls. Nobody could find our number. You wrote that down on your very first call."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "What we did"
+    },
+    {
+     "t": "plain facts",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Five pages, a call button on each",
+    "One short quote form",
+    "Google profile linked",
+    "Live on March 3"
+   ],
+   "vo": "What we did is plain facts. Five pages, with a call button on each one. A short quote form. The Google profile linked. And the date it went live."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "what changed.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then what changed. This is the part people get wrong, so it has a rule of its own.",
+   "note": "The numbers rule"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The"
+    },
+    {
+     "t": "numbers rule",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Give the date range",
+    "Use the real count",
+    "Say what else changed"
+   ],
+   "vo": "Give the date range. Use the real count. And say what else changed in that time.",
+   "numbered": true
+  },
+  {
+   "k": "stat",
+   "title": "FORM REQUESTS · EXAMPLE",
+   "rows": [
+    {
+     "label": "March",
+     "value": "6"
+    },
+    {
+     "label": "May",
+     "value": "14"
+    }
+   ],
+   "vo": "Here's an example. Form requests went from six in March to fourteen in May. Real months and real counts, with nothing rounded."
+  },
+  {
+   "k": "quote",
+   "who": "And the next line · example",
+   "text": "They also started running a local mailer in April.",
+   "vo": "Then the line most people leave out. They also started running a local mailer in April. So nobody can say it was all the website, and you didn't claim that it was."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Sounds big",
+    "sub": "\"133% more leads!\""
+   },
+   "b": {
+    "label": "Sounds true",
+    "sub": "\"6 in March, 14 in May\""
+   },
+   "vo": "You could turn that into a huge percentage. Don't. Small numbers make wild percentages, and an owner will ask, a hundred thirty three percent of what?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No source?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "No number.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Say where the numbers came from too. Analytics, call tracking, or the owner's own records. If you can't name the source, leave the number out."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No numbers yet?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Leave them out.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Can't measure anything yet? Write one without results. What the problem was, what you built, what the owner says about working with you. That's still useful."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "round up.",
+   "post": [
+    {
+     "t": "14 is"
+    },
+    {
+     "t": "14.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Now what not to do. Don't round up. Fourteen isn't nearly twenty. The first time someone checks, every other number on the page is in doubt.",
+   "note": "What not to do"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Also"
+    },
+    {
+     "t": "don't",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Pick only the best week",
+    "Bury a big claim in small print",
+    "Use a quote they didn't approve",
+    "Suggest others will get the same"
+   ],
+   "vo": "Don't pick only the best week. Don't bury a big claim under small print. Don't use a quote they didn't approve. And don't suggest the next client will get the same.",
+   "bad": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Their words.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Their meaning.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Quotes especially. If they say something nice on the phone, ask to use it, and send them the exact words. You can cut for length. You can't change what it means."
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Hollis Creek Plumbing",
+   "lines": [
+    "Here's the final version, word for word.",
+    "Is everything accurate, and are you happy for me to share it?"
+   ],
+   "vo": "When it's written, send the whole thing to the owner. Here's the final version, word for word. Is everything accurate, and are you happy for me to share it?",
+   "note": "The owner's approval"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Keep the email.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Changed it? Ask again.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Keep their reply, with the signed form, in the client folder. If you change the page later, even one number, send it to them again.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Draft",
+     "They approve",
+     "Publish"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No client yet?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Write a practice one.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "No client yet? You can still practise. Write one about your demo, and put a banner at the top. Practice version, not a real client.",
+   "note": "No client yet"
+  },
+  {
+   "k": "quote",
+   "who": "The banner",
+   "text": "Practice version, not a real client.",
+   "vo": "That banner stays on. A practice version is for learning the format. Don't put it on your website as proof, and never show it to an owner as if it happened."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Week eight self-check,"
+    },
+    {
+     "t": "case study",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Signed form, or marked practice",
+    "Real numbers, or \"example\"",
+    "Dates on every number",
+    "Nothing rounded or edited"
+   ],
+   "vo": "From your week eight self check. A signed form, or clearly marked as practice. Real numbers, or labelled example. Dates on every number. Nothing rounded or edited.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Fill 8A for a client who said yes",
+    "No client? Use your demo",
+    "Mark it \"practice\"",
+    "Send 8B to clients to feature"
+   ],
+   "vo": "Do this now. Fill in Template eight A, for a client who gave permission, or for your demo, marked practice. And send Template eight B to any client you'd like to feature.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.05,
+  8.25,
+  7.59,
+  7.16,
+  8.27,
+  8.19,
+  6.61,
+  7.51,
+  6.41,
+  5.43,
+  6.74,
+  8.41,
+  8.41,
+  7.64,
+  4.06,
+  4.23,
+  6.82,
+  8.54,
+  8.18,
+  7.64,
+  8.51,
+  7.21,
+  8.79,
+  8.16,
+  8.26,
+  6.96,
+  6.98,
+  8.15,
+  9.04,
+  9.0
+ ]
+}

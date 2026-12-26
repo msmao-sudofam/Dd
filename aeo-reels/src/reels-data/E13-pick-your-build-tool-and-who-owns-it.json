@@ -1,0 +1,725 @@
+{
+ "id": "E13-pick-your-build-tool-and-who-owns-it",
+ "title": "Pick your build tool, and who owns it",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E13",
+ "keyword": "SITE",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "ONE",
+   "line": [
+    {
+     "t": "tool,",
+     "style": "muted"
+    },
+    {
+     "t": "chosen on purpose.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Framer, Webflow, WordPress, or code you write with Claude. Designers argue about this all day. Owners don't care. This lesson helps you pick one tool and set up who owns it.",
+   "note": "Pick your build tool"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "What owners care about",
+    "The five options",
+    "The trade-offs",
+    "Whose name it's in",
+    "Pick one default",
+    "When to break it"
+   ],
+   "vo": "Here's the order. What owners actually care about. The five common options. An honest trade off table. Whose name the account is in. Picking one default. And when to break it.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Owners don't buy",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a builder.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "No owner asks which builder you use because they care about builders. They're worried. Can I change my hours? What if you disappear? What will it cost each month?",
+   "prop": {
+    "p": "person",
+    "label": "The owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Three questions"
+    },
+    {
+     "t": "they really ask",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Can I edit it myself?",
+    "Is it mine if we part?",
+    "What's the monthly cost?"
+   ],
+   "vo": "Judge every tool by the three questions owners really ask. Can I edit it myself? Is it mine if we part ways? And what will it cost me every month?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then two of yours:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "speed and care.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then add two questions of your own. How fast can I build in it? And does it fit the care plan I sell after launch? Five questions. That's the whole test.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Edits",
+     "Ownership",
+     "Cost",
+     "Speed",
+     "Care"
+    ],
+    "on": 4
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The usual"
+    },
+    {
+     "t": "five",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Framer",
+    "Webflow",
+    "WordPress",
+    "Squarespace or Wix",
+    "Code with Claude or Codex"
+   ],
+   "vo": "Here are the five most designers pick from. Framer. Webflow. WordPress. Squarespace or Wix. Or code you write with Claude or Codex, hosted somewhere like Cloudflare Pages."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "All five can make",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a site that gets calls.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "All five can make a site that gets a plumber calls. None of them is the wrong answer. They just trade different things, so let's go through them honestly."
+  },
+  {
+   "k": "stat",
+   "title": "FRAMER · ROUGH GUIDE",
+   "rows": [
+    {
+     "label": "Your speed",
+     "value": "fast, very visual"
+    },
+    {
+     "label": "Owner edits",
+     "value": "text and images on the page"
+    },
+    {
+     "label": "Monthly cost",
+     "value": "a site plan, check the price"
+    },
+    {
+     "label": "Moving it",
+     "value": "no clean code export"
+    }
+   ],
+   "vo": "Framer first. It's fast and visual, and its AI features can draft layouts. Owners can edit text right on the page. The catch: no clean way to move it elsewhere.",
+   "note": "The trade-offs"
+  },
+  {
+   "k": "stat",
+   "title": "WEBFLOW · ROUGH GUIDE",
+   "rows": [
+    {
+     "label": "Your speed",
+     "value": "slower to learn, precise"
+    },
+    {
+     "label": "Owner edits",
+     "value": "a simple editor"
+    },
+    {
+     "label": "Monthly cost",
+     "value": "a site plan, check the price"
+    },
+    {
+     "label": "Moving it",
+     "value": "code export on paid plans"
+    }
+   ],
+   "vo": "Webflow is slower to learn but very precise, with a strong CMS for blog posts or service pages. Owners get a simple editor. And on paid plans you can export the code."
+  },
+  {
+   "k": "stat",
+   "title": "WORDPRESS · ROUGH GUIDE",
+   "rows": [
+    {
+     "label": "Your speed",
+     "value": "depends on theme and plugins"
+    },
+    {
+     "label": "Owner edits",
+     "value": "yes, many have seen it"
+    },
+    {
+     "label": "Monthly cost",
+     "value": "hosting, plus paid plugins"
+    },
+    {
+     "label": "Moving it",
+     "value": "full, to almost any host"
+    }
+   ],
+   "vo": "WordPress is very portable. You can move it to almost any host. The cost is upkeep. Plugins and updates need regular care, which actually suits a care plan."
+  },
+  {
+   "k": "stat",
+   "title": "SQUARESPACE OR WIX · ROUGH GUIDE",
+   "rows": [
+    {
+     "label": "Your speed",
+     "value": "fast with their templates"
+    },
+    {
+     "label": "Owner edits",
+     "value": "the easiest of the five"
+    },
+    {
+     "label": "Monthly cost",
+     "value": "a plan, hosting included"
+    },
+    {
+     "label": "Moving it",
+     "value": "limited, usually a rebuild"
+    }
+   ],
+   "vo": "Squarespace and Wix are the easiest for owners to edit, and hosting is bundled in. The trade is control. Moving away later usually means rebuilding the site somewhere else."
+  },
+  {
+   "k": "stat",
+   "title": "CODE + CLOUDFLARE · ROUGH GUIDE",
+   "rows": [
+    {
+     "label": "Your speed",
+     "value": "fast with Claude or Codex"
+    },
+    {
+     "label": "Owner edits",
+     "value": "not without an editor added"
+    },
+    {
+     "label": "Monthly cost",
+     "value": "hosting often free, plus domain"
+    },
+    {
+     "label": "Moving it",
+     "value": "you have every file"
+    }
+   ],
+   "vo": "Then code. Claude or Codex writes it, you host on something like Cloudflare Pages, often on a free plan. Every file is portable. But owners can't edit it without help."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Prices change.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Check before you quote.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One note on all those costs. Platforms change their plans often, so treat these as rough. Check the real price on their site the day you write a proposal.",
+   "prop": {
+    "p": "tag",
+    "text": "Rough prices",
+    "sub": "check the day you quote"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Code fits",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a care plan.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That last point isn't always bad. If the owner texts you changes and you make them, that's exactly what a care plan sells. Just say it plainly before they sign.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Owner texts",
+     "You edit",
+     "Live"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Search basics?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "All five can do them.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And search basics? All five handle titles, headings, fast pages and the schema from lesson six. No tool ranks a business. It just lets you build a clear page."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "What matters more:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "whose name it's in.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here's what matters more than the tool. Whose name the account is in. Lesson twenty one covers the rule. They own it, and you're invited. Builders are no different.",
+   "note": "Whose name it's in",
+   "prop": {
+    "p": "people",
+    "a": "Owner",
+    "b": "You, invited"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In the"
+    },
+    {
+     "t": "client's name",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Domain at the registrar",
+    "Builder or hosting account",
+    "Their card on billing",
+    "You added as editor"
+   ],
+   "vo": "So the domain sits at a registrar in their name. The builder or hosting account is theirs, billed to their card. You're added as an editor or collaborator, under your own login."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Your account, no plan",
+    "sub": "they're stuck if you split"
+   },
+   "b": {
+    "label": "Their account, or a written transfer",
+    "sub": "leaving is a task, not a fight"
+   },
+   "vo": "Many builders let you start a project in your workspace and transfer it at launch. That's fine. Just put the transfer in the agreement, with a date, before you start.",
+   "top": "Where the site lives"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Code too:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "their repo, their host.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Code works the same way. The repository and the Cloudflare account are in the client's name, and you're invited. Or the agreement says when you hand both over.",
+   "prop": {
+    "p": "tag",
+    "text": "Repo + hosting",
+    "sub": "client's name"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "If they ask what happens if you split",
+   "text": "It's all yours. I'd just remove myself.",
+   "vo": "When an owner asks what happens if you two split, this is the answer you want. It's all in your name already. I'd just remove myself. That's a calm, easy answer."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Pick one tool",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "for most jobs.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now pick your default. One tool you use for most jobs in your niche. Not five. Your template from lesson five lives there, and every build gets faster.",
+   "note": "Pick one default",
+   "prop": {
+    "p": "slider",
+    "left": "Five tools",
+    "right": "One default",
+    "to": 0.9
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "Don't switch",
+   "struck": "every time a tool trends.",
+   "post": [
+    {
+     "t": "Pick by"
+    },
+    {
+     "t": "the five questions.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Don't pick by what someone on YouTube swears by this month. Pick by the five questions, for your niche and your skills. Then stay put long enough to get fast.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "A simple"
+    },
+    {
+     "t": "way to choose",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Owner edits weekly: a builder",
+    "Owner never edits: code is fine",
+    "Many pages: Webflow or WordPress"
+   ],
+   "vo": "Here's a simple rule. If the owner wants to edit every week, use a visual builder. If they never will, code is fine. Lots of pages or posts? Webflow or WordPress."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then match",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "your niche.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then think about your niche. A salon owner changing prices every month may want to do it herself. A busy roofer would often rather text you a change and never log in.",
+   "prop": {
+    "p": "person",
+    "label": "Salon owner",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "3",
+   "label": [
+    {
+     "t": "builds before",
+     "style": "muted"
+    },
+    {
+     "t": "you judge a tool.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Give your default at least three builds before you judge it. Your first site in any tool is slow. By the third, you know where everything is.",
+   "prop": {
+    "p": "grid",
+    "n": 3,
+    "on": 3
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Break the default",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "for a real reason.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Break the default only for a real reason. The owner already pays for Squarespace and edits it daily. Or a law firm's IT person needs WordPress. That's a reason.",
+   "note": "When to break it"
+  },
+  {
+   "k": "strike",
+   "pre": "Their tool?",
+   "struck": "Same price, extra hours.",
+   "post": [
+    {
+     "t": "Price"
+    },
+    {
+     "t": "the slower build.",
+     "style": "hl"
+    }
+   ],
+   "vo": "When you do work in their tool, price it for the slower build. You're not as fast there, and that time is real. Don't quietly eat the extra hours."
+  },
+  {
+   "k": "quote",
+   "who": "On the call",
+   "text": "I build in Framer. Small edits are easy.",
+   "vo": "On the call, say it in one breath. I build in Framer, so small text changes are easy for you or me. The domain and account stay in your name."
+  },
+  {
+   "k": "strike",
+   "pre": "Never hide",
+   "struck": "the monthly platform fee.",
+   "post": [
+    {
+     "t": "Put it"
+    },
+    {
+     "t": "in the proposal.",
+     "style": "hl"
+    }
+   ],
+   "vo": "And never hide the monthly platform fee. Write it in the proposal, with who pays it and that it can change. A surprise bill in month two costs you trust."
+  },
+  {
+   "k": "stat",
+   "title": "WRITE IT DOWN · EXAMPLE",
+   "rows": [
+    {
+     "label": "Default tool",
+     "value": "Framer"
+    },
+    {
+     "label": "Account owner",
+     "value": "client, I'm invited"
+    },
+    {
+     "label": "Platform fee",
+     "value": "paid by the client"
+    },
+    {
+     "label": "If we part",
+     "value": "transfer within 7 days"
+    }
+   ],
+   "vo": "Write it all down once. Here's an example. Your default tool. Whose name the account is in. Who pays the platform fee. And how a handover works if you part."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "One default tool, picked",
+    "Five questions answered",
+    "Accounts in the client's name",
+    "Platform fee in the proposal",
+    "Handover written down"
+   ],
+   "vo": "Check it yourself. One default tool, picked on purpose. The five questions answered for it. Accounts in the client's name. The platform fee in the proposal. And the handover written down.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Fill the build tool picker",
+    "Circle one default tool",
+    "Add a fee line to proposals"
+   ],
+   "vo": "Do this now. Fill in the build tool picker worksheet for your niche. Circle one default. Then add a platform fee line to your proposal template, so it's never a surprise.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  9.25,
+  9.57,
+  8.75,
+  7.74,
+  8.06,
+  9.47,
+  7.99,
+  8.75,
+  9.0,
+  8.55,
+  9.58,
+  9.19,
+  8.13,
+  8.6,
+  8.38,
+  8.74,
+  9.48,
+  8.8,
+  8.36,
+  8.43,
+  8.16,
+  8.44,
+  8.56,
+  8.8,
+  7.58,
+  8.72,
+  7.58,
+  7.29,
+  8.14,
+  8.22,
+  10.37,
+  8.99
+ ]
+}

@@ -1,0 +1,702 @@
+{
+ "id": "E06-trust-before-the-pitch",
+ "title": "Give them a reason to trust you first",
+ "keyword": "DM",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E06",
+ "phone": {
+  "name": "Copper Fern Dental",
+  "rows": [
+   "Tap to call · Redlands",
+   "Free estimates · Licensed",
+   "New patients welcome"
+  ],
+  "button": "Book a visit"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "WHO?",
+   "line": [
+    {
+     "t": "is the first thing",
+     "style": "muted"
+    },
+    {
+     "t": "they wonder about you.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Before an owner answers your message, they wonder one thing. Who is this? This lesson is about giving them a good answer before you ever pitch.",
+   "note": "Trust comes first"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Why strangers check you",
+    "Your photo",
+    "Messages and calls",
+    "Being seen, the right way",
+    "Answers ready to go"
+   ],
+   "vo": "Here's the order. Why strangers check you first. Your photo. How you come across in messages and on calls. Being visible the right way. And having your answers ready.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A stranger",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "asking for thousands.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Look at it from their side. Someone they've never met wants a few thousand dollars for a website. Of course they're careful. You would be too.",
+   "note": "Why they check you",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Message, profile,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Google, then reply.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "So they check. They tap your name and look at your profile. Some search your name on Google. Only then do they decide whether to reply at all.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Message",
+     "Profile",
+     "Google",
+     "Reply"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No reason to trust?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "No reply.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If nothing they find gives them a reason to trust you, they don't reply. They don't argue or say no. They just move on, and you never find out why."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Pitch first",
+    "sub": "they don't know you yet"
+   },
+   "b": {
+    "label": "Trust first",
+    "sub": "the pitch has somewhere to land"
+   },
+   "vo": "That's why trust comes before the pitch. A great offer from someone who looks unreliable goes nowhere. The same offer from someone who looks solid gets read."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Lesson four fixed",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "what you say.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Lesson four covered what your bio, pinned posts, site and signature should say. This lesson covers the rest. How you look, and how you act.",
+   "prop": {
+    "p": "tag",
+    "text": "L04",
+    "sub": "look like a specialist"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your photo",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is seen first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Start with your photo. It sits next to every message you send. It's the first thing an owner sees, often before they read a single word.",
+   "note": "Your photo"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "A photo"
+    },
+    {
+     "t": "that works",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Your face, clearly",
+    "Looking at the camera",
+    "Clean, plain background",
+    "Good light, facing a window"
+   ],
+   "vo": "Here's what works. Your face, clearly visible. Looking at the camera. A clean, plain background. Good light, like facing a window. A phone camera is fine."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "What"
+    },
+    {
+     "t": "hurts",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Sunglasses or a cap",
+    "A group or party shot",
+    "A logo instead of a face",
+    "A blurry crop"
+   ],
+   "vo": "Here's what hurts. Sunglasses or a cap. A group photo or a party shot. A logo instead of a face. A blurry crop cut out of something else.",
+   "bad": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Same photo",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "everywhere.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Use the same photo everywhere you show up. Instagram, Facebook, LinkedIn, your email. When an owner checks two places, it should obviously be the same person.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Instagram",
+     "Facebook",
+     "LinkedIn",
+     "Email"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your message is",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a sample of your work.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, your messages. An owner reads your message as a sample of how you work. Sloppy message, sloppy website. That's how they'll see it.",
+   "note": "Messages"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Before"
+    },
+    {
+     "t": "you send",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Their name spelled right",
+    "Their business named right",
+    "No typos",
+    "Short and plain"
+   ],
+   "vo": "Before you send anything, check four things. Their name is spelled right. Their business name is right. No typos. And it's short enough to read in ten seconds."
+  },
+  {
+   "k": "dm",
+   "app": "Instagram DM",
+   "from": "Copper Fern Dental",
+   "lines": [
+    "Hi Dr. Patel, I'm Sam. I build sites for dental offices in Redlands.",
+    "Your booking button is hard to find on a phone.",
+    "I made a quick fix you can look at. Want the link?"
+   ],
+   "vo": "Here's the tone. Their name, who you are, one real problem you noticed, and one easy question. No hype, no emojis, no wall of text."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "On a call,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "act like a pro.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then the call. This is where small things decide big money. You're asking someone to trust you with their business, so act like it.",
+   "note": "Calls"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "On every"
+    },
+    {
+     "t": "call",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Quiet room, camera on",
+    "Dressed like you mean it",
+    "Eyes on them, not your phone",
+    "No eating, no driving"
+   ],
+   "vo": "A quiet room. Camera on if it's a video call. Dressed like you mean it. Eyes on them, not on your phone. And never eating or driving while you talk."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Be early.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Be ready.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Join a minute early with their site already open and your notes ready. An owner who waits for you, or watches you hunt for their details, starts to doubt you.",
+   "prop": {
+    "p": "tag",
+    "text": "1 minute early",
+    "sub": "their site already open"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Casual",
+    "sub": "feels like a favour"
+   },
+   "b": {
+    "label": "Professional",
+    "sub": "feels safe to pay"
+   },
+   "vo": "Casual feels like a favour from a friend. Professional feels like someone safe to pay. Owners don't hand thousands of dollars to a favour."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Invisible",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "looks risky.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now visibility. If an owner checks you and finds nothing at all, no posts, no comments, no activity, that silence looks risky. You need some sign you're real and active.",
+   "note": "Being seen"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Leave useful comments",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "where owners read.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The simplest way is comments. Find posts your niche's owners actually read, like local business groups and industry pages, and leave a useful comment.",
+   "prop": {
+    "p": "people",
+    "a": "Your comment",
+    "b": "Owner"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "A useful"
+    },
+    {
+     "t": "comment",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Adds one real point",
+    "Answers a question asked",
+    "Short, in plain words",
+    "No link, no pitch"
+   ],
+   "vo": "A useful comment adds one real point, or answers a question someone asked. It's short and plain. And it has no link and no pitch in it."
+  },
+  {
+   "k": "quote",
+   "who": "A useful comment · example",
+   "text": "Worth putting a tap-to-call button at the top. Lots of people look for a dentist on their phone.",
+   "vo": "Something like this. Worth putting a tap to call button at the top. Lots of people look for a dentist on their phone. Helpful, and it shows you know the trade."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "a negative comment.",
+   "post": [
+    {
+     "t": "Owners read"
+    },
+    {
+     "t": "every word.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Never leave a negative comment. Not about a business, not about another designer, not about anyone's site. Owners read those, and you become the person who complains.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Group rules",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "come first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Follow each group's rules too. If a group bans self promotion, don't sneak it in. Your comments are there to help, not to advertise."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They'll ask.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Have it ready.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Last, your answers. Interested owners ask hard questions. Saying let me get back to you on every one chips away at the trust you've built.",
+   "note": "Answers ready"
+  },
+  {
+   "k": "quote",
+   "who": "The owner asks",
+   "text": "Can you show me results?",
+   "vo": "The big one is this. Can you show me results? When you're new, that question can feel like a trap. It isn't, if you've planned your answer.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "Can you show me results?"
+    },
+    {
+     "who": "You",
+     "text": "I'm new, so no case studies yet. I can show you the demo I built for you, and the math on one new patient.",
+     "right": true
+    }
+   ],
+   "vo": "Be honest. I'm new, so no case studies yet. Then point to what you do have. The demo you built for them, and the job value math from lesson fourteen."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "fake a result.",
+   "post": [
+    {
+     "t": "Honest and new"
+    },
+    {
+     "t": "beats fake and caught.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Never fake a result, a review or a client logo. Owners talk to each other. Honest and new is a far better story than fake and caught."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Answer these"
+    },
+    {
+     "t": "in advance",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Can you show results?",
+    "How long does it take?",
+    "What does it cost?",
+    "Who owns the site?",
+    "What if I don't like it?"
+   ],
+   "vo": "Write your answers to the usual ones. Results. How long it takes. What it costs. Who owns the site. And what happens if they don't like it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Two sentences each.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Said out loud.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Keep each answer to two sentences, the same as your objection replies in lesson fifteen. Then say them out loud until they come out without thinking."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Trust"
+    },
+    {
+     "t": "check",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "One clear photo, everywhere",
+    "Messages checked before sending",
+    "Call setup ready",
+    "Useful comments, no negatives",
+    "Five answers written down"
+   ],
+   "vo": "Quick check. One clear photo, the same everywhere. Messages checked before sending. A quiet, ready call setup. Useful comments only. And five answers written down.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Put one clear photo everywhere",
+    "Leave three useful comments",
+    "Write your five answers",
+    "Rerun the L04 profile checklist"
+   ],
+   "vo": "Do this now. Put one clear photo on every profile. Leave three useful comments where your owners read. Write your five answers. Then rerun the profile checklist from lesson four.",
+   "note": "Do this now",
+   "numbered": true
+  }
+ ],
+ "dur": [
+  7.71,
+  8.98,
+  7.29,
+  7.39,
+  7.64,
+  8.53,
+  7.55,
+  7.23,
+  8.46,
+  7.27,
+  8.7,
+  7.09,
+  8.44,
+  6.87,
+  6.7,
+  7.82,
+  8.2,
+  7.42,
+  9.03,
+  8.22,
+  7.02,
+  8.55,
+  8.97,
+  7.07,
+  7.21,
+  7.05,
+  7.92,
+  7.03,
+  7.17,
+  8.09,
+  9.19,
+  9.85
+ ]
+}

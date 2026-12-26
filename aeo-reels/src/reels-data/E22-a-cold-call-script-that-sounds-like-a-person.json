@@ -1,0 +1,669 @@
+{
+ "id": "E22-a-cold-call-script-that-sounds-like-a-person",
+ "title": "A cold call script that sounds like a person",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E22",
+ "keyword": "CALL",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "SCRIPT",
+   "line": [
+    {
+     "t": "that doesn't",
+     "style": "muted"
+    },
+    {
+     "t": "sound like one.",
+     "style": "serif"
+    }
+   ],
+   "vo": "A good cold call script has seven short steps. Said right, it doesn't sound like a script at all. This lesson gives you all seven, two branches, and a voicemail.",
+   "note": "The framework"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The seven steps",
+    "The full script",
+    "If they're interested",
+    "If it's not now",
+    "A voicemail with no pitch"
+   ],
+   "vo": "Here's the order. The seven steps. The full script, read through once. What to do if they're interested. What to do if it's not now. And a voicemail that doesn't pitch.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Seven steps,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "about two minutes.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here are the seven. Opener. Reason. One question. Listen. The ask. Confirm the email. Close politely. Plan for two or three minutes, start to finish.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Open",
+     "Reason",
+     "Ask",
+     "Close"
+    ]
+   }
+  },
+  {
+   "k": "stat",
+   "title": "ROUGH TIMING · EXAMPLE",
+   "rows": [
+    {
+     "label": "Opener",
+     "value": "10 seconds"
+    },
+    {
+     "label": "Reason + question",
+     "value": "20 seconds"
+    },
+    {
+     "label": "Listening",
+     "value": "a minute or more"
+    },
+    {
+     "label": "Ask, email, close",
+     "value": "30 seconds"
+    }
+   ],
+   "vo": "Rough timing, as an example. Ten seconds for the opener. Twenty for the reason and question. A minute or more of listening. Half a minute to ask, confirm and close."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Steps,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not a speech.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why steps, not a speech? Owners interrupt. They ask who you are, they talk over you. With steps, you always know where you are and what comes next."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Before you dial:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the row in front of you.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Before you dial, open the row. The owner's name, the problem in one line, and your demo link from lesson six. You want it ready to send within the hour."
+  },
+  {
+   "k": "quote",
+   "who": "Step 1 · The opener",
+   "text": "Hi, is this Dana? This is Sam. I build websites for plumbers around Fontana. I'll be quick. Is now a bad time?",
+   "vo": "Step one, the opener from the last lesson. Hi, is this Dana? This is Sam. I build websites for plumbers around Fontana. I'll be quick. Is now a bad time?",
+   "note": "The seven steps"
+  },
+  {
+   "k": "quote",
+   "who": "Step 2 · The reason",
+   "text": "I searched plumber Fontana. Your listing has lots of reviews, but no website link.",
+   "vo": "Step two, the reason. One specific thing you found. I searched plumber Fontana. Your listing has lots of reviews, but there's no website link on it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One thing",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "they can check.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One observation, not five. Something they can check while you're talking. Never a vague, your site could be better. Specific sounds like you looked. Vague sounds like a list.",
+   "prop": {
+    "p": "tag",
+    "text": "No website link",
+    "sub": "on their listing"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Step 3 · One question",
+   "text": "How do most new customers find you right now?",
+   "vo": "Step three, one question. Make it open, so they can't just say yes or no. How do most new customers find you right now? Then stop talking."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Step 4:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "listen.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Step four is the one people skip. Listen. Let them finish, even if there's a pause. Their answer tells you whether the problem you found matters to them.",
+   "prop": {
+    "p": "person",
+    "label": "Dana",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Dana",
+     "text": "Mostly word of mouth. Some Google, I guess."
+    },
+    {
+     "who": "You",
+     "text": "So someone who finds you on Google can't see your work?",
+     "right": true
+    },
+    {
+     "who": "Dana",
+     "text": "Yeah. I never set that up."
+    }
+   ],
+   "vo": "Like this. Mostly word of mouth, some Google, I guess. You repeat it back, in their words, as a question. Yeah, I never set that up. Now they've named the gap."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't pitch",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the gap.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Don't pounce with a pitch. Lesson thirteen said the same about sales calls. One short line that you can help, then straight to the ask.",
+   "prop": {
+    "p": "slider",
+    "left": "Pitch",
+    "right": "Ask",
+    "to": 0.85
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Step 5 · The ask",
+   "text": "I made a quick demo of what a site could look like for Ridgeline. Can I send it over?",
+   "vo": "Step five, the ask. I made a quick demo of what a site could look like for Ridgeline. Can I send it over? Small, specific, and easy to say yes to."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Keen?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Offer two set times.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If they sound keen, offer the call instead. Could we do fifteen minutes, Tuesday at ten or Thursday at three? Two times. Never, whenever works for you.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Send the demo",
+     "Tue 10am",
+     "Thu 3pm"
+    ]
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "What's the best email for it?",
+     "right": true
+    },
+    {
+     "who": "Dana",
+     "text": "Dana, D-A-N-A, at our shop's domain."
+    },
+    {
+     "who": "You",
+     "text": "Let me read that back to you.",
+     "right": true
+    }
+   ],
+   "vo": "Step six, confirm the email. Ask for it, write it down, then read it back letter by letter. One wrong letter and the demo lands nowhere."
+  },
+  {
+   "k": "quote",
+   "who": "Step 7 · Close politely",
+   "text": "Thanks, Dana. It'll be in your inbox within the hour. Can I call Thursday to hear what you think?",
+   "vo": "Step seven, close politely. Thanks, Dana. It'll be in your inbox within the hour, subject line Ridgeline demo. Can I call Thursday to hear what you think?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then send it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "while they remember you.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then hang up and send it right away, like you promised. Update the row before the next dial. New status, next step, and the date of that Thursday call.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "dm",
+   "app": "Phone script",
+   "from": "Ridgeline Plumbing",
+   "lines": [
+    "Hi, is this Dana? This is Sam.",
+    "I build sites for Fontana plumbers.",
+    "Your listing has no website link.",
+    "How do customers find you now?",
+    "Can I send you a quick demo?"
+   ],
+   "vo": "Here's the whole thing on one card. Opener. Reason. Question, then listen. The ask. Then the email and a polite close. Your own words go on this lesson's worksheet."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Interested?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Send, book, log.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the branches. Branch one, they're interested. Send the demo the same hour. Book the follow up at a set time. Log the row as replied or call booked.",
+   "note": "The two branches"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Dana",
+     "text": "Sure. What does something like that cost?"
+    },
+    {
+     "who": "You",
+     "text": "Depends on what you need. That's what fifteen minutes is for. Tuesday at ten?",
+     "right": true
+    }
+   ],
+   "vo": "If they ask the price, don't quote on a cold call. It depends on what they need, and that's what the fifteen minute call is for. Same move as lesson twelve."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Not now",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "isn't no.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Branch two, not now. Busy season, bad week, call me later. That's not a no. Ask one easy question about timing, and let them pick.",
+   "prop": {
+    "p": "tag",
+    "text": "Nurture · March",
+    "sub": "one check-in"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Dana",
+     "text": "Honestly, we're slammed till spring."
+    },
+    {
+     "who": "You",
+     "text": "Makes sense. All right if I check back in March?",
+     "right": true
+    },
+    {
+     "who": "Dana",
+     "text": "Yeah, March is fine."
+    }
+   ],
+   "vo": "Honestly, we're slammed till spring. Makes sense. All right if I check back in March? Then set the row to nurture, dated March. One check in, not a drip."
+  },
+  {
+   "k": "strike",
+   "pre": "A clear no?",
+   "struck": "\"Maybe if you just...\"",
+   "post": [
+    {
+     "t": "Thank them"
+    },
+    {
+     "t": "and stop.",
+     "style": "hl"
+    }
+   ],
+   "vo": "And if it's a clear no, don't push. Got it, I won't call again. Thanks for your time. Then mark do not contact, on every channel, like lesson twelve."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Voicemail:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "name and number, twice.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Last, voicemail. Plenty of calls end there, so write it before you dial. Short, no pitch. Your name and number, said twice, slowly.",
+   "note": "Voicemail"
+  },
+  {
+   "k": "quote",
+   "who": "The voicemail",
+   "text": "Hi, it's Sam, 909-555-0142. I build websites for Fontana plumbers, and I noticed something on your Google listing.",
+   "vo": "Hi, it's Sam, nine oh nine, five five five, oh one four two. I build websites for Fontana plumbers, and I noticed something on your Google listing."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then the number",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "again, slowly.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If it's useful, call me back. Again, that's Sam, nine oh nine, five five five, oh one four two. About twenty seconds, start to finish.",
+   "prop": {
+    "p": "slider",
+    "left": "Fast",
+    "right": "Slow",
+    "to": 0.8
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Voicemail"
+    },
+    {
+     "t": "rules",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Under 30 seconds",
+    "No price, no pitch",
+    "Number twice, slowly",
+    "Two voicemails max"
+   ],
+   "vo": "A few rules. Under thirty seconds. No price, no pitch. Your number twice, slowly enough to write down. And no more than two voicemails per business."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Call from a number",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "that's really yours.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Call from a number that's really yours, one they can call back. Never hide it or fake it. And if they call back, answer with your name.",
+   "prop": {
+    "p": "tag",
+    "text": "Sam · Web design",
+    "sub": "a number they can call"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Practise it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "out loud.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Before your first real call, run the script with your role play partner from lesson thirteen. Twice through. Once where they're interested, once where it's not now.",
+   "prop": {
+    "p": "people",
+    "a": "You",
+    "b": "Partner"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "One reason they can check",
+    "One open question, then listen",
+    "Ask: demo or two times",
+    "Email read back",
+    "Voicemail under 30 seconds"
+   ],
+   "vo": "Check it yourself. A reason they could check. One open question, then you listen. The ask is the demo or two set times. The email gets read back. Voicemail under thirty seconds.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Fill in the script worksheet",
+    "Run it twice with a partner",
+    "Record and time your voicemail"
+   ],
+   "vo": "Do this now. Fill in the cold call script worksheet with your own words. Run it twice with your partner. Then say your voicemail into your phone and time it.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.6,
+  8.94,
+  8.01,
+  8.59,
+  7.78,
+  7.99,
+  8.25,
+  8.09,
+  9.52,
+  7.44,
+  8.29,
+  8.26,
+  7.26,
+  7.77,
+  8.21,
+  7.28,
+  8.31,
+  7.96,
+  8.94,
+  7.93,
+  8.19,
+  6.97,
+  8.13,
+  7.41,
+  6.81,
+  7.71,
+  6.94,
+  7.94,
+  6.88,
+  9.03,
+  9.49,
+  8.46
+ ]
+}

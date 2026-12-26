@@ -1,0 +1,200 @@
+{
+ "id": "w50-2000-project",
+ "title": "A $2,000 site is a $5,000 client",
+ "tag": "PRICING",
+ "keyword": "PRICE",
+ "caption": "The first site is the door, not the deal. A care plan and a short add-on menu can turn one $2,000 build into a $5,000 first year. Comment PRICE and I'll send my free pricing sheet with the add-on menu.",
+ "beats": [
+  {
+   "k": "bignum",
+   "value": "$2,000",
+   "label": [
+    {
+     "t": "is not the deal.",
+     "style": "muted"
+    },
+    {
+     "t": "It's the door.",
+     "style": "serif"
+    }
+   ],
+   "vo": "A two thousand dollar website looks like the deal. It isn't. It's the door into the client.",
+   "prop": {
+    "p": "tag",
+    "text": "$2,000",
+    "sub": "the door in"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Build it.",
+       "style": "muted"
+      },
+      {
+       "t": "Hand it over.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Vanish.",
+       "style": "hl"
+      }
+     ],
+     "size": 104
+    }
+   ],
+   "vo": "Most beginners build the site, hand it over, send a thank you, and disappear. Then they go find a stranger to start over with.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Build",
+     "Hand over",
+     "Gone"
+    ]
+   },
+   "note": "What most designers do"
+  },
+  {
+   "k": "stat",
+   "title": "one roofing client · year one",
+   "rows": [
+    {
+     "label": "Website",
+     "value": "$2,000"
+    },
+    {
+     "label": "Care plan · $150 × 12",
+     "value": "$1,800"
+    },
+    {
+     "label": "Google profile setup",
+     "value": "$500"
+    },
+    {
+     "label": "Seasonal service page",
+     "value": "$750"
+    }
+   ],
+   "vo": "Picture one roofing client in year one. The site is two thousand. A care plan at one fifty a month is eighteen hundred. Plus a Google profile setup and a seasonal page."
+  },
+  {
+   "k": "bignum",
+   "value": "$5,050",
+   "label": [
+    {
+     "t": "same client.",
+     "style": "muted"
+    },
+    {
+     "t": "no new pitch.",
+     "style": "hl"
+    }
+   ],
+   "vo": "That's over five thousand dollars from one owner who already trusts you. No new cold outreach required."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The add-on menu"
+    }
+   ],
+   "items": [
+    "Monthly care plan",
+    "Google profile cleanup",
+    "Review request texts",
+    "Seasonal service pages",
+    "New photos twice a year"
+   ],
+   "vo": "Have a short menu ready. A care plan, a Google profile cleanup, review request texts, seasonal service pages, and fresh photos twice a year.",
+   "note": "The add-on menu"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Offer the next thing",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "when the first one",
+       "style": "muted"
+      },
+      {
+       "t": "works.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Timing matters. Offer the next thing right after the first one works. When the calls pick up, they're ready to hear more.",
+   "prop": {
+    "p": "slider",
+    "left": "Site live",
+    "right": "Ready for more",
+    "to": 0.9,
+    "from": 0.2
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Then ask",
+   "text": "“Who else do you know who needs this?”",
+   "sub": [
+    {
+     "t": "contractors know contractors",
+     "style": "muted"
+    }
+   ],
+   "vo": "And once they're happy, ask one more question. Who else do you know who needs this? Contractors know contractors."
+  },
+  {
+   "k": "strike",
+   "pre": "You didn't land",
+   "struck": "a project.",
+   "post": [
+    {
+     "t": "You landed"
+    },
+    {
+     "t": "an account.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You didn't land a project. You landed an account, and accounts are how this turns into a business.",
+   "note": "The bigger picture"
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "pricing sheet?",
+   "sub": "site, care plans and add-ons",
+   "keyword": "PRICE",
+   "vo": "Want my free pricing sheet with the add-on menu? Comment price and I'll send it."
+  }
+ ],
+ "dur": [
+  4.97,
+  7.68,
+  10.96,
+  5.45,
+  9.41,
+  6.64,
+  7.15,
+  4.98,
+  4.04
+ ]
+}

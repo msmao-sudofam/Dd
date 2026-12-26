@@ -1,0 +1,190 @@
+{
+ "id": "w24-never-say-ugly",
+ "title": "Never call their site ugly",
+ "tag": "WEB DESIGN SALES",
+ "keyword": "SITE",
+ "caption": "Telling an owner their site is ugly feels like telling them their business looks bad. Skip looks. Show what the site is costing them, as a finding. Comment SITE and I'll send the checklist I'd run before reaching out.",
+ "phone": {
+  "name": "Rivera Dental",
+  "rows": [
+   "Phone number buried in footer",
+   "No way to book online",
+   "Newest review shown: 2019"
+  ],
+  "button": "Contact us"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "DON'T",
+   "line": [
+    {
+     "t": "tell an owner their site is",
+     "style": "muted"
+    },
+    {
+     "t": "ugly.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Don't ever tell a business owner their website is ugly."
+  },
+  {
+   "k": "quote",
+   "who": "What the owner hears",
+   "text": "“You think my business looks bad.”",
+   "sub": [
+    {
+     "t": "and they stop listening.",
+     "style": "muted"
+    }
+   ],
+   "vo": "Even if it is. Because what they hear is, you think my business looks bad. And they stop listening.",
+   "note": "Why it backfires"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Their nephew built it.",
+       "style": "muted"
+      }
+     ],
+     "size": 64
+    },
+    {
+     "parts": [
+      {
+       "t": "They paid for it.",
+       "style": "muted"
+      }
+     ],
+     "size": 64
+    },
+    {
+     "parts": [
+      {
+       "t": "It's",
+       "style": "muted"
+      },
+      {
+       "t": "theirs.",
+       "style": "hl"
+      }
+     ],
+     "size": 96
+    }
+   ],
+   "vo": "Maybe their nephew built it. Maybe they paid for it ten years ago. Either way, insulting the site means insulting them.",
+   "prop": {
+    "p": "person",
+    "label": "The owner",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Talk about what it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "costs them.",
+       "style": "pill"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "So skip looks completely. Talk about what the site is costing them.",
+   "prop": {
+    "p": "site",
+    "focus": 2
+   }
+  },
+  {
+   "k": "step",
+   "n": "01",
+   "title": "Find the phone",
+   "sub": "time it, on a phone",
+   "focus": 1,
+   "vo": "One. Time how long it takes to find their phone number on a phone. If it's hiding in the footer, that's your opener.",
+   "note": "Three checks"
+  },
+  {
+   "k": "step",
+   "n": "02",
+   "title": "Try to book",
+   "sub": "can a patient book at 9pm?",
+   "focus": 2,
+   "vo": "Two. Try to book. If a patient can't book at nine at night, they book with the dentist down the street."
+  },
+  {
+   "k": "step",
+   "n": "03",
+   "title": "Check the proof",
+   "sub": "how old is the newest review?",
+   "focus": 3,
+   "vo": "Three. Check the reviews. If the newest one on the site is from 2019, it looks like nobody works there anymore."
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Dr. Rivera",
+   "lines": [
+    "Tried to book a cleaning on your site tonight.",
+    "Couldn't find a way, and the number took a minute.",
+    "Happy to show you a 2 minute fix."
+   ],
+   "vo": "Then send it as a finding, not an opinion. I tried to book a cleaning on your site tonight and couldn't. Happy to show you a two minute fix.",
+   "note": "Send it as a finding"
+  },
+  {
+   "k": "strike",
+   "pre": "You're not criticizing",
+   "struck": "their design.",
+   "post": [
+    {
+     "t": "You're pointing at"
+    },
+    {
+     "t": "lost patients.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You're not criticizing their design. You're pointing at patients they're losing.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "homepage checklist?",
+   "sub": "what to check before you reach out",
+   "keyword": "SITE",
+   "vo": "Want the checklist I'd run on any local site before reaching out? Comment site and I'll send it."
+  }
+ ],
+ "dur": [
+  3.06,
+  6.21,
+  6.6,
+  3.54,
+  6.3,
+  6.51,
+  6.55,
+  7.99,
+  4.14,
+  4.96
+ ]
+}

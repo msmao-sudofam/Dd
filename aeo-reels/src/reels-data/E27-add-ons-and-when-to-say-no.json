@@ -1,0 +1,759 @@
+{
+ "id": "E27-add-ons-and-when-to-say-no",
+ "title": "Add-ons worth selling, and when to say no",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E27",
+ "keyword": "OFFER",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "NO",
+   "line": [
+    {
+     "t": "is part of",
+     "style": "muted"
+    },
+    {
+     "t": "a good menu.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Once the site is live, owners ask what else you can do. This lesson is the menu beyond the site, and the rule for when to say no to an add on."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The one rule",
+    "Seven add-ons, one by one",
+    "Do it, partner, or refer",
+    "When to offer each",
+    "When to say no"
+   ],
+   "vo": "Here's the order. The one rule. Seven add ons. Whether to do it, partner on it, or refer it. When to offer each one. And when to say no.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Sell what you can",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "deliver well.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The rule is simple. Sell only what you can deliver well, on your worst week, inside the time you priced. Everything else gets a partner or a referral.",
+   "note": "The rule",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Do it",
+     "Partner",
+     "Refer"
+    ],
+    "on": 1
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every add-on",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is a promise.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "An add on you can't deliver doesn't only lose that line. It makes the owner doubt the site you did well. One weak extra can undo the whole offer."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "For each"
+    },
+    {
+     "t": "add-on",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "What it is, plainly",
+    "Who it fits",
+    "An example price",
+    "Your time each month",
+    "Do, partner or refer"
+   ],
+   "vo": "For each one you'll get five things. What it is, in plain words. Who it fits. An example price. Your time each month. And whether to do it, partner, or refer it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every price here",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is an example.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One warning first. Every price in this lesson is a made up example to show the shape. Your market sets the real numbers. Start from what your time is worth.",
+   "prop": {
+    "p": "tag",
+    "text": "Example",
+    "sub": "not a market rate"
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "1",
+   "label": [
+    {
+     "t": "Google Business Profile,",
+     "style": "muted"
+    },
+    {
+     "t": "kept up for them.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Number one, Google Business Profile care. Fresh photos, a post each month, correct hours, and review replies drafted for the owner to approve. Nearly every local business needs one.",
+   "note": "The add-on menu"
+  },
+  {
+   "k": "stat",
+   "title": "GBP CARE · EXAMPLE",
+   "rows": [
+    {
+     "label": "Fits",
+     "value": "trades, dental, salons, law"
+    },
+    {
+     "label": "Example price",
+     "value": "$100-250 a month"
+    },
+    {
+     "label": "Your time",
+     "value": "about an hour a month"
+    },
+    {
+     "label": "Verdict",
+     "value": "do it yourself"
+    }
+   ],
+   "vo": "Fits nearly every niche. Example, one to two hundred fifty a month. About an hour of your time. Do it yourself. It fits on top of lesson twenty four's Growth care plan."
+  },
+  {
+   "k": "bignum",
+   "value": "2",
+   "label": [
+    {
+     "t": "Review requests,",
+     "style": "muted"
+    },
+    {
+     "t": "sent the fair way.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Number two, review requests. Every finished job gets the same short message and link, then one reminder. Lesson twenty six built it. Ask everyone, never only the happy ones."
+  },
+  {
+   "k": "stat",
+   "title": "REVIEW REQUESTS · EXAMPLE",
+   "rows": [
+    {
+     "label": "Fits",
+     "value": "anyone who finishes jobs"
+    },
+    {
+     "label": "Example price",
+     "value": "$50-150 a month"
+    },
+    {
+     "label": "Your time",
+     "value": "a few hours to set up"
+    },
+    {
+     "label": "Verdict",
+     "value": "do it, once you've built one"
+    }
+   ],
+   "vo": "Fits any business that finishes jobs. Example, fifty to one hundred fifty a month. A few hours to set up, then minutes. Do it yourself, once you've built one."
+  },
+  {
+   "k": "bignum",
+   "value": "3",
+   "label": [
+    {
+     "t": "Missed-call text-back,",
+     "style": "muted"
+    },
+    {
+     "t": "the compliant way.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Number three, missed call text back. A call goes unanswered, and a short text goes out from the business number. It fits owners who can't pick up on the job.",
+   "prop": {
+    "p": "person",
+    "label": "Caller",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Register first,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "then sell it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Example, seventy five to two hundred a month. The build is quick. Registration can take weeks. Do it yourself, by lesson twenty five's rules, opt out in every text.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Register",
+     "Build",
+     "Test",
+     "Sell"
+    ]
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "4",
+   "label": [
+    {
+     "t": "Simple automations,",
+     "style": "muted"
+    },
+    {
+     "t": "small and opt-in.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Number four, simple automations. Estimate follow ups, appointment reminders, a form that lands in a Google Sheet. They fit owners who send quotes or book appointments."
+  },
+  {
+   "k": "stat",
+   "title": "AUTOMATIONS · EXAMPLE",
+   "rows": [
+    {
+     "label": "Setup",
+     "value": "$300-800, once"
+    },
+    {
+     "label": "Then",
+     "value": "$50-150 a month"
+    },
+    {
+     "label": "Your time",
+     "value": "2 to 6 hours to build"
+    },
+    {
+     "label": "Verdict",
+     "value": "small ones yes, big ones partner"
+    }
+   ],
+   "vo": "Example, three to eight hundred to set up, then fifty to one hundred fifty a month. Build the small ones yourself. Moving a whole office onto new software is a partner job."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Only people",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "who opted in.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Every automation that texts or emails follows lessons twenty five and twenty six. Only people who agreed to hear from the business. A way to stop. And stop rules that really stop.",
+   "prop": {
+    "p": "person",
+    "label": "Opted in",
+    "mark": "✓"
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "5",
+   "label": [
+    {
+     "t": "Monthly posts",
+     "style": "muted"
+    },
+    {
+     "t": "for their social pages.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Number five, monthly content or social posts. A set of posts each month, made from the owner's real photos. It fits salons, restaurants and dental offices, where the work is visual."
+  },
+  {
+   "k": "stat",
+   "title": "MONTHLY POSTS · EXAMPLE",
+   "rows": [
+    {
+     "label": "Example price",
+     "value": "$300-900 a month"
+    },
+    {
+     "label": "Your time",
+     "value": "4 to 8 hours a month"
+    },
+    {
+     "label": "Needs",
+     "value": "their real photos, every month"
+    },
+    {
+     "label": "Verdict",
+     "value": "partner or refer"
+    }
+   ],
+   "vo": "Example, three to nine hundred a month. Four to eight hours of your time. It needs fresh, real photos from them. Partner or refer it, unless you truly enjoy the work."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "AI pictures passed off as their work.",
+   "post": [
+    {
+     "t": "Real jobs,"
+    },
+    {
+     "t": "real photos.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Never post AI made pictures as if they were the owner's real work. A made up haircut or a fake finished kitchen misleads customers. And never promise followers."
+  },
+  {
+   "k": "bignum",
+   "value": "6",
+   "label": [
+    {
+     "t": "Landing pages",
+     "style": "muted"
+    },
+    {
+     "t": "for an ad campaign.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Number six, landing pages for ads. One focused page for one offer, like a spring tune up. It fits owners already running ads, or working with someone who does."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Priced per page,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not per month.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "This one is usually priced per page. Example, four hundred to twelve hundred a page, and two to five hours of work. It's web design, so do it yourself.",
+   "prop": {
+    "p": "tag",
+    "text": "$400-1,200",
+    "sub": "example, per page"
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "7",
+   "label": [
+    {
+     "t": "Ads management,",
+     "style": "muted"
+    },
+    {
+     "t": "the careful one.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Number seven, ads management. Running the owner's Google or Meta ads every week. Example fees, five hundred to fifteen hundred a month, plus the ad spend they pay the platform."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Refer it out",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "unless you're good at it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Ads take skill, weekly attention, and money that isn't yours. If you haven't run ads well, refer it out. A bad month of ads costs them real cash.",
+   "prop": {
+    "p": "slider",
+    "left": "New to ads",
+    "right": "Proven",
+    "to": 0.2
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "\"Ads will bring you 20 calls.\"",
+   "post": [
+    {
+     "t": "Nobody can"
+    },
+    {
+     "t": "promise that.",
+     "style": "hl"
+    }
+   ],
+   "vo": "And never promise ad results. Not calls, not leads, not a return. If you do run ads, you promise the work and an honest report, same as everything else."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Do it, partner,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "or refer it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the three choices. Do it means you've done it before, it fits the time you priced, and you'd be proud to show the report.",
+   "note": "Do, partner or refer",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Do it",
+     "Partner",
+     "Refer"
+    ],
+    "on": 2
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Partner means",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you still run it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Partner means someone else does the work and you run the project. Put it in the agreement, and tell the client who touches their accounts.",
+   "prop": {
+    "p": "people",
+    "a": "You",
+    "b": "Partner"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "If they ask who does it",
+   "text": "I run it, and a specialist I trust does the ad work.",
+   "vo": "Say it plainly, like lesson twenty three. I run it, and a specialist I trust does the ad work. Never hide a partner. The accounts stay in the client's name."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Refer means",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you hand it over.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Refer means you give the owner a name and step out. If you get a referral fee, tell the owner. Refer is the right answer more often than it feels.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One add-on,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "at the right moment.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When do you offer them? Not all at once on the first call. One at a time, when the owner feels the problem. That keeps the first proposal simple.",
+   "note": "When to offer it"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Good"
+    },
+    {
+     "t": "moments",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The next step in your report",
+    "When they mention a problem",
+    "At a care plan review",
+    "Right after a good month"
+   ],
+   "vo": "Good moments are the one next step in your monthly report, from lesson twenty seven. When they mention a problem. At a care plan review. Or right after a good month."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Say no when",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "it's not a fit.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Sometimes the answer is no. If they want ads but the site doesn't turn visitors into calls yet, fix the site first. Ads would pour money into a leak.",
+   "note": "When to say no",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Site",
+     "Calls",
+     "Then ads"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Say no"
+    },
+    {
+     "t": "when",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "You haven't done it once",
+    "It breaks your time budget",
+    "They want a promised result",
+    "It can't be done honestly"
+   ],
+   "vo": "Say no when you haven't done it once. When it breaks your time budget. When they want a promised result. Or when it can't be done honestly. Say what you'd do instead.",
+   "bad": true
+  },
+  {
+   "k": "quote",
+   "who": "A kind no",
+   "text": "That's not something I do well. Here's who I'd call.",
+   "vo": "A kind no sounds like this. That's not something I do well, so I'd rather not take your money for it. Here's who I'd call. Owners remember that."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Every add-on: deliver it well",
+    "Every price labelled example",
+    "Partners in the agreement",
+    "No promised results",
+    "One add-on at a time"
+   ],
+   "vo": "Check it yourself. Every add on passes the deliver it well rule. Every price is labelled example. Partners are in the agreement. No promised results. One add on offered at a time.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Mark each add-on: do, partner, refer",
+    "Price the ones you'll do",
+    "Find one person to refer ads to"
+   ],
+   "vo": "Do this now. Fill in the add on menu worksheet and mark each line do, partner, or refer. Price the ones you'll do. Find one person you trust to refer ads to.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  7.29,
+  7.13,
+  7.98,
+  7.52,
+  8.51,
+  8.37,
+  9.96,
+  9.0,
+  9.52,
+  8.58,
+  8.31,
+  8.71,
+  9.17,
+  9.07,
+  9.62,
+  9.8,
+  8.95,
+  8.67,
+  8.51,
+  8.14,
+  9.61,
+  7.65,
+  7.91,
+  6.4,
+  7.05,
+  8.29,
+  7.52,
+  7.53,
+  8.61,
+  8.02,
+  8.53,
+  7.49,
+  9.67,
+  8.42
+ ]
+}

@@ -1,0 +1,592 @@
+{
+ "id": "L08-hosting-demos-privately-and-honestly",
+ "title": "Hosting demos privately and honestly",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 2",
+ "counter": "L08",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "4",
+   "line": [
+    {
+     "t": "rules for",
+     "style": "muted"
+    },
+    {
+     "t": "every demo.",
+     "style": "serif"
+    }
+   ],
+   "vo": "A demo uses a real business's name. That's fine as a private pitch. This lesson is the four rules that keep it private, and keep it honest.",
+   "note": "Four rules"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The four"
+    },
+    {
+     "t": "rules",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "noindex",
+    "Unlisted",
+    "Labelled as a concept",
+    "Taken down on request"
+   ],
+   "vo": "Here they are. One, noindex. Two, unlisted. Three, labelled as a concept. Four, taken down on request. Every demo, every time.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The risk:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a customer finds it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here's the risk you're avoiding. A customer searches for the business, finds your demo, and thinks it's their official site. That's not fine for anyone.",
+   "prop": {
+    "p": "person",
+    "label": "Customer",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Private pitch",
+    "sub": "only the owner sees it"
+   },
+   "b": {
+    "label": "Public lookalike",
+    "sub": "customers get confused"
+   },
+   "vo": "A private pitch is shown to one owner. A public lookalike confuses their customers. Same page, very different thing. The four rules keep yours on the right side.",
+   "win": "a"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Rule one:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "noindex.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Rule one, noindex. It's a short instruction in the page that tells search engines to leave it out of their results.",
+   "note": "Rule 1 · noindex"
+  },
+  {
+   "k": "quote",
+   "who": "In the page head",
+   "text": "<meta name=\"robots\" content=\"noindex, nofollow\">",
+   "vo": "In code, it's one line in the head of the page. Meta name robots, content noindex, nofollow. Put it in your template once and it's in every demo."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Using a builder?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Find the toggle.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If you use a builder, look for a setting with a name like hide from search engines. Turn it on for every demo. Check it again after you publish.",
+   "prop": {
+    "p": "tag",
+    "text": "Hide from search engines",
+    "sub": "builder setting"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't assume.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Check every demo.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your week two self-check asks for noindex on every demo. Don't assume it's there. Open the page and check, or look at the setting, every time.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Rule two:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "unlisted.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Rule two, unlisted. The demo is only reachable by someone who has the link. You send the link. Nobody stumbles on it.",
+   "note": "Rule 2 · Unlisted"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Never link"
+    },
+    {
+     "t": "a demo from",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Your own site",
+    "Your sitemap",
+    "Your portfolio page"
+   ],
+   "vo": "So never link a demo from your own site, your sitemap or your portfolio page. Demos with a real business's name stay out of your public work entirely.",
+   "bad": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Public work?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Made-up businesses only.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "For public work, like the posts you pinned in lesson four, use concepts for made up businesses. Demos with a real business's name stay private."
+  },
+  {
+   "k": "quote",
+   "who": "Neutral address · example",
+   "text": "demos.yourstudio.com/​ridgeline-fontana-concept",
+   "vo": "Use a neutral address on your own domain. For example, demos dot your studio dot com, slash ridgeline fontana concept. It's clearly yours, not theirs."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "buy their name as a domain.",
+   "post": [
+    {
+     "t": "Your domain,"
+    },
+    {
+     "t": "not theirs.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Never use a domain that looks like theirs. Never buy their business name as a domain. That crosses from pitching into pretending."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Rule three:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a visible label.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Rule three, a visible label at the top of every demo. Not hidden in the footer. At the top, where anyone opening the page sees it first.",
+   "note": "Rule 3 · The label"
+  },
+  {
+   "k": "quote",
+   "who": "Top bar · example",
+   "text": "Concept by [your name]. Not the official site of Ridgeline Plumbing.",
+   "vo": "Something like this. Concept by your name. Not the official site of Ridgeline Plumbing. Two short sentences. Nothing to misread."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The forward test:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "would their spouse get it?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here's the test. If the owner forwards the link to their spouse or business partner, would that person understand what it is? The label has to do that alone.",
+   "prop": {
+    "p": "people",
+    "a": "Owner",
+    "b": "Spouse"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Label",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "on the first screen.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Check it on a phone. The label should show on the first screen without scrolling. Your self-check asks for the concept label and the not official line on every demo."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Rule four:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "taken down on request.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Rule four. If an owner asks you to take the demo down, take it down the same day. Not next week. The same day.",
+   "note": "Rule 4 · Takedown"
+  },
+  {
+   "k": "quote",
+   "who": "Takedown reply",
+   "text": "Hi [Name], done. The page is taken down and I won't contact you again. Sorry for the bother.",
+   "vo": "Then reply once, using the takedown reply from your week two worksheets. Hi, done. The page is taken down and I won't contact you again. Sorry for the bother."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Reply once.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "No sales pitch.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That's the whole reply. No before you go. No one last chance. They asked, you did it, you said so. That's how a professional ends it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Mark them",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "do not contact.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then mark them do not contact in your tracker, on every channel. You'll set up that column next week. For now, write it down somewhere you'll see it.",
+   "prop": {
+    "p": "tag",
+    "text": "Do not contact: Y",
+    "sub": "every channel"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Save the reply",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "before you need it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Keep the takedown reply saved somewhere you can paste it in seconds. Your demo build checklist asks for exactly that. Ready before you ever send a demo."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Now:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the call button.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One more choice. The call button. On a demo, tap to call can dial the business's real public number, or you can switch it off.",
+   "note": "The call button"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Dials their number",
+    "sub": "their public business phone"
+   },
+   "b": {
+    "label": "Switched off",
+    "sub": "with a short note"
+   },
+   "vo": "Option one, it dials their real public number, the one on their listing. Option two, it's switched off, with a short note. Either is fine."
+  },
+  {
+   "k": "quote",
+   "who": "Switched off · example",
+   "text": "Call button connects in the live version.",
+   "vo": "If you switch it off, add a note like this. Call button connects in the live version. The owner still sees where it goes and what it does."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "route it to your number.",
+   "post": [
+    {
+     "t": "Their number,"
+    },
+    {
+     "t": "or off.",
+     "style": "hl"
+    }
+   ],
+   "vo": "What's never fine is routing it to your own number. A customer trying to reach a plumber should never reach you instead. Their number, or off."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Self-check"
+    },
+    {
+     "t": "hosting",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "noindex set",
+    "Not linked anywhere public",
+    "Neutral address",
+    "Concept label + not-official line",
+    "Takedown reply saved"
+   ],
+   "vo": "Here's what your self-check looks for. Noindex set. Not linked anywhere public. A neutral address. The concept label and the not official line. Takedown reply saved."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Honest demos",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "are easier to send.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "These rules aren't only about staying safe. An honest demo is easier to send. You never have to explain anything awkward if an owner asks how it works."
+  },
+  {
+   "k": "quote",
+   "who": "Remember",
+   "text": "A private pitch, clearly labelled, gone the day they ask.",
+   "vo": "So remember it as one line. A private pitch, clearly labelled, gone the day they ask. That's every demo you'll ever build."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Open each of your three demos",
+    "Check all four rules",
+    "Fix anything missing"
+   ],
+   "vo": "Do this now. Open all three of your demos. Check each one against the four rules. Fix anything that's missing before you send a single link.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  7.27,
+  6.71,
+  8.17,
+  8.67,
+  6.21,
+  7.78,
+  7.35,
+  7.53,
+  6.18,
+  8.04,
+  7.81,
+  8.12,
+  6.91,
+  7.22,
+  7.21,
+  8.48,
+  9.02,
+  5.65,
+  8.57,
+  6.79,
+  7.68,
+  8.14,
+  6.7,
+  7.26,
+  7.14,
+  7.25,
+  9.1,
+  7.82,
+  6.55,
+  7.62
+ ]
+}

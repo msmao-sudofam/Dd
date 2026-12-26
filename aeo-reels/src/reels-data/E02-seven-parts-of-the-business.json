@@ -1,0 +1,663 @@
+{
+ "id": "E02-seven-parts-of-the-business",
+ "title": "The seven parts a web design business runs on",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E02",
+ "keyword": "CLIENT",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "7",
+   "line": [
+    {
+     "t": "parts run",
+     "style": "muted"
+    },
+    {
+     "t": "every web design business.",
+     "style": "serif"
+    }
+   ],
+   "vo": "A web design business runs on seven parts. Design skill is only a small piece of one of them. This lesson walks through all seven, with plain examples.",
+   "note": "Seven parts"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Why design isn't the whole job",
+    "The seven parts",
+    "Which one breaks first",
+    "Your seven-part check"
+   ],
+   "vo": "Here's the order. Why design isn't the whole job. The seven parts, one at a time. How to spot the one that's broken. And your own seven part check.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The best designer",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "doesn't always win.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here's what surprises most new designers. The best looking portfolio doesn't decide who gets hired. Owners hire the person who understands their problem.",
+   "note": "Not the best designer"
+  },
+  {
+   "k": "versus",
+   "top": "Same roofer, two pitches",
+   "a": {
+    "label": "Designer A",
+    "sub": "a stunning site, talks about fonts"
+   },
+   "b": {
+    "label": "Designer B",
+    "sub": "a plain site, asks about missed calls"
+   },
+   "vo": "Picture two designers pitching a made up roofer. One shows a stunning site and talks about fonts. The other asks how many calls the roofer misses while he's up on a roof."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "He hires",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the one who asked.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The roofer hires the second one. Not because design doesn't matter. Because the second one sounded like they were already working on his problem."
+  },
+  {
+   "k": "quote",
+   "who": "The point",
+   "text": "Design is how you deliver. The problem is what you sell.",
+   "vo": "So design is how you deliver the work. The problem is what you sell. Keep those two apart in your head, and the rest of this lesson makes sense."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The"
+    },
+    {
+     "t": "seven",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Positioning",
+    "Offer",
+    "Lead flow",
+    "Sales skill",
+    "Trust",
+    "Systems",
+    "Consistency"
+   ],
+   "vo": "Here are the seven. Positioning. Offer. Lead flow. Sales skill. Trust. Systems. And consistency. Let's take them one at a time.",
+   "numbered": true,
+   "note": "The seven parts"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Positioning:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "who you help, with what.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One, positioning. It's who you help, where, and with what result. If you can't say it in one sentence, an owner can't repeat it to anyone either.",
+   "note": "1 · Positioning"
+  },
+  {
+   "k": "strike",
+   "pre": "Not",
+   "struck": "\"I build websites.\"",
+   "post": [
+    {
+     "t": "I help plumbers"
+    },
+    {
+     "t": "get booked calls.",
+     "style": "hl"
+    }
+   ],
+   "vo": "I build websites tells an owner nothing. I help plumbers in the Inland Empire get booked calls tells them right away if you're for them. E three builds this sentence."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Offer:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "what they get, in their words.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Two, the offer. It's what the owner actually gets, in words they use. Not mobile responsive and schema. More like, customers can call you in one tap.",
+   "note": "2 · Offer"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "What's SEO?"
+    },
+    {
+     "who": "You",
+     "text": "It's the work that helps people nearby find you when they search.",
+     "right": true
+    }
+   ],
+   "vo": "If an owner has to ask what a word means, the offer isn't finished. Every add on gets one plain sentence about their week. E four goes deeper on this."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Lead flow:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "owners to talk to, weekly.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Three, lead flow. A steady supply of owners to talk to, every week. Without it, the other six parts sit there with nobody to use them on.",
+   "note": "3 · Lead flow",
+   "prop": {
+    "p": "people",
+    "a": "You",
+    "b": "Owner"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Waiting",
+    "sub": "hoping someone finds you"
+   },
+   "b": {
+    "label": "Reaching out",
+    "sub": "a daily block on the calendar"
+   },
+   "vo": "Most beginners wait and hope. Lead flow means you go to them, on purpose. In the main course, that's your market sheet, your tracker and your daily block."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Sales skill:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a calm, short call.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Four, sales skill. It isn't pressure or clever lines. It's asking good questions, doing the math with the owner, and saying your price once, calmly.",
+   "note": "4 · Sales skill"
+  },
+  {
+   "k": "quote",
+   "who": "On a call",
+   "text": "Ask more than you tell.",
+   "vo": "One rule for calls. Ask more than you tell. The owner should do most of the talking for the first half. Lessons thirteen to fifteen cover the call."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Trust:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "proof they can check.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Five, trust. An owner is handing you the front door of their business. They want to see something real first. A demo built for them, a clean profile, honest proof.",
+   "note": "5 · Trust",
+   "prop": {
+    "p": "site",
+    "focus": 1,
+    "label": {
+     "n": "01",
+     "title": "A demo built for them"
+    }
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Trust comes",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "before the pitch.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And trust comes before the pitch, not during it. If the first thing an owner sees from you is a price, you skipped a step. E six goes deeper."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Systems:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the same steps every time.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Six, systems. The same steps every time, written down. How you track leads, onboard, launch and report. So nothing depends on remembering.",
+   "note": "6 · Systems"
+  },
+  {
+   "k": "stat",
+   "title": "SYSTEMS YOU BUILD IN THE MAIN COURSE",
+   "rows": [
+    {
+     "label": "Tracking leads",
+     "value": "L09 · the tracker"
+    },
+    {
+     "label": "Onboarding",
+     "value": "L20 · first 48 hours"
+    },
+    {
+     "label": "Launching",
+     "value": "L22 · launch checklist"
+    },
+    {
+     "label": "Reporting",
+     "value": "L27 · monthly report"
+    }
+   ],
+   "vo": "You build most of these in the main course. The tracker in lesson nine. Onboarding in twenty. The launch checklist in twenty two. The monthly report in twenty seven."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Consistency:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "it holds the rest up.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Seven, consistency. It's the part that makes the other six count. A great offer you pitch twice a month will usually lose to a decent one you pitch every weekday.",
+   "note": "7 · Consistency"
+  },
+  {
+   "k": "bignum",
+   "value": "1 block",
+   "label": [
+    {
+     "t": "on the calendar,",
+     "style": "muted"
+    },
+    {
+     "t": "kept on bad weeks too.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Consistency isn't a mood. It's one block on your calendar that you keep on bad weeks too. Lesson ten sets it up. Lesson thirty keeps it going."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "When it stalls,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "find the weak part.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the useful part. When things stall, one of the seven is usually the weak link. And it's rarely the design.",
+   "note": "Which one breaks first"
+  },
+  {
+   "k": "stat",
+   "title": "WHERE IT USUALLY BREAKS · ROUGH GUIDE",
+   "rows": [
+    {
+     "label": "No replies",
+     "value": "lead flow or offer",
+     "bad": true
+    },
+    {
+     "label": "Replies, no calls",
+     "value": "trust",
+     "bad": true
+    },
+    {
+     "label": "Calls, no yes",
+     "value": "sales skill or offer",
+     "bad": true
+    },
+    {
+     "label": "Busy, then nothing",
+     "value": "consistency",
+     "bad": true
+    }
+   ],
+   "vo": "Here's a rough guide. No replies points to lead flow or the offer. Replies but no calls, often trust. Calls but no yes, sales skill. Busy then nothing, consistency."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Fix the weakest part,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not the fun one.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Fix the weakest part first, not the one you enjoy. Most designers polish the portfolio again, when the real problem is that nobody's seeing it."
+  },
+  {
+   "k": "versus",
+   "top": "A made-up beginner's month",
+   "a": {
+    "label": "What she fixed",
+    "sub": "redid her portfolio, twice"
+   },
+   "b": {
+    "label": "What was broken",
+    "sub": "twelve messages sent, all month"
+   },
+   "vo": "Picture a made up beginner. She redid her portfolio twice in one month. In that same month, she sent twelve messages. Her design was fine. Her lead flow was the broken part."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Score each part",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one to five.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now score yourself. Each of the seven, from one to five. One means it doesn't exist yet. Five means it works without you thinking about it.",
+   "note": "Your seven-part check",
+   "prop": {
+    "p": "slider",
+    "left": "1 · not yet",
+    "right": "5 · works",
+    "to": 0.5
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Be"
+    },
+    {
+     "t": "honest",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "1 · doesn't exist yet",
+    "3 · exists, but shaky",
+    "5 · works on a bad week"
+   ],
+   "vo": "Be honest. A three means it exists, but it's shaky. A five means it still works on a bad week. Nobody sees this score but you."
+  },
+  {
+   "k": "stat",
+   "title": "EXAMPLE SCORES · MADE UP",
+   "rows": [
+    {
+     "label": "Positioning",
+     "value": "4"
+    },
+    {
+     "label": "Offer",
+     "value": "3"
+    },
+    {
+     "label": "Lead flow",
+     "value": "1",
+     "bad": true
+    },
+    {
+     "label": "Consistency",
+     "value": "2",
+     "bad": true
+    }
+   ],
+   "vo": "Here's a made up example. Positioning four, offer three, lead flow one, consistency two. The next job is obvious. It's lead flow, and that means a daily block."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Lowest score",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "gets this week.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your lowest score gets this week's attention. One part at a time. When it climbs to a three, move on to the next lowest."
+  },
+  {
+   "k": "quote",
+   "who": "Remember",
+   "text": "Nobody has all seven at five.",
+   "vo": "And don't wait for all seven to be perfect before you start selling. Nobody has all seven at five. You build them by doing the work, not before it."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Score all seven, 1 to 5",
+    "Circle the lowest",
+    "Do its main lesson step this week"
+   ],
+   "vo": "Do this now. Score all seven parts from one to five. Circle the lowest. Then open the main lesson that builds it, and do its step this week.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.18,
+  7.81,
+  8.33,
+  8.89,
+  7.69,
+  7.6,
+  6.92,
+  7.64,
+  8.85,
+  8.1,
+  7.85,
+  7.25,
+  8.21,
+  7.91,
+  7.96,
+  8.65,
+  7.45,
+  7.68,
+  8.85,
+  8.88,
+  7.6,
+  5.71,
+  8.97,
+  7.68,
+  9.33,
+  7.3,
+  6.43,
+  8.6,
+  6.23,
+  7.64,
+  7.53
+ ]
+}

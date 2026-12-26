@@ -1,0 +1,15 @@
+{
+ "engine": "wan2gp",
+ "settings": {
+  "model_type": "omnivoice",
+  "audio_prompt_type": "A",
+  "audio_guide": "D:\\nocturne-vo\\ref-omni-A.wav",
+  "alt_prompt": "Never sell a client a pretty website again. Business owners don't buy design. They buy the phone ringing. So here's what you sell instead.",
+  "model_mode": "auto",
+  "duration_seconds": 0,
+  "num_inference_steps": 32,
+  "guidance_scale": 2.0,
+  "temperature": 0.1,
+  "seed": 7
+ }
+}

@@ -1,0 +1,795 @@
+{
+ "id": "E28-past-solo-checklists-builder-quality",
+ "title": "Past solo: checklists, a builder you pay, and keeping quality",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E28",
+ "keyword": "CLIENT",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "NOT YET",
+   "line": [
+    {
+     "t": "Hire when",
+     "style": "muted"
+    },
+    {
+     "t": "the work says so.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Getting help feels like the next level. Done too early, it costs money and quality. This lesson is when to get help, who comes first, and how to keep the work good."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "When you're ready",
+    "Checklists into SOPs",
+    "Your first helper",
+    "The paid trial job",
+    "Keeping the client",
+    "Quality and the math"
+   ],
+   "vo": "Here's the order. How to tell you're ready. Turning checklists into SOPs. Your first helper. A paid trial job. Keeping the client relationship. Then quality checks and the margin math.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Two signs,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not a feeling.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "You're ready when one of two things is true. You're turning good work away. Or your delivery is slipping. Missed dates, late reports, edits sitting for a week.",
+   "note": "Are you ready?",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Turning work away",
+     "Delivery slipping"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Not"
+    },
+    {
+     "t": "reasons",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "You're bored of building",
+    "\"Team\" sounds bigger",
+    "A slow month",
+    "Someone online said so"
+   ],
+   "vo": "These aren't reasons. You're bored of building. Team sounds bigger. You had a slow month. Hiring in a slow month just makes the slow month cost more.",
+   "bad": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Slipping is",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the louder sign.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Slipping matters most. An owner who waits two weeks for an hours change doesn't care how busy you are. If boxes on your care routine sheets stay empty, it's time.",
+   "prop": {
+    "p": "slider",
+    "left": "On time",
+    "right": "Slipping",
+    "to": 0.75
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Before anyone helps,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "write it down.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Before you hire anyone, write down how you do the work. That's an SOP, a standard operating procedure. Most of yours already exist in this course.",
+   "note": "Checklists into SOPs"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "You already"
+    },
+    {
+     "t": "have these",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Demo build checklist",
+    "Onboarding, lesson 20",
+    "Access checklist",
+    "Launch checklist, lesson 22",
+    "Monthly care routine"
+   ],
+   "vo": "You already have the demo build checklist. Onboarding from lesson twenty. The access checklist. The launch checklist from lesson twenty two. And the monthly care routine."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A checklist plus",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "what done looks like.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "To turn a checklist into an SOP, add three things to each step. What done looks like. One example. And who to ask when something doesn't fit.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Step",
+     "Done",
+     "Example",
+     "Ask"
+    ]
+   }
+  },
+  {
+   "k": "stat",
+   "title": "ONE SOP STEP · EXAMPLE",
+   "rows": [
+    {
+     "label": "Step",
+     "value": "Test the form on a phone"
+    },
+    {
+     "label": "Done looks like",
+     "value": "message lands in owner's inbox"
+    },
+    {
+     "label": "Example",
+     "value": "a screenshot of it arriving"
+    },
+    {
+     "label": "If it fails",
+     "value": "ask me before launch"
+    }
+   ],
+   "vo": "Like this. Step, test the contact form on a phone. Done looks like, the message lands in the owner's inbox. Example, a screenshot. If it fails, ask me before launch."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Record it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "while you do it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The fastest way to write one is to record your screen while you do the job once. Talk as you go. Then write the steps from the recording.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One person,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one task first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now your first helper. Not a team. One person, one task. Pick work you do often, that has a good checklist, and that someone else could do as well as you.",
+   "note": "Your first helper",
+   "prop": {
+    "p": "person",
+    "label": "One helper"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Two good"
+    },
+    {
+     "t": "first helpers",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "A builder, to your scope",
+    "An assistant, for lead research"
+   ],
+   "vo": "For most people, that's one of two. A builder, who builds pages from your scope and your design. Or an assistant, who finds leads and checks their websites for you."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They research.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "You send.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "An assistant fills your tracker with real businesses and notes. The messages still go out from you, by hand, under your name. Nobody pretends to be you.",
+   "prop": {
+    "p": "people",
+    "a": "Assistant",
+    "b": "You"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Contractor",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "or employee?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Most people start with a contractor, paid per job. Whether someone counts as a contractor or an employee depends on local law. Ask an accountant before you pay anyone."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Their"
+    },
+    {
+     "t": "agreement",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Scope and deadline",
+    "Fixed price per job",
+    "Confidentiality",
+    "Who owns the finished work",
+    "No contact with your clients"
+   ],
+   "vo": "Put it in a short contractor agreement. Scope and deadline. A fixed price per job. Confidentiality. Who owns the finished work. No contact with your clients. Have a lawyer review it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Test with",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a paid trial job.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Never hire from a portfolio alone, and never ask for free test work. Pay for a small trial job, the same kind of work you'll hand over later.",
+   "prop": {
+    "p": "tag",
+    "text": "Paid",
+    "sub": "always"
+   }
+  },
+  {
+   "k": "stat",
+   "title": "TRIAL JOB · EXAMPLE",
+   "rows": [
+    {
+     "label": "Task",
+     "value": "one service page, your template"
+    },
+    {
+     "label": "Pay",
+     "value": "$150, fixed"
+    },
+    {
+     "label": "Deadline",
+     "value": "3 business days"
+    },
+    {
+     "label": "Judged on",
+     "value": "SOP, questions, timing, checks"
+    }
+   ],
+   "vo": "Here's an example. One service page for a made up roofer, built from your template and SOP. A fixed one hundred fifty dollars. Three business days. That's the whole test."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Score"
+    },
+    {
+     "t": "the trial",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Followed the SOP",
+    "Asked good questions",
+    "On time, or said so early",
+    "Passed your launch checks"
+   ],
+   "vo": "Then score four things. Did they follow the SOP? Did they ask good questions? Were they on time, or did they warn you early? And did it pass your checks?",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Questions are",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a good sign.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Don't mark them down for questions. Someone who asks where the call button goes is careful. Someone who guesses will guess on a client's site too.",
+   "prop": {
+    "p": "person",
+    "label": "Builder",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The client",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "stays with you.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the part that protects everything. The client relationship stays with you. You take the calls, you send the updates, and you answer every message.",
+   "note": "Keeping the client and quality",
+   "prop": {
+    "p": "people",
+    "a": "Client",
+    "b": "You"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "If a client asks",
+   "text": "I run your project, and I work with a build team.",
+   "vo": "Be honest about the help. If a client asks, use lesson twenty three's line. I run your project, and I work with a build team. Never claim you did it alone."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Invites,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not passwords.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Access follows lesson twenty one. Invite the helper to only what the job needs, or have them work on a test site. Remove that access the day the job is done."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Nothing ships",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "without your check.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Nothing reaches a client until you've checked it yourself. Their work, your name. Run the launch checklist from lesson twenty two on every page they build.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Helper",
+     "Your check",
+     "Client"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Your"
+    },
+    {
+     "t": "quality pass",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Open it on your phone",
+    "Tap every button and link",
+    "Read the words out loud",
+    "Check it against the scope"
+   ],
+   "vo": "Your own pass, every time. Open it on your phone. Tap every button and link. Read the words out loud for mistakes. Check it against the scope you wrote."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Send it back",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "with the SOP step.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If something's wrong, send it back with the exact SOP step it missed. Not this feels off. That way the SOP gets better each time, not just this page."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Now the",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "margin math.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Last, the math. Help only makes sense if you keep a fair share after paying for it. Here's an example with made up numbers.",
+   "note": "The margin math",
+   "prop": {
+    "p": "bars",
+    "values": [
+     2500,
+     900,
+     1600
+    ],
+    "label": "example"
+   }
+  },
+  {
+   "k": "stat",
+   "title": "ONE GROWTH SITE · EXAMPLE",
+   "rows": [
+    {
+     "label": "Client pays",
+     "value": "$2,500"
+    },
+    {
+     "label": "Builder",
+     "value": "$900"
+    },
+    {
+     "label": "Left for you",
+     "value": "$1,600"
+    },
+    {
+     "label": "Your hours",
+     "value": "about 14"
+    }
+   ],
+   "vo": "The client pays twenty five hundred. Your builder charges nine hundred. That leaves sixteen hundred. And you still spend about fourteen hours on sales, content, checks and handoff."
+  },
+  {
+   "k": "bignum",
+   "value": "$114/hr",
+   "label": [
+    {
+     "t": "about, in this example,",
+     "style": "muted"
+    },
+    {
+     "t": "for your 14 hours.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Sixteen hundred over fourteen hours is about one hundred fourteen dollars an hour, in this example. Count your own hours honestly. They're usually more than you'd guess."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Set your floor",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "before you hire.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Decide your floor before the first job. For example, you keep at least half of every project after paying for help. If a job can't clear that, don't hand it off.",
+   "prop": {
+    "p": "slider",
+    "left": "Under half",
+    "right": "At least half",
+    "to": 0.65
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "Don't",
+   "struck": "squeeze your builder's rate.",
+   "post": [
+    {
+     "t": "Fix the price"
+    },
+    {
+     "t": "or the scope.",
+     "style": "hl"
+    }
+   ],
+   "vo": "If the math is thin, don't squeeze your builder. Squeezed people rush, and rushed work reaches your client. Fix your price or the scope instead."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "More hands",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "isn't more clients.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One honest note. Help gives you time back. It doesn't bring clients by itself. Keep your daily block from lesson ten, or the time you freed will sit empty."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "A real reason to hire",
+    "SOPs: what done looks like",
+    "A paid trial, scored",
+    "You keep the client",
+    "Your check before it ships"
+   ],
+   "vo": "Check it yourself. A real reason to hire. SOPs that say what done looks like. A paid trial, scored. You keep the client. And your own check before anything ships.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Turn one checklist into an SOP",
+    "Write your margin floor",
+    "Plan one paid trial job"
+   ],
+   "vo": "Do this now. Turn your most used checklist into an SOP with the worksheet. Write down your margin floor. Then plan one paid trial job, even if you're not hiring yet.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.72,
+  10.13,
+  8.45,
+  7.95,
+  8.84,
+  7.95,
+  9.51,
+  7.61,
+  8.81,
+  7.05,
+  8.08,
+  8.93,
+  8.14,
+  9.0,
+  10.01,
+  7.36,
+  9.17,
+  8.09,
+  7.82,
+  8.03,
+  8.18,
+  8.37,
+  8.23,
+  8.02,
+  7.92,
+  6.48,
+  9.75,
+  9.5,
+  8.44,
+  7.68,
+  8.06,
+  8.8,
+  8.96
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "id": "w65-wix-vs-you",
+ "title": "Why yours is $3,000 when Wix is $17",
+ "tag": "PRICING",
+ "keyword": "PRICE",
+ "caption": "When a $3,000 client hears \"just use Wix,\" don't drop your price. Agree with the cheap option, then show what it really costs her in time and guessing. Comment PRICE for my pricing sheet and value list.",
+ "beats": [
+  {
+   "k": "bignum",
+   "value": "$3,000",
+   "label": [
+    {
+     "t": "vs",
+     "style": "muted"
+    },
+    {
+     "t": "$17 a month.",
+     "style": "serif"
+    }
+   ],
+   "vo": "The client is ready to pay three thousand. Then a friend tells her, just use Wix, it's seventeen bucks a month.",
+   "prop": {
+    "p": "tag",
+    "text": "$3,000",
+    "sub": "vs $17 a month"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Now she asks",
+   "text": "“Why would I pay you more?”",
+   "vo": "Now she's asking you, why would I pay you more?",
+   "note": "The Wix objection"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't drop your price.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Change the",
+       "style": "pill"
+      },
+      {
+       "t": "comparison.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Don't drop your price. Change what she's comparing.",
+   "prop": {
+    "p": "arrow"
+   },
+   "note": "Don't drop the price"
+  },
+  {
+   "k": "strike",
+   "pre": "She's not choosing between",
+   "struck": "two websites.",
+   "post": [
+    {
+     "t": "She's choosing"
+    },
+    {
+     "t": "who does the work.",
+     "style": "hl"
+    }
+   ],
+   "vo": "She's not choosing between two websites. She's choosing between doing it herself, or having it done."
+  },
+  {
+   "k": "versus",
+   "top": "the honest comparison",
+   "a": {
+    "label": "Wix · $17/mo",
+    "sub": "plus her weekends, guessing"
+   },
+   "b": {
+    "label": "You · $3,000",
+    "sub": "done, tracked, built to book"
+   },
+   "vo": "Wix is seventeen a month, plus her weekends, plus guessing what works. You're three thousand, done, tracked, and built to bring in bookings."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Say it",
+     "style": "muted"
+    },
+    {
+     "t": "straight",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“Wix is great if you have time to learn it.”",
+     "right": true
+    },
+    {
+     "who": "You",
+     "text": "“How many spare hours do you have this month?”",
+     "right": true
+    },
+    {
+     "who": "The client",
+     "text": "“…none, honestly.”"
+    }
+   ],
+   "vo": "Say it straight. Wix is great if you have time to learn it. How many spare hours do you have this month? Usually, none."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "What"
+    },
+    {
+     "t": "$3,000",
+     "style": "hl"
+    },
+    {
+     "t": "includes"
+    }
+   ],
+   "items": [
+    "Copy written for her customers",
+    "Google profile set up",
+    "Call and form tracking",
+    "Edits for 60 days"
+   ],
+   "vo": "Then list what's in it. Copy written for her customers. Google profile set up. Call tracking. Edits for sixty days. Things a template never does for her.",
+   "note": "What's in it"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Agree with",
+       "style": "muted"
+      },
+      {
+       "t": "the cheap option.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Then show the"
+      },
+      {
+       "t": "real cost.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Never trash the cheap option. Agree with it, then show the real cost.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Agree",
+     "Show the real cost"
+    ],
+    "on": 2
+   }
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "pricing sheet?",
+   "sub": "plus the value list I'd show",
+   "keyword": "PRICE",
+   "vo": "Want my pricing sheet and that value list? Comment price and I'll send both."
+  }
+ ],
+ "dur": [
+  6.5,
+  2.58,
+  2.6,
+  5.61,
+  9.15,
+  8.39,
+  10.19,
+  4.34,
+  3.64
+ ]
+}

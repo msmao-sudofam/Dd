@@ -1,0 +1,724 @@
+{
+ "id": "L25-missed-call-text-back",
+ "title": "Missed-call text-back, the compliant way",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 7",
+ "counter": "L25",
+ "phone": {
+  "name": "Hollis Creek Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "Ring",
+   "line": [
+    {
+     "t": "Ring.",
+     "style": "muted"
+    },
+    {
+     "t": "Nobody picks up.",
+     "style": "serif"
+    }
+   ],
+   "vo": "A customer calls a plumber who's under a sink. Nobody picks up. This lesson sets up a text that goes out on its own, and the rules that come with it.",
+   "note": "Missed-call text-back"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "How it works",
+    "What the text says",
+    "Texting registration",
+    "What you can and can't do",
+    "The setup sheet",
+    "The test call"
+   ],
+   "vo": "Here's the order. How it works. What the text says. Registering to send business texts. What you can and can't do. The setup sheet. And the test call.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Texting has rules.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Have a lawyer review it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One thing before we start. Texting rules carry real penalties, and they change. This lesson isn't legal advice. Have a lawyer review your setup before you use it for a client.",
+   "prop": {
+    "p": "tag",
+    "text": "Lawyer",
+    "sub": "before you go live"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Missed call.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Text goes out.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here's how it works. A call comes in. Nobody answers. About thirty seconds later, a text goes out from the business number. The caller replies, and the owner gets a notification.",
+   "note": "How it works",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Call",
+     "No answer",
+     "Text",
+     "Reply",
+     "Owner told"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "It doesn't replace",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "picking up.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "It doesn't replace answering the phone. It tells the caller that someone saw the call, and gives them an easy way to say what they need."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Same parts",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "in every tool.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your phone or texting provider usually has this built in, or it connects through a simple automation tool. The buttons differ. The parts are the same.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Trigger",
+     "Delay",
+     "Message",
+     "Stop rule"
+    ]
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Hollis Creek Plumbing",
+     "text": "Hi, this is Hollis Creek Plumbing. Sorry we missed your call. How can we help? Reply STOP to opt out."
+    }
+   ],
+   "vo": "Here's the text, for a made up plumber. Hi, this is Hollis Creek Plumbing. Sorry we missed your call. How can we help? Reply stop to opt out.",
+   "note": "What the text says"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Four parts,"
+    },
+    {
+     "t": "every time",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Who it is",
+    "Why you're texting",
+    "One question",
+    "How to opt out"
+   ],
+   "vo": "Four parts. Who it is. Why they're getting it. One question they can answer. And how to opt out. Leave one out, and it starts to look like spam.",
+   "numbered": true
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Good",
+    "sub": "\"How can we help?\""
+   },
+   "b": {
+    "label": "Bad",
+    "sub": "\"10% off if you book today!\""
+   },
+   "vo": "How can we help is about their call. Ten percent off if you book today is a promotion. They didn't ask for a promotion, and the rules for those are different.",
+   "win": "a"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't promise",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a call-back time.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Don't promise a time you can't keep. If the text says we'll call you in five minutes, somebody has to do that. How can we help is safer."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Who reads",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the reply?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Who gets the reply? Decide that now. If replies land in an app nobody opens, you've built a second missed call.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "US local number?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Register first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now registration. In the US, business texts from a normal local number generally have to be registered first, through your texting provider.",
+   "note": "Registration"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The name is",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "A2P 10DLC",
+       "style": "pill"
+      }
+     ]
+    }
+   ],
+   "vo": "You'll see it called A two P ten D L C. It means a business texting from an ordinary ten digit number. The phone companies want to know who's behind it."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "They"
+    },
+    {
+     "t": "ask for",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The business's legal details",
+    "What the texts are for",
+    "Sample messages",
+    "How people agreed to get them"
+   ],
+   "vo": "The form asks for the business's legal details. What the texts are for. Sample messages. And how people agreed to get them. So have your exact message written before you start."
+  },
+  {
+   "k": "bignum",
+   "value": "1 to 3",
+   "label": [
+    {
+     "t": "weeks,",
+     "style": "muted"
+    },
+    {
+     "t": "sometimes more.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Approval can take one to three weeks, sometimes more. So start it in the first week of a client project, not the week you launch."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Their number.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Their registration.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Each client registers as their own business. Don't run a client's texts under your name. It's their number and their customers."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Outside the US?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Different rules.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Rules outside the US are different. If your client is somewhere else, start with what your provider says about that country, and ask a lawyer there."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Can and can't:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Worksheet 7C.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, what you can and can't do. This is part two of Worksheet seven C. These are general guidelines. Your provider's rules and your lawyer come first.",
+   "note": "Can and can't",
+   "prop": {
+    "p": "tag",
+    "text": "7C",
+    "sub": "automation setup sheet"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do"
+    },
+    {
+     "t": "this",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Reply about the call they made",
+    "Name the business",
+    "Include an opt-out line",
+    "Keep it short",
+    "Keep a record of consent"
+   ],
+   "vo": "Do this. Reply about the call they just made. Name the business. Include a way to opt out. Keep it short. And keep a record of consent."
+  },
+  {
+   "k": "strike",
+   "pre": "A missed call isn't",
+   "struck": "a sign-up.",
+   "post": [
+    {
+     "t": "No promotions"
+    },
+    {
+     "t": "without consent.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Someone who calls once hasn't signed up for offers. Don't add callers to promotional texts unless they've separately agreed to get them."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "STOP",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "means stop.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When someone replies stop, it stops. Right away, every time, no last message asking why. Good tools do this for you, but you test it anyway."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Check the",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "quiet hours.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Watch the hour too. Someone who calls at two in the afternoon expects a reply. A text at midnight is another matter. Check the quiet hours rules where you are."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Anything more?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Ask a lawyer first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If you want anything beyond replying to a person who just called, like offers or a monthly text, stop there and get legal advice first."
+  },
+  {
+   "k": "stat",
+   "title": "7C · HOLLIS CREEK, FICTIONAL",
+   "rows": [
+    {
+     "label": "Trigger",
+     "value": "missed call"
+    },
+    {
+     "label": "Delay",
+     "value": "30 seconds"
+    },
+    {
+     "label": "Stops on",
+     "value": "reply or STOP"
+    },
+    {
+     "label": "Registration",
+     "value": "started"
+    }
+   ],
+   "vo": "Now fill in part one. The trigger is a missed call. The delay is thirty seconds. It stops on a reply or on stop. Registration, started, with the date.",
+   "note": "The setup sheet"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "How did they agree?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Write it down.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "There's a box for consent. How did this person agree to hear from the business? Here, they called first. Write that down, and where the call is logged."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Call it.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Let it ring.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now test it. Use a test number, not a client's. Call it from a second phone and let it ring out. Don't pick up.",
+   "note": "The test call"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Test business",
+     "text": "Sorry we missed your call. How can we help? Reply STOP to opt out."
+    },
+    {
+     "who": "You",
+     "text": "STOP",
+     "right": true
+    },
+    {
+     "who": "Test business",
+     "text": "You're opted out. No more messages."
+    }
+   ],
+   "vo": "The text arrives. Read it on the phone, the way a customer would. Then reply stop. You should get a note that you're opted out. Call again, and check that nothing comes."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then test",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a real reply.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Test the normal path as well, from another number. Reply with a real question, and check that it reaches the person who's meant to answer it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Record it.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Two minutes.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Record the test on your screen or with another phone. Two minutes. It's proof that it works, and you can show it to an owner on a call.",
+   "prop": {
+    "p": "tag",
+    "text": "Test run",
+    "sub": "trigger to text"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Week seven self-check,"
+    },
+    {
+     "t": "text-back",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Video shows call and text",
+    "Business name in the message",
+    "Opt-out line in the message",
+    "Registration status written down"
+   ],
+   "vo": "From your week seven self check. A video of the call and the text arriving. The business name and an opt out in the message. And your registration status.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Set up text-back on a test number",
+    "Record the test call",
+    "Real client? Start registration"
+   ],
+   "vo": "Do this now. Set up text back on a test number. Record the test call. And if you'll use it for a real client, start the registration today.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  7.78,
+  8.13,
+  9.43,
+  9.67,
+  6.93,
+  8.15,
+  7.38,
+  7.62,
+  8.57,
+  6.94,
+  5.98,
+  7.75,
+  7.92,
+  9.59,
+  6.84,
+  6.52,
+  7.89,
+  8.01,
+  7.21,
+  7.23,
+  7.5,
+  8.66,
+  7.28,
+  7.8,
+  7.88,
+  5.57,
+  9.0,
+  7.39,
+  6.97,
+  8.4,
+  7.44
+ ]
+}

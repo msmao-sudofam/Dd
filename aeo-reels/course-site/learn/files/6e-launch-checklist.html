@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Launch checklist | Close &amp; Keep</title><link rel="icon" href="/assets/favicon.svg"><style>
+body{margin:0;background:#F6F1E7;color:#10131C;font:17px/1.6 Inter,system-ui,sans-serif}main{max-width:820px;margin:0 auto;padding:20px 18px 70px}h1{font-size:clamp(28px,6vw,42px);line-height:1.1;letter-spacing:-.03em;margin:18px 0}h2,h3,h4{line-height:1.25;margin:28px 0 8px}
+pre{background:#fff;border:1px solid #ddd6c8;border-radius:14px;padding:18px;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 "JetBrains Mono",ui-monospace,Consolas,monospace}.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff;font-size:15px}td,th{border:1px solid #ddd6c8;padding:9px;text-align:left;vertical-align:top;min-width:90px}ul.t{list-style:none;padding:0}
+.bar{display:flex;gap:10px;flex-wrap:wrap}.bar a,.bar button{min-height:46px;padding:0 20px;border-radius:99px;border:2px solid #10131C;background:none;color:#10131C;font-family:inherit;font-weight:700;font-size:16px;line-height:1;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}.bar button.p{background:#D8FF3E}
+@media print{.bar{display:none}body{background:#fff}main{padding:0;max-width:none}pre{border:0;padding:0}}</style></head><body><main><div class="bar"><a href="/learn/">Back to the course</a><button class="p" id="c">Copy it all</button><button onclick="print()">Print or save PDF</button></div><h1>Launch checklist</h1><div id="b"><p>Mark each line pass, fail or n/a. "Screenshot" lines need a screenshot in the client folder.</p>
+<pre><code class="language-text">LAUNCH CHECKLIST: [Business name]   Date: ______   Tested by: ______
+
+DOMAIN AND DNS
+[ ] Old DNS records saved before changes (screenshot)
+[ ] Domain points to the new host; www and non-www both load
+[ ] HTTPS works with no warnings on both versions
+[ ] Email still works after DNS change (send and receive a test)
+
+PHONE (test on a real phone, not only dev tools)
+[ ] Call button visible without scrolling at 390px wide (screenshot)
+[ ] Tap-to-call opens the dialler with the right number
+[ ] Text is readable without zooming; nothing runs off the side
+[ ] Menu opens and closes; every link works
+
+FORMS
+[ ] Test submission arrives in the owner's inbox (screenshot)
+[ ] Thank-you message or page shows after submit
+[ ] Spam protection on
+[ ] Form leads also tracked in analytics as an event
+
+TRACKING
+[ ] Analytics in the client's name, receiving visits (screenshot)
+[ ] Search Console verified, sitemap submitted
+[ ] Call clicks and form submits tracked
+[ ] Call tracking number (if used) shown consistently, and the main
+    number still on Google Business Profile
+
+SPEED
+[ ] Mobile speed test run; score and date noted (screenshot)
+[ ] Images resized and compressed
+[ ] No video autoplays with sound
+
+ACCESSIBILITY BASICS
+[ ] Every meaningful image has alt text
+[ ] Text contrast is readable (check with a contrast tool)
+[ ] Buttons and links say what they do (&quot;Call now&quot;, not &quot;Click here&quot;)
+[ ] Page can be used with the keyboard (tab through it)
+
+CONTENT
+[ ] Business name, phone, address match Google exactly
+[ ] Services and service area written in plain text on the page
+[ ] FAQ section with real questions
+[ ] LocalBusiness schema passes a structured data test
+[ ] No placeholder text, no &quot;concept&quot; or demo labels left
+[ ] Footer: (c) business name, address, licence if needed
+
+GOOGLE BUSINESS PROFILE
+[ ] Website field points to the new site
+[ ] Booking or quote link set (if they have one)
+
+OLD SITE (if replacing one)
+[ ] List of old URLs made
+[ ] Each important old URL redirects to the closest new page
+[ ] Old site backed up or archived
+
+SIGN-OFF
+[ ] Owner approved the final draft in writing (date: ______)
+[ ] Launch payment link sent
+</code></pre></div></main><script>
+document.getElementById("c").onclick=function(){var e=this;navigator.clipboard.writeText(document.getElementById("b").innerText).then(function(){e.textContent="Copied"},function(){e.textContent="Select the text and copy"})}</script></body></html>

@@ -1,0 +1,519 @@
+{
+ "id": "L01-how-close-and-keep-works",
+ "title": "How Close & Keep works",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 0",
+ "counter": "L01",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "L01",
+   "line": [
+    {
+     "t": "How Close & Keep",
+     "style": "muted"
+    },
+    {
+     "t": "works.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Welcome to Close and Keep. This first lesson shows you where everything lives, how to move through the weeks, and the one sheet you fill in today.",
+   "note": "Welcome"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Where everything lives",
+    "A pace that works",
+    "Do the step, tick it",
+    "Check your own work",
+    "Your starting sheet"
+   ],
+   "vo": "Here is the plan. Where things live, a pace that works, the step at the end of every lesson, how to check your own work, and your starting sheet.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Start on",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the course home.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Everything starts on the course home. It lists all thirty lessons, week by week, with a progress bar at the top that counts the lessons you've finished.",
+   "note": "Where everything lives",
+   "prop": {
+    "p": "tag",
+    "text": "0 of 30 lessons done",
+    "sub": "course home"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Tap a lesson.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "It opens its own page.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Tap any lesson to open its page. The video plays at the top. Under it, you'll find the do this now step and a box to mark the lesson done."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Worksheets for"
+    },
+    {
+     "t": "each week",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Week 0: Starting sheet",
+    "Week 1: Niche scorecard",
+    "Week 1: Market sheet",
+    "Week 1: Offer one-pager"
+   ],
+   "vo": "Under every week sits its worksheet list. Week zero has one, the starting sheet. Week one has three, a niche scorecard, a market sheet and an offer one pager."
+  },
+  {
+   "k": "bignum",
+   "value": "1",
+   "label": [
+    {
+     "t": "week of lessons",
+     "style": "muted"
+    },
+    {
+     "t": "each week.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Now the pace. We suggest one week of lessons each week. Eight weeks, plus this short kickoff.",
+   "note": "Suggested pace",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Week 0",
+     "Weeks 1 to 8"
+    ]
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "6 hrs",
+   "label": [
+    {
+     "t": "a week,",
+     "style": "muted"
+    },
+    {
+     "t": "about.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Plan on about six hours a week for that pace. The lessons are short. Most of the time goes into the worksheets and the real work."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Fixed schedule",
+    "sub": "not how this works"
+   },
+   "b": {
+    "label": "Your own pace",
+    "sub": "slower is fine"
+   },
+   "vo": "That's a suggestion, not a rule. Less time this month? Stretch one week into two. Just don't skip steps to catch up."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every lesson ends with",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Do this now.",
+       "style": "pill"
+      }
+     ]
+    }
+   ],
+   "vo": "Every lesson ends with a do this now step. It's small on purpose. You should be able to pause the video, do it, and come back.",
+   "note": "Do this now",
+   "prop": {
+    "p": "tag",
+    "text": "Do this now",
+    "sub": "pause and do it"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Watch twice",
+    "sub": "feels busy, changes little"
+   },
+   "b": {
+    "label": "Watch once, then do",
+    "sub": "where the learning happens"
+   },
+   "vo": "You don't need to watch everything twice. Watch each lesson once, then do the step. Doing the step is where the learning happens."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Step done?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Tick the box.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When the step is done, tick the mark this lesson done box. The bar on the course home moves and points you to your next lesson.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Watch",
+     "Do",
+     "Tick"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Every week has a"
+    },
+    {
+     "t": "self-check list",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Short yes or no lines",
+    "Check your own work",
+    "Fix anything that fails"
+   ],
+   "vo": "Each week also comes with a self-check checklist of short yes or no lines. When the week's work is done, go down the list yourself.",
+   "note": "Check your own work"
+  },
+  {
+   "k": "strike",
+   "pre": "A no is not",
+   "struck": "a grade.",
+   "post": [
+    {
+     "t": "It's a"
+    },
+    {
+     "t": "fix list.",
+     "style": "hl"
+    }
+   ],
+   "vo": "A no on that list is never a grade. It just tells you what to fix. Fix it, check again, then move on to the next week."
+  },
+  {
+   "k": "quote",
+   "who": "Example checklist line",
+   "text": "The offer sentence is under 25 words and has no jargon.",
+   "vo": "Here's one line from the week one list. The offer sentence is under twenty five words and has no jargon. You can check that yourself in a minute."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Now:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "your starting sheet.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now your starting sheet. It's in the week zero worksheet list, and it's the one thing you fill in this week.",
+   "note": "Your starting sheet",
+   "prop": {
+    "p": "tag",
+    "text": "Starting sheet",
+    "sub": "Week 0"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Nine"
+    },
+    {
+     "t": "short fields",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "What you charge now",
+    "Your offer sentence today",
+    "Paying clients, last 6 months",
+    "Hours a week for 8 weeks",
+    "What you build with"
+   ],
+   "vo": "It has nine short fields. What you charge right now, your offer sentence today, paying clients in the last six months, your hours, and what you build with.",
+   "numbered": true
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "And the"
+    },
+    {
+     "t": "rest",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Cold messages sent, ever",
+    "Sales calls done, ever",
+    "Niche you lean toward",
+    "Screenshot of your best site"
+   ],
+   "vo": "Then rough counts of cold messages and sales calls, ever, the niche you lean toward, and a screenshot of your best site. Then one sentence on what you most want fixed."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "\"None yet\"",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "counts as filled in.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If a field is empty for you, write none yet. That counts as filled in. Zeros are an honest place to start."
+  },
+  {
+   "k": "quote",
+   "who": "Be exact",
+   "text": "Write your offer sentence the way you'd say it today.",
+   "vo": "For the offer sentence, write your real one, exactly as you'd say it today. Not a polished new one. You'll work on it in week one."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Fewer hours?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Write the real number.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "For hours, write what you can really give each week. If it's less than six, that's fine. Plan to spread each week over two.",
+   "prop": {
+    "p": "slider",
+    "left": "1 week",
+    "right": "2 weeks",
+    "from": 0.2,
+    "to": 0.8
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Your numbers",
+    "sub": "for your eyes only"
+   },
+   "b": {
+    "label": "Week 8",
+    "sub": "compare your system"
+   },
+   "vo": "This sheet is for you. Nobody else sees it. In week eight, you compare your system to this sheet. Your system, not your bank account.",
+   "note": "Why it matters"
+  },
+  {
+   "k": "strike",
+   "pre": "This is not",
+   "struck": "a scorecard.",
+   "post": [
+    {
+     "t": "It's a"
+    },
+    {
+     "t": "snapshot.",
+     "style": "hl"
+    }
+   ],
+   "vo": "So this is not a scorecard. It's a snapshot of your system today, so you can see what you built by the end."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Lost access?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "DM your receipt email.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If you ever lose access, or switch devices, DM the website closers account with the email on your receipt. We'll send you a new access link.",
+   "note": "Getting help",
+   "prop": {
+    "p": "tag",
+    "text": "@thewebsiteclosers",
+    "sub": "access help"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Stuck on something?",
+   "text": "Ask in the community, or bring it to the monthly Q&A call.",
+   "vo": "Stuck on something? Ask in the community, or bring it to the monthly open Q and A call. Reviews of your own work are part of the Group tier, when it opens."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Open the starting sheet",
+    "Make your own copy",
+    "Fill in all nine fields",
+    "Tick L01 as done"
+   ],
+   "vo": "Do this now. Open the starting sheet, make your own copy, and fill in all nine fields. Then tick this lesson done and start lesson two.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  7.6,
+  7.7,
+  7.96,
+  7.22,
+  8.53,
+  4.88,
+  6.79,
+  6.14,
+  6.36,
+  6.77,
+  6.59,
+  6.8,
+  6.03,
+  7.67,
+  5.53,
+  8.26,
+  8.81,
+  5.5,
+  6.8,
+  6.52,
+  7.02,
+  5.43,
+  7.55,
+  8.41,
+  7.24
+ ]
+}

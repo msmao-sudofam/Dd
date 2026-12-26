@@ -1,0 +1,232 @@
+{
+ "id": "w45-start-at-zero",
+ "title": "Stop starting every month at $0",
+ "tag": "OFFERS",
+ "keyword": "OFFER",
+ "caption": "One-off projects reset you to zero every month. A care plan sold with every build gives you a floor. Put it on the proposal as the default. Comment OFFER and I'll send my free care plan template.",
+ "beats": [
+  {
+   "k": "bignum",
+   "value": "$0",
+   "label": [
+    {
+     "t": "is where most designers",
+     "style": "muted"
+    },
+    {
+     "t": "start every month.",
+     "style": "serif"
+    }
+   ],
+   "vo": "On the first of the month, most web designers are back at zero. Every dollar has to be hunted down again."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One-off projects",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "are a",
+       "style": "muted"
+      },
+      {
+       "t": "treadmill.",
+       "style": "hl"
+      }
+     ],
+     "size": 96
+    }
+   ],
+   "vo": "That's because one-off projects are a treadmill. You finish a site, get paid once, and start looking for the next one.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Build",
+     "Paid once",
+     "Hunt again"
+    ]
+   },
+   "note": "The treadmill"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "But a site",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is never done.",
+       "style": "serif"
+      }
+     ],
+     "size": 96
+    }
+   ],
+   "vo": "But a website is never actually done. Hours change, prices change, photos get old, and the owner has no idea how to fix any of it.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "Basic care",
+     "price": "$99/mo",
+     "items": [
+      "Hosting + backups",
+      "Small edits"
+     ]
+    },
+    {
+     "name": "Growth",
+     "price": "$249/mo",
+     "items": [
+      "Everything in Basic",
+      "Monthly call report",
+      "Google profile updates"
+     ],
+     "pick": true
+    }
+   ],
+   "vo": "So sell a care plan. Basic at ninety nine a month covers hosting, backups and small edits. Growth at two forty nine adds a monthly report and Google profile updates.",
+   "note": "The fix"
+  },
+  {
+   "k": "stat",
+   "title": "10 clients on Growth",
+   "rows": [
+    {
+     "label": "Per month",
+     "value": "$2,490"
+    },
+    {
+     "label": "Per year",
+     "value": "$29,880"
+    },
+    {
+     "label": "New sites needed",
+     "value": "0"
+    }
+   ],
+   "vo": "Ten clients on Growth is about twenty five hundred a month, before you build a single new site. That's your floor."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Ask before",
+     "style": "muted"
+    },
+    {
+     "t": "you close:",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“Who's updating the site once it's live?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“…I hadn't thought about that.”"
+    },
+    {
+     "who": "You",
+     "text": "“That's what the care plan is for.”",
+     "right": true
+    }
+   ],
+   "vo": "Pitch it before you close the build. Ask, who's going to update the site once it's live? They usually haven't thought about it. That's your opening."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Sell it",
+       "style": "muted"
+      },
+      {
+       "t": "with the build,",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not after.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "Sell it with the build, not three months later. Put it on the proposal as the default, and let them opt out.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Care plan",
+     "No plan"
+    ],
+    "on": 1
+   },
+   "note": "How to sell it"
+  },
+  {
+   "k": "strike",
+   "pre": "Stop selling",
+   "struck": "websites.",
+   "post": [
+    {
+     "t": "Sell"
+    },
+    {
+     "t": "a monthly service.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Stop selling websites one at a time. Sell a monthly service that happens to start with a website."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "care plan offer?",
+   "sub": "the template for every proposal",
+   "keyword": "OFFER",
+   "vo": "Want my free care plan offer template? Comment offer and I'll send it."
+  }
+ ],
+ "dur": [
+  6.61,
+  6.66,
+  7.74,
+  10.23,
+  6.52,
+  7.89,
+  6.54,
+  5.87,
+  3.67
+ ]
+}

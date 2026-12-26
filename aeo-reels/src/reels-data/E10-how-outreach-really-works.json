@@ -1,0 +1,667 @@
+{
+ "id": "E10-how-outreach-really-works",
+ "title": "How outreach really works",
+ "keyword": "CLIENT",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E10",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "NOT",
+   "line": [
+    {
+     "t": "a lottery",
+     "style": "muted"
+    },
+    {
+     "t": "ticket.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Outreach isn't a lottery ticket. You don't send ten messages and wait for a win. It's a business process, and this lesson shows you how to run it like one.",
+   "note": "The mindset"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Why starts are slow",
+    "What a real sample is",
+    "Track every message",
+    "Change one thing",
+    "Keep following up"
+   ],
+   "vo": "Here's the order. Why the start is slow. How big a sample you need before you judge. Tracking every message. Changing one thing at a time. And following up.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Expect a",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "slow start.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "First, expect a slow start. Your first messages won't be your best. Your first calls will feel clumsy. That's not a sign it doesn't work. That's day one.",
+   "note": "Slow starts"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every message",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "teaches you something.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Every message you send teaches you something. Which openers get read. Which owners reply. What they say back. Early on, you're paying in time to learn that."
+  },
+  {
+   "k": "quote",
+   "who": "Picture a new bakery",
+   "text": "Nobody closes the shop after one quiet week.",
+   "vo": "Picture someone opening a bakery. A quiet first week doesn't make them lock the doors. They adjust and keep baking. Treat your outreach the same way.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Hobby",
+    "sub": "stops after a bad week"
+   },
+   "b": {
+    "label": "Business",
+    "sub": "measures, adjusts, keeps going"
+   },
+   "vo": "A hobby stops after a bad week. A business looks at the numbers, changes something, and keeps going. You're building a business."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Fifteen sent, no replies?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "That proves nothing.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here's the trap. Fifteen messages, no replies, and it feels like proof it's broken. It isn't proof of anything. Fifteen is far too few to tell.",
+   "note": "A real sample",
+   "prop": {
+    "p": "grid",
+    "n": 15,
+    "on": 0,
+    "icon": "send"
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "100s",
+   "label": [
+    {
+     "t": "of messages",
+     "style": "muted"
+    },
+    {
+     "t": "before you judge.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Before you judge your method, send a real sample. Several hundred messages, over weeks. That's a rough guide, not a magic number. Small samples swing wildly."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Small numbers",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "lie.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Small numbers lie. One lucky reply makes a bad message look great. One quiet week makes a good message look dead. A bigger sample evens that out."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No promised numbers.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Measure your own.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "You'll see people online promise a set number of sales per hundred messages. We won't. Your niche, your town and your message all change the numbers.",
+   "prop": {
+    "p": "slider",
+    "left": "Their numbers",
+    "right": "Your numbers",
+    "to": 0.9
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every message",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "gets a row.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That's why every message goes in your tracker from lesson nine. One row per business. The date, the channel, what you said, and what happened.",
+   "note": "Track everything",
+   "prop": {
+    "p": "tag",
+    "text": "Your tracker",
+    "sub": "lesson nine"
+   }
+  },
+  {
+   "k": "stat",
+   "title": "YOUR NUMBERS · EXAMPLE WEEK",
+   "rows": [
+    {
+     "label": "Sent",
+     "value": "42"
+    },
+    {
+     "label": "Replies",
+     "value": "5"
+    },
+    {
+     "label": "Calls booked",
+     "value": "1"
+    },
+    {
+     "label": "No reply yet",
+     "value": "37",
+     "bad": true
+    }
+   ],
+   "vo": "At the end of each week, count four things. Sent, replies, calls booked, and no reply yet. These are made up numbers. Yours are the only ones that matter."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Reply rate is",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "your first signal.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your first signal is the reply rate. Replies divided by sent. If almost nobody replies, look at the message and who you sent it to, before anything else."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Where it"
+    },
+    {
+     "t": "breaks",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "No replies: message or list",
+    "Replies, no calls: follow-up",
+    "Calls, no yes: the call"
+   ],
+   "vo": "Each stage points to a different fix. No replies means the message or the list. Replies but no calls means your follow up. Calls but no yeses means the call itself."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Change one thing",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "at a time.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Once you know where it breaks, change one thing. Just one. Then send another batch and measure again.",
+   "note": "One change at a time",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Change",
+     "Send",
+     "Measure"
+    ]
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Change five things",
+    "sub": "no idea what worked"
+   },
+   "b": {
+    "label": "Change one",
+    "sub": "you know what moved"
+   },
+   "vo": "Change the opener, the niche, the channel and the time all at once, and you'll never know what helped. Change one, and you know exactly what moved."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Test one"
+    },
+    {
+     "t": "per batch",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The first line",
+    "The question you ask",
+    "The niche or town",
+    "The channel"
+   ],
+   "vo": "Good things to test, one per batch. The first line. The question at the end. The niche or the town. The channel. Write down which one you changed, and when."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Log the change",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "with a date.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Add a note in your tracker on the day you change something. Opener B starts today. In two weeks, you can compare before and after with real rows."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Silence",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "isn't a no.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now follow ups. Silence isn't a no. Owners are on roofs, under sinks, with patients. Your message got buried. A short follow up gives them a second look.",
+   "note": "Keep following up"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "Quick follow-up on my note from Tuesday.",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "Sorry, missed this. Busy week. What did you find?"
+    }
+   ],
+   "vo": "Here's how it can look. A made up owner answers your second message, not your first. Sorry, missed this, busy week. What did you find?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Follow up,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "then stop.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "But follow ups have a limit. Two after your first message is plenty. Then stop and mark the row. The DMs and follow ups lesson has the timing and wording."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "follow up after a no.",
+   "post": [
+    {
+     "t": "A no ends it"
+    },
+    {
+     "t": "on every channel.",
+     "style": "hl"
+    }
+   ],
+   "vo": "And never follow up after a no. A no ends it, on every channel, like lesson eleven says. Mark them do not contact and move on."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Steady beats",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "big bursts.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "What makes this work is doing it every day. Seven or eight sends daily beats fifty on a Sunday night. That's what the daily block in lesson ten is for.",
+   "note": "The daily block",
+   "prop": {
+    "p": "bars",
+    "values": [
+     8,
+     8,
+     8,
+     8,
+     8
+    ],
+    "label": "Example sends per day"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your sample builds",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one block at a time.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your sample builds itself, one block at a time. Several hundred messages sounds like a lot. Spread across your blocks, it's just today's sends."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Review",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "once a week.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Once a week, sit down for fifteen minutes. Count your four numbers, find where it breaks, and pick the one thing you'll change next week."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Weekly"
+    },
+    {
+     "t": "review",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Count sent, replies, calls",
+    "Find the weakest stage",
+    "Pick one change",
+    "Note it in the tracker"
+   ],
+   "vo": "Here's the review. Count sent, replies and calls. Find the weakest stage. Pick one change. Note it in the tracker with today's date.",
+   "numbered": true
+  },
+  {
+   "k": "quote",
+   "who": "Remember",
+   "text": "Your numbers are yours. Nobody else's chart applies.",
+   "vo": "Remember, your numbers are yours. Someone else's chart came from a different niche, a different town, a different message. Your tracker is the only chart you need."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Judge the method,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not yourself.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And when a week goes badly, judge the method, not yourself. A message that doesn't work is just data. You change it and send the next batch."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Every message logged",
+    "Four numbers, every week",
+    "One change per batch",
+    "No follow-up after a no"
+   ],
+   "vo": "A quick check. Every message logged in the tracker. Four numbers counted each week. One change per batch, with a date. And no follow up after a no, anywhere.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Count sends, replies, calls daily",
+    "Book a 15-minute weekly review",
+    "Write down your first test"
+   ],
+   "vo": "Do this now. Make sure your daily tracker counts sends, replies and calls. Put a fifteen minute weekly review on your calendar. Then write down the first thing you'll test.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.1,
+  8.15,
+  8.22,
+  8.35,
+  8.24,
+  6.92,
+  7.64,
+  8.49,
+  7.89,
+  7.91,
+  7.43,
+  8.12,
+  8.15,
+  8.85,
+  5.39,
+  7.75,
+  8.2,
+  7.64,
+  8.15,
+  7.21,
+  8.3,
+  6.68,
+  7.88,
+  7.78,
+  7.25,
+  7.17,
+  8.76,
+  7.24,
+  8.41,
+  9.32
+ ]
+}

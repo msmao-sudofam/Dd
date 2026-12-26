@@ -1,0 +1,692 @@
+{
+ "id": "E21-cold-calling-the-first-ten-seconds",
+ "title": "Cold calling: the first ten seconds",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E21",
+ "keyword": "CALL",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "10 SECONDS",
+   "line": [
+    {
+     "t": "decide if",
+     "style": "muted"
+    },
+    {
+     "t": "they keep listening.",
+     "style": "serif"
+    }
+   ],
+   "vo": "A cold call is decided in the first ten seconds. Not by your pitch. By whether you sound like a real person with a real reason. This lesson is those ten seconds.",
+   "note": "The mindset"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Why you're really calling",
+    "When and who to call",
+    "The opener, line by line",
+    "Sounding like a person",
+    "Nerves and the one goal"
+   ],
+   "vo": "Here's the order. Why you're really calling. When to call, and who. The opener, line by line. Sounding like a person. Handling nerves. And the one goal of every cold call.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "You're not calling",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "to sell a website.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "First, the mindset. You're not calling to sell a website. Nobody buys a website from a stranger in two minutes. And you don't need them to.",
+   "prop": {
+    "p": "slider",
+    "left": "Sell a site",
+    "right": "Ask a question",
+    "to": 0.85
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "You're not selling",
+   "struck": "a website on the phone.",
+   "post": [
+    {
+     "t": "You're asking"
+    },
+    {
+     "t": "one useful question.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You're calling to ask one useful question about something you already found. That's a much smaller ask, and it's one a busy owner can actually say yes to."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Their first thought:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "who is this, and why?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Picture the owner picking up. Hands full, half listening. Their first thought is, who is this, and what do they want? Your opener answers both, fast.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Lesson eleven's rules",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "come first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Before any dial, lesson eleven's phone rules. You dial by hand. Their public business number. Business hours, their time. No autodialers, no recorded or AI voices, no cold texts."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Rules differ",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "by state and country.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Rules differ by state and country. This is general information, not legal advice. Check your own rules, and check Do Not Call when a number might be a personal cell."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Inside your block,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "nine to five, their time.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When to call. Inside the new sends part of your daily block from lesson ten. Between nine and five, in the business's own time zone. Never early morning, never evening.",
+   "note": "When and who to call",
+   "prop": {
+    "p": "tag",
+    "text": "9 to 5",
+    "sub": "their time zone"
+   }
+  },
+  {
+   "k": "stat",
+   "title": "AVOID THEIR RUSH · STARTING GUESS",
+   "rows": [
+    {
+     "label": "Trades",
+     "value": "mid-morning, crews out"
+    },
+    {
+     "label": "Restaurants",
+     "value": "2 to 4 pm"
+    },
+    {
+     "label": "Dental",
+     "value": "after lunch"
+    },
+    {
+     "label": "Salons",
+     "value": "weekday mornings"
+    }
+   ],
+   "vo": "Then avoid their rush. A plumber's first hour is dispatch. A restaurant at noon is chaos. Mid morning and mid afternoon are a starting guess. Your own log will tell you better."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Call rows",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you've already checked.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Who to call. Not a random list. Rows from your lesson nine tracker, with phone in the channel column, where you've already found and written down a real problem."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "A row is"
+    },
+    {
+     "t": "ready to call",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "A public business number",
+    "The problem in one line",
+    "Owner's name, if known",
+    "No do not contact mark"
+   ],
+   "vo": "A row is ready when it has four things. A public business number. The problem, in one line. The owner's name, if you can find it. And no do not contact mark."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Find, check, log,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "then dial.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Those rows come from your lead finding hour. Find the business, check the site on your phone, log the row, then call. Never dial a business you haven't looked at.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Find",
+     "Check",
+     "Log",
+     "Call"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Three jobs in",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "ten seconds.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the opener. It has three jobs. Say who you are. Say why you're calling. And ask permission to keep going. All three, in about ten seconds.",
+   "note": "The opener"
+  },
+  {
+   "k": "quote",
+   "who": "The opener",
+   "text": "Hi, is this the owner? This is Sam. I build websites for plumbers around Fontana.",
+   "vo": "Here it is, for our made up plumber. Hi, is this the owner? This is Sam. I build websites for plumbers around Fontana.",
+   "prop": {
+    "p": "people",
+    "a": "Sam",
+    "b": "Owner"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Then the reason",
+   "text": "I searched plumber near Fontana and noticed something on your listing. Is now a bad time?",
+   "vo": "Then the reason and the permission. I searched plumber near Fontana and noticed something on your listing. Is now a bad time? That's lesson eleven's opener, with your name added."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your name and trade",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "go first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why your name first? Because who is this is their first thought. Name and what you do, in one breath, and they relax. Hiding it makes you sound like a robocall."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "\"Is now a bad time?\"",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is easy to answer.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Is now a bad time sounds backwards. It isn't. It's polite, and it's easy to answer. If they're free, they'll usually say, no, go ahead."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Owner",
+     "text": "Kind of. I'm on a job."
+    },
+    {
+     "who": "You",
+     "text": "No problem. Later today after four, or tomorrow morning?",
+     "right": true
+    },
+    {
+     "who": "Owner",
+     "text": "Tomorrow, around ten."
+    }
+   ],
+   "vo": "If it is a bad time, don't squeeze it in. Ask when's better, and offer two choices. Then log the callback. A busy owner who gives you a time isn't a no."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Learn it, then say it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "like you'd talk.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now, sounding like a person. A script read word for word sounds like a script. Learn it, then say it the way you'd talk to an owner at their truck.",
+   "note": "Sound like a person"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Sound like"
+    },
+    {
+     "t": "a person",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Slow down",
+    "Stand up",
+    "Use their name once",
+    "Pause after the question"
+   ],
+   "vo": "A few habits help. Slow down, because nerves make you rush. Stand up while you call. Use their name once, not five times. And after a question, stop talking and wait."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Robot",
+    "sub": "\"How are you doing today?\""
+   },
+   "b": {
+    "label": "Person",
+    "sub": "\"I'll be quick.\""
+   },
+   "vo": "Skip the fake warm up. How are you doing today tells them it's a sales call before you've said why. I'll be quick respects their time instead."
+  },
+  {
+   "k": "strike",
+   "pre": "No",
+   "struck": "\"just following up on our chat.\"",
+   "post": [
+    {
+     "t": "Say who you are."
+    },
+    {
+     "t": "Say why.",
+     "style": "hl"
+    }
+   ],
+   "vo": "No tricks either. Never say you're following up when you've never spoken. Never hide or fake your number. One lie in the first ten seconds, and the call is over."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Nervous?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "That's normal.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now nerves. The first few cold calls feel awful for most people. Your voice shakes, you forget the line. That fades with reps, not with more reading.",
+   "note": "Nerves and the goal",
+   "prop": {
+    "p": "person",
+    "label": "You",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Before"
+    },
+    {
+     "t": "you dial",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Opener on a card",
+    "The row's problem in view",
+    "Say it out loud 3 times"
+   ],
+   "vo": "Before you dial, set up. The opener on a card in front of you. The row's problem in view. Then say the opener out loud three times, like lesson fifteen's practice."
+  },
+  {
+   "k": "bignum",
+   "value": "5",
+   "label": [
+    {
+     "t": "calls before",
+     "style": "muted"
+    },
+    {
+     "t": "you judge yourself.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Give yourself five calls before you judge how you sound. The first one is usually the worst. By the fifth, the words start coming out on their own.",
+   "prop": {
+    "p": "grid",
+    "n": 5,
+    "on": 5,
+    "icon": "person"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A hang-up isn't",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "about you.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And when someone hangs up, it isn't about you. They don't know you. They hung up on a stranger's interruption. Log it, take a breath, dial the next row."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One goal per call:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a next step.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Last, the one goal. A cold call doesn't close a sale. It wins one of two things. A short follow up conversation, or permission to send the demo.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "15-min call",
+     "Send the demo"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Two good"
+    },
+    {
+     "t": "outcomes",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "A 15-minute call, set time",
+    "A yes to the demo"
+   ],
+   "vo": "Either one is a win. A fifteen minute call at a set time. Or a yes to, can I send you the demo? The next lesson has the full script."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Got it?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Thank them and stop.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Once you have it, stop. Don't start pitching tiers or prices. Confirm the next step, thank them, and get off the phone. A short call makes the next one easier.",
+   "prop": {
+    "p": "tag",
+    "text": "Next step set",
+    "sub": "then thank them"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Name, trade and reason",
+    "Asks permission",
+    "Their business hours",
+    "Every row checked first",
+    "One goal per call"
+   ],
+   "vo": "Check it yourself. Your opener says your name, your trade and why you're calling. It asks permission. You call in their business hours. Every row is checked first. One goal per call.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Write your opener on a card",
+    "Pick ten checked phone rows",
+    "Make five calls tomorrow"
+   ],
+   "vo": "Do this now. Write your opener on a card, with your name, trade and town. Pick ten checked phone rows in your tracker. Then make your first five calls in tomorrow's block.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.47,
+  9.09,
+  7.34,
+  8.07,
+  8.09,
+  9.69,
+  8.83,
+  8.9,
+  9.39,
+  8.84,
+  8.15,
+  8.47,
+  7.5,
+  6.39,
+  9.61,
+  8.4,
+  6.84,
+  8.02,
+  7.66,
+  8.78,
+  7.53,
+  8.5,
+  7.99,
+  8.85,
+  7.53,
+  7.92,
+  7.48,
+  6.95,
+  8.29,
+  9.93,
+  9.13
+ ]
+}

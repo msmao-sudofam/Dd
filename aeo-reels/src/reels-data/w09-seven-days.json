@@ -1,0 +1,165 @@
+{
+ "id": "w09-seven-days",
+ "title": "First client in 7 days?",
+ "tag": "FIRST CLIENT",
+ "keyword": "CLIENT",
+ "caption": "Possible, not guaranteed. It takes one specific job each day and no skipping ahead: pick, list, check, send, follow up, book.\n\nComment CLIENT and I'll send the full 7-day roadmap with every message.",
+ "beats": [
+  {
+   "k": "bignum",
+   "value": "7 days",
+   "label": [
+    {
+     "t": "to your first",
+     "style": "muted"
+    },
+    {
+     "t": "web design client?",
+     "style": "serif"
+    }
+   ],
+   "vo": "Can you land your first web design client in seven days? It's possible. Not guaranteed. Here's the week I'd run.",
+   "note": "The seven day plan",
+   "prop": {
+    "p": "tag",
+    "text": "7 days",
+    "sub": "first client"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Not by waiting.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "One job",
+       "style": "hl"
+      },
+      {
+       "t": "a day.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Not by posting and waiting. By doing one specific thing each day, and not skipping ahead.",
+   "prop": {
+    "p": "grid",
+    "n": 7,
+    "on": 1,
+    "icon": "send"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Days"
+    },
+    {
+     "t": "1 to 3",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Day 1: pick one niche",
+    "Day 2: list 50 businesses",
+    "Day 3: check sites on phone"
+   ],
+   "vo": "Day one, pick one niche. Day two, list fifty local businesses in it. Day three, open every site on your phone and note what's broken.",
+   "note": "Days one to three"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Days"
+    },
+    {
+     "t": "4 to 7",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Day 4: send 25 DMs",
+    "Day 5: send 25 more",
+    "Day 6: follow up once",
+    "Day 7: book the calls"
+   ],
+   "vo": "Day four, send twenty five messages. Day five, twenty five more. Day six, follow up once with anyone who didn't answer. Day seven, book the calls."
+  },
+  {
+   "k": "dm",
+   "app": "Instagram DM",
+   "from": "Northside Dental",
+   "lines": [
+    "Hi! Your booking form won't send on iPhone.",
+    "I tried twice tonight.",
+    "Want me to show you what I'm seeing?"
+   ],
+   "vo": "Every message looks like this. Your booking form won't send on iPhone, I tried twice. Want me to show you what I'm seeing?"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“How much would it cost to fix?”"
+    },
+    {
+     "who": "You",
+     "text": "“Depends. Got 15 minutes tomorrow?”",
+     "right": true
+    }
+   ],
+   "vo": "When someone asks what it costs, don't quote in the DM. Ask for fifteen minutes. Prices in a DM get compared. Prices on a call get explained."
+  },
+  {
+   "k": "strike",
+   "pre": "Week one isn't about",
+   "struck": "a perfect site.",
+   "post": [
+    {
+     "t": "It's about"
+    },
+    {
+     "t": "one yes.",
+     "style": "hl"
+    }
+   ],
+   "vo": "The goal of week one isn't a perfect site. It's one yes. You can build the site after they say it.",
+   "note": "The goal of week one",
+   "prop": {
+    "p": "person",
+    "label": "One yes",
+    "mark": "✓"
+   }
+  },
+  {
+   "k": "cta",
+   "pre": "Want the full",
+   "big": "7-day roadmap?",
+   "sub": "every day, every message",
+   "keyword": "CLIENT",
+   "vo": "Want the full seven day roadmap, with every message? Comment client and I'll send it."
+  }
+ ],
+ "dur": [
+  7.78,
+  5.34,
+  8.75,
+  10.11,
+  6.9,
+  10.47,
+  5.7,
+  4.26
+ ]
+}

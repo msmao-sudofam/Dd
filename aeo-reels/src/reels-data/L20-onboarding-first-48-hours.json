@@ -1,0 +1,694 @@
+{
+ "id": "L20-onboarding-first-48-hours",
+ "title": "Onboarding: the first 48 hours after the deposit",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 6",
+ "counter": "L20",
+ "phone": {
+  "name": "Hollis Creek Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "48",
+   "line": [
+    {
+     "t": "hours",
+     "style": "muted"
+    },
+    {
+     "t": "after the deposit.",
+     "style": "serif"
+    }
+   ],
+   "vo": "The deposit just landed. The owner has paid you and has nothing to show for it yet. What you do in the next forty eight hours decides how the whole job feels.",
+   "note": "The first 48 hours"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The welcome email",
+    "The content checklist",
+    "The kickoff call",
+    "The recap email",
+    "Three reminders"
+   ],
+   "vo": "Here's the order. The welcome email. The content checklist. The kickoff call. The recap you send after it. And three reminders for when things go quiet.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They paid.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Now they're waiting.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Think about their side. They sent money to someone they met a week or two ago. If they hear nothing for three days, they start to worry.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Within the hour:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the welcome email.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "So send the welcome email within the hour. It's Template six A in your week six worksheets. Fill it in once, and you only change the name each time.",
+   "note": "The welcome email",
+   "prop": {
+    "p": "tag",
+    "text": "6A",
+    "sub": "welcome email"
+   }
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Hollis Creek Plumbing",
+   "lines": [
+    "Subject: Welcome! Here's what happens next",
+    "1. Today: fill in this content checklist.",
+    "2. This week: a 30-minute kickoff call.",
+    "3. Then: your first draft date."
+   ],
+   "vo": "It says what happens next, in three steps. Today, fill in this content checklist. This week, a thirty minute kickoff call. And once everything's in, how many days until the first draft."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Two links,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "both working.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Put the real links in. One to the checklist, one to pick a time for the call. If they have to write back and ask for a link, you've lost a day.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Checklist",
+     "Kickoff call"
+    ]
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Say this early",
+   "text": "You'll get two short invites from me. Please accept them. I'll never ask for your passwords.",
+   "vo": "Then warn them about the invites. You'll get two short invites from me. Please accept them. I'll never ask for your passwords. That line heads off a lot of confusion."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Signed →",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Onboarding.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then update your tracker. The status moves from signed to onboarding, and the next step date is the day their content is due."
+  },
+  {
+   "k": "strike",
+   "pre": "Never ask",
+   "struck": "\"send me your stuff.\"",
+   "post": [
+    {
+     "t": "Send"
+    },
+    {
+     "t": "a checklist.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Now the content. Never just ask them to send you their stuff. They don't know what stuff means, and they're busy.",
+   "note": "The content checklist"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Vague ask",
+    "sub": "400 blurry photos in a folder"
+   },
+   "b": {
+    "label": "A checklist",
+    "sub": "the 15 you can use"
+   },
+   "vo": "A vague ask can get you four hundred blurry photos in a folder. A checklist gets you the fifteen you can use. People can finish a list."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One list. One folder.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "One due date.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "It's Template six B. Make it a simple form or a shared document. Put a due date at the top, and one link where they upload everything.",
+   "prop": {
+    "p": "tag",
+    "text": "6B",
+    "sub": "content checklist"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The"
+    },
+    {
+     "t": "basics",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Logo, best file they have",
+    "Business name as on Google",
+    "Phone for the call button",
+    "Email that gets the leads",
+    "Address or service area",
+    "Hours, including after-hours"
+   ],
+   "vo": "The basics come first. Logo. Business name exactly as it is on Google. The phone number for the call button. The email that gets leads. Address or service area. And hours."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No logo file?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "A photo of the sign works.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "No logo file? A phone photo of the sign or the truck is fine to start. Don't let one missing file hold up everything else."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Services"
+    },
+    {
+     "t": "and proof",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Top services, most wanted first",
+    "Services they don't want calls for",
+    "10 to 20 real photos",
+    "Licence numbers to show",
+    "OK to show their Google reviews?"
+   ],
+   "vo": "Then services and proof. Their top services, most wanted first. Jobs they don't want calls for. Ten to twenty real photos. Licence numbers. And if you may show their reviews."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Ask what",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "they don't want.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That second one is easy to forget. If they hate doing gutter repairs, you don't want a gutter page. Ask what they'd rather never get a call about."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Keep one block:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "your niche.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, make it fit your niche. The template has a block for trades, dental, law and salons. Keep yours, and delete the rest.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Trades",
+     "Dental",
+     "Law",
+     "Salon"
+    ]
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "A plumber",
+    "sub": "service towns, emergency fee"
+   },
+   "b": {
+    "label": "A dentist",
+    "sub": "insurance, new-patient forms"
+   },
+   "vo": "A plumber gets asked for service towns and the emergency fee. A dentist gets asked for insurance accepted and new patient forms. It shows you know their business."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "At least three",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "niche-only items.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your week six self check asks for at least three items that only make sense in your niche. If a baker could fill it in, it's still too general."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Thirty minutes,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "this week.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the kickoff call. Thirty minutes, booked for this week. The agenda is Template six C. Put your own times on it.",
+   "note": "The kickoff call",
+   "prop": {
+    "p": "tag",
+    "text": "6C",
+    "sub": "kickoff agenda"
+   }
+  },
+  {
+   "k": "stat",
+   "title": "KICKOFF · 30 MINUTES",
+   "rows": [
+    {
+     "label": "Confirm the goal",
+     "value": "0 to 3"
+    },
+    {
+     "label": "Walk the checklist",
+     "value": "3 to 10"
+    },
+    {
+     "label": "Accept invites",
+     "value": "10 to 15"
+    },
+    {
+     "label": "Look at the demo",
+     "value": "15 to 22"
+    },
+    {
+     "label": "Dates + feedback",
+     "value": "22 to 26"
+    },
+    {
+     "label": "Who does what",
+     "value": "26 to 30"
+    }
+   ],
+   "vo": "Here's the half hour. Confirm the goal. Walk through the checklist. Accept the invites. Look at the demo again. Agree dates and how feedback works. Then who does what, by when."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Open with",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "their own words.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Start with their goal, in the words from the proposal. You wanted to stop losing the Saturday calls. Is that still the main thing? Now they know you listened."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Fill the gaps",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "while you talk.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then open the checklist together and see what's missing. A lot of it can be filled in while you talk. Hours, towns, services. Type it in for them."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Accept the invites",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "on the call.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Do the access invites live too. They click accept while you're on the line, so nothing sits in an inbox for a week. Lesson twenty one covers those."
+  },
+  {
+   "k": "quote",
+   "who": "Show the demo, then ask",
+   "text": "What would you change first?",
+   "vo": "Then show the demo again and ask one question. What would you change first? You learn what they care about, and you hear it before you build, not after."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One round,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one message.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Explain how feedback works. One round is one list, in one message, like the agreement says. Then book the draft review call before you hang up."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Within an hour:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the recap.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Within an hour of the call, send a short recap. What's still missing, who's sending it, and by when. Three lines is enough.",
+   "note": "The recap"
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Hollis Creek Plumbing",
+   "lines": [
+    "Still missing: 10 job photos, licence number.",
+    "You: send both by Friday.",
+    "Me: first draft 7 business days after that."
+   ],
+   "vo": "Like this. Still missing, ten job photos and the licence number. You send both by Friday. I send a first draft seven business days after that. Use your own dates."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They will",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "get busy.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the honest part. Some owners will go quiet. They're on a roof, or with a patient. So your reminders are written before you need them.",
+   "note": "Three reminders"
+  },
+  {
+   "k": "stat",
+   "title": "REMINDERS · TEMPLATE",
+   "rows": [
+    {
+     "label": "Day 3",
+     "value": "quick nudge"
+    },
+    {
+     "label": "Day 7",
+     "value": "offer a call"
+    },
+    {
+     "label": "Day 14",
+     "value": "pause note"
+    }
+   ],
+   "vo": "Day three, a quick nudge that names the big missing items. Day seven, offer to do it together on a fifteen minute call. Day fourteen, the pause note."
+  },
+  {
+   "k": "quote",
+   "who": "Day 14",
+   "text": "No rush on your side, but I'll pause the project until the checklist is in.",
+   "vo": "Day fourteen says, no rush on your side, but I'll pause the project until the checklist is in, so your launch date stays honest. It's polite, and it's clear."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Week six self-check,"
+    },
+    {
+     "t": "onboarding",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Welcome email sent to yourself",
+    "The checklist link works",
+    "3+ items only your niche needs",
+    "Kickoff agenda has your own times"
+   ],
+   "vo": "From your week six self check. The welcome email sent to your own inbox. The checklist link works. Three or more niche items. And your own times on the agenda.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Copy 6A, 6B and 6C",
+    "Put your name and niche in",
+    "Send the welcome email to yourself",
+    "Click every link in it"
+   ],
+   "vo": "Do this now. Copy six A, six B and six C. Put your name and your niche in. Send the welcome email to your own inbox. Then click every link in it.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.48,
+  8.22,
+  7.14,
+  7.91,
+  9.68,
+  7.34,
+  8.78,
+  6.54,
+  5.81,
+  7.22,
+  7.16,
+  9.39,
+  6.48,
+  9.33,
+  7.58,
+  6.5,
+  8.78,
+  7.49,
+  6.01,
+  9.62,
+  8.53,
+  7.55,
+  7.89,
+  7.89,
+  7.52,
+  6.4,
+  8.57,
+  7.21,
+  8.08,
+  8.31,
+  8.74,
+  7.57
+ ]
+}

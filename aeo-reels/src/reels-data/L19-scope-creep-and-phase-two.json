@@ -1,0 +1,662 @@
+{
+ "id": "L19-scope-creep-and-phase-two",
+ "title": "Scope creep: change orders and \"that's phase two\"",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 5",
+ "counter": "L19",
+ "phone": {
+  "name": "Hollis Creek Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "+7",
+   "line": [
+    {
+     "t": "pages,",
+     "style": "muted"
+    },
+    {
+     "t": "\"while you're at it.\"",
+     "style": "serif"
+    }
+   ],
+   "vo": "You're halfway through the build, and the owner asks for seven more pages. This lesson shows you how to say yes without working for free.",
+   "note": "Extra requests"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Why extra requests are good",
+    "Three sizes of request",
+    "The words to use",
+    "The change order",
+    "\"I thought that was included\"",
+    "Your phase two list"
+   ],
+   "vo": "Here's the order. Why extra requests are good. Three sizes. The words to use. The change order. What to say when they thought it was included. And your phase two list.",
+   "numbered": true
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "Can we also add online booking and a page for each of our 12 services?"
+    }
+   ],
+   "vo": "Here's Copper Fern Dental, a made up practice. Can we also add online booking, and a page for each of our twelve services?"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "It feels like",
+    "sub": "a problem"
+   },
+   "b": {
+    "label": "Look again",
+    "sub": "they want more of your work"
+   },
+   "vo": "It feels like a problem. But look at what they said. They like what you're building, and they want more of it. You just need the words."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Yes to all? No to all?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Both go wrong.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "There are two ways to get this wrong. Say yes to everything, and you lose your evenings. Say no to everything, and you're hard to work with."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "First,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "size it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "So sort the request by size first. There are only three sizes, and each one has its own answer.",
+   "note": "Three sizes",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Small",
+     "Medium",
+     "Large"
+    ]
+   }
+  },
+  {
+   "k": "stat",
+   "title": "THREE SIZES",
+   "rows": [
+    {
+     "label": "Small",
+     "value": "just do it"
+    },
+    {
+     "label": "Medium",
+     "value": "change order"
+    },
+    {
+     "label": "Large",
+     "value": "new proposal"
+    }
+   ],
+   "vo": "Small, you just do it. Medium gets a change order. Large gets a new proposal, after you launch what you already agreed."
+  },
+  {
+   "k": "bignum",
+   "value": "15",
+   "label": [
+    {
+     "t": "minutes or less",
+     "style": "muted"
+    },
+    {
+     "t": "is small.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Small means under fifteen minutes. A new phone number. A swapped photo. A typo. Writing a quote would take longer than doing it."
+  },
+  {
+   "k": "quote",
+   "who": "Small",
+   "text": "Done. That one's on me.",
+   "vo": "So do it, and say so. Done. That one's on me. Saying it matters, because then they know it was extra. Otherwise it quietly becomes normal."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Ten small ones",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "make a medium one.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If the small ones start arriving every day, add them up. Ten small requests in a week is really one medium request.",
+   "prop": {
+    "p": "grid",
+    "n": 10,
+    "on": 10,
+    "icon": "mail"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Medium:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a clear extra piece.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Medium is a clear extra piece that fits this project. A few more service pages. A second form. It takes real time, but it won't derail the build."
+  },
+  {
+   "k": "quote",
+   "who": "Medium",
+   "text": "Love that idea. It's outside what we agreed, so I'll send a short quote for it today.",
+   "vo": "Here's the line. Love that idea. It's outside what we agreed, so I'll send a short quote for it today. Then add, it won't slow down what we're already building.",
+   "note": "The words"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Glad. Fact.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Next step.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Look at the order. You're glad they asked. Then the plain fact. Then what happens next, and when. There's no apology in it, and no lecture."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Large:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "it changes the job.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Large is something that changes the whole job. Booking tied to their office system. An online store. A second location. Don't squeeze that into a build that's half done."
+  },
+  {
+   "k": "quote",
+   "who": "Large",
+   "text": "That's a bigger piece. Let's launch what we planned first, then I'll put together a phase two plan.",
+   "vo": "For large, say this. That's a bigger piece. Let's launch what we planned first, then I'll put together a phase two plan with that in it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They keep the idea.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "You keep the date.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Phase two is a good phrase. The owner hears that their idea is coming, with a plan attached. They keep the idea, and you keep your launch date.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Launch",
+     "Phase two"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One page:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the change order.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the change order. It's Template five H in your week five worksheets. One page. Five things on it.",
+   "note": "The change order",
+   "prop": {
+    "p": "tag",
+    "text": "5H",
+    "sub": "change order"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "A change order"
+    },
+    {
+     "t": "says",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "What's being added",
+    "The price",
+    "The extra time",
+    "When it gets paid",
+    "Who said OK, and when"
+   ],
+   "vo": "What's being added. What it costs. How much time it adds. When it gets paid. And a line for the owner to approve it, with a date.",
+   "numbered": true
+  },
+  {
+   "k": "stat",
+   "title": "COPPER FERN · EXAMPLE",
+   "rows": [
+    {
+     "label": "Added",
+     "value": "7 service pages"
+    },
+    {
+     "label": "Price",
+     "value": "7 × your rate"
+    },
+    {
+     "label": "Time added",
+     "value": "5 work days"
+    },
+    {
+     "label": "Paid",
+     "value": "at launch"
+    }
+   ],
+   "vo": "Here's the dentist's. Seven extra service pages, at your own page rate. Five extra business days. Paid with the launch payment. All made up, to show you the shape."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "12 asked. 5 already in.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "7 to quote.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why seven, when they asked for twelve? In this example, five were already in the agreement. Check section one first, every time, so you only quote what's really new."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One message,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "two answers.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And the online booking? In this story it goes to phase two. One message from an owner can hold a medium and a large. Answer each part on its own."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Know your rate",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "before they ask.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Set your page rate before anyone asks. Work out how long one extra page takes you, and price that time. Then you're not guessing with an owner on the phone."
+  },
+  {
+   "k": "strike",
+   "pre": "Never start",
+   "struck": "on a thumbs up.",
+   "post": [
+    {
+     "t": "Signed first,"
+    },
+    {
+     "t": "then work.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Don't start because someone said sure on the phone. Your agreement says extra work starts after they sign. Two minutes now can save an argument at the end."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They thought",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "it was included.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the harder one. The owner is a bit annoyed. They thought it was part of the deal.",
+   "note": "The harder one",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "I thought that was included."
+    },
+    {
+     "who": "You",
+     "text": "Let me check the agreement with you. Section 1 lists the pages. Happy to add this as a change order.",
+     "right": true
+    }
+   ],
+   "vo": "I thought that was included. Let me check the agreement with you. Section one lists the pages. Happy to add this as a change order."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Unclear agreement?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "That one's on you.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "You check it together, on the same page. If the agreement turns out to be unclear, own that. Do it this time, then fix your template."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "New column:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "phase two ideas.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Last piece. Add a column to your tracker called phase two ideas. Every time an owner says, it would be nice if, write it down there.",
+   "note": "Your phase two list"
+  },
+  {
+   "k": "stat",
+   "title": "PHASE TWO IDEAS · FICTIONAL",
+   "rows": [
+    {
+     "label": "Copper Fern",
+     "value": "online booking"
+    },
+    {
+     "label": "Hollis Creek",
+     "value": "financing page"
+    },
+    {
+     "label": "Bell & Daughter",
+     "value": "photo gallery"
+    }
+   ],
+   "vo": "It might look like this. Online booking for the dentist. A financing page for the plumber. A photo gallery for the roofer. All made up."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Their idea,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "your next conversation.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "After launch, that list gives you something real to talk about. You're not inventing a reason to call. You're bringing back an idea they already had."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Week five self-check,"
+    },
+    {
+     "t": "changes",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "One change order filled in",
+    "The request is realistic",
+    "It has a price and added days",
+    "It has a line for the owner's OK"
+   ],
+   "vo": "Your week five self check asks for one change order. A realistic request. A price and the added days. And a line for the owner to say okay.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Pick a likely extra request",
+    "Fill one change order for it",
+    "Keep it with your week 6 kit"
+   ],
+   "vo": "Do this now. Think of an extra request an owner in your niche would really make. Fill in one change order for it. Then keep it with your week six kit.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  7.15,
+  9.08,
+  6.66,
+  6.94,
+  7.32,
+  5.18,
+  6.51,
+  6.92,
+  7.45,
+  6.11,
+  7.56,
+  8.58,
+  7.07,
+  9.05,
+  7.12,
+  7.59,
+  5.22,
+  6.62,
+  8.63,
+  8.87,
+  7.76,
+  8.39,
+  8.3,
+  4.36,
+  6.88,
+  7.03,
+  6.98,
+  7.04,
+  7.79,
+  7.41,
+  7.97
+ ]
+}
