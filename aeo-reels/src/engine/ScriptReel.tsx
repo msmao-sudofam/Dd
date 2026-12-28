@@ -231,7 +231,7 @@ const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = 
           <Words delay={f0 + 3} size={58} parts={[{ t: b.pre, style: "muted" }]} />
           <Words delay={f0 + 12} size={92} parts={[{ t: b.big }]} lh={1} />
           <Words delay={f0 + 22} size={44} parts={[{ t: b.sub, style: "serif" }]} />
-          <div style={{ width: 880, display: "flex", flexDirection: "column", alignItems: "flex-end", gap: 20, transform: `translateY(${(1 - cs) * 60}px)`, opacity: cs, filter: `blur(${(1 - cs) * 8}px)` }}>
+          <div style={{ width: 880, display: "flex", flexDirection: "column", alignItems: "flex-end", gap: 20, transform: `translateY(${(1 - cs) * 60}px)`, opacity: cs, filter: `blur(${Math.max(0, 1 - cs) * 8}px)` }}>
             <div style={{ width: "100%", boxSizing: "border-box", background: C.card, borderRadius: 999, boxShadow: shadow, padding: "28px 44px", display: "flex", alignItems: "center", gap: 18 }}>
               <div style={{ fontFamily: sans, fontSize: 40, color: C.muted }}>{b.bio ? "link in bio:" : "comment"}</div>
               <Typed text={`**${typed}**`} start={f0 + 40} size={44} cps={6} />

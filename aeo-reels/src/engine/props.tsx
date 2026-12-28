@@ -23,7 +23,7 @@ const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 /** Enters from below out of a blur. */
 const Enter: React.FC<{ d: number; children: React.ReactNode; rot?: number; style?: React.CSSProperties }> = ({ d, children, rot = 0, style }) => {
   const s = useSpring(d, 16);
-  return <div style={{ opacity: s, transform: `translateY(${(1 - s) * 90}px) rotate(${(1 - s) * rot}deg)`, filter: `blur(${(1 - s) * 10}px)`, ...style }}>{children}</div>;
+  return <div style={{ opacity: s, transform: `translateY(${(1 - s) * 90}px) rotate(${(1 - s) * rot}deg)`, filter: `blur(${Math.max(0, 1 - s) * 10}px)`, ...style }}>{children}</div>;
 };
 
 const PersonIcon: React.FC<{ size: number; color: string }> = ({ size, color }) => (
@@ -48,7 +48,7 @@ export const Site: React.FC<{ site: SiteData; d: number; focus?: number; label?:
   return (
     <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 26 }}>
       {label && (
-        <div style={{ opacity: lo, transform: `translateY(${(1 - lo) * -20}px)`, filter: `blur(${(1 - lo) * 6}px)` }}>
+        <div style={{ opacity: lo, transform: `translateY(${(1 - lo) * -20}px)`, filter: `blur(${Math.max(0, 1 - lo) * 6}px)` }}>
           <Card style={{ width: 760, padding: "24px 32px", display: "flex", gap: 20, alignItems: "center" }}>
             <div style={{ width: 58, height: 58, flex: "none", borderRadius: 58, background: C.ink, color: C.citrus, display: "grid", placeItems: "center", fontFamily: mono, fontWeight: 700, fontSize: 26 }}>{label.n}</div>
             <div>

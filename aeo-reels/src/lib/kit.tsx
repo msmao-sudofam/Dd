@@ -35,7 +35,7 @@ export const Chrome: React.FC<{ dur: number; dark?: boolean; tag?: string; count
       <div style={{ position: "absolute", top: 120, left: 72, fontFamily: sans, fontWeight: 800, fontSize: 28, letterSpacing: 2, color: C.ink, background: C.citrus, padding: "9px 18px", borderRadius: 10 }}>{tag ?? SERIES}</div>
       {counter && <div style={{ position: "absolute", top: 128, right: 72, fontFamily: mono, fontSize: 28, color: soft }}>{counter.replace("/", " / ")}</div>}
       <div style={{ position: "absolute", bottom: 150, left: 72, right: 72 }}>
-        {note && <div style={{ fontFamily: sans, fontWeight: 600, fontSize: 28, color: dark ? "#fff" : C.inkSoft, marginBottom: 14 }}>{note} <span style={{ color: soft, fontWeight: 400 }}>—</span></div>}
+        {note && <div style={{ fontFamily: sans, fontWeight: 600, fontSize: 28, color: dark ? "#fff" : C.inkSoft, marginBottom: 14 }}>{note}</div>}
         <div style={{ height: 3, background: dark ? "#ffffff1f" : "#10131c14" }}>
           <div style={{ width: `${p * 100}%`, height: "100%", background: C.cobalt }} />
         </div>
@@ -66,7 +66,7 @@ export const Words: React.FC<{ parts: Part[]; delay: number; size: number; stagg
           const serifish = st === "serif";
           const base: React.CSSProperties = {
             display: "inline-block", marginRight: "0.24em", position: "relative",
-            transform: `translateY(${(1 - s) * 22}px)`, opacity: s, filter: `blur(${(1 - s) * 12}px)`,
+            transform: `translateY(${(1 - s) * 22}px)`, opacity: s, filter: `blur(${Math.max(0, 1 - s) * 12}px)`,
             fontFamily: serifish ? serif : sans,
             fontStyle: serifish ? "italic" : "normal",
             fontWeight: serifish ? 400 : st === "muted" ? 400 : 800,
