@@ -1,0 +1,170 @@
+{
+ "id": "link-w09-seven-days",
+ "title": "Day 1: pick one niche",
+ "tag": "FIRST CLIENT",
+ "keyword": "CLIENT",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "DAY 1",
+   "line": [
+    {
+     "t": "Pick one niche."
+    },
+    {
+     "t": "Nothing else.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Day one. Pick one niche. Nothing else. Here's the rest of the week, one job a day.",
+   "note": "The seven day plan",
+   "prop": {
+    "p": "grid",
+    "n": 7,
+    "on": 1,
+    "icon": "send"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Not by waiting.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "One job",
+       "style": "hl"
+      },
+      {
+       "t": "a day.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "No posting and waiting. One specific job each day, and no skipping ahead.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Pick",
+     "List",
+     "Send",
+     "Call"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Days"
+    },
+    {
+     "t": "2 and 3",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Day 2: list 50 businesses",
+    "Day 3: check sites on phone"
+   ],
+   "vo": "Day two, list fifty local businesses in it. Day three, open every site on your phone and note what's broken.",
+   "note": "Days two and three"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Days"
+    },
+    {
+     "t": "4 to 7",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Day 4: send 25 DMs",
+    "Day 5: send 25 more",
+    "Day 6: follow up once",
+    "Day 7: book the calls"
+   ],
+   "vo": "Day four, send twenty five messages. Day five, twenty five more. Day six, follow up once with anyone who didn't answer. Day seven, book the calls.",
+   "note": "Days four to seven"
+  },
+  {
+   "k": "dm",
+   "app": "Instagram DM",
+   "from": "a local dentist",
+   "lines": [
+    "Hi! Your booking form won't send on iPhone.",
+    "I tried twice tonight.",
+    "Want me to show you what I'm seeing?"
+   ],
+   "vo": "Every message looks like this. Your booking form won't send on iPhone, I tried twice. Want me to show you what I'm seeing?",
+   "note": "What to send"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“How much would it cost to fix?”"
+    },
+    {
+     "who": "You",
+     "text": "“Depends. Got 15 minutes tomorrow?”",
+     "right": true
+    }
+   ],
+   "vo": "When someone asks what it costs, don't quote in the DM. Ask for fifteen minutes. Prices in a DM get compared. Prices on a call get explained.",
+   "note": "When they reply"
+  },
+  {
+   "k": "strike",
+   "pre": "Week one isn't about",
+   "struck": "a perfect site.",
+   "post": [
+    {
+     "t": "It's about"
+    },
+    {
+     "t": "one yes.",
+     "style": "hl"
+    }
+   ],
+   "vo": "The goal of week one isn't a perfect site. It's one yes. You can build the site after they say it.",
+   "note": "The goal of week one",
+   "prop": {
+    "p": "person",
+    "label": "One yes",
+    "mark": "✓"
+   }
+  },
+  {
+   "k": "cta",
+   "pre": "Want the free",
+   "big": "7-day roadmap?",
+   "sub": "every day, every message",
+   "keyword": "CLIENT",
+   "vo": "Want all seven days, with every message written out? It's free. Just tap the link in my bio.",
+   "bio": true
+  }
+ ],
+ "dur": [
+  4.28,
+  3.77,
+  5.59,
+  7.82,
+  6.39,
+  7.5,
+  4.96,
+  4.81
+ ]
+}

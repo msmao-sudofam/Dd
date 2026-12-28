@@ -140,7 +140,8 @@
     "No contract, no deposit"
    ],
    "vo": "Four. Building the whole site before they pay. Five. No contract and no deposit. Both teach clients your time is free.",
-   "note": "More mistakes"
+   "note": "More mistakes",
+   "bad": true
   },
   {
    "k": "list",
@@ -157,7 +158,8 @@
     "Vanishing after launch",
     "Never following up"
    ],
-   "vo": "Six. Disappearing after launch, right when a monthly plan sells best. Seven. Never following up. Plenty of yeses come on the second message."
+   "vo": "Six. Disappearing after launch, right when a monthly plan sells best. Seven. Never following up. Plenty of yeses come on the second message.",
+   "bad": true
   },
   {
    "k": "words",
@@ -195,9 +197,9 @@
    },
    "b": {
     "label": "fix how you sell",
-    "sub": "a client this month"
+    "sub": "one follow-up today"
    },
-   "vo": "So stop polishing your design. Fix how you sell, and the clients show up faster."
+   "vo": "So stop polishing your design. Fix how you sell. Start with one follow up message today."
   },
   {
    "k": "cta",
@@ -217,7 +219,7 @@
   6.46,
   7.79,
   4.38,
-  4.35,
+  4.88,
   3.83
  ]
 }

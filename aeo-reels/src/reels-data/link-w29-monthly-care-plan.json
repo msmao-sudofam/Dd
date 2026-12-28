@@ -1,0 +1,181 @@
+{
+ "id": "link-w29-monthly-care-plan",
+ "title": "Stop starting over every month",
+ "tag": "OFFERS",
+ "keyword": "OFFER",
+ "beats": [
+  {
+   "k": "quote",
+   "who": "The owner asks",
+   "text": "“What am I paying monthly for?”",
+   "sub": [
+    {
+     "t": "“Hosting”"
+    },
+    {
+     "t": "isn't enough.",
+     "style": "hl"
+    }
+   ],
+   "vo": "What am I paying you monthly for? If your only answer is hosting, that's not enough.",
+   "note": "The monthly question"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "What goes in",
+     "style": "muted"
+    },
+    {
+     "t": "the plan",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Hosting, backups, security",
+    "Edits within 48 hours",
+    "New photos and reviews",
+    "Monthly calls report"
+   ],
+   "vo": "So make it real. Hosting, backups and security. Edits done within two days. New photos and reviews added. And a short monthly report on calls.",
+   "note": "What the plan covers"
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "Basic",
+     "price": "$99/mo",
+     "items": [
+      "Hosting and backups",
+      "Small edits"
+     ]
+    },
+    {
+     "name": "Growth",
+     "price": "$249/mo",
+     "items": [
+      "Edits in 2 days",
+      "Photos and reviews",
+      "Monthly report"
+     ],
+     "pick": true
+    },
+    {
+     "name": "Pro",
+     "price": "$449/mo",
+     "items": [
+      "Everything in Growth",
+      "Review request texts",
+      "New page each quarter"
+     ]
+    }
+   ],
+   "vo": "Then offer three levels, and make the middle one the obvious choice."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Pitch it",
+       "style": "muted"
+      },
+      {
+       "t": "before",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the build starts.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "And pitch it before the build starts, not after. It's part of how the site keeps working, not an extra.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Before build",
+     "After launch"
+    ],
+    "on": 1
+   },
+   "note": "Pitch it early"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“After launch, the care plan means you never think about the site again.”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“Okay. Add it.”"
+    }
+   ],
+   "vo": "Say, after launch, the care plan means you never have to think about the site again. That's what they're really paying for."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One-time projects",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "mean",
+       "style": "muted"
+      },
+      {
+       "t": "starting over.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Without a plan like this, every month starts with hunting for the next project.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Project",
+     "Done",
+     "Hunt again"
+    ]
+   },
+   "note": "One-time vs monthly"
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "offer template?",
+   "sub": "care plan tiers included",
+   "keyword": "OFFER",
+   "vo": "Need the words for each care plan level? They're in my offer template, free at the link in my bio.",
+   "bio": true
+  }
+ ],
+ "dur": [
+  4.21,
+  7.9,
+  3.44,
+  5.37,
+  6.35,
+  3.96,
+  4.83
+ ]
+}

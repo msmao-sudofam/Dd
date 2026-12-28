@@ -28,14 +28,17 @@ export const Paper: React.FC<{ children?: React.ReactNode; dark?: boolean }> = (
 /** Series chrome: topic chip top-left, part counter top-right, a small note bottom-left whose rule fills as the reel plays. */
 export const Chrome: React.FC<{ dur: number; dark?: boolean; tag?: string; counter?: string; note?: string }> = ({ dur, dark, tag, counter, note }) => {
   const frame = useCurrentFrame();
+  const { width, height } = useVideoConfig();
+  const tall = height > width; // Instagram covers the top 250 px, the bottom 400 px and the right 120 px of a reel
+  const type = tall ? 36 : 28, side = tall ? 132 : 72;
   const p = Math.min(1, frame / (dur - 1));
   const soft = dark ? "#9BA0B5" : C.muted;
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
-      <div style={{ position: "absolute", top: 120, left: 72, fontFamily: sans, fontWeight: 800, fontSize: 28, letterSpacing: 2, color: C.ink, background: C.citrus, padding: "9px 18px", borderRadius: 10 }}>{tag ?? SERIES}</div>
-      {counter && <div style={{ position: "absolute", top: 128, right: 72, fontFamily: mono, fontSize: 28, color: soft }}>{counter.replace("/", " / ")}</div>}
-      <div style={{ position: "absolute", bottom: 150, left: 72, right: 72 }}>
-        {note && <div style={{ fontFamily: sans, fontWeight: 600, fontSize: 28, color: dark ? "#fff" : C.inkSoft, marginBottom: 14 }}>{note}</div>}
+      <div style={{ position: "absolute", top: tall ? 270 : 120, left: 72, fontFamily: sans, fontWeight: 800, fontSize: type, letterSpacing: 2, color: C.ink, background: C.citrus, padding: "9px 18px", borderRadius: 10 }}>{tag ?? SERIES}</div>
+      {counter && <div style={{ position: "absolute", top: tall ? 280 : 128, right: side, fontFamily: mono, fontSize: type, color: soft }}>{counter.replace("/", " / ")}</div>}
+      <div style={{ position: "absolute", bottom: tall ? 440 : 150, left: 72, right: side }}>
+        {note && <div style={{ fontFamily: sans, fontWeight: 600, fontSize: type, color: dark ? "#fff" : C.inkSoft, marginBottom: 14 }}>{note}</div>}
         <div style={{ height: 3, background: dark ? "#ffffff1f" : "#10131c14" }}>
           <div style={{ width: `${p * 100}%`, height: "100%", background: C.cobalt }} />
         </div>
@@ -197,7 +200,7 @@ export const Center: React.FC<{ children: React.ReactNode; top?: number }> = ({ 
   const { width, height } = useVideoConfig();
   if (width > height && top === undefined) return <WideFit>{children}</WideFit>;
   return (
-    <AbsoluteFill style={{ alignItems: "center", justifyContent: top === undefined ? "center" : "flex-start", paddingTop: top, paddingLeft: 80, paddingRight: 80, flexDirection: "column", gap: 40 }}>
+    <AbsoluteFill style={{ alignItems: "center", justifyContent: top === undefined ? "center" : "flex-start", paddingTop: top, paddingBottom: top === undefined && height > width ? 170 : undefined, paddingLeft: 80, paddingRight: 80, flexDirection: "column", gap: 40 }}>
       {children}
     </AbsoluteFill>
   );
@@ -219,11 +222,11 @@ const WideFit: React.FC<{ children: React.ReactNode }> = ({ children }) => {
 };
 
 /** One screen: sharpens in, drifts slightly closer while it holds, then greys out and blurs away. */
-export const Scene: React.FC<{ from: number; to: number; children: React.ReactNode }> = ({ from, to, children }) => {
+export const Scene: React.FC<{ from: number; to: number; fadeOut?: number; children: React.ReactNode }> = ({ from, to, fadeOut = 10, children }) => {
   const frame = useCurrentFrame();
   if (frame < from - 1 || frame > to + 10) return null;
   const inn = fade(frame, from, from + 7);
-  const out = fade(frame, to, to + 10);
+  const out = fade(frame, to, to + fadeOut);
   const push = interpolate(frame, [from, to], [1, 1.035], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <AbsoluteFill style={{ opacity: Math.min(inn, 1 - out), transform: `scale(${push - out * 0.02})`, filter: `blur(${(1 - inn) * 8 + out * 10}px) grayscale(${out})` }}>

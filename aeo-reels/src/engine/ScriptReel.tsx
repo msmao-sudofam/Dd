@@ -1,7 +1,7 @@
 // Script-driven reel: every beat is timed to its own voice line (dur, seconds), so there is no dead air.
 // A reel is one JSON file in src/reels-data/ (see SCHEMA.md); scripts/build-reel.mjs adds the voice and `dur`.
 import React from "react";
-import { Audio, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { Audio, Sequence, interpolate, interpolateColors, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Card, Center, Chrome, Paper, Part, Scene, Typed, Words, fade, useSpring } from "../lib/kit";
 import { C, FPS, mono, sans, serif, shadow } from "../lib/theme";
 import { Prop, PropView, Site, SiteData } from "./props";
@@ -61,7 +61,7 @@ const Bubble: React.FC<Msg & { delay: number }> = ({ text, delay, who, right }) 
   );
 };
 
-const DEFAULT_SITE: SiteData = { name: "Summit Roofing", rows: ["Tap to call · answers 24/7", "★★★★★  212 reviews", "Free roof check"], button: "Get a quote" };
+const DEFAULT_SITE: SiteData = { name: "Your Client Roofing", rows: ["Tap to call · answers 24/7", "★★★★★  212 reviews", "Free roof check"], button: "Get a quote" };
 
 /** Frames between words so a line lands in step with the voice, not all at once. */
 const wst = (len: number, words: number) => Math.max(3, Math.min(9, Math.round((len * 0.55) / Math.max(words, 1))));
@@ -72,7 +72,8 @@ const Rise: React.FC<{ delay: number; children: React.ReactNode; style?: React.C
   return <div style={{ opacity: s, transform: `translateY(${(1 - s) * 50}px)`, ...style }}>{children}</div>;
 };
 
-const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = ({ b, s, f0, len }) => {
+/** pd/plen: when the prop moves in and the beat's real length. light: turn a quote's words to ink as they are read. */
+const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number; pd?: number; plen?: number; light?: boolean }> = ({ b, s, f0, len, pd = f0 + Math.round(len * 0.35), plen = len, light }) => {
   const frame = useCurrentFrame();
   switch (b.k) {
     case "hook":
@@ -82,20 +83,23 @@ const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = 
             <div style={{ fontFamily: sans, fontWeight: 800, fontSize: b.big.length > 6 ? 190 : 250, letterSpacing: "-0.06em", color: C.cobalt, lineHeight: 0.9, textAlign: "center" }}>{b.big}</div>
           </Brackets>
           <Words delay={f0 + 12} size={76} parts={b.line} />
-          {b.prop && <PropView prop={b.prop} d={f0 + Math.round(len * 0.35)} len={len} site={s.phone ?? DEFAULT_SITE} />}
+          {b.prop && <PropView prop={b.prop} d={pd} len={plen} site={s.phone ?? DEFAULT_SITE} />}
         </Center>
       );
     case "words":
-      return <Center>{b.lines.map((l, i) => <Words key={i} delay={at(f0, len * (b.prop ? 0.6 : 1), i, b.lines.length)} stagger={wst(len / b.lines.length, wc(l.parts))} size={l.size ?? 70} parts={l.parts} />)}{b.prop && <PropView prop={b.prop} d={f0 + Math.round(len * 0.35)} len={len} site={s.phone ?? DEFAULT_SITE} />}</Center>;
+      return <Center>{b.lines.map((l, i) => <Words key={i} delay={at(f0, len * (b.prop ? 0.6 : 1), i, b.lines.length)} stagger={wst(len / b.lines.length, wc(l.parts))} size={l.size ?? 70} parts={l.parts} />)}{b.prop && <PropView prop={b.prop} d={pd} len={plen} site={s.phone ?? DEFAULT_SITE} />}</Center>;
     case "quote":
       return (
         <Center>
           <Rise delay={f0 + 3}><div style={{ fontFamily: mono, fontSize: 30, color: C.muted, textAlign: "center", marginBottom: 18 }}>{b.who}</div></Rise>
           <Rise delay={f0 + 8}>
-            <Card style={{ width: 900, padding: "48px 52px", fontFamily: serif, fontStyle: "italic", fontSize: 78, lineHeight: 1.12, color: C.ink, textAlign: "center" }}>“{b.text.replace(/^["“”]+|["“”]+$/g, "")}”</Card>
+            <Card style={{ width: 900, padding: "48px 52px", fontFamily: serif, fontStyle: "italic", fontSize: 78, lineHeight: 1.12, color: C.ink, textAlign: "center" }}>“{b.text.replace(/^["“”]+|["“”]+$/g, "").split(" ").map((w, i, ws) => {
+              const d = f0 + 6 + ((len * 0.7) / ws.length) * i;
+              return <span key={i} style={light ? { color: interpolateColors(frame, [d, d + 5], [C.muted, C.ink]) } : undefined}>{w}{i < ws.length - 1 ? " " : ""}</span>;
+            })}”</Card>
           </Rise>
           {b.sub && <Words delay={at(f0, len, 1, 2)} size={54} parts={b.sub} />}
-          {b.prop && <PropView prop={b.prop} d={f0 + Math.round(len * 0.35)} len={len} site={s.phone ?? DEFAULT_SITE} />}
+          {b.prop && <PropView prop={b.prop} d={pd} len={plen} site={s.phone ?? DEFAULT_SITE} />}
         </Center>
       );
     case "chat":
@@ -158,7 +162,7 @@ const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = 
             </span>
           </Rise>
           <Words delay={at(f0, len, 2, 3)} size={84} parts={b.post} />
-          {b.prop && <PropView prop={b.prop} d={f0 + Math.round(len * 0.35)} len={len} site={s.phone ?? DEFAULT_SITE} />}
+          {b.prop && <PropView prop={b.prop} d={pd} len={plen} site={s.phone ?? DEFAULT_SITE} />}
         </Center>
       );
     }
@@ -218,23 +222,23 @@ const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = 
             <div style={{ fontFamily: sans, fontWeight: 800, fontSize: b.value.length > 4 ? 200 : 280, letterSpacing: "-0.06em", color: C.cobalt, lineHeight: 0.9 }}>{b.value}</div>
           </Brackets>
           <Words delay={f0 + 14} size={66} parts={b.label} />
-          {b.prop && <PropView prop={b.prop} d={f0 + Math.round(len * 0.35)} len={len} site={s.phone ?? DEFAULT_SITE} />}
+          {b.prop && <PropView prop={b.prop} d={pd} len={plen} site={s.phone ?? DEFAULT_SITE} />}
         </Center>
       );
     case "cta": {
-      const cs = useSpring(f0 + 30);
+      const cs = useSpring(f0 + 6);
       const typed = b.bio ? "playbook" : b.keyword;
-      const sendAt = f0 + 40 + Math.ceil((typed.length / 6) * FPS) + 8;
+      const sendAt = f0 + 12 + Math.ceil((typed.length / 16) * FPS) + 8;
       const sent = frame >= sendAt;
       return (
         <Center>
           <Words delay={f0 + 3} size={58} parts={[{ t: b.pre, style: "muted" }]} />
-          <Words delay={f0 + 12} size={92} parts={[{ t: b.big }]} lh={1} />
-          <Words delay={f0 + 22} size={44} parts={[{ t: b.sub, style: "serif" }]} />
+          <Words delay={f0 + 6} size={92} parts={[{ t: b.big }]} lh={1} />
+          <Words delay={f0 + 12} size={44} parts={[{ t: b.sub, style: "serif" }]} />
           <div style={{ width: 880, display: "flex", flexDirection: "column", alignItems: "flex-end", gap: 20, transform: `translateY(${(1 - cs) * 60}px)`, opacity: cs, filter: `blur(${Math.max(0, 1 - cs) * 8}px)` }}>
             <div style={{ width: "100%", boxSizing: "border-box", background: C.card, borderRadius: 999, boxShadow: shadow, padding: "28px 44px", display: "flex", alignItems: "center", gap: 18 }}>
               <div style={{ fontFamily: sans, fontSize: 40, color: C.muted }}>{b.bio ? "link in bio:" : "comment"}</div>
-              <Typed text={`**${typed}**`} start={f0 + 40} size={44} cps={6} />
+              <Typed text={`**${typed}**`} start={f0 + 12} size={44} cps={16} />
             </div>
             <div style={{ fontFamily: sans, fontWeight: 700, fontSize: 32, padding: "14px 36px", borderRadius: 999, background: sent ? C.ink : C.paperDeep, color: sent ? "#fff" : C.muted, transform: `scale(${1 + Math.max(0, 1 - Math.abs(frame - sendAt) / 6) * 0.08})` }}>{b.bio ? "Open" : "Send"}</div>
           </div>
@@ -268,6 +272,8 @@ export const ScriptReel: React.FC<{ script: ReelScript }> = ({ script }) => {
   const starts = fr.map((_, i) => fr.slice(0, i).reduce((a, b) => a + b, 0));
   const total = reelFrames(script);
   const frame = useCurrentFrame();
+  const { width, height } = useVideoConfig();
+  const tall = height > width; // the 16:9 lessons keep their own timing
   // A run of step beats shares one screen, so the phone stays put and only the highlight moves.
   const runEnd = (i: number) => {
     let j = i;
@@ -278,8 +284,11 @@ export const ScriptReel: React.FC<{ script: ReelScript }> = ({ script }) => {
     <Paper>
       {script.beats.map((b, i) => (
         b.k === "step" && script.beats[i - 1]?.k === "step" ? null : (
-          <Scene key={i} from={starts[i]} to={runEnd(i) - 6}>
-            {b.k === "step" ? <StepRun s={script} first={i} starts={starts} /> : <BeatView b={b} s={script} f0={starts[i]} len={fr[i]} />}
+          // Tall: beat 1 has already landed at frame 0 (feeds and loops start there), later beats overlap the cut, the last one never fades.
+          <Scene key={i} from={!tall ? starts[i] : i ? starts[i] - 4 : -10} to={tall && i === script.beats.length - 1 ? total + 10 : runEnd(i) - 6} fadeOut={tall ? 5 : 10}>
+            {b.k === "step" ? <StepRun s={script} first={i} starts={starts} />
+              : tall && i === 0 ? <BeatView b={b} s={script} f0={-75} len={60} pd={12} plen={fr[0]} />
+              : <BeatView b={b} s={script} f0={starts[i] - (tall ? 4 : 0)} len={fr[i]} light={tall} />}
           </Scene>
         )
       ))}
@@ -293,13 +302,13 @@ export const ScriptReel: React.FC<{ script: ReelScript }> = ({ script }) => {
         <React.Fragment key={`s${i}`}>
           {i > 0 && <Sequence from={Math.max(0, starts[i] - 4)} durationInFrames={30}><Audio src={staticFile("sfx/swipe.wav")} volume={0.18} /></Sequence>}
           {(b.k === "hook" || b.k === "bignum") && <Sequence from={starts[i] + 2} durationInFrames={60}><Audio src={staticFile("sfx/low_hit.wav")} volume={0.3} /></Sequence>}
-          {(b.k === "chat" || b.k === "list" || b.k === "dm") &&
+          {!(tall && i === 0) && (b.k === "chat" || b.k === "list" || b.k === "dm") &&
             (b.k === "chat" ? b.msgs : b.k === "list" ? b.items : b.lines).map((_, j, arr) => {
               const n = arr.length + (b.k === "chat" && b.intro ? 1 : 0) + (b.k === "list" ? 1 : 0);
               const idx = j + (b.k === "chat" && b.intro ? 1 : 0) + (b.k === "list" ? 1 : 0);
               return <Sequence key={j} from={at(starts[i], fr[i], idx, n)} durationInFrames={20}><Audio src={staticFile(b.k === "list" ? "sfx/click.wav" : "sfx/notify.wav")} volume={0.16} /></Sequence>;
             })}
-          {b.k === "cta" && <Sequence from={starts[i] + 40} durationInFrames={36}><Audio src={staticFile("sfx/typing.wav")} volume={0.14} /></Sequence>}
+          {b.k === "cta" && <Sequence from={starts[i] + 12} durationInFrames={24}><Audio src={staticFile("sfx/typing.wav")} volume={0.14} /></Sequence>}
         </React.Fragment>
       ))}
       <Chrome dur={total} tag={script.tag} counter={script.counter} note={noteAt(script, starts, frame)} />

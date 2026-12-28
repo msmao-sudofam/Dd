@@ -1,0 +1,135 @@
+{
+ "id": "link-w15-same-site-same-client",
+ "title": "The worst line in your design email",
+ "tag": "WEB DESIGN SALES",
+ "keyword": "OFFER",
+ "beats": [
+  {
+   "k": "quote",
+   "who": "The worst line in your email",
+   "text": "“Let me know what you think!”",
+   "sub": [
+    {
+     "t": "It asks for opinions,"
+    },
+    {
+     "t": "not a yes.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Let me know what you think. That one line turns a finished design into a group vote.",
+   "note": "The worst line",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“Can the blue be darker?”"
+    },
+    {
+     "who": "The owner",
+     "text": "“My partner liked the old one.”"
+    }
+   ],
+   "vo": "So the feedback is all taste. Can the blue be darker? My partner liked the old one. And you're stuck in revisions with no decision."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Start with"
+      }
+     ],
+     "size": 72
+    },
+    {
+     "parts": [
+      {
+       "t": "their goal.",
+       "style": "hl"
+      }
+     ],
+     "size": 104
+    }
+   ],
+   "vo": "So start with the goal the owner gave on the first call. More consultations from people searching for a family lawyer nearby.",
+   "prop": {
+    "p": "tag",
+    "text": "More consultations",
+    "sub": "their goal"
+   },
+   "note": "Send this instead"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Then show"
+    },
+    {
+     "t": "three things",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Where the consult button is",
+    "What a stranger sees first",
+    "How calls get counted"
+   ],
+   "numbered": true,
+   "vo": "Then show three things. Where the consult button sits. What a stranger sees first. And how every call gets counted."
+  },
+  {
+   "k": "quote",
+   "who": "Then the offer",
+   "text": "“If consult calls don't go up in 90 days, I keep working on it free, up to 5 hours a month.”",
+   "vo": "Then the offer. If consultation calls don't go up in ninety days, I keep working on it for free, up to five hours a month.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Goal",
+     "90 days",
+     "Keep working"
+    ]
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "a link",
+    "sub": "gets opinions"
+   },
+   "b": {
+    "label": "an offer",
+    "sub": "gets a decision"
+   },
+   "vo": "A link gets opinions. An offer gets a decision."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "offer template?",
+   "sub": "goal, plan, guarantee",
+   "keyword": "OFFER",
+   "vo": "The guarantee wording is in my offer template. Tap the link in my bio, it's free.",
+   "bio": true
+  }
+ ],
+ "dur": [
+  4.33,
+  7.12,
+  6.55,
+  6.14,
+  6.37,
+  2.41,
+  4.29
+ ]
+}

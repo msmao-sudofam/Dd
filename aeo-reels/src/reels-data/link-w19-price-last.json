@@ -1,0 +1,173 @@
+{
+ "id": "link-w19-price-last",
+ "title": "Why $3,000 sounds expensive",
+ "tag": "PRICING",
+ "keyword": "OFFER",
+ "beats": [
+  {
+   "k": "quote",
+   "who": "The owner says",
+   "text": "“$3,000? For a website?”",
+   "sub": [
+    {
+     "t": "You said it"
+    },
+    {
+     "t": "too early.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Three thousand dollars? For a website? You said the price too early.",
+   "note": "The price shock",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They heard the number"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "before",
+       "style": "box"
+      },
+      {
+       "t": "the value.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "They heard a number before they knew what it does. So they compared it to the cheapest thing they've seen.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Price",
+     "Value"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The right"
+    },
+    {
+     "t": "order",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Their goal",
+    "The cost of doing nothing",
+    "Your plan",
+    "Then the price"
+   ],
+   "numbered": true,
+   "vo": "Flip the order. Their goal first. Then what doing nothing is costing them. Then your plan. The price comes last.",
+   "note": "Flip the order"
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Picture a",
+     "style": "muted"
+    },
+    {
+     "t": "chiropractor.",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“How many new patients a month would make this worth it?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“Honestly? Four.”"
+    },
+    {
+     "who": "You",
+     "text": "“And one patient is worth?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“About $1,200 a year.”"
+    }
+   ],
+   "vo": "Picture a chiropractor. How many new patients a month would make this worth it? Four. And what's one worth over a year? About twelve hundred."
+  },
+  {
+   "k": "stat",
+   "title": "example · the owner's own numbers",
+   "rows": [
+    {
+     "label": "New patients wanted",
+     "value": "4 / mo"
+    },
+    {
+     "label": "Worth per patient",
+     "value": "$1,200"
+    },
+    {
+     "label": "4 patients at $1,200",
+     "value": "$4,800"
+    }
+   ],
+   "vo": "Four new patients at twelve hundred each is forty eight hundred dollars. And those are the owner's numbers, not yours."
+  },
+  {
+   "k": "bignum",
+   "value": "$3,000",
+   "label": [
+    {
+     "t": "now sounds",
+     "style": "muted"
+    },
+    {
+     "t": "small.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Now say three thousand. Same number as before. But next to forty eight hundred, it sounds small.",
+   "prop": {
+    "p": "tag",
+    "text": "$3,000",
+    "sub": "next to $4,800"
+   }
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "offer template?",
+   "sub": "the question order, written out",
+   "keyword": "OFFER",
+   "vo": "The whole question order is in my offer template. Free, at the link in my bio.",
+   "bio": true
+  }
+ ],
+ "dur": [
+  3.54,
+  5.45,
+  6.14,
+  7.72,
+  6.13,
+  5.01,
+  4.07
+ ]
+}
