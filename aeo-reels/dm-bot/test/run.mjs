@@ -15,12 +15,12 @@ const { matchKeyword, PUBLIC_REPLIES, KEYWORDS } = await import('../config.js');
 const { GET, POST, verifySignature } = await import('../api/ig-webhook.js');
 const refresh = await import('../api/ig-token-refresh.js');
 
-// fetch mock: records every call, answers from a queue (default 200 ok).
+// fetch mock: records every call, answers from a queue (default 200 ok, and no replies yet for a GET).
 let calls, replies, logs;
 const realLog = console.log;
 globalThis.fetch = async (url, opts = {}) => {
-  calls.push({ url: String(url), method: opts.method ?? 'GET', headers: opts.headers ?? {}, body: opts.body ? JSON.parse(opts.body) : null });
-  const r = replies.shift() ?? { status: 200, body: { id: 'x', recipient_id: 'r', message_id: 'm' } };
+  calls.push({ url: String(url), method: opts.method ?? 'GET', headers: opts.headers ?? {}, body: opts.body ? JSON.parse(opts.body) : null, signal: opts.signal });
+  const r = replies.shift() ?? { status: 200, body: opts.method === 'GET' ? { data: [] } : { id: 'x', recipient_id: 'r', message_id: 'm' } };
   return new Response(JSON.stringify(r.body), { status: r.status });
 };
 beforeEach(() => {
@@ -72,6 +72,7 @@ test('keyword matching table', () => {
     ['price pls', 'PRICE'], ['Price?', 'PRICE'], ['send the niche one', 'NICHE'],
     ['NICHE and PRICE', 'PRICE'], // two keywords: first in table order (PRICE before NICHE)
     ['CLOSE', 'CLOSE'], ['closed', null], ['dms', null], ['DM me', 'DM'],
+    ['🔥WEB🔥', 'WEB'], ['"web"', 'WEB'], ['#PRICE', 'PRICE'], ['WEB👇please', 'WEB'], ['recall', null], ['offers', null],
     ['', null], [undefined, null], [null, null], [42, null],
   ];
   for (const [text, want] of cases) assert.equal(matchKeyword(text)?.word ?? null, want, `text=${JSON.stringify(text)}`);
@@ -83,15 +84,18 @@ test('every DM link and button title is sane, public replies have no links', () 
     assert.ok(k.button.length <= 20, `${k.word} button too long`);
   }
   assert.equal(PUBLIC_REPLIES.length, 5);
-  for (const r of PUBLIC_REPLIES) assert.ok(!/https?:|www\.|\.com|\.app/i.test(r), r);
+  for (const r of PUBLIC_REPLIES) {
+    assert.ok(!/https?:|www\.|\.com|\.app/i.test(r), r);
+    assert.equal(matchKeyword(r), null, `the bot would answer itself: ${r}`);
+  }
 });
 
 test('keyword comment: exact private reply then public reply request bodies', async () => {
   const res = await post(comment('need the PRICE sheet pls'));
   assert.equal(res.status, 200);
-  assert.equal(calls.length, 2);
+  assert.equal(calls.length, 3);
 
-  const [dm, pub] = calls;
+  const [dm, check, pub] = calls;
   assert.equal(dm.method, 'POST');
   assert.equal(dm.url, `https://graph.facebook.com/v27.0/${process.env.IG_USER_ID}/messages`);
   assert.equal(dm.headers.Authorization, 'Bearer SECRET_TOKEN_123');
@@ -104,6 +108,11 @@ test('keyword comment: exact private reply then public reply request bodies', as
     } } },
   });
 
+  assert.equal(check.method, 'GET');
+  assert.equal(check.url, `https://graph.facebook.com/v27.0/c${n}/replies?fields=text&limit=100`);
+  assert.ok(calls.every((c) => c.signal instanceof AbortSignal), 'every call needs a timeout');
+
+  assert.equal(pub.method, 'POST');
   assert.equal(pub.url, `https://graph.facebook.com/v27.0/c${n}/replies`);
   assert.deepEqual(Object.keys(pub.body), ['message']);
   assert.ok(PUBLIC_REPLIES.includes(pub.body.message));
@@ -113,7 +122,7 @@ test('keyword comment: exact private reply then public reply request bodies', as
 test('button refused with 400: falls back to plain text with the link', async () => {
   replies = [{ status: 400, body: { error: { code: 100, message: 'Invalid parameter' } } }];
   await post(comment('WEB'));
-  assert.equal(calls.length, 3);
+  assert.equal(calls.length, 4);
   assert.equal(calls[1].body.message.text.includes('https://websiteclosers-playbook.vercel.app/'), true);
   assert.deepEqual(calls[1].body.recipient, { comment_id: `c${n}` });
 });
@@ -121,11 +130,11 @@ test('button refused with 400: falls back to plain text with the link', async ()
 test('5xx is retried, 4xx auth is not, token never logged', async () => {
   replies = [{ status: 500, body: {} }, { status: 502, body: {} }];
   await post(comment('SITE'));
-  assert.equal(calls.length, 4); // 3 DM tries (2 fail, 1 ok) + public reply
+  assert.equal(calls.length, 5); // 3 DM tries (2 fail, 1 ok) + reply check + public reply
 
   replies = [{ status: 401, body: { error: { code: 190, message: 'bad token SECRET_TOKEN_123' } } }];
   await post(comment('SITE'));
-  assert.equal(calls.length, 5); // one try, no fallback, no public reply
+  assert.equal(calls.length, 6); // one try, no fallback, no public reply
   assert.ok(logs.some((l) => l.startsWith('dm_fail')));
   assert.ok(logs.every((l) => !l.includes('SECRET_TOKEN_123')), 'token leaked into logs');
 });
@@ -150,8 +159,55 @@ test('dedupe: the same comment id is handled once', async () => {
   const p = comment('CALL');
   await post(p);
   await post(p);
-  assert.equal(calls.length, 2);
+  assert.equal(calls.length, 3);
   assert.ok(logs.some((l) => l.startsWith('skip duplicate')));
+});
+
+const publicReplies = () => calls.filter((c) => c.method === 'POST' && c.url.endsWith('/replies'));
+
+test('redelivery after a cold start: no second public reply, without KV', async () => {
+  const p = comment('WEB');
+  await post(p);
+  const sent = publicReplies()[0].body.message;
+
+  const cold = await import('../api/ig-webhook.js?cold'); // fresh module, empty memory
+  replies = [{ status: 200, body: { message_id: 'm2' } }, { status: 200, body: { data: [{ id: 'r1', text: sent }] } }];
+  await cold.handlePayload(p); // worst case: Meta accepts the second DM too
+  assert.equal(publicReplies().length, 1);
+  assert.ok(logs.some((l) => l.startsWith('skip already_replied')));
+});
+
+test('other people replying under the comment does not stop our public reply', async () => {
+  replies = [{ status: 200, body: {} }, { status: 200, body: { data: [{ id: 'r1', text: 'same, need this' }, { id: 'r2' }] } }];
+  await post(comment('WEB'));
+  assert.equal(publicReplies().length, 1);
+});
+
+test('reply check fails: the DM still went out, public reply is skipped', async () => {
+  replies = [{ status: 200, body: {} }, { status: 403, body: { error: { code: 10, message: 'no' } } }];
+  await post(comment('WEB'));
+  assert.ok(logs.some((l) => l.startsWith(`dm_sent c${n}`)));
+  assert.ok(logs.some((l) => l.startsWith(`public_reply_skipped c${n}`)));
+  assert.equal(publicReplies().length, 0);
+});
+
+test('keyword inside a thread: checks the top comment for our reply', async () => {
+  await post(comment('WEB', { parent_id: 'top1' }));
+  assert.ok(calls[1].url.includes('/top1/replies?'));
+});
+
+test('public reply is tried once: a 5xx may still have posted it', async () => {
+  replies = [{ status: 200, body: {} }, { status: 200, body: { data: [] } }, { status: 500, body: {} }];
+  await post(comment('WEB'));
+  assert.equal(publicReplies().length, 1);
+  assert.ok(logs.some((l) => l.startsWith('public_reply_fail')));
+});
+
+test('dead token sent as 400 code 190: no text fallback', async () => {
+  replies = [{ status: 400, body: { error: { code: 190, message: 'expired' } } }];
+  await post(comment('WEB'));
+  assert.equal(calls.length, 1);
+  assert.ok(!logs.some((l) => l.startsWith('dm_button_refused')));
 });
 
 test('no keyword: nothing sent', async () => {

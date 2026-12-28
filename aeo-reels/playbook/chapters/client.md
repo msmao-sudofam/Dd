@@ -365,7 +365,7 @@ Copy this into a sheet. One row per business.
 
 | # | Business | Owner | Town | Source | Problem found | Channel | Sent | Follow-up | Reply | Call booked | Outcome | Do not contact |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Oak Street Plumbing | Tom | Riverside | Maps | Form won't send on iPhone | Email | 3/4 | 3/6 | Yes | 3/8 | Proposal sent | |
+| 1 | Example Plumbing | Tom | Riverside | Maps | Form won't send on iPhone | Email | 3/4 | 3/6 | Yes | 3/8 | Proposal sent | |
 | 2 | | | | | | | | | | | | |
 
 Check it every night. Count only two numbers: owners contacted, calls booked. Those are the ones you control.

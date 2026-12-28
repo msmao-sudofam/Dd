@@ -1,13 +1,13 @@
 // Instagram comment-to-DM webhook. Env: VERIFY_TOKEN, IG_APP_SECRET, IG_USER_ID, IG_ACCESS_TOKEN (+ optional KV).
 import crypto from 'node:crypto';
 import { matchKeyword, dmText, dmTextWithLink, PUBLIC_REPLIES } from '../config.js';
-import { getToken, sendPrivateReply, replyToComment, buttonMessage } from '../lib/ig.js';
+import { getToken, sendPrivateReply, replyToComment, replyTexts, buttonMessage } from '../lib/ig.js';
 import { kvEnabled, kvClaim, kvDel } from '../lib/kv.js';
 
 const SEVEN_DAYS = 7 * 24 * 3600;
 
-// shortcut: this set is per warm instance and empties on cold start, so without KV a duplicate
-// delivery that lands on a fresh instance can be handled twice. Add KV to close that gap.
+// shortcut: this set is per warm instance and empties on cold start. After that, Meta's one-DM-per-comment
+// rule and the replyTexts check stop repeats. Two copies handled at the same moment can still both reply; add KV if seen.
 const seen = new Set();
 const SEEN_MAX = 5000;
 
@@ -112,8 +112,9 @@ async function handleComment(v, entryId) {
   }
 
   // Button first. If Instagram refuses it (4xx), nothing was delivered, so send plain text instead.
+  // Not for a dead token (401 or code 190): the text would fail the same way.
   let dm = await sendPrivateReply(igUser, id, buttonMessage(dmText(k), k.button, k.url), token);
-  if (!dm.ok && dm.status >= 400 && dm.status < 500 && dm.status !== 401) {
+  if (!dm.ok && dm.status >= 400 && dm.status < 500 && dm.status !== 401 && dm.data?.error?.code !== 190) {
     console.log(`dm_button_refused ${id} trying text`);
     dm = await sendPrivateReply(igUser, id, { text: dmTextWithLink(k) }, token);
   }
@@ -124,6 +125,11 @@ async function handleComment(v, entryId) {
   console.log(`dm_sent ${id} @${who} ${k.word}`);
 
   // Only claim "sent to your DMs" publicly after the DM really went out.
+  // A redelivered comment may already have our reply. Replies in a thread all hang off the top comment.
+  const existing = await replyTexts(v?.parent_id ?? id, token);
+  if (!existing) return console.log(`public_reply_skipped ${id} could not check for an earlier reply`);
+  if (existing.some((t) => PUBLIC_REPLIES.some((p) => t.includes(p)))) return console.log(`skip already_replied ${id}`);
+
   const text = PUBLIC_REPLIES[Math.floor(Math.random() * PUBLIC_REPLIES.length)];
   const pub = await replyToComment(id, text, token);
   console.log(pub.ok ? `public_reply ${id} "${text}"` : `public_reply_fail ${id} status=${pub.status}`);

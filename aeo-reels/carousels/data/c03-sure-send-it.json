@@ -1,0 +1,77 @@
+{
+ "id": "c03-sure-send-it",
+ "title": "They said “sure, send it.” The next 3 messages",
+ "tag": "COLD DMS",
+ "caption": "You spend an hour on the first DM. Then the owner says “sure, send it” and you freeze. Skip the portfolio and the price list. Send one screenshot, ask one question, then offer two times to talk. The cold DM pack is free in my playbook, link in my bio.\n\n#webdesign #webdesigner #freelancewebdesigner #webdesignbusiness #coldoutreach",
+ "alt": "Carousel with the next three messages to send after a business owner answers your cold DM, and a table of replies to common answers.",
+ "slides": [
+  {
+   "k": "cover",
+   "big": "SURE, SEND IT",
+   "line": [
+    { "t": "The owner answered your DM.", "style": "muted" },
+    { "t": "Now what?", "style": "hl" }
+   ],
+   "sub": "The next 3 messages, word for word."
+  },
+  {
+   "k": "script",
+   "h": "Message 1: a picture and a question",
+   "lines": [
+    { "who": "The owner", "t": "Sure, send it." },
+    { "who": "You", "t": "[screenshot] I tapped “Get a quote” on my phone and it opened a blank email. Did you know it does that?" },
+    { "who": "The owner", "t": "Huh. No, I didn’t." }
+   ]
+  },
+  {
+   "k": "compare",
+   "h": "Hold these back for now",
+   "left": {
+    "label": "Not yet",
+    "items": ["Your portfolio", "Your prices", "A link to your calendar", "The other 4 things you found"]
+   },
+   "right": {
+    "label": "Just this",
+    "items": ["One screenshot", "What happened on your phone", "A yes or no question"]
+   }
+  },
+  {
+   "k": "template",
+   "h": "Message 2: find out if it matters",
+   "body": "Easy to miss. You never open your own site the way a customer does.\n\nDo many quotes come in through it, or is it mostly people who already know you?"
+  },
+  {
+   "k": "script",
+   "h": "Message 3: offer two times",
+   "lines": [
+    { "who": "The owner", "t": "Mostly referrals. The site’s never done much." },
+    { "who": "You", "t": "Want to see what I’d change? It takes 10 minutes, on your phone. Wednesday at 4:30 or Friday at 8?" },
+    { "who": "The owner", "t": "Friday’s good." },
+    { "who": "You", "t": "Great, I’ll send an invite. What’s the best number for you?" }
+   ]
+  },
+  {
+   "k": "text",
+   "h": "If they go quiet after the picture",
+   "body": "Give it three days, then ask about the button and nothing else. “Did you get that quote button sorted?” If they did, say nice work and leave it there."
+  },
+  {
+   "k": "table",
+   "h": "What comes back, what you say",
+   "cols": ["They say", "You say"],
+   "rows": [
+    ["How much to fix it?", "Small fix. 10 min call?"],
+    ["I’ll tell my web guy", "Good. Send him this."],
+    ["Who is this?", "I build sites in [town]"],
+    ["We’re redoing it soon", "Want my notes for it?"],
+    ["Not interested", "No problem. Good luck."]
+   ]
+  },
+  {
+   "k": "cta",
+   "h": "Need the DM that gets the “sure”?",
+   "sub": "6 ready to copy, plus every reply. Part 2 of my free playbook. Link in my bio.",
+   "item": "The cold DM pack"
+  }
+ ]
+}

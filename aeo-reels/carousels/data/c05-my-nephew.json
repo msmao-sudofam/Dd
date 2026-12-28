@@ -1,0 +1,74 @@
+{
+ "id": "c05-my-nephew",
+ "title": "“My nephew can do it.” Six questions to hand him",
+ "tag": "OBJECTIONS",
+ "caption": "You can’t win an argument against someone’s nephew, so don’t start one. Hand the owner six questions to ask him. If he can answer all of them, he should build it. Replies to 14 more objections are in the sales call script, free in my playbook, link in my bio.\n\n#webdesign #webdesigner #freelancewebdesigner #webdesignbusiness #salesobjections",
+ "alt": "Carousel on answering “my nephew can do our website” with a friendly script and six questions the owner can forward to the nephew.",
+ "slides": [
+  {
+   "k": "cover",
+   "big": "MY NEPHEW",
+   "line": [
+    { "t": "can do our website", "style": "muted" },
+    { "t": "for free.", "style": "hl" }
+   ],
+   "sub": "Don’t argue. Hand him this list."
+  },
+  {
+   "k": "script",
+   "h": "Be on the nephew’s side",
+   "lines": [
+    { "who": "The owner", "t": "Thanks, but my nephew’s good with computers. He’ll do it." },
+    { "who": "You", "t": "Nice, keep it in the family. Want the six questions I’d ask him first?" },
+    { "who": "The owner", "t": "Like what?" },
+    { "who": "You", "t": "Like whose name the web address goes in. If he can answer all six, you don’t need me." }
+   ]
+  },
+  {
+   "k": "text",
+   "h": "Don’t say “you get what you pay for”",
+   "body": "You just called their family cheap. Now the conversation is about the nephew, and the nephew’s going to win."
+  },
+  {
+   "k": "table",
+   "h": "What each question catches",
+   "cols": ["You ask", "It catches"],
+   "rows": [
+    ["Whose name is it in?", "Losing the web address"],
+    ["What day is it live?", "“Almost done” till June"],
+    ["Who writes the words?", "A homepage with no words"],
+    ["Where do quotes land?", "Leads in a dead inbox"],
+    ["Who fixes it Saturday?", "Broken on a busy day"],
+    ["Who counts the calls?", "Not knowing if it works"]
+   ]
+  },
+  {
+   "k": "template",
+   "h": "The check-in, a month later",
+   "body": "Hi [name], did your nephew get the site up? If it’s live, send it over, I’d like to see it.\n\nIf he’s stuck, tell me where. It might be a quick one."
+  },
+  {
+   "k": "compare",
+   "h": "If they say “he’s stuck”",
+   "left": {
+    "label": "Don’t say",
+    "items": ["“Told you so”", "“This needs a professional”", "“I’d have to start over”"]
+   },
+   "right": {
+    "label": "Say",
+    "items": ["“Which part?”", "“Just the form? That’s $150”", "“He can keep the rest”"]
+   }
+  },
+  {
+   "k": "template",
+   "h": "The six questions. Forward this.",
+   "body": "For your nephew, before he starts:\n\n1. Is the web address in the owner’s name?\n2. What day does it go live?\n3. Who’s writing the words?\n4. Where do quote requests land?\n5. Who fixes it on a busy Saturday?\n6. Who counts the calls it brings in?\n\nHappy to look it over before it goes live."
+  },
+  {
+   "k": "cta",
+   "h": "Next week it’ll be “we have a guy”",
+   "sub": "Replies to 14 objections. Part 3 of my free playbook. Link in my bio.",
+   "item": "The sales call script"
+  }
+ ]
+}

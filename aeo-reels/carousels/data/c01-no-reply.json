@@ -1,0 +1,76 @@
+{
+ "id": "c01-no-reply",
+ "title": "3 messages for when your price goes quiet",
+ "tag": "PRICING",
+ "caption": "They saw your price and went quiet. “Just checking in” won’t help, because there’s nothing in it to answer. Each of these asks one easy question, and slide 7 covers what they say back. The sales call script is free in my playbook, link in my bio.\n\n#webdesign #webdesigner #freelancewebdesigner #webdesignbusiness #pricingstrategy",
+ "alt": "Carousel with three follow-up messages to send after a client goes quiet on your price, and a table of what to reply to each answer.",
+ "slides": [
+  {
+   "k": "cover",
+   "big": "NO REPLY?",
+   "line": [
+    { "t": "Send these", "style": "muted" },
+    { "t": "3 messages", "style": "hl" },
+    { "t": "when your price goes quiet.", "style": "serif" }
+   ],
+   "sub": "Day 1, day 3 and day 7. Then you stop."
+  },
+  {
+   "k": "template",
+   "h": "Day 1: split the bill",
+   "body": "Hi [name], one thing I should’ve made clearer. The $2,500 isn’t all up front. It’s half to start and half the day your site goes live.\n\nDoes that make it easier, or is it something else?"
+  },
+  {
+   "k": "compare",
+   "h": "Give them something to answer",
+   "left": {
+    "label": "Hard to answer",
+    "items": ["“Just checking in!”", "“Any update on this?”", "“Did you see my proposal?”"]
+   },
+   "right": {
+    "label": "Easy to answer",
+    "items": ["“Does splitting it help?”", "“Want me to send the picture?”", "“March, or cross it off?”"]
+   }
+  },
+  {
+   "k": "template",
+   "h": "Day 3: offer a picture",
+   "body": "Hi [name], this is easier to show than explain. I made the top of your new homepage with your own photos and reviews. It’s one picture, nothing to click.\n\nWant me to send it?"
+  },
+  {
+   "k": "template",
+   "h": "Day 7: ask for a no",
+   "body": "Hi [name], I’m planning my [March]. Should I put your site on it, or cross it off for now?\n\nA no is fine. I’d rather know than keep bugging you."
+  },
+  {
+   "k": "list",
+   "h": "Before you hit send",
+   "items": [
+    "One question per message",
+    "Send it wherever you two already talk",
+    "Make the homepage picture before you offer it",
+    "Don’t lower the price to get an answer",
+    "After day 7, stop"
+   ],
+   "mark": "check"
+  },
+  {
+   "k": "table",
+   "h": "What they say back, what you send",
+   "cols": ["They say", "You send"],
+   "rows": [
+    ["Too much right now", "Which part can wait?"],
+    ["Need to ask my partner", "15 min with both of you?"],
+    ["Not this month", "Which month suits you?"],
+    ["Found someone cheaper", "What does theirs cover?"],
+    ["It’s a no", "Thanks. What decided it?"]
+   ]
+  },
+  {
+   "k": "cta",
+   "h": "Fix it before they go quiet",
+   "sub": "How to hang up with a date set. Part 3 of my free playbook. Link in my bio.",
+   "item": "The sales call script"
+  }
+ ]
+}

@@ -217,7 +217,7 @@ For booked-out owners: being booked out is a good time to raise prices, and a st
 
 ## Site A vs Site B
 
-Two homepages for the same made-up roofer, Ridgeline Roofing, same budget. Only one sells, and it's not the prettier one.
+Two homepages for the same made-up roofer, Example Roofing, same budget. Only one sells, and it's not the prettier one.
 
 | | Site A | Site B |
 |---|---|---|

@@ -1,0 +1,67 @@
+{
+ "id": "c12-first-screen",
+ "title": "The first screen, word for word, for 4 kinds of customer",
+ "tag": "HOMEPAGES",
+ "caption": "A plumber’s customer is in a hurry. A deck builder’s customer is about to spend thousands, so the top of the page can’t say the same thing. Here are four to paste. Only keep the lines that are true for your client. The homepage checklist is free in my playbook, link in my bio.\n\n#webdesign #webdesigner #freelancewebdesigner #webdesignbusiness #webdesigntips",
+ "alt": "Carousel with ready-to-paste headlines, buttons and proof lines for the top of a homepage, written for a plumber, a deck builder, a dog groomer and a lawyer.",
+ "slides": [
+  {
+   "k": "cover",
+   "big": "FIRST SCREEN",
+   "line": [
+    { "t": "The top of the homepage,", "style": "muted" },
+    { "t": "written for you.", "style": "hl" }
+   ],
+   "sub": "4 to paste. Swap in the town and the numbers."
+  },
+  {
+   "k": "list",
+   "h": "Delete these from the top",
+   "items": [
+    "“Welcome to our website”",
+    "“Quality you can trust”",
+    "“Your one-stop shop”",
+    "“Learn more” as the main button",
+    "Any photo of a handshake"
+   ],
+   "mark": "cross"
+  },
+  {
+   "k": "template",
+   "h": "In a hurry: a plumber",
+   "body": "HEADLINE: Burst pipe in [town]? Call now.\nUNDER IT: A plumber answers, and you get the price before any work starts.\nBUTTON: Call [number]\nPROOF: [4.8] stars from [120] neighbors"
+  },
+  {
+   "k": "template",
+   "h": "Spending a lot: a deck builder",
+   "body": "HEADLINE: New decks in [town], built in about [2 weeks]\nUNDER IT: See [30] we’ve finished nearby. Most run $[6,000] to $[12,000].\nBUTTON: Get a price\nPROOF: a photo of a finished deck, with the neighborhood"
+  },
+  {
+   "k": "template",
+   "h": "Booking a visit: a dog groomer",
+   "body": "HEADLINE: Dog grooming in [town], open Saturdays\nUNDER IT: Small dogs from $[55]. Ready in about [2 hours].\nBUTTON: Pick a time\nPROOF: a photo of a real dog from this week"
+  },
+  {
+   "k": "template",
+   "h": "Nervous: a wills lawyer",
+   "body": "HEADLINE: Wills in [town], in plain English\nUNDER IT: Flat fees. The first call is free, and it’s with the lawyer.\nBUTTON: Book a free call\nPROOF: a photo of the lawyer, with a name"
+  },
+  {
+   "k": "table",
+   "h": "Match it to any business",
+   "cols": ["Customer is", "Lead with", "Button"],
+   "rows": [
+    ["In a hurry", "Someone picks up", "Call"],
+    ["Spending a lot", "Photos and a price range", "Get a price"],
+    ["Booking a visit", "Hours and a price", "Pick a time"],
+    ["Nervous", "A face and a flat fee", "Book a free call"]
+   ]
+  },
+  {
+   "k": "cta",
+   "h": "Check the rest of the page",
+   "sub": "9 things that make the phone ring. Part 1 of my free playbook. Link in my bio.",
+   "item": "The homepage checklist"
+  }
+ ]
+}

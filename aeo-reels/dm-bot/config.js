@@ -1,7 +1,6 @@
 // Keyword table from Dd-aeo-reels/aeo-reels/playbook/DM-FLOW.md. Order matters: first match wins.
 const BASE = 'https://websiteclosers-playbook.vercel.app/';
 
-// PLACEHOLDER: not a real page yet. Replace with the real course URL before going live.
 export const COURSE_URL = 'https://closeandkeep.vercel.app/';
 
 const QUESTION = 'Quick question: are you already selling websites, or getting ready to land your first client?';
@@ -24,7 +23,6 @@ export const KEYWORDS = [
     line: 'Four blanks that turn "a website" into an offer, with care plans built in.' },
   { word: 'NICHE', asset: 'niche picker', url: BASE + '#niche', button: 'Open niche picker',
     line: 'Score 20 niches in 10 minutes and pick the one to build around.' },
-  // PLACEHOLDER asset name and line until the course page exists.
   { word: 'CLOSE', asset: 'Close and Keep course', url: COURSE_URL, button: 'Open the course',
     line: 'The full course on closing website clients and keeping them on a care plan.' },
 ];

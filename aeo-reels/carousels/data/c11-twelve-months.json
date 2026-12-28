@@ -1,0 +1,81 @@
+{
+ "id": "c11-twelve-months",
+ "title": "12 months of care plan work, already planned",
+ "tag": "CARE PLANS",
+ "caption": "Sooner or later a client looks at the monthly charge and asks what it’s for. Give every month one job they can see and you’ll have an answer. This calendar is for a home service business, so swap in your client’s seasons. Three care plan tiers, with wording, are free in my playbook, link in my bio.\n\n#webdesign #webdesigner #freelancewebdesigner #webdesignbusiness #offercreation",
+ "alt": "Carousel with a 12-month calendar of website care plan jobs, one visible job a month, plus the text to send the owner when each month is done.",
+ "slides": [
+  {
+   "k": "cover",
+   "big": "12 MONTHS",
+   "line": [
+    { "t": "of care plan work,", "style": "muted" },
+    { "t": "already planned.", "style": "hl" }
+   ],
+   "sub": "For when they ask what the $150 is for."
+  },
+  {
+   "k": "script",
+   "h": "The question you’ll get",
+   "lines": [
+    { "who": "The owner", "t": "What am I paying $150 a month for?" },
+    { "who": "You", "t": "One job you can see every month, plus the backups and testing you can’t. Here’s the whole year." },
+    { "who": "The owner", "t": "And if I want to stop?" },
+    { "who": "You", "t": "Thirty days’ notice. The site’s still yours." }
+   ]
+  },
+  {
+   "k": "text",
+   "h": "One thing they can see",
+   "body": "Backups are real work, but nobody notices them. So every month gets one job the owner can open on a phone and look at."
+  },
+  {
+   "k": "list",
+   "h": "Do these every month too",
+   "items": [
+    "Tap the call button on a real phone",
+    "Send yourself a test through the quote form",
+    "Check that the backup and updates ran",
+    "Make sure the hours match Google"
+   ],
+   "mark": "check"
+  },
+  {
+   "k": "template",
+   "h": "Text them when it’s done",
+   "body": "Hi [name], January’s done. The holiday hours are down, the quote form works and the site’s backed up. [31] people tapped to call this month.\n\nAnything changing in February I should put up?"
+  },
+  {
+   "k": "table",
+   "h": "January to June",
+   "cols": ["Month", "What you do"],
+   "rows": [
+    ["January", "Take holiday hours down"],
+    ["February", "Add “now booking spring”"],
+    ["March", "Spring offer up top"],
+    ["April", "5 new job photos"],
+    ["May", "3 newest Google reviews"],
+    ["June", "Summer hours, everywhere"]
+   ]
+  },
+  {
+   "k": "table",
+   "h": "July to December",
+   "cols": ["Month", "What you do"],
+   "rows": [
+    ["July", "Add one new FAQ answer"],
+    ["August", "Check every price"],
+    ["September", "Fall offer up top"],
+    ["October", "5 more job photos"],
+    ["November", "Holiday hours up"],
+    ["December", "Send the year’s numbers"]
+   ]
+  },
+  {
+   "k": "cta",
+   "h": "Now put a price on it",
+   "sub": "$99, $249 and $449, worded. Part 5 of my free playbook. Link in my bio.",
+   "item": "Care plan tiers, with wording"
+  }
+ ]
+}

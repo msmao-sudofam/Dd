@@ -55,7 +55,7 @@ Hi Dan, I searched "roofer in Mesa" and found you. Your call button doesn't work
 ### Dental
 
 ```text
-Hi Dr. Patel, I looked at Brightside Dental on my phone. I couldn't find a way to book without calling, and your hours say closed on Saturdays but Google says open. Want me to send what I saw?
+Hi Dr. Patel, I looked at Example Dental on my phone. I couldn't find a way to book without calling, and your hours say closed on Saturdays but Google says open. Want me to send what I saw?
 ```
 
 ### HVAC
@@ -318,7 +318,7 @@ Subject: Your call button on mobile
 
 Hi Dan,
 
-I searched "roofer in Mesa" and found Mesa Peak Roofing. On my phone, the call button at the top doesn't do anything when I tap it.
+I searched "roofer in Mesa" and found Example Roofing. On my phone, the call button at the top doesn't do anything when I tap it.
 
 Want me to send a screenshot?
 

@@ -1,4 +1,21 @@
-# What Meta's docs say (checked 2026-12-19)
+# What Meta's docs say (checked 2026-12-28)
+
+**We use Unified login.** Sections 1 to 7 were written on 2026-12-19 for the older Instagram Login. Where they differ from this section, this section wins.
+
+| Topic | Unified login | Source |
+|---|---|---|
+| Host and token | `graph.facebook.com/v27.0`, system-user token | [Get started](https://developers.facebook.com/documentation/instagram-platform/instagram-api-with-unified-login/get-started) |
+| Comment payload | `entry[].changes[].value` with `comment_id`, `text`, `from`, `media`, and `parent_id` when it is a reply in a thread | [Examples](https://developers.facebook.com/documentation/instagram-platform/webhooks/examples) |
+| Permissions | `instagram_basic`, `instagram_manage_comments`, `instagram_manage_messages` | [Fields](https://developers.facebook.com/documentation/instagram-platform/webhooks/fields), [Private replies](https://developers.facebook.com/documentation/instagram-platform/private-replies) |
+| Signature | SHA256 with the **Meta** app secret (App settings, Basic) | [Webhooks setup](https://developers.facebook.com/documentation/instagram-platform/webhooks/setup) |
+| Subscribe the account | `POST /<IG_ID>/subscribed_apps?subscribed_fields=comments,messages` | same page |
+| Find the account ID | `GET /me/assigned_instagram_accounts?fields=id,username` (`/me` is the system user) | Get started |
+| Read replies (duplicate check) | `GET /<comment_id>/replies`, `text` is a default field. A reply to a reply lands on the top comment. | [Replies](https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-comment/replies) |
+| App Review | The docs contradict each other. Quotes and the live test: [LAUNCH-CHECK.md](LAUNCH-CHECK.md) | |
+
+**NOT CONFIRMED**, only a live test shows it: the button template in a private reply (only plain text is documented), whether `from.id` on our own comments equals our account ID, and which error a second private reply to the same comment gives. The closest listed one is code 100, subcode 2534025, "The comment is invalid for a private reply" ([error codes](https://developers.facebook.com/documentation/business-messaging/messenger-platform/error-codes)).
+
+**Automation disclosure:** Meta says automated chats must say they are automated where the law requires it, and names California users. Our DM has no such line. Mo decides.
 
 Setup: Instagram API with Instagram Login (Meta also calls it "Business Login for Instagram"). Host is `graph.instagram.com`, token is an Instagram User access token. Meta moved its docs from `/docs/...` to `/documentation/...`; the old URLs 404.
 

@@ -1,0 +1,74 @@
+{
+ "id": "c04-cut-list",
+ "title": "“Can you do it for $1,500?” The cut list",
+ "tag": "PRICING",
+ "caption": "“Can you do it for $1,500?” is a normal question, so have a normal answer ready. Put a price on every piece of the site before the call, then let the owner pick what waits. Slide 7 is the full list, and the math adds up. My pricing sheet is free in the playbook, link in my bio.\n\n#webdesign #webdesigner #freelancewebdesigner #webdesignbusiness #pricingstrategy",
+ "alt": "Carousel showing what to say when a client asks for a $3,000 website at $1,500, ending with a table that prices every piece of the site.",
+ "slides": [
+  {
+   "k": "cover",
+   "big": "$1,500?",
+   "line": [
+    { "t": "They want your $3,000 site", "style": "muted" },
+    { "t": "for half.", "style": "hl" }
+   ],
+   "sub": "The cut list, with a price on every line."
+  },
+  {
+   "k": "script",
+   "h": "When they ask for half",
+   "lines": [
+    { "who": "The owner", "t": "Could you do the whole thing for $1,500?" },
+    { "who": "You", "t": "There’s a $1,500 version. Want to go through the list and pick what waits?" },
+    { "who": "The owner", "t": "What do you mean, what waits?" },
+    { "who": "You", "t": "Every piece has its own price. We take a few out now, and you add them back when you’re ready." }
+   ]
+  },
+  {
+   "k": "text",
+   "h": "Price the pieces before the call",
+   "body": "Split your $3,000 into six lines tonight. When someone asks for less, you read from the list. Nobody does good math with their heart racing."
+  },
+  {
+   "k": "compare",
+   "h": "What can wait, what can’t",
+   "left": {
+    "label": "Can wait",
+    "items": ["Service pages", "You writing the words", "Google profile setup"]
+   },
+   "right": {
+    "label": "Stays in",
+    "items": ["The call button", "Their reviews near the top", "Loading fast on a phone"]
+   }
+  },
+  {
+   "k": "text",
+   "h": "“I want all of it, for $1,500”",
+   "body": "Then the price stays and the payments move. “All of it is $3,000. We can split that in three: $1,000 today, $1,000 at the first draft, $1,000 at launch.”"
+  },
+  {
+   "k": "template",
+   "h": "Send both after the call",
+   "body": "Hi [name], here are both.\n\n$3,000: homepage, 4 service pages, quote form, call tracking, Google setup. I write everything.\n\n$1,500: homepage, quote form, call tracking. You write it, I tidy it up.\n\nYou can add the rest any time at the same prices. Which one?"
+  },
+  {
+   "k": "table",
+   "h": "The cut list",
+   "cols": ["Piece", "$3,000", "$1,500"],
+   "rows": [
+    ["Homepage + call button", "$1,200", "$1,200"],
+    ["Quote form", "$150", "$150"],
+    ["Call tracking", "$150", "$150"],
+    ["4 service pages", "$800", "later"],
+    ["Writing the words", "$400", "they write"],
+    ["Google profile setup", "$300", "later"]
+   ]
+  },
+  {
+   "k": "cta",
+   "h": "Set your own prices first",
+   "sub": "3 tiers, add-ons, payment plans. Part 4 of my free playbook. Link in my bio.",
+   "item": "The pricing sheet"
+  }
+ ]
+}

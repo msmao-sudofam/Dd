@@ -28,17 +28,18 @@ export function scrub(s, token) {
   return token ? s.split(token).join('***') : s;
 }
 
-// POST JSON. Retries network errors and 5xx (3 tries), never 4xx.
+// POST JSON, or GET when body is null. Retries network errors, timeouts and 5xx (3 tries), never 4xx.
 // Returns { ok, status, data } and never throws.
-export async function igPost(path, body, token, tries = 3) {
+export async function igCall(path, body, token, tries = 3) {
   let last = { ok: false, status: 0, data: null };
   for (let i = 0; i < tries; i++) {
     if (i) await sleep(300 * 2 ** (i - 1));
     try {
       const res = await fetch(`${GRAPH}${path}`, {
-        method: 'POST',
+        method: body ? 'POST' : 'GET',
         headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify(body),
+        body: body ? JSON.stringify(body) : undefined,
+        signal: AbortSignal.timeout(8000), // a hung call would eat the function's whole 30 seconds
       });
       const data = await res.json().catch(() => null);
       last = { ok: res.ok, status: res.status, data };
@@ -55,11 +56,18 @@ export async function igPost(path, body, token, tries = 3) {
 }
 
 export function sendPrivateReply(igUserId, commentId, message, token) {
-  return igPost(`/${igUserId}/messages`, { recipient: { comment_id: commentId }, message }, token);
+  return igCall(`/${igUserId}/messages`, { recipient: { comment_id: commentId }, message }, token);
 }
 
 export function replyToComment(commentId, text, token) {
-  return igPost(`/${commentId}/replies`, { message: text }, token);
+  return igCall(`/${commentId}/replies`, { message: text }, token, 1); // one try: a 5xx may still have posted it
+}
+
+// Texts of the replies already under a comment, or null if they can't be read.
+// shortcut: first page only (up to 100 replies), page through if threads ever get that long.
+export async function replyTexts(commentId, token) {
+  const res = await igCall(`/${commentId}/replies?fields=text&limit=100`, null, token);
+  return res.ok && Array.isArray(res.data?.data) ? res.data.data.map((r) => String(r?.text ?? '')) : null;
 }
 
 export function buttonMessage(text, title, url) {

@@ -1,0 +1,81 @@
+{
+ "id": "c09-ask-this-instead",
+ "title": "6 first-call questions to swap, and what each answer is for",
+ "tag": "SALES CALLS",
+ "caption": "“What’s your budget?” is hard to answer when you’ve never bought a website. These six are easier, and every answer goes straight into the site or the quote. Slide 7 shows where each one goes. The sales call script is free in my playbook, link in my bio.\n\n#webdesign #webdesigner #freelancewebdesigner #webdesignbusiness #sellingwebsites",
+ "alt": "Carousel with six weak sales call questions swapped for better ones, and a table showing where each answer goes in the site or the quote.",
+ "slides": [
+  {
+   "k": "cover",
+   "big": "DON’T ASK",
+   "line": [
+    { "t": "“What’s your budget?”", "style": "serif" },
+    { "t": "Ask this instead.", "style": "hl" }
+   ],
+   "sub": "6 swaps for your next client call."
+  },
+  {
+   "k": "compare",
+   "h": "The first three swaps",
+   "left": {
+    "label": "Instead of",
+    "items": ["What’s your budget?", "Do you like your website?", "What pages do you want?"]
+   },
+   "right": {
+    "label": "Ask",
+    "items": ["Is there money set aside for this?", "When did it last bring you a job?", "Which job do you want more of?"]
+   }
+  },
+  {
+   "k": "text",
+   "h": "“Is there money set aside for this?”",
+   "body": "It’s a yes or no, so people answer it. If it’s a yes, ask roughly how much. If it’s a no, show your smallest option first."
+  },
+  {
+   "k": "script",
+   "h": "“Which job do you want more of?”",
+   "lines": [
+    { "who": "The owner", "t": "Water heaters. I’m sick of unclogging toilets." },
+    { "who": "You", "t": "What do you charge for a water heater?" },
+    { "who": "The owner", "t": "Around $1,800, all in." },
+    { "who": "You", "t": "Then water heaters go at the top of the site. Got photos of a few?" }
+   ]
+  },
+  {
+   "k": "compare",
+   "h": "The other three",
+   "left": {
+    "label": "Instead of",
+    "items": ["What colors do you like?", "Who are your competitors?", "Is this urgent?"]
+   },
+   "right": {
+    "label": "Ask",
+    "items": ["What does every caller ask you?", "Who do you lose jobs to?", "When’s your next busy month?"]
+   }
+  },
+  {
+   "k": "text",
+   "h": "“What does every caller ask you?”",
+   "body": "The answer is your copy. If everyone asks “do you come out to [town]?”, put “Yes, we come to [town]” in the first line of the homepage."
+  },
+  {
+   "k": "table",
+   "h": "Where each answer goes",
+   "cols": ["They told you", "It becomes"],
+   "rows": [
+    ["Money set aside", "Which price goes first"],
+    ["Last job from the site", "Your reason to redo it"],
+    ["The job they want", "The homepage headline"],
+    ["What callers ask", "The first line and FAQ"],
+    ["Who they lose to", "The site to beat"],
+    ["Their busy month", "Your launch date"]
+   ]
+  },
+  {
+   "k": "cta",
+   "h": "Get the rest of the call",
+   "sub": "The questions, price and close. Part 3 of my free playbook. Link in my bio.",
+   "item": "The sales call script"
+  }
+ ]
+}
