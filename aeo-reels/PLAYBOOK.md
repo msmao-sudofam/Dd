@@ -98,6 +98,16 @@ To change the handle or series name, edit `HANDLE` / `SERIES` in `src/lib/theme.
 
 ---
 
+### New on Dec 28 2026
+| Piece | Where | Status |
+|---|---|---|
+| **One broken button** (18 s, 3D dominoes, ends on link in bio) | `src/motion/OneBrokenButton.tsx`, caption in `social-queue/motion/` | Ready. How these are made: `MOTION.md` |
+| **77 covers**, one per reel | `covers/out/`, words in `covers/covers.json` | Ready |
+| **Sales call carousel** (10 slides, one phone cord through all of them, link in bio) | `carousels/out/call/`, caption in `social-queue/carousels/` | Ready |
+| **Prompts carousel** (10 slides, link in bio) and the 40-prompt pack | `carousels/out/prompts/`, `playbook/chapters/prompts.md` | **Not yet:** the pack has to be on the playbook site first, because that is where the link goes |
+
+`TheAnswer`, `TheBoard` and the four short reels in the table above are parked: they sell AI search, not websites, and show an old account name.
+
 ## 4. Next 20 reel ideas (same six formats)
 
 **NEVER / contrarian**

@@ -8,6 +8,7 @@ import { SearchBoxMorph, MORPH_DUR } from "./reels/SearchBoxMorph";
 import { NeverSellLooksLong, LOOKS_LONG_DUR } from "./reels/NeverSellLooksLong";
 import { TheAnswer, ANSWER_DUR } from "./reels/TheAnswer";
 import { TheBoard, BOARD_DUR } from "./reels/TheBoard";
+import { reel as OneBrokenButton } from "./motion/OneBrokenButton";
 
 import { ScriptReel, reelFrames } from "./engine/ScriptReel";
 import { REELS } from "./reels-data";
@@ -18,6 +19,7 @@ const v = { fps: FPS, width: W, height: H };
 
 export const RemotionRoot: React.FC = () => (
   <>
+    <Composition id={OneBrokenButton.id} component={OneBrokenButton.component} durationInFrames={OneBrokenButton.frames} {...v} />
     <Composition id="NeverSellSeo" component={NeverSellSeo} durationInFrames={NEVER_DUR} {...v} />
     <Composition id="ThreeCompetitors" component={ThreeCompetitors} durationInFrames={COMP_DUR} {...v} />
     <Composition id="Packages" component={Packages} durationInFrames={PKG_DUR} {...v} />
