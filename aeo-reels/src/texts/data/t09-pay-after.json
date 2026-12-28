@@ -1,0 +1,69 @@
+{
+ "id": "t09-pay-after",
+ "situation": "can I pay after it's live?",
+ "headline": [
+  {
+   "t": "He'll pay you"
+  },
+  {
+   "t": "when it's done.",
+   "style": "serif"
+  }
+ ],
+ "owner": {
+  "name": "Andre",
+  "trade": "barber"
+ },
+ "before": "It's $1,500 for the site.",
+ "beats": [
+  {
+   "k": "owner",
+   "text": "Can I pay after it's live?",
+   "mood": 0.2
+  },
+  {
+   "k": "draft",
+   "text": "Sorry, that's not how this works."
+  },
+  {
+   "k": "me",
+   "text": "Half of it, yes. What's the worry?"
+  },
+  {
+   "k": "owner",
+   "text": "that I pay and hate it",
+   "mood": 0.35
+  },
+  {
+   "k": "me",
+   "text": "If you don't love the first draft, you get your deposit back.",
+   "win": "Answer the real worry."
+  },
+  {
+   "k": "owner",
+   "text": "wait. all of it?",
+   "mood": 0.6,
+   "react": "!!",
+   "turn": true
+  },
+  {
+   "k": "me",
+   "text": "All of it. The other half is due at launch."
+  },
+  {
+   "k": "owner",
+   "text": "ok send the link",
+   "mood": 0.88
+  }
+ ],
+ "end": [
+  {
+   "t": "Find the worry."
+  },
+  {
+   "t": "Still take half.",
+   "style": "hl"
+  }
+ ],
+ "caption": "\"Can I pay after?\" usually means \"what if I hate it?\" Ask. Then take half to start, half at launch, and stand behind the first draft. Only offer a refund you'll really give. The free call script is in the playbook, link in my bio. Example chat, written for teaching."
+}

@@ -1,0 +1,69 @@
+{
+ "id": "t04-five-hundred",
+ "situation": "can you do it for $500?",
+ "headline": [
+  {
+   "t": "The quote is $2,500."
+  },
+  {
+   "t": "He has $500.",
+   "style": "serif"
+  }
+ ],
+ "owner": {
+  "name": "Marcus",
+  "trade": "landscaper"
+ },
+ "before": "The full site is $2,500.",
+ "beats": [
+  {
+   "k": "owner",
+   "text": "Can you do it for $500?",
+   "mood": 0.15
+  },
+  {
+   "k": "draft",
+   "text": "I can do $1,800 if you sign today!"
+  },
+  {
+   "k": "me",
+   "text": "Not the whole site, no."
+  },
+  {
+   "k": "owner",
+   "text": "so what CAN I get",
+   "mood": 0.3
+  },
+  {
+   "k": "me",
+   "text": "$300 cleans up your Google profile. The site can wait until you're ready.",
+   "win": "Smaller price, smaller job."
+  },
+  {
+   "k": "owner",
+   "text": "did you just talk me DOWN to $300",
+   "mood": 0.65,
+   "react": "HA",
+   "turn": true
+  },
+  {
+   "k": "me",
+   "text": "It's the right first job."
+  },
+  {
+   "k": "owner",
+   "text": "ok do that. and send the site plan",
+   "mood": 0.88
+  }
+ ],
+ "end": [
+  {
+   "t": "Cut the job,"
+  },
+  {
+   "t": "not your price.",
+   "style": "hl"
+  }
+ ],
+ "caption": "Drop the price and your first number looks made up. Offer a smaller job at a fair price instead. The bigger one stays on the table. The free call script is in the playbook, link in my bio. Example chat, written for teaching."
+}

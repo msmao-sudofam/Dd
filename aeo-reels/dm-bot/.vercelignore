@@ -1,0 +1,4 @@
+.verify_token
+*.md
+test
+.env*
