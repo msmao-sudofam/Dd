@@ -1,0 +1,242 @@
+{
+ "id": "mk01-plumber-no-calls",
+ "title": "This site gets visitors. It doesn't get calls.",
+ "tag": "MAKEOVER",
+ "caption": "Your Client Plumbing is made up, but you've seen this site before. Open any plumber's homepage on your phone and look for three things: what they do and where, a review, and a number you can tap. My homepage checklist is free, at the link in my bio. #webdesign #freelancewebdesigner #webdesigntips",
+ "site": "plumber",
+ "beats": [
+  {
+   "k": "hook",
+   "vo": "This site gets visitors. It doesn't get calls. Three reasons.",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "It gets visitors.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "It doesn't get"
+      },
+      {
+       "t": "calls.",
+       "style": "serif"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "k": "scroll",
+   "to": 0.72,
+   "vo": "Look at it like a customer would. There's water on the kitchen floor, and you need a plumber now.",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "You've got water",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "on the"
+      },
+      {
+       "t": "kitchen floor.",
+       "style": "serif"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "k": "problem",
+   "spot": "headline",
+   "label": "Welcome won't fix a leak",
+   "vo": "One. The biggest words on the page are, welcome to our website. Nobody with a leak came for a welcome."
+  },
+  {
+   "k": "problem",
+   "spot": "reviews",
+   "label": "Who's clicking this?",
+   "vo": "Two. The reviews are behind a link. The best thing about this plumber, and you have to go looking for it."
+  },
+  {
+   "k": "problem",
+   "spot": "phone",
+   "label": "You can't even tap it",
+   "vo": "Three. The phone number. Bottom of the page, small gray type, and you can't even tap it."
+  },
+  {
+   "k": "swap",
+   "vo": "Same plumber. Same jobs. Here's the fix.",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Same plumber.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Three things"
+      },
+      {
+       "t": "fixed.",
+       "style": "hl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "k": "fix",
+   "spot": "headline",
+   "label": "What, where, how soon",
+   "vo": "The headline says what they do, where, and how soon."
+  },
+  {
+   "k": "fix",
+   "spot": "reviews",
+   "label": "Proof before you scroll",
+   "vo": "The stars are right there, before you scroll."
+  },
+  {
+   "k": "fix",
+   "spot": "call",
+   "label": "Always one tap away",
+   "vo": "And the call button follows your thumb the whole way down."
+  },
+  {
+   "k": "line",
+   "vo": "So how do you sell it? Tell the owner, right now people have to hunt for your number. I'd put it under their thumb.",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Right now, people have to hunt for your number. I'd put it"
+      },
+      {
+       "t": "under their thumb.",
+       "style": "hl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "k": "cta",
+   "vo": "Want the homepage checklist? It's free, at the link in my bio.",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Get my homepage",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "checklist,"
+      },
+      {
+       "t": "free.",
+       "style": "serif"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": {
+  "before": {
+   "img": "plumber-before.jpg",
+   "theme": "#3b3b3b",
+   "h": 2182,
+   "spots": {
+    "headline": {
+     "x": 16,
+     "y": 449.5,
+     "w": 274.6,
+     "h": 24
+    },
+    "reviews": {
+     "x": 60.8,
+     "y": 1495,
+     "w": 181.4,
+     "h": 14
+    },
+    "phone": {
+     "x": 107.4,
+     "y": 2065,
+     "w": 101.6,
+     "h": 12
+    }
+   },
+   "slider": {
+    "y": 203.359375,
+    "h": 196,
+    "imgs": [
+     "plumber-before-s1.jpg",
+     "plumber-before-s2.jpg",
+     "plumber-before-s3.jpg"
+    ]
+   }
+  },
+  "after": {
+   "img": "plumber-after.jpg",
+   "theme": "#14110e",
+   "h": 2936,
+   "spots": {
+    "headline": {
+     "x": 20,
+     "y": 279,
+     "w": 326.8,
+     "h": 207.2
+    },
+    "reviews": {
+     "x": 20,
+     "y": 642.7,
+     "w": 294.3,
+     "h": 52.8
+    },
+    "call": {
+     "x": 16,
+     "y": 13,
+     "w": 210.3,
+     "h": 58,
+     "fixed": true
+    }
+   },
+   "bar": {
+    "img": "plumber-after-bar.jpg",
+    "h": 104
+   }
+  }
+ },
+ "dur": [
+  3.85,
+  7.31,
+  7.69,
+  8.08,
+  6.54,
+  2.69,
+  3.85,
+  3.08,
+  4.23,
+  9.23,
+  4.62
+ ]
+}

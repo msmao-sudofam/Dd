@@ -11,6 +11,8 @@ import { TheBoard, BOARD_DUR } from "./reels/TheBoard";
 
 import { ScriptReel, reelFrames } from "./engine/ScriptReel";
 import { REELS } from "./reels-data";
+import { MakeoverReel, makeoverFrames } from "./makeover/MakeoverReel";
+import { MAKEOVERS } from "./makeover/data";
 
 const v = { fps: FPS, width: W, height: H };
 
@@ -25,6 +27,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="SearchBoxMorph" component={SearchBoxMorph} durationInFrames={MORPH_DUR} {...v} />
     {REELS.map((r) => (
       <Composition key={r.id} id={r.id} component={ScriptReel} defaultProps={{ script: r }} durationInFrames={reelFrames(r)} {...v} {...((r as any).wide ? { width: 1920, height: 1080 } : {})} />
+    ))}
+    {MAKEOVERS.map((r) => (
+      <Composition key={r.id} id={r.id} component={MakeoverReel} defaultProps={{ script: r }} durationInFrames={makeoverFrames(r)} {...v} />
     ))}
   </>
 );

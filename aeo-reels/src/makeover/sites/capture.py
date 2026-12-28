@@ -1,0 +1,47 @@
+"""Screenshot the before/after pages at 390 px, 4x, and write image names, page height and marker boxes into the reel JSON.
+   python src/makeover/sites/capture.py [plumber dentist salon]      (run from aeo-reels/)
+Boxes come from elements tagged data-spot, so a marker can't drift from the page. Boxes inside #bar are relative to the bar."""
+import glob, json, pathlib, sys
+from playwright.sync_api import sync_playwright
+
+HERE = pathlib.Path(__file__).parent
+OUT = HERE.parents[2] / "public" / "makeover"
+BOXES = """() => { const bar = document.querySelector('#bar'), o = bar?.getBoundingClientRect(); const r = {};
+  document.querySelectorAll('[data-spot]').forEach(e => { const b = e.getBoundingClientRect(), fixed = !!bar?.contains(e);
+    r[e.dataset.spot] = { x: b.x, y: b.y - (fixed ? o.y : -scrollY), w: b.width, h: b.height, ...(fixed ? { fixed } : {}) }; });
+  for (const k in r) for (const n of ['x','y','w','h']) r[k][n] = Math.round(r[k][n] * 10) / 10; return r; }"""
+
+def shoot(page, name):
+    page.goto((HERE / f"{name}.html").as_uri())
+    page.evaluate("document.fonts.ready")
+    bad = page.evaluate("[...document.images].filter(i => !i.naturalWidth).map(i => i.src).concat(document.documentElement.scrollWidth > 390 ? ['page wider than 390'] : [])")
+    assert not bad, (name, bad)
+    d = {"img": f"{name}.jpg", "theme": page.get_attribute("meta[name=theme-color]", "content"), "h": page.evaluate("document.body.scrollHeight"), "spots": page.evaluate(BOXES)}
+    q = dict(type="jpeg", quality=80)
+    if page.query_selector("#bar"):
+        d["bar"] = {"img": f"{name}-bar.jpg", "h": page.evaluate("document.querySelector('#bar').offsetHeight")}
+        page.locator("#bar").screenshot(path=OUT / d["bar"]["img"], **q)
+        page.add_style_tag(content="#bar{display:none!important}")
+    if page.query_selector("#slider"):
+        n = page.evaluate("document.querySelectorAll('#slider .s').length")
+        d["slider"] = {**page.evaluate("(() => { const b = document.querySelector('#slider').getBoundingClientRect(); return { y: b.y, h: b.height } })()"), "imgs": [f"{name}-s{i+1}.jpg" for i in range(n)]}
+        for i in range(n - 1, -1, -1):
+            page.evaluate("i => document.querySelectorAll('#slider .s').forEach((e, j) => e.classList.toggle('on', i === j))", i)
+            page.locator("#slider").screenshot(path=OUT / d["slider"]["imgs"][i], **q)
+    page.screenshot(path=OUT / d["img"], full_page=True, **q)
+    return d
+
+if __name__ == "__main__":
+    want = sys.argv[1:] or ["plumber", "dentist", "salon"]
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        page = b.new_page(viewport={"width": 390, "height": 790}, device_scale_factor=4)
+        for site in want:
+            got = {k: shoot(page, f"{site}-{k}") for k in ("before", "after")}
+            for f in (HERE.parent / "data").glob("*.json"):
+                r = json.loads(f.read_text("utf-8"))
+                if r["site"] == site:
+                    r["pages"] = got
+                    f.write_text(json.dumps(r, indent=1, ensure_ascii=False) + "\n", "utf-8")
+            print(site, {k: (v["h"], list(v["spots"])) for k, v in got.items()})
+        b.close()

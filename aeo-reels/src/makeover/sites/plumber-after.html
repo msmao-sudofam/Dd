@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Your Client Plumbing (made-up example, after)</title><meta name="theme-color" content="#14110e"><style>
+@font-face{font-family:BC;src:url(fonts/bc7.woff2)}@font-face{font-family:B;src:url(fonts/b4.woff2);font-weight:400}@font-face{font-family:B;src:url(fonts/b6.woff2);font-weight:600}
+:root{--ink:#14110e;--hot:#ff7a2f;--mut:#6b645c;--line:#dcd8d2}
+*{box-sizing:border-box;margin:0}body{width:390px;background:#fff;color:var(--ink);font:400 17px/1.45 B;-webkit-font-smoothing:antialiased}
+h1,h2,.big{font-family:BC;font-weight:400;text-transform:uppercase;line-height:.9;letter-spacing:-.005em}
+.hero{position:relative;background:var(--ink) url(img/pl-hands.jpg) 58% 0/auto 520px no-repeat;color:#fff;padding:0 20px 26px}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(20,17,14,.72),rgba(20,17,14,.05) 110px,rgba(20,17,14,.12) 220px,rgba(20,17,14,.62) 330px,var(--ink) 500px)}
+.hero>*{position:relative}
+header{height:64px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;font:400 23px/1 BC;text-transform:uppercase;letter-spacing:.01em}
+.open{display:flex;align-items:center;gap:7px;font-size:14.5px;font-weight:600}.open i{width:9px;height:9px;border-radius:9px;background:#4fd27f}
+h1{font-size:69px;margin-top:226px}
+.sub{margin:14px 0 18px;font-size:18px;line-height:1.4;color:#ddd6cd}
+.call{display:flex;align-items:center;justify-content:center;gap:12px;height:66px;border-radius:12px;background:var(--hot);color:#1a0b02;font-weight:600;font-size:23px;letter-spacing:-.01em}
+.proof{display:flex;align-items:center;gap:12px;margin-top:18px;font-size:17px;font-weight:600}.stars{display:flex;gap:2px}
+.quote{color:#bdb5ab;font-size:16px;margin-top:5px}
+section{padding:44px 20px}
+h2{font-size:46px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:19px 0;border-top:1.5px solid var(--line);font-size:20px;font-weight:600;letter-spacing:-.01em;line-height:1.2}.row span{font-weight:400;font-size:17px;color:var(--mut);white-space:nowrap}
+.note{font-size:15.5px;color:var(--mut);border-top:1.5px solid var(--line);padding-top:16px}
+.pic{height:330px;background:url(img/pl-sink.jpg) 40% 50%/cover}
+.dark{background:var(--ink);color:#fff}
+.p3{display:grid;gap:22px;margin-top:26px}.p3 b{display:block;font-size:20px;font-weight:600;margin-bottom:2px}.p3 div{padding-left:18px;border-left:3px solid var(--hot);color:#c9c1b7}.p3 b{color:#fff}
+.rev{font-size:24px;line-height:1.28;font-weight:600;letter-spacing:-.015em;margin-top:14px}.who{color:var(--mut);margin-top:10px;font-size:16px}
+.areas{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:18px;font-size:20px;font-weight:600}
+.num{font:400 58px/1 BC;color:var(--hot);margin:14px 0 18px;white-space:nowrap}
+footer{background:var(--ink);color:#9a9187;font-size:14.5px;padding:0 20px 130px;line-height:1.7}
+#bar{position:fixed;left:0;right:0;bottom:0;height:104px;background:var(--ink);padding:12px 16px 34px;display:flex;gap:10px;border-top:1px solid #35302a}
+#bar .call{flex:1.55;height:58px;font-size:21px}#bar .txt{flex:1;display:flex;align-items:center;justify-content:center;border:1.5px solid #5b534a;border-radius:12px;color:#fff;font-weight:600;font-size:18px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><symbol id="ph" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1z"/></symbol><symbol id="st" viewBox="0 0 24 24"><path fill="#ffb648" d="m12 1.8 3.1 6.6 7.1.9-5.2 5 1.3 7.1-6.3-3.5-6.3 3.5L7 14.3l-5.2-5 7.1-.9z"/></symbol></svg>
+<div class="hero"><header><div class="logo"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="#ff7a2f" stroke-width="5.5"><path d="M4 0v11a11 11 0 0 0 11 11h11"/></svg>Your Client Plumbing</div><div class="open"><i></i>Open now</div></header>
+<h1><span data-spot="headline">Plumber in<br>Springfield.<br>Here today.</span></h1>
+<p class="sub">Leaks, clogs and water heaters. You get the price in writing before we start.</p>
+<div class="call"><svg width="25" height="25"><use href="#ph"/></svg>Call (555) 555-0142</div>
+<div data-spot="reviews" style="width:max-content"><div class="proof"><span class="stars"><svg width="21" height="21"><use href="#st"/></svg><svg width="21" height="21"><use href="#st"/></svg><svg width="21" height="21"><use href="#st"/></svg><svg width="21" height="21"><use href="#st"/></svg><svg width="21" height="21"><use href="#st"/></svg></span>4.9 from 212 neighbors</div>
+<div class="quote">&ldquo;Called at seven. Water back on by nine.&rdquo;</div></div></div>
+<section><h2>What’s it doing?</h2><div style="margin-top:22px">
+<div class="row">Drain won’t drain<span>from $89</span></div><div class="row">Water where it shouldn’t be<span>from $149</span></div><div class="row">No hot water<span>from $120</span></div><div class="row">Toilet won’t stop running<span>from $95</span></div><div class="row">No idea, just come look<span>free</span></div>
+<p class="note">That’s the visit and the usual fix. If it’s bigger, you hear the price first.</p></div></section>
+<div class="pic"></div>
+<section class="dark"><h2>Fixed, tested,<br>wiped down.</h2><div class="p3"><div><b>Price in writing</b>Before a wrench comes out of the bag.</div><div><b>One year on labor</b>If it leaks again, we come back for free.</div><div><b>A person picks up</b>Nights and Sundays too.</div></div></section>
+<section><h2>Neighbors say</h2><p class="rev">&ldquo;Turned out to be a twelve dollar part. That’s what they charged me for.&rdquo;</p><p class="who">Dana, Eastside</p>
+<h2 style="margin-top:44px">20 minutes away</h2><div class="areas"><span>Downtown</span><span>Eastside</span><span>Mill Pond</span><span>Northgate</span><span>Old Town</span><span>Riverside</span></div></section>
+<section class="dark"><h2>Shut the valve.<br>Then call.</h2><div class="num">(555) 555-0142</div><p style="color:#c9c1b7">The valve’s usually under the sink or by the water meter. Can’t find it? Call anyway, we’ll talk you there.</p></section>
+<footer>Your Client Plumbing<br>123 Example Street, Springfield</footer>
+<div id="bar"><div class="call" data-spot="call"><svg width="23" height="23"><use href="#ph"/></svg>Call now</div><div class="txt">Text a photo</div></div>
+</body></html>

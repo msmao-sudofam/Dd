@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Example Dental (made-up example, after)</title><meta name="theme-color" content="#ffffff"><style>
+@font-face{font-family:F;src:url(fonts/figtree.woff2);font-weight:300 900}
+:root{--ink:#0e2e2b;--mint:#dff0ea;--mut:#56706c;--line:#d5e2de;--sun:#ffd166}
+*{box-sizing:border-box;margin:0}body{width:390px;background:#fff;color:var(--ink);font:450 17px/1.45 F;-webkit-font-smoothing:antialiased}
+header{height:62px;padding:0 20px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:20px;letter-spacing:-.03em}
+.tel{width:44px;height:44px;border-radius:44px;background:var(--mint);display:grid;place-items:center}
+h1{font-size:47px;line-height:1;font-weight:800;letter-spacing:-.045em}h2{font-size:35px;line-height:1.05;font-weight:800;letter-spacing:-.04em}
+.lead{font-size:18px;line-height:1.4;color:var(--mut);margin-top:12px}
+.rate{display:flex;align-items:center;gap:7px;font-weight:650;font-size:16px;margin-top:12px}
+.pic{height:392px;margin:20px 12px 0;border-radius:26px;background:url(img/de-desk.jpg) 60% 40%/cover;padding:12px;display:flex;align-items:flex-end}
+.book{width:100%;background:#fff;border-radius:18px;padding:16px 14px 14px}.book b{font-size:19px;font-weight:750;letter-spacing:-.02em;display:block;margin:0 2px 11px}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.slots div{border:1.5px solid var(--line);border-radius:12px;text-align:center;padding:9px 0 10px;font-weight:750;font-size:19px;letter-spacing:-.02em;line-height:1.2}.slots small{display:block;font-size:14.5px;font-weight:550;color:var(--mut);letter-spacing:0}.slots .on{background:var(--sun);border-color:var(--sun)}.slots .on small{color:var(--ink)}
+.btn{height:58px;border-radius:14px;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:700;font-size:19px;letter-spacing:-.01em;margin-top:10px}
+section{padding:46px 20px}.mint{background:var(--mint)}
+.plan{display:flex;align-items:center;gap:12px;padding:15px 0;border-top:1.5px solid #bfdbd2;font-size:20px;font-weight:650;letter-spacing:-.015em}
+.no{background:var(--ink);color:#fff;border-radius:18px;padding:18px 20px 20px;margin-top:8px;font-size:17px;line-height:1.4}.no b{display:block;font-size:21px;letter-spacing:-.02em;margin-bottom:3px}
+.step{display:grid;grid-template-columns:74px 1fr;padding:15px 0;border-top:1.5px solid var(--line);font-size:18px;line-height:1.35}.step span{font-weight:750;font-variant-numeric:tabular-nums}
+.pr{display:flex;justify-content:space-between;padding:15px 0;border-top:1.5px solid var(--line);font-size:19px;font-weight:650}.pr span{font-weight:450;color:var(--mut)}
+.calm{height:430px;background:linear-gradient(rgba(4,10,14,.1) 40%,rgba(4,10,14,.88)),url(img/de-chair.jpg) 40% 30%/cover;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:0 20px 34px}.calm p{margin-top:10px;font-size:18px;color:#d4dedd}
+footer{padding:0 20px 130px;color:var(--mut);font-size:15.5px;line-height:1.65}
+#bar{position:fixed;left:0;right:0;bottom:0;height:104px;background:#fff;border-top:1px solid var(--line);padding:12px 16px 34px;display:flex;gap:10px}#bar .btn{flex:1;margin:0;height:58px}#bar .tel{width:58px;height:58px;border-radius:14px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><symbol id="ph" viewBox="0 0 24 24"><path fill="#0e2e2b" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1z"/></symbol><symbol id="ck" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#0e2e2b"/><path d="m6.500 12.5 3.7 3.7 7.3-8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<header><div class="logo"><svg width="30" height="30" viewBox="0 0 30 30"><rect width="30" height="30" rx="9" fill="#0e2e2b"/><path d="M7.500 13.5a7.500 7.5 0 0 0 15 0Z" fill="#ffd166"/></svg>Example Dental</div><div class="tel"><svg width="21" height="21"><use href="#ph"/></svg></div></header>
+<div style="padding:12px 20px 0"><h1><span data-spot="first">Taking new<br>patients in<br>Springfield.</span></h1><p class="lead">Cleanings, fillings and crowns. Kids and nervous grown-ups are fine by us.</p>
+<div class="rate"><svg width="19" height="19" viewBox="0 0 24 24"><path fill="#f0a500" d="m12 1.8 3.1 6.6 7.1.9-5.2 5 1.3 7.1-6.3-3.5-6.3 3.5L7 14.3l-5.2-5 7.1-.9z"/></svg>4.9 from 318 patients</div></div>
+<div class="pic"><div class="book" data-spot="booking"><b>Next open visits</b><div class="slots"><div class="on"><small>Tue</small>9:20</div><div><small>Wed</small>2:00</div><div><small>Thu</small>4:40</div></div><div class="btn">Book Tuesday, 9:20</div></div></div>
+<div style="height:34px"></div>
+<section class="mint"><div data-spot="insurance"><h2>We probably take<br>your insurance.</h2><div style="margin-top:22px"><div class="plan"><svg width="25" height="25"><use href="#ck"/></svg>Most PPO plans</div><div class="plan"><svg width="25" height="25"><use href="#ck"/></svg>Plans from work</div><div class="plan"><svg width="25" height="25"><use href="#ck"/></svg>State plans for kids</div></div></div><div class="no"><b>No insurance?</b>$29 a month covers two cleanings, exams and X-rays.</div><p style="margin-top:16px;color:var(--mut)">Not sure? Text us a photo of your card and we’ll check today.</p></section>
+<section><h2>Your first visit,<br>minute by minute.</h2><div style="margin-top:22px"><div class="step"><span>0:00</span>Sit down. Tell us what’s bugging you.</div><div class="step"><span>0:10</span>X-rays and a look around.</div><div class="step"><span>0:25</span>Cleaning.</div><div class="step"><span>0:55</span>You leave with a plan and prices, on paper.</div></div></section>
+<div class="calm"><h2>Nervous? Say so<br>when you book.</h2><p>We’ll block extra time and tell you each step before it happens.</p></div>
+<section><h2>What it costs</h2><div style="margin-top:20px"><div class="pr">Exam, X-rays and cleaning<span>$149</span></div><div class="pr">Filling<span>from $180</span></div><div class="pr">Crown<span>from $950</span></div><div class="pr">Something hurts today<span>$95</span></div></div></section>
+<section style="padding-top:0"><h2>Find us</h2><p style="margin-top:12px;font-size:19px;line-height:1.5">456 Example Avenue, Springfield<br>Parking behind the building</p><p style="margin-top:14px;color:var(--mut)">Monday to Thursday, 8 to 6<br>Friday, 8 to 2</p></section>
+<footer>Example Dental<br>(555) 555-0163</footer>
+<div id="bar"><div class="btn">Book a visit</div><div class="tel"><svg width="26" height="26"><use href="#ph"/></svg></div></div>
+</body></html>
