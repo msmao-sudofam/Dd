@@ -28,6 +28,8 @@ const simAt = (f: number) => {
   if (f < TT.rewind[0]) return clamp01((f - TT.chain) / (TT.impact - TT.chain)) * LAST;
   return (1 - span(f, TT.rewind[0], TT.rewind[1], (k) => k * k * (3 - 2 * k))) * LAST;
 };
+/** The slab fills the lens. Starts a frame before the hit and ends a frame after: in those two the camera is already through the slab and would flash white. */
+const dark = (f: number) => f >= TT.impact - 1 && f < TT.rewind[0] + 3;
 const poseAt = (s: number) => {
   const x = Math.min(SIM.frames.length - 1.001, Math.max(0, s * SIM.frameHz)), i = Math.floor(x), k = x - i, a = SIM.frames[i], b = SIM.frames[i + 1];
   return a.map((v, j) => v + (b[j] - v) * k);
@@ -102,7 +104,7 @@ const build = (): World => {
   const press = (f: number, a: number, d = 3) => Math.max(0, 1 - Math.abs(f - a) / d);
   return {
     scene, camera, sunDir: [-0.62, 1, 0.5], sunSize: 0.07,
-    still: (f) => (f > TT.impact + 1 && f < TT.rewind[0] - 1 ? "black" : undefined),
+    still: (f) => (dark(f) ? "dark" : undefined),
     pose: (f) => {
       const s = simAt(f), p = poseAt(s), fixed = f > TT.rewind[1] - 12;
       slabs.forEach((g, i) => { g.position.set(0, p[i * 3 + 1], -p[i * 3]); g.rotation.x = p[i * 3 + 2]; });
@@ -126,7 +128,7 @@ const build = (): World => {
 };
 
 const OneBrokenButton: React.FC = () => {
-  const f = useCurrentFrame(); const black = f >= TT.impact && f < TT.rewind[0] + 2;
+  const f = useCurrentFrame(); const black = dark(f);
   return (
     <AbsoluteFill style={{ background: C.paper }}>
       <Stage build={build} until={TT.cta + 15} samples={12} />

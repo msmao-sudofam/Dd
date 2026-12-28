@@ -28,6 +28,8 @@ node scripts/motion/shoot.mjs stills <Name> 0,30,60 --samples=6 --scale=0.4   # 
 node scripts/motion/shoot.mjs draft  <Name>                                   # small quick MP4
 node scripts/motion/shoot.mjs time   <Name> 100-102                           # seconds per full-size frame: check before filming
 node scripts/motion/shoot.mjs film   <Name> --samples=12                      # final, out/motion/<Name>.mp4. Splits the work over 4 browsers
+node scripts/motion/shoot.mjs film   <Name> --only=207-368                    # re-film part of a finished video. Cut where sections met (see --cuts)
+python3 scripts/motion/check.py out/motion/<Name>.mp4                         # size, colour, loudness, stray flashes, frames to look at
 python3 -c "import sys; sys.path.insert(0,'scripts'); from ig_copy import copy; copy('out/motion/<Name>.mp4','out/motion/<Name>-ig.mp4',enc='libx264')"  # upload copy under 9.4 MB
 python3 scripts/motion/sound/<Name>.py                                        # writes public/motion/<Name>.mp3
 ```
@@ -39,5 +41,5 @@ python3 scripts/motion/sound/<Name>.py                                        # 
 ## Before calling it done
 - Frame 0 works as a cover. A sheet of every 15th frame reads as a story with no sound.
 - Every line of text checked at full size: spelling, not clipped, not covered, in the safe area.
-- Film probed: 1080x1920, 30 fps, right length, audio stream, about -14 LUFS.
-- Frames pulled from the **finished MP4** and looked at, not just stills.
+- `check.py` finds no problems. If it reports a flash, the camera went through something for a frame: cover that frame and film the section again with `--only`.
+- The sheet and the jumps from the **finished MP4** looked at, not just stills. Each section starts its own browser, so look at every section.

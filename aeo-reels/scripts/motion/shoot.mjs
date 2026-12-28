@@ -2,6 +2,7 @@
 //   node scripts/motion/shoot.mjs stills <Name> 0,30,60 [--samples=6] [--scale=0.4] [--out=dir]   -> frames + sheet.jpg (in out/motion/shots/<Name>)
 //   node scripts/motion/shoot.mjs stills <Name> every:20 ...                                       -> a frame every 20
 //   node scripts/motion/shoot.mjs film <Name> [--samples=12] [--crf=17] [--parts=4] [--cuts=103,207,369]                         -> out/motion/<Name>.mp4
+//   node scripts/motion/shoot.mjs film <Name> --only=207-368 [--cuts=232,315,342]                  -> re-films those frames inside the finished MP4
 //   node scripts/motion/shoot.mjs time <Name> 100-102                                              -> seconds per full-size frame
 //   node scripts/motion/shoot.mjs draft <Name>                                                     -> quick small MP4 to check timing
 // <Name> is a file in src/motion/ that exports `reel` ({id, component, frames}).
@@ -44,15 +45,28 @@ s.save(sys.argv[1]+"/sheet.jpg",quality=88)`, out, String(cols), opt("tile", "36
 } else {
   const out = path.join(ROOT, "out/motion", `${name}${mode === "draft" ? "-draft" : ""}.mp4`); fs.mkdirSync(path.dirname(out), { recursive: true }); const t0 = Date.now(); let last = 0;
   // One browser draws all its tabs on one core, so the film is split into sections with a browser each, then joined.
+  const count = (f) => +(fs.existsSync(f) && spawnSync("ffprobe", ["-v", "error", "-select_streams", "v", "-count_packets", "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", f], { encoding: "utf8" }).stdout.replace(/\D/g, ""));
   const N = composition.durationInFrames, n = Math.max(1, Math.min(+opt("parts", String(Math.min(4, os.cpus().length))), N)), tmp = fs.mkdtempSync(path.join(os.tmpdir(), "film-")), done = Array(n).fill(0);
+  // --only=A-B re-films part of a finished film and keeps the rest untouched. A and B + 1 have to be places where sections met.
+  const [A, B] = opt("only", "") ? opt("only", "").split("-").map((x, i) => +x + i) : [0, N], ends = [A, B].filter((x) => x > 0 && x < N), old = [];
+  if (ends.length) {
+    execFileSync("ffmpeg", ["-v", "error", "-y", "-i", out, "-map", "0:v", "-c", "copy", "-f", "segment", "-segment_frames", ends.join(","), "-reset_timestamps", "1", path.join(tmp, "old%d.mp4")]);
+    [0, ...ends].forEach((a, i) => { const f = path.join(tmp, `old${i}.mp4`), b = [...ends, N][i];
+      if (count(f) !== b - a) throw new Error(`The finished film can't be cut at ${ends.join(" and ")}: pick frames where sections met, or film it whole`); if (b <= A || a >= B) old.push([a, f]); });
+  }
   // --cuts=103,207,369 sets where the sections meet. Holds and the end sheet are quick, so uneven cuts finish together.
-  const cuts = opt("cuts", "") ? [0, ...opt("cuts", "").split(",").map(Number), N] : null, cut = (i) => (cuts ? cuts[i] : Math.round((N * i) / n)), files = done.map((_, i) => path.join(tmp, `${i}.mp4`));
+  const cuts = opt("cuts", "") ? [A, ...opt("cuts", "").split(",").map(Number), B] : null, cut = (i) => (cuts ? cuts[i] : A + Math.round(((B - A) * i) / n)), files = done.map((_, i) => path.join(tmp, `${i}.mp4`));
   await Promise.all(files.map((outputLocation, i) => renderMedia({ ...common, codec: "h264", muted: true, frameRange: [cut(i), cut(i + 1) - 1], crf: +opt("crf", mode === "draft" ? "26" : "17"), scale: mode === "draft" ? 0.4 : 1, outputLocation, imageFormat: "jpeg", jpegQuality: 95, concurrency: 1, pixelFormat: "yuv420p",
     colorSpace: "bt709", // without this Instagram shows the cream paper as white
     onProgress: ({ progress }) => { done[i] = progress; const all = done.reduce((a, b) => a + b, 0) / n; if (all - last >= 0.05) { last = all; console.log(`${Math.round(all * 100)}% ${((Date.now() - t0) / 1000).toFixed(0)}s`); } } })));
-  fs.writeFileSync(path.join(tmp, "list.txt"), files.map((f) => `file '${f}'`).join("\n"));
+  // Pieces only join if they count time in the same units, and a piece cut from the old film doesn't by itself.
+  const units = spawnSync("ffprobe", ["-v", "error", "-select_streams", "v", "-show_entries", "stream=time_base", "-of", "csv=p=0", files[0]], { encoding: "utf8" }).stdout.trim().split("/")[1];
+  for (const o of old) { const f = o[1].replace(".mp4", "-same.mp4"); execFileSync("ffmpeg", ["-v", "error", "-y", "-i", o[1], "-c", "copy", "-video_track_timescale", units, f]); o[1] = f; }
+  fs.writeFileSync(path.join(tmp, "list.txt"), [...old, ...files.map((f, i) => [cut(i), f])].sort((a, b) => a[0] - b[0]).map(([, f]) => `file '${f}'`).join("\n"));
   const mp3 = path.join(ROOT, "public/motion", `${name}.mp3`), sound = fs.existsSync(mp3) ? ["-i", mp3, "-map", "0:v", "-map", "1:a", "-c:a", "aac", "-b:a", "256k", "-t", String(N / 30)] : [];
-  execFileSync("ffmpeg", ["-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", path.join(tmp, "list.txt"), ...sound, "-c:v", "copy", "-movflags", "+faststart", out]); fs.rmSync(tmp, { recursive: true, force: true });
+  execFileSync("ffmpeg", ["-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", path.join(tmp, "list.txt"), ...sound, "-c:v", "copy", "-movflags", "+faststart", path.join(tmp, "done.mp4")]);
+  if (count(path.join(tmp, "done.mp4")) !== N) throw new Error(`The joined film has ${count(path.join(tmp, "done.mp4"))} of ${N} frames. The old film is untouched, and the pieces are in ${tmp}`);
+  fs.copyFileSync(path.join(tmp, "done.mp4"), out); fs.rmSync(tmp, { recursive: true, force: true });
   const p = spawnSync("ffprobe", ["-v", "error", "-show_entries", "stream=codec_type,width,height,r_frame_rate:format=duration,size", "-of", "compact", out], { encoding: "utf8" }).stdout; console.log(out, "\n" + p);
 }
 process.exit(0);
