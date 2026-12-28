@@ -177,8 +177,14 @@ const drawFrame = (rig: Rig, frame: number) => {
   gl.getContext().finish();
 };
 
-/** Resolves once every brand font can be drawn into a canvas texture. */
-export const fontsReady = () => Promise.all([`800 80px "${sans}"`, `500 80px "${sans}"`, `400 80px "${serif}"`, `italic 400 80px "${serif}"`, `700 80px "${mono}"`, `500 80px "${mono}"`].map((f) => document.fonts.load(f, "Ag0$")));
+/** Resolves once every brand font can be drawn into a canvas texture. The loader registers a font only after it has arrived, and
+ *  document.fonts.load() says "done" for a font it has never heard of, so look for the loaded fonts themselves. */
+export const fontsReady = async () => {
+  const need = [[sans, "normal"], [serif, "normal"], [serif, "italic"], [mono, "normal"]];
+  const all = () => { const l: FontFace[] = []; document.fonts.forEach((f) => l.push(f)); return l; };
+  const has = ([family, style]: string[]) => all().some((f) => f.family.replace(/["']/g, "") === family && f.style === style && f.status === "loaded");
+  for (const start = Date.now(); !need.every(has); await new Promise((r) => setTimeout(r, 25))) if (Date.now() - start > 60000) throw new Error("The brand fonts did not load");
+};
 
 /** Mount a 3D world. `build` runs once, after the fonts are loaded. `samples` is the number of renders averaged per frame. */
 /** `until`: last frame the stage is visible. After it (say, once the comment sheet covers the screen) nothing is drawn. */

@@ -124,7 +124,7 @@ const LAYOUT = {
       const fill = g.bg === "#F6F2EA" ? INK : "#F6F2EA", color = fill === INK ? "#F6F2EA" : INK;
       const a = msg(c.msg, { g, y: 0, side: "r", max: 250, maxW: 780, fill, color }), y = 965 - a.h / 2;
       const b = msg(c.msg, { g, y, side: "r", max: 250, maxW: 780, fill, color, edge: 90 }), cy = y + b.h / 2;
-      return b.out + rot(-9, 540, cy, R(b.x - 60, cy - 34, b.w + 120, 68, 12, RED)) + `<circle cx="${b.x + 20}" cy="${y + b.h - 10}" r="96" fill="${g.bg}"/><circle cx="${b.x + 20}" cy="${y + b.h - 10}" r="78" fill="${RED}"/>` + cross(b.x + 20, y + b.h - 10, 27, "#fff", 18);
+      return b.out + rot(-9, 540, cy, R(b.x - 60, cy - 34, b.w + 120, 68, 12, RED)) + `<circle cx="${b.x + 20}" cy="${y + b.h + 40}" r="96" fill="${g.bg}"/><circle cx="${b.x + 20}" cy="${y + b.h + 40}" r="78" fill="${RED}"/>` + cross(b.x + 20, y + b.h + 40, 27, "#fff", 18);
     }
     if (m === "copy") {
       const t = block(c.text, { y: 430, g, max: 270, f: F.black, lh: 0.95 }), y = t.bottom + 110, h = 1560 - y;
@@ -181,6 +181,10 @@ const LAYOUT = {
       const rest = L.slice(1).join("|"), t = rest ? block(rest, { y: 1530, fromBottom: true, g, max: 235, f, lh: 0.95 }) : { out: "", top: 1530 };
       const cap = t.top - 90 - 395, s = cap / f.cap, dw = wid(c.big, f, s), x2 = 40 + dw + 34;
       const u = block(L[0], { x: x2, y: t.top - 90, w: 1030 - x2, max: 230, f, g, fromBottom: true });
+      if (u.s < 90) { // no room beside the digit for a readable word: put every line under it
+        const all = block(c.text, { y: 1530, fromBottom: true, g, max: 235, f, lh: 0.95 });
+        return T(c.big, 40, all.top - 90, (all.top - 90 - 395) / f.cap, f, g.num) + all.out;
+      }
       return T(c.big, 40, t.top - 90, s, f, g.num) + u.out + t.out;
     }
     const t = block(c.text, { y: 1530, fromBottom: true, g, max: 250, f, lh: 0.95 }), room = t.top - 100 - 400;
