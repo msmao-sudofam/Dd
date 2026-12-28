@@ -30,7 +30,7 @@ if (mode === "time") {
 }
 if (mode === "stills") {
   const N = composition.durationInFrames, fr = list.startsWith("every:") ? Array.from({ length: Math.ceil(N / +list.slice(6)) }, (_, i) => i * +list.slice(6)) : list.split(",").map(Number);
-  const out = path.resolve(opt("out", path.join(ROOT, "out/motion/shots", name))); fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive: true });
+  const out = path.resolve(opt("out", path.join(ROOT, "out/motion/shots", name))); fs.mkdirSync(out, { recursive: true }); for (const f of fs.readdirSync(out)) if (/^(\d{4}|sheet)\.jpg$/.test(f)) fs.rmSync(path.join(out, f)); // only its own old stills: --out can be any folder
   const t0 = Date.now(), scale = +opt("scale", "0.4");
   for (const f of fr) await renderStill({ ...common, frame: Math.min(f, N - 1), output: path.join(out, `${String(f).padStart(4, "0")}.jpg`), imageFormat: "jpeg", jpegQuality: 90, scale });
   const cols = Math.min(fr.length, +opt("cols", "5"));
