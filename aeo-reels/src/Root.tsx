@@ -6,6 +6,8 @@ import { ThreeCompetitors, COMP_DUR } from "./reels/ThreeCompetitors";
 import { Packages, PKG_DUR } from "./reels/Packages";
 import { SearchBoxMorph, MORPH_DUR } from "./reels/SearchBoxMorph";
 import { NeverSellLooksLong, LOOKS_LONG_DUR } from "./reels/NeverSellLooksLong";
+import { TheAnswer, ANSWER_DUR } from "./reels/TheAnswer";
+import { TheBoard, BOARD_DUR } from "./reels/TheBoard";
 
 import { ScriptReel, reelFrames } from "./engine/ScriptReel";
 import { REELS } from "./reels-data";
@@ -18,6 +20,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="ThreeCompetitors" component={ThreeCompetitors} durationInFrames={COMP_DUR} {...v} />
     <Composition id="Packages" component={Packages} durationInFrames={PKG_DUR} {...v} />
     <Composition id="NeverSellLooksLong" component={NeverSellLooksLong} durationInFrames={LOOKS_LONG_DUR} {...v} />
+    <Composition id="TheBoard" component={TheBoard} durationInFrames={BOARD_DUR} {...v} />
+    <Composition id="TheAnswer" component={TheAnswer} durationInFrames={ANSWER_DUR} {...v} />
     <Composition id="SearchBoxMorph" component={SearchBoxMorph} durationInFrames={MORPH_DUR} {...v} />
     {REELS.map((r) => (
       <Composition key={r.id} id={r.id} component={ScriptReel} defaultProps={{ script: r }} durationInFrames={reelFrames(r)} {...v} {...((r as any).wide ? { width: 1920, height: 1080 } : {})} />
