@@ -20,7 +20,7 @@ export type Beat = { vo: string; prop?: Prop; note?: string } & (
   | { k: "price"; tiers: { name: string; price: string; items: string[]; pick?: boolean }[] }
   | { k: "dm"; app?: string; from: string; lines: string[] }
   | { k: "bignum"; value: string; label: Part[] }
-  | { k: "cta"; pre: string; big: string; sub: string; keyword: string }
+  | { k: "cta"; pre: string; big: string; sub: string; keyword: string; bio?: boolean }
 );
 export type ReelScript = {
   id: string; title: string; tag?: string; counter?: string; keyword: string; caption?: string;
@@ -223,7 +223,8 @@ const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = 
       );
     case "cta": {
       const cs = useSpring(f0 + 30);
-      const sendAt = f0 + 40 + Math.ceil((b.keyword.length / 6) * FPS) + 8;
+      const typed = b.bio ? "playbook" : b.keyword;
+      const sendAt = f0 + 40 + Math.ceil((typed.length / 6) * FPS) + 8;
       const sent = frame >= sendAt;
       return (
         <Center>
@@ -232,10 +233,10 @@ const BeatView: React.FC<{ b: Beat; s: ReelScript; f0: number; len: number }> = 
           <Words delay={f0 + 22} size={44} parts={[{ t: b.sub, style: "serif" }]} />
           <div style={{ width: 880, display: "flex", flexDirection: "column", alignItems: "flex-end", gap: 20, transform: `translateY(${(1 - cs) * 60}px)`, opacity: cs, filter: `blur(${(1 - cs) * 8}px)` }}>
             <div style={{ width: "100%", boxSizing: "border-box", background: C.card, borderRadius: 999, boxShadow: shadow, padding: "28px 44px", display: "flex", alignItems: "center", gap: 18 }}>
-              <div style={{ fontFamily: sans, fontSize: 40, color: C.muted }}>comment</div>
-              <Typed text={`**${b.keyword}**`} start={f0 + 40} size={44} cps={6} />
+              <div style={{ fontFamily: sans, fontSize: 40, color: C.muted }}>{b.bio ? "link in bio:" : "comment"}</div>
+              <Typed text={`**${typed}**`} start={f0 + 40} size={44} cps={6} />
             </div>
-            <div style={{ fontFamily: sans, fontWeight: 700, fontSize: 32, padding: "14px 36px", borderRadius: 999, background: sent ? C.ink : C.paperDeep, color: sent ? "#fff" : C.muted, transform: `scale(${1 + Math.max(0, 1 - Math.abs(frame - sendAt) / 6) * 0.08})` }}>Send</div>
+            <div style={{ fontFamily: sans, fontWeight: 700, fontSize: 32, padding: "14px 36px", borderRadius: 999, background: sent ? C.ink : C.paperDeep, color: sent ? "#fff" : C.muted, transform: `scale(${1 + Math.max(0, 1 - Math.abs(frame - sendAt) / 6) * 0.08})` }}>{b.bio ? "Open" : "Send"}</div>
           </div>
         </Center>
       );
