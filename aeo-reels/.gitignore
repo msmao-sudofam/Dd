@@ -1,6 +1,13 @@
 node_modules
 out
+!covers/out
+!carousels/out
+carousels/out/**/*.png
+carousels/b/html
+__pycache__
 vo/cbt/
 vo/omni/
 public/reels/
 course-site/learn/video
+
+src/motion/.entries
