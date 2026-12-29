@@ -1,13 +1,15 @@
 // Makeover reel: a made-up business's old homepage on a phone, three marked problems, the wipe to the new page, the same spots fixed.
 // One JSON per reel in ./data, same beats[].vo and dur shape as the script reels. Its `pages` block is written by sites/capture.py.
 import React from "react";
-import { AbsoluteFill, Audio, Easing, Img, Sequence, getStaticFiles, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, Easing, Img, Loop, OffthreadVideo, Sequence, getStaticFiles, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { ReelScript, beatFrames, reelFrames } from "../engine/ScriptReel";
 import { Card, Paper, Part, Scene, Typed, Words, fade, useSpring } from "../lib/kit";
 import { C, mono, sans, shadow } from "../lib/theme";
 
 type Box = { x: number; y: number; w: number; h: number; fixed?: boolean };
-type Page = { img: string; theme: string; h: number; spots: Record<string, Box>; bar?: { img: string; h: number }; slider?: { y: number; h: number; imgs: string[] } };
+/** A living first screen: `overs` are its words on a clear background, over a looping video or photos that change color. */
+type Hero = { h: number; overs: string[]; video?: string; imgs?: string[] };
+type Page = { img: string; theme: string; h: number; spots: Record<string, Box>; bar?: { img: string; h: number }; slider?: { y: number; h: number; imgs: string[] }; hero?: Hero };
 type Beat = { k: "hook" | "scroll" | "problem" | "swap" | "fix" | "line" | "cta"; vo: string; lines?: { parts: Part[]; size?: number }[]; spot?: string; label?: string; to?: number };
 export type Makeover = { id: string; title: string; tag: string; caption: string; site: string; pages: { before: Page; after: Page }; beats: Beat[]; dur: number[] };
 
@@ -47,13 +49,32 @@ const shot = (s: Makeover, b: Beat, f: number, len: number): Cam => {
   return { u: box.x + box.w / 2, v: boxTop(p, box, scroll) + box.h / 2, z: Math.min(850 / box.w, 960 / box.h, 3.6) * push, cx: 510, cy: box.fixed ? 1060 : 800, scroll };
 };
 
-const Page: React.FC<{ p: Page; scroll: number; clip?: string; tick: number }> = ({ p, scroll, clip, tick }) => {
+const LIFT = 150; // the footage sits this much higher than the screen, so its subject clears the headline
+const HOLD = 40, POUR = 26; // frames a photo holds, and frames the next one takes to pour down over it
+const HeroShot: React.FC<{ hero: Hero; scroll: number; since: number }> = ({ hero, scroll, since }) => {
+  const imgs = hero.imgs ?? [], n = Math.max(imgs.length, 1), t = Math.max(0, since - 30);
+  const at = Math.floor(t / (HOLD + POUR)), pour = n > 1 ? ease(clamp((t % (HOLD + POUR) - HOLD) / POUR)) : 0, cur = at % n, next = (cur + 1) % n;
+  const box: React.CSSProperties = { position: "absolute", left: 0, top: 0, width: SW, height: TOP + hero.h, objectFit: "cover" };
+  const zoom = (k: number) => `scale(${1.03 + 0.0007 * (t - k * (HOLD + POUR) + HOLD + POUR)})`;
+  return (
+    <div style={{ ...box, top: -scroll, overflow: "hidden" }}>
+      {hero.video && <Loop durationInFrames={478}><OffthreadVideo src={staticFile(`makeover/${hero.video}`)} muted style={{ ...box, top: -LIFT, objectPosition: "42% 50%", transform: `scale(${1 + 0.0009 * Math.min(t, 420)})`, transformOrigin: "35% 62%" }} /></Loop>}
+      {imgs.length > 0 && <Img src={staticFile(`makeover/${imgs[cur]}`)} style={{ ...box, transform: zoom(at) }} />}
+      {pour > 0 && <Img src={staticFile(`makeover/${imgs[next]}`)} style={{ ...box, transform: zoom(at + 1), maskImage: `linear-gradient(#000 ${pour * 130 - 30}%, transparent ${pour * 130}%)` }} />}
+      <div style={{ ...box, height: 210, background: "linear-gradient(rgba(16,13,10,.5), transparent)" }} />
+      {hero.overs.map((o, i) => <Img key={o} src={staticFile(`makeover/${o}`)} style={{ position: "absolute", left: 0, top: TOP, width: SW, opacity: i === cur ? (pour < 0.45 ? 1 : 0) : i === next && pour >= 0.45 ? 1 : 0 }} />)}
+    </div>
+  );
+};
+
+const Page: React.FC<{ p: Page; scroll: number; clip?: string; tick: number; since?: number }> = ({ p, scroll, clip, tick, since = 0 }) => {
   const dark = parseInt(p.theme.slice(1, 3), 16) < 128;
   const ink = dark ? "#fff" : "#0b0b0b";
   const n = p.slider?.imgs.length ?? 1, turn = Math.floor(tick / 78), slid = ease(clamp(((tick % 78) - 64) / 14));
   return (
     <div style={{ position: "absolute", inset: 0, clipPath: clip, background: p.theme }}>
       <Img src={staticFile(`makeover/${p.img}`)} style={{ position: "absolute", left: 0, top: TOP - scroll, width: SW }} />
+      {p.hero && <HeroShot hero={p.hero} scroll={scroll} since={since} />}
       {p.slider && (
         <div style={{ position: "absolute", left: 0, top: TOP + p.slider.y - scroll, width: SW, height: p.slider.h, overflow: "hidden" }}>
           {p.slider.imgs.map((src, i) => {
@@ -63,7 +84,8 @@ const Page: React.FC<{ p: Page; scroll: number; clip?: string; tick: number }> =
         </div>
       )}
       {p.bar && <Img src={staticFile(`makeover/${p.bar.img}`)} style={{ position: "absolute", left: 0, top: SH - p.bar.h * barLift(scroll), width: SW }} />}
-      <div style={{ position: "absolute", left: 0, top: 0, width: SW, height: TOP, background: p.theme, color: ink }}>
+      <div style={{ position: "absolute", left: 0, top: 0, width: SW, height: TOP, color: ink }}>
+        <div style={{ position: "absolute", inset: 0, background: p.theme, opacity: p.hero ? clamp((scroll - 6) / 50) : 1 }} />
         <div style={{ position: "absolute", left: 50, top: 17, fontFamily: sans, fontWeight: 650, fontSize: 17, letterSpacing: "-0.02em" }}>9:41</div>
         <svg width={76} height={14} viewBox="0 0 76 14" style={{ position: "absolute", right: 26, top: 21 }} fill={ink}>
           {[4, 6.5, 9, 12].map((h, i) => <rect key={h} x={i * 4.8} y={12.5 - h} width={3.2} height={h} rx={0.9} />)}
@@ -144,7 +166,7 @@ export const MakeoverReel: React.FC<{ script: Makeover }> = ({ script: s }) => {
       {both > 0 && <Phone cam={{ ...REST, z: 1.12, cx: 294 - (1 - both) * 620, cy: 800 }}><Page p={s.pages.before} scroll={0} tick={frame} /></Phone>}
       <Phone cam={cam}>
         {wipe > 0 && <Page p={s.pages.before} scroll={cam.scroll} tick={frame} />}
-        {wipe < 1 && <Page p={s.pages.after} scroll={cam.scroll} clip={`inset(0 0 0 ${wipe * 100}%)`} tick={frame} />}
+        {wipe < 1 && <Page p={s.pages.after} scroll={cam.scroll} clip={`inset(0 0 0 ${wipe * 100}%)`} tick={frame} since={frame - starts[swap]} />}
         {spotP && dim > 0 && <div style={{ position: "absolute", left: b.spot ? spotP.spots[b.spot].x - 5 : 0, top: boxTop(spotP, spotP.spots[b.spot!], cam.scroll) - 5, width: spotP.spots[b.spot!].w + 10, height: spotP.spots[b.spot!].h + 10, borderRadius: 4, boxShadow: `0 0 0 3000px rgba(11,13,20,${dim})` }} />}
         {scrollT < 3 && touch < 1.3 && <div style={{ position: "absolute", left: 268, top: 610 - 260 * Easing.out(Easing.quad)(clamp(touch)), width: 46, height: 46, borderRadius: 46, background: "rgba(16,19,28,.34)", border: "2px solid rgba(255,255,255,.85)", boxShadow: "0 3px 10px rgba(0,0,0,.35)", opacity: Math.min(clamp(touch * 6), clamp((1.3 - touch) * 4)) }} />}
         {wipe > 0 && wipe < 1 && (

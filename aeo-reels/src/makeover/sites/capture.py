@@ -29,6 +29,16 @@ def shoot(page, name):
             page.evaluate("i => document.querySelectorAll('#slider .s').forEach((e, j) => e.classList.toggle('on', i === j))", i)
             page.locator("#slider").screenshot(path=OUT / d["slider"]["imgs"][i], **q)
     page.screenshot(path=OUT / d["img"], full_page=True, **q)
+    if page.query_selector("#hero"):  # the hero's words on a clear background; the reel plays the video or photos behind them
+        h = page.evaluate("(() => { const e = document.querySelector('#hero'); return { h: e.offsetHeight, ...e.dataset, n: e.querySelectorAll('.s').length } })()")
+        page.evaluate("document.body.classList.add('shot'); document.documentElement.style.background = document.body.style.background = 'transparent'")
+        n = max(h["n"], 1)
+        d["hero"] = {"h": h["h"], "overs": [f"{name}-hero{i+1}.png" for i in range(n)]}
+        if "video" in h: d["hero"]["video"] = h["video"]
+        if "imgs" in h: d["hero"]["imgs"] = [f"{name.split('-')[0]}-hero-{c}.jpg" for c in h["imgs"].split()]
+        for i in range(n):
+            page.evaluate("i => document.querySelectorAll('#hero .s').forEach((e, j) => e.classList.toggle('on', i === j))", i)
+            page.locator("#hero").screenshot(path=OUT / d["hero"]["overs"][i], omit_background=True)
     return d
 
 if __name__ == "__main__":

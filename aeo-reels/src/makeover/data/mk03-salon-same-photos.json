@@ -204,17 +204,17 @@
   "after": {
    "img": "salon-after.jpg",
    "theme": "#241a15",
-   "h": 3060,
+   "h": 3164,
    "spots": {
     "photos": {
-     "x": 0,
-     "y": 0,
-     "w": 390,
-     "h": 566
+     "x": 18,
+     "y": 78,
+     "w": 354,
+     "h": 520
     },
     "price": {
      "x": 0,
-     "y": 1546.6,
+     "y": 1650.6,
      "w": 390,
      "h": 581.4
     },
@@ -229,20 +229,35 @@
    "bar": {
     "img": "salon-after-bar.jpg",
     "h": 106
+   },
+   "hero": {
+    "h": 746,
+    "overs": [
+     "salon-after-hero1.png",
+     "salon-after-hero2.png",
+     "salon-after-hero3.png",
+     "salon-after-hero4.png"
+    ],
+    "imgs": [
+     "salon-hero-brunette.jpg",
+     "salon-hero-copper.jpg",
+     "salon-hero-platinum.jpg",
+     "salon-hero-balayage.jpg"
+    ]
    }
   }
  },
  "dur": [
-  3.46,
-  6.54,
-  5.38,
-  4.62,
-  7.69,
-  4.23,
-  2.69,
-  3.08,
-  3.46,
-  8.08,
-  7.69
+  2.7,
+  4.87,
+  3.56,
+  3.5,
+  4.98,
+  2.51,
+  1.84,
+  1.95,
+  1.89,
+  5.69,
+  4.62
  ]
 }
