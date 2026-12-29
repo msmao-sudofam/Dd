@@ -3,7 +3,7 @@ import glob, os, shutil, subprocess, sys, tempfile, time
 from concurrent.futures import ThreadPoolExecutor
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(HERE)
 CHROME = r"C:/Program Files/Google/Chrome/Application/chrome.exe"
-ids = [os.path.basename(glob.glob(f"src/reels-data/{a}-*.json")[0])[:-5] for a in sys.argv[1:] if not a.startswith("--")]
+ids = [os.path.basename((glob.glob(f"src/reels-data/{a}-*.json") + glob.glob(f"src/makeover/data/{a}-*.json"))[0])[:-5] for a in sys.argv[1:] if not a.startswith("--")]
 workers = next((int(a[10:]) for a in sys.argv[1:] if a.startswith("--workers=")), 4)
 site = tempfile.mkdtemp(prefix="lessons-bundle-"); os.makedirs("out/lessons", exist_ok=True)
 npx = shutil.which("npx")

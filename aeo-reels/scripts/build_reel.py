@@ -8,7 +8,7 @@ args = [a for a in sys.argv[1:] if not a.startswith("--")]
 render, force = "--render" in sys.argv, "--force" in sys.argv
 voice = json.load(open(os.path.join(HERE, "voice.json"), encoding="utf-8"))
 PY = {"chatterbox": r"C:\Users\Moqui\talking-head\venv\Scripts\python.exe", "wan2gp": r"C:\Users\Moqui\talking-head\venv-wan2gp\Scripts\python.exe"}
-files = sorted(glob.glob(os.path.join(HERE, "src", "reels-data", "*.json")))
+files = sorted(glob.glob(os.path.join(HERE, "src", "reels-data", "*.json")) + glob.glob(os.path.join(HERE, "src", "makeover", "data", "*.json")))
 reels = [f for f in files if not args or os.path.basename(f)[:-5] in args]
 vkey = hashlib.md5(json.dumps(voice, sort_keys=True).encode()).hexdigest()[:8]
 jobs, post = [], []

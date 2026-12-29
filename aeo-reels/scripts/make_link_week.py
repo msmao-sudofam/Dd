@@ -27,7 +27,7 @@ def gpu_lock():
     finally:
         if me in owner(): shutil.rmtree(LOCK)
 
-def reel(i): return json.load(open(f"src/reels-data/{i}.json", encoding="utf-8"))
+def reel(i): return json.load(open(next(p for p in (f"src/reels-data/{i}.json", f"src/makeover/data/{i}.json") if os.path.exists(p)), encoding="utf-8"))
 
 def to_voice(i):
     """Lines build_reel.py will voice (same key rule as there)."""
