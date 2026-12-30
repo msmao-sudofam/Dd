@@ -191,7 +191,7 @@ Charge something. Just not full price. Call it a founding client rate and be hon
 ```text
 Full price:      $2,500
 Founding rate:   $900, same site
-In exchange:     a written review + permission to show the results as a case study
+In exchange:     permission to show the site and the results as a case study
 Limit:           your first 3 clients only
 ```
 
@@ -199,7 +199,7 @@ Put both numbers on the invoice, so they see the real value and the trade.
 
 ```text
 You're my founding client, so you get a lower rate. In exchange,
-I need a written review and permission to show the results.
+I'd like permission to show the site and the results.
 ```
 
 Now they have paid, so they show up, answer emails, and care whether the site works. Your first client is the first proof your business works. That proof sells client number two.
@@ -401,7 +401,7 @@ One email. Three options. One recommendation. One next step.
 - Price from what one job is worth, not from hours.
 - Do the math with their numbers. Label your examples as examples.
 - Split payments, keep the total.
-- Founding rate for your first few clients, traded for a review and a case study.
+- Founding rate for your first few clients, traded for a case study. Never trade price for a review: Google bans it.
 - Sell the care plan with the build, as the default.
 - Trade scope, timeline or terms. Never discount.
 - Show the value list first. Say the price once. Then stop talking.
