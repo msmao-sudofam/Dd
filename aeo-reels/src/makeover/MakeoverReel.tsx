@@ -10,7 +10,7 @@ type Box = { x: number; y: number; w: number; h: number; fixed?: boolean };
 /** A living first screen: `overs` are its words on a clear background, over a looping video or photos that change color. */
 type Hero = { h: number; overs: string[]; video?: string; imgs?: string[] };
 type Page = { img: string; theme: string; h: number; spots: Record<string, Box>; bar?: { img: string; h: number }; slider?: { y: number; h: number; imgs: string[] }; hero?: Hero };
-type Beat = { k: "hook" | "scroll" | "problem" | "swap" | "fix" | "line" | "cta"; vo: string; lines?: { parts: Part[]; size?: number }[]; spot?: string; label?: string; to?: number };
+type Beat = { k: "hook" | "scroll" | "problem" | "swap" | "fix" | "line" | "cta"; vo: string; lines?: { parts: Part[]; size?: number; at?: number }[]; spot?: string; label?: string; to?: number };
 export type Makeover = { id: string; title: string; tag: string; caption: string; site: string; pages: { before: Page; after: Page }; beats: Beat[]; dur: number[] };
 
 const frames = (s: Makeover) => beatFrames(s as unknown as ReelScript);
@@ -21,6 +21,7 @@ const SW = 390, SH = 844, TOP = 54, VIEW = SH - TOP;
 const clamp = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const ease = Easing.bezier(0.7, 0, 0.16, 1);
 const MOVE = 27; // frames a camera move takes
+const OPEN = [28, 50]; // the reel opens on the finished page, then the handle drags the old one back over it
 
 /** Camera: screen point (u, v) sits at canvas point (cx, cy), at z canvas px per css px, with the page scrolled by `scroll`. */
 type Cam = { u: number; v: number; z: number; cx: number; cy: number; scroll: number };
@@ -43,6 +44,7 @@ const shot = (s: Makeover, b: Beat, f: number, len: number): Cam => {
   if (b.k === "scroll") return { ...REST, scroll: b.to! * (s.pages.before.h - VIEW) * flicks(clamp((f - 10) / (len * 0.78)), 3) };
   if (b.k === "line") return { ...REST, cy: 912 };
   if (b.k === "cta") return { ...REST, z: 1.12, cx: 786, cy: 800 };
+  if (b.k === "hook") return { ...REST, z: REST.z * push * (1 + 0.3 * (1 - Easing.out(Easing.cubic)(clamp(f / 26)))) };
   if (!b.spot) return { ...REST, z: REST.z * push };
   const p = pageOf(s, b), box = p.spots[b.spot];
   const scroll = box.fixed ? 430 + 1250 * flicks(clamp((f - MOVE) / (len - MOVE)), 2) : clamp(box.y + box.h / 2 - 330, 0, p.h - VIEW);
@@ -152,7 +154,7 @@ export const MakeoverReel: React.FC<{ script: Makeover }> = ({ script: s }) => {
 
   // The wipe: a handle comes in from the right, waits at the middle so both pages can be compared, then finishes.
   const swap = s.beats.findIndex((b) => b.k === "swap"), q = (frame - starts[swap]) / fr[swap];
-  const wipe = interpolate(q, [0.26, 0.45, 0.6, 0.84], [1, 0.52, 0.48, 0], { easing: ease, extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const wipe = cur === 0 ? interpolate(frame, OPEN, [0, 1], { easing: ease, extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : interpolate(q, [0.26, 0.45, 0.6, 0.84], [1, 0.52, 0.48, 0], { easing: ease, extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const cta = s.beats.length - 1, both = ease(clamp((frame - starts[cta] - 4) / MOVE));
 
   const b = s.beats[cur], spotP = b.spot ? pageOf(s, b) : null;
@@ -166,7 +168,7 @@ export const MakeoverReel: React.FC<{ script: Makeover }> = ({ script: s }) => {
       {both > 0 && <Phone cam={{ ...REST, z: 1.12, cx: 294 - (1 - both) * 620, cy: 800 }}><Page p={s.pages.before} scroll={0} tick={frame} /></Phone>}
       <Phone cam={cam}>
         {wipe > 0 && <Page p={s.pages.before} scroll={cam.scroll} tick={frame} />}
-        {wipe < 1 && <Page p={s.pages.after} scroll={cam.scroll} clip={`inset(0 0 0 ${wipe * 100}%)`} tick={frame} since={frame - starts[swap]} />}
+        {wipe < 1 && <Page p={s.pages.after} scroll={cam.scroll} clip={`inset(0 0 0 ${wipe * 100}%)`} tick={frame} since={cur === 0 ? frame + 60 : frame - starts[swap]} />}
         {spotP && dim > 0 && <div style={{ position: "absolute", left: b.spot ? spotP.spots[b.spot].x - 5 : 0, top: boxTop(spotP, spotP.spots[b.spot!], cam.scroll) - 5, width: spotP.spots[b.spot!].w + 10, height: spotP.spots[b.spot!].h + 10, borderRadius: 4, boxShadow: `0 0 0 3000px rgba(11,13,20,${dim})` }} />}
         {scrollT < 3 && touch < 1.3 && <div style={{ position: "absolute", left: 268, top: 610 - 260 * Easing.out(Easing.quad)(clamp(touch)), width: 46, height: 46, borderRadius: 46, background: "rgba(16,19,28,.34)", border: "2px solid rgba(255,255,255,.85)", boxShadow: "0 3px 10px rgba(0,0,0,.35)", opacity: Math.min(clamp(touch * 6), clamp((1.3 - touch) * 4)) }} />}
         {wipe > 0 && wipe < 1 && (
@@ -184,7 +186,7 @@ export const MakeoverReel: React.FC<{ script: Makeover }> = ({ script: s }) => {
 
       {s.beats.map((x, i) => x.lines && x.k !== "line" && x.k !== "cta" && (
         <Scene key={i} from={i === 0 ? -20 : starts[i]} to={starts[i] + fr[i] - 5}>
-          <div style={{ position: "absolute", left: 60, right: 60, top: 312 }}>{x.lines.map((l, j) => <Words key={j} parts={curl(l.parts)} size={l.size ?? 92} lh={1.06} delay={i === 0 ? -40 : starts[i] + 6 + j * 9} />)}</div>
+          <div style={{ position: "absolute", left: 60, right: 60, top: 312 }}>{x.lines.map((l, j) => <Words key={j} parts={curl(l.parts)} size={l.size ?? 92} lh={1.06} delay={i === 0 ? l.at ?? -40 : starts[i] + 6 + j * 9} />)}</div>
         </Scene>
       ))}
 
@@ -218,6 +220,7 @@ export const MakeoverReel: React.FC<{ script: Makeover }> = ({ script: s }) => {
           {spoken.has(`${s.id}/vo/${String(i + 1).padStart(2, "0")}.wav`) && <Sequence from={starts[i] + 2}><Audio src={staticFile(`reels/${s.id}/vo/${String(i + 1).padStart(2, "0")}.wav`)} /></Sequence>}
           {i > 0 && <Sequence from={starts[i]} durationInFrames={30}><Audio src={staticFile("sfx/swipe.wav")} volume={0.14} /></Sequence>}
           {x.spot && <Sequence from={starts[i] + MOVE - 6} durationInFrames={20}><Audio src={staticFile("sfx/click.wav")} volume={0.16} /></Sequence>}
+          {i === 0 && <Sequence from={OPEN[0]} durationInFrames={45}><Audio src={staticFile("sfx/whoosh.wav")} volume={0.2} /></Sequence>}
           {x.k === "swap" && <Sequence from={starts[i] + Math.round(fr[i] * 0.6)} durationInFrames={45}><Audio src={staticFile("sfx/whoosh.wav")} volume={0.2} /></Sequence>}
           {x.k === "cta" && <Sequence from={starts[i] + 34} durationInFrames={30}><Audio src={staticFile("sfx/typing.wav")} volume={0.14} /></Sequence>}
         </React.Fragment>

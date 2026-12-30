@@ -1,32 +1,36 @@
 {
  "id": "mk01-plumber-no-calls",
- "title": "This site gets visitors. It doesn't get calls.",
+ "title": "This one gets calls. This one doesn't.",
  "tag": "MAKEOVER",
  "caption": "Your Client Plumbing is made up, but you've seen this site before. Open any plumber's homepage on your phone and look for three things: what they do and where, a review, and a number you can tap. My homepage checklist is free, at the link in my bio. #webdesign #freelancewebdesigner #webdesigntips",
  "site": "plumber",
  "beats": [
   {
    "k": "hook",
-   "vo": "This site gets visitors. It doesn't get calls. Three reasons.",
+   "vo": "This one gets calls. This one doesn't. Three reasons.",
    "lines": [
     {
      "parts": [
       {
-       "t": "It gets visitors.",
-       "style": "muted"
+       "t": "This one"
+      },
+      {
+       "t": "gets calls.",
+       "style": "hl"
       }
      ]
     },
     {
      "parts": [
       {
-       "t": "It doesn't get"
+       "t": "This one"
       },
       {
-       "t": "calls.",
+       "t": "doesn't.",
        "style": "serif"
       }
-     ]
+     ],
+     "at": 36
     }
    ]
   },
@@ -227,7 +231,7 @@
   }
  },
  "dur": [
-  3.22,
+  2.8,
   4.79,
   5.32,
   5.47,
