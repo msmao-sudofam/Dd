@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Nightwell Plumbing (made-up example)</title><meta name="theme-color" content="#0a0705"><style>
+@font-face{font-family:A;src:url(../fonts/archivo.woff2);font-weight:100 900;font-stretch:62% 125%}
+*{box-sizing:border-box;margin:0}html{background:#0a0705}body{color:#fff;font:500 17px/1.4 A;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.x{font-stretch:62%;font-weight:850;text-transform:uppercase;line-height:.82;letter-spacing:-.018em}
+i{font-style:normal}img{display:block}
+/* 1. the night you're having */
+.hero{position:relative;height:844px;overflow:hidden}
+#film{position:absolute;left:-26px;top:-58px;width:442px;height:786px}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(10,7,5,.55),rgba(10,7,5,0) 130px,rgba(10,7,5,0) 370px,rgba(10,7,5,.66) 480px,#0a0705 650px)}
+.hero>div{position:absolute;z-index:1}
+.top{left:22px;right:22px;top:62px;display:flex;justify-content:space-between;align-items:center;font-size:15px;font-weight:650}
+.logo{font-size:25px;letter-spacing:-.01em}.open{display:flex;gap:7px;align-items:center}.open i{width:8px;height:8px;border-radius:8px;background:#6ee08d}
+h1{font-size:77px}h1 b{display:block;font-weight:inherit}.h{left:20px;top:497px}
+.rate{display:flex;align-items:center;gap:9px;font-size:17px;font-weight:650}.rate svg{display:block}
+/* 2. what's it doing: full-screen problems that stack */
+.stack{position:relative}.pan{position:sticky;top:0;height:844px;overflow:hidden;background:#0a0705}
+.pan+.pan{border-radius:34px 34px 0 0;box-shadow:0 -30px 60px rgba(0,0,0,.6)}
+.pan .im{position:absolute;inset:-60px 0 0;background-size:cover;transform:scale(calc(1.22 - .2*var(--p,0)))}
+.pan:after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(10,7,5,.5),rgba(10,7,5,0) 30%,rgba(10,7,5,0) 40%,rgba(10,7,5,.86) 86%)}
+.pan .w{position:absolute;z-index:1;left:20px;right:20px;bottom:128px}
+.pan .x{font-size:132px;transform:translateY(calc(70px - 70px*var(--p,0)))}
+.pan p{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid rgba(255,255,255,.55);margin-top:38px;padding-top:13px;font-size:19px;font-weight:600}.pan p b{font-size:34px;font-weight:800;font-stretch:75%;letter-spacing:-.02em}
+/* 3. the clock */
+.clock{height:1900px;position:relative}.clock>div{position:sticky;top:0;height:844px;overflow:hidden}
+.clock img{position:absolute;left:-110px;top:120px;width:560px}
+.clock .sh{position:absolute;inset:0;background:linear-gradient(#0c1a3c 14%,rgba(12,26,60,0) 34%,rgba(10,7,5,0) 62%,#0a0705 92%)}
+.clock .t{position:absolute;left:16px;top:84px;font-size:204px;font-variant-numeric:tabular-nums;letter-spacing:-.035em;white-space:nowrap}
+.clock .s{position:absolute;left:20px;right:20px;bottom:124px;height:112px}.clock .s div{position:absolute;inset:0;font-size:50px;font-weight:800;font-stretch:75%;letter-spacing:-.03em;line-height:.98}
+.line{position:absolute;left:20px;right:20px;bottom:258px;height:4px;background:rgba(255,255,255,.25)}.line i{display:block;height:4px;background:#ffb25e;transform-origin:0 0}
+/* 4. the neighbor */
+.day{position:relative;background:linear-gradient(#0a0705,#7a300d 9%,#f08a3c 22%,#ffd9a0 52%,#fff1dc 76%);color:#1b0d04;padding:250px 20px 150px}
+.q{font-size:77px;line-height:.86}.q i{opacity:calc(.13 + .87*var(--k,0))}
+.who{margin-top:22px;font-size:19px;font-weight:600}
+.num{display:block;margin-top:150px;font-size:23px;font-weight:650}.num b{display:block;font-size:69px;font-weight:850;font-stretch:62%;letter-spacing:-.035em;line-height:1;white-space:nowrap}
+footer{margin-top:26px;font-size:15px;color:#6e5136}
+/* the call bar */
+#bar{position:fixed;z-index:9;left:14px;right:14px;bottom:26px;height:72px;border-radius:24px;display:flex;gap:8px;padding:7px;background:rgba(28,18,12,.62);backdrop-filter:blur(22px) saturate(1.6);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2),0 18px 40px rgba(0,0,0,.45)}
+#bar a{display:flex;align-items:center;justify-content:center;gap:10px;border-radius:18px;font-weight:750;font-size:21px;letter-spacing:-.02em}
+#bar .c{flex:1.7;background:#ffb25e;color:#1b0d04}#bar .m{flex:1;color:#fff;font-size:18px}
+</style></head><body>
+<div class="hero"><canvas id="film" width="1080" height="1920"></canvas>
+<div class="top"><span class="logo x">Nightwell</span><span class="open"><i></i>Up right now</span></div>
+<div class="h"><h1 class="x" data-spot="headline" style="width:max-content">Springfield<b style="font-size:98px">plumber.</b><b style="font-size:68px;margin-top:5px">Here in 40 min.</b></h1></div>
+
+<div class="rate" data-spot="reviews" style="left:20px;top:462px"><svg width="104" height="19" viewBox="0 0 120 22" fill="#ffb25e"><path id="s" d="m11 0 3.2 7.2 7.8.8-5.900 5.200 1.700 7.700L11 17l-6.800 3.900 1.700-7.700L0 8l7.800-.8z"/><use href="#s" x="24.500"/><use href="#s" x="49"/><use href="#s" x="73.500"/><use href="#s" x="98"/></svg>4.9 from 212 neighbors</div></div>
+<div class="stack">
+<div class="pan"><div class="im" data-p=".1 1.05" style="background-image:url(sink.jpg);background-position:50% 100%"></div><div class="w"><div class="x" data-p=".3 1">Sink<br>won’t<br>drain</div><p>Cleared, tested, done<b>from $89</b></p></div></div>
+<div class="pan"><div class="im" data-p=".1 1.05" style="background-image:url(sewer.jpg);background-position:50% 30%"></div><div class="w"><div class="x" data-p=".3 1">Roots<br>in the<br>line</div><p>We send a camera down<b>from $149</b></p></div></div>
+<div class="pan"><div class="im" data-p=".1 1.05" style="background-image:url(f/020.jpg);background-position:50% 100%"></div><div class="w"><div class="x" data-p=".3 1">Water<br>every<br>where</div><p>Shut off first, then fixed<b>from $120</b></p></div></div>
+</div>
+<div class="clock"><div><img src="house.jpg" alt=""><div class="sh"></div><div class="t x">7:04</div><div class="line"><i></i></div><div class="s"><div>You call.<br>A person picks up.</div><div>We’re already<br>on the way.</div><div>Van’s<br>in the driveway.</div><div>Water’s off.<br>Pipe’s coming out.</div><div>Fixed. Floor dry.<br>You go to bed.</div></div></div></div>
+<div class="day"><div class="q x">“Turned out to be a twelve dollar part. That’s what they charged me for.”</div><div class="who">Dana, Eastside</div>
+<div class="num">Leaking right now?<b>(555) 555-0142</b></div><footer>Nightwell Plumbing, 123 Example Street, Springfield</footer></div>
+<div id="bar"><a class="c" data-spot="call"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M6.600 10.800a15 15 0 0 0 6.600 6.600l2.200-2.200a1 1 0 0 1 1-.25c1.100.37 2.300.57 3.600.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.300.2 2.500.57 3.600a1 1 0 0 1-.25 1z"/></svg>Call now</a><a class="m">Text a photo</a></div>
+<script src="../live.js"></script><script>
+live.film = { frames: 193, open: 1.6, end: 8, speed: 1.3, hold: 2.5 };
+$(".q").innerHTML = $(".q").textContent.split(" ").map((w) => `<i>${w}</i>`).join(" ");
+const words = $$(".q i"), steps = $$(".clock .s div");
+live.paint = ({ y, vh }) => {
+  const c = $(".clock"), p = clamp((y - c.offsetTop) / (c.offsetHeight - vh)), min = 424 + Math.round(ss(0.12, 0.36, p) * 40 + ss(0.52, 0.84, p) * 86);
+  $(".clock .t").textContent = `${Math.floor(min / 60)}:${String(min % 60).padStart(2, "0")}`;
+  $(".line i").style.transform = `scaleX(${p})`;
+  $(".clock img").style.transform = `scale(${1 + 0.14 * p})`;
+  const at = min === 424 ? 0 : min < 464 ? 1 : min === 464 ? 2 : min < 550 ? 3 : 4; steps.forEach((e, i) => (e.style.opacity = i === at ? 1 : 0));
+  const q = $(".q").getBoundingClientRect(), k = clamp((vh * 0.86 - q.top) / (vh * 0.62));
+  words.forEach((e, i) => e.style.setProperty("--k", clamp(k * (words.length + 4) - i, 0, 4) / 4));
+  document.querySelectorAll(".pan").forEach((e, i, a) => { const n = a[i + 1]; if (n) { const d = clamp(1 - n.getBoundingClientRect().top / vh); e.style.transform = `scale(${1 - 0.07 * d})`; e.style.filter = `brightness(${1 - 0.55 * d})`; } });
+};
+</script></body></html>

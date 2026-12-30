@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Vesper Row (made-up example)</title><meta name="theme-color" content="#0b0908"><style>
+@font-face{font-family:M;src:url(../fonts/bodoni-moda-latin-opsz-normal.woff2);font-weight:400 900}@font-face{font-family:M;font-style:italic;src:url(../fonts/bodoni-moda-latin-opsz-italic.woff2);font-weight:400 900}@font-face{font-family:F;src:url(../fonts/funnel.woff2);font-weight:300 800}
+*{box-sizing:border-box;margin:0}html{background:#0b0908}body{color:#fff;font:500 17px/1.4 F;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.m{font-family:M;font-weight:560;letter-spacing:-.045em;line-height:.88}
+.hero{position:relative;height:844px;overflow:hidden}#film{position:absolute;left:-43px;top:0;width:475px;height:844px}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(11,9,8,.62),rgba(11,9,8,0) 150px,rgba(11,9,8,0) 400px,rgba(11,9,8,.8) 700px)}
+.hero>div{position:absolute;z-index:1;left:20px;right:20px}
+.top{top:60px;display:flex;justify-content:space-between;align-items:center;font-size:15.5px;font-weight:600}.top .m{font-size:27px;letter-spacing:-.03em}
+.shade{bottom:236px;height:96px;font-size:92px;font-style:italic}.shade span{position:absolute;left:-4px;bottom:0;white-space:nowrap}
+h1{position:static;font-size:23px;font-weight:600;letter-spacing:-.02em;line-height:1.2;display:flex;justify-content:space-between;align-items:flex-end}h1 b{font:560 44px/1 M;letter-spacing:-.03em}
+/* the wall of color */
+.wall{height:2600px;position:relative}.wall>div{position:sticky;top:0;height:844px;display:flex;gap:4px;overflow:hidden}
+.wall figure{position:relative;margin:0;overflow:hidden;flex:0 0 auto;height:844px}.wall figure u{position:absolute;top:0;bottom:0;left:50%;width:470px;margin-left:-235px;background-size:cover;background-position:50% 50%}
+.wall figcaption{position:absolute;left:0;bottom:112px;width:330px;padding:120px 16px 26px}.wall figcaption .m{display:block;margin-bottom:12px;font-size:66px;font-style:italic}.wall figcaption b{font-size:20px;font-weight:600}
+.wall figure:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(11,9,8,.85));z-index:0}.wall figcaption{z-index:1}
+/* prices */
+.price{background:#0b0908;padding:74px 20px 80px}.price .m{font-weight:700}.price h2{font-size:64px}
+.it{padding:15px 0 0;margin-top:2px}.it p{display:flex;justify-content:space-between;align-items:baseline;font-size:22px;font-weight:600;letter-spacing:-.02em}.it .m{font-size:50px}
+.it section{display:flex;align-items:center;gap:12px;margin:10px 0 0 -20px;font-size:17px;font-weight:600;white-space:nowrap}.it div{height:46px;border-radius:0 23px 23px 0;background-size:390px 420px;background-position:50% 40%;width:calc(var(--w)*(.25 + .75*var(--p,1)))}
+/* the quote */
+.say{position:relative;height:844px;overflow:hidden}.say .im{position:absolute;inset:-60px 0;background:url(balayage.jpg) 50% 50%/cover;transform:translateY(calc(50px - 100px*var(--p,0))) scale(1.04)}.say:after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(11,9,8,.1) 20%,rgba(11,9,8,.82) 76%)}
+.say div+div{position:absolute;z-index:1;left:18px;right:14px;bottom:128px}.say .m{font-size:70px;font-style:italic}.say p{margin-top:18px;font-size:18px;font-weight:600}
+.end{padding:80px 20px 160px}.end .m{font-size:104px}.end p{margin-top:22px;font-size:20px}
+#bar{position:fixed;z-index:9;left:20px;right:20px;bottom:28px;height:66px;background:#fff;color:#16100c;display:flex;align-items:center;justify-content:space-between;padding:0 20px;font-size:21px;font-weight:700;letter-spacing:-.025em;box-shadow:0 18px 44px rgba(0,0,0,.5)}#bar span{font-size:15.5px;font-weight:600;letter-spacing:0;color:#6b5c50}
+</style></head><body>
+<div class="hero"><canvas id="film" width="720" height="1280"></canvas>
+<div data-spot="photos" style="left:14px;right:14px;top:112px;height:420px"></div>
+<div class="top"><span class="m">Vesper Row</span><span>4.9 from 186 clients</span></div>
+<div class="shade m"><span>Espresso</span><span>Copper</span><span>Platinum</span></div>
+<div style="bottom:128px"><h1><span>Cuts and color<br>in Springfield</span><b>$110</b></h1></div></div>
+<div class="wall"><div>
+<figure><u style="background-image:url(balayage.jpg)"></u><figcaption><span class="m">Balayage</span><b>$180, 2½ hours</b></figcaption></figure>
+<figure><u style="background-image:url(copper.jpg)"></u><figcaption><span class="m">Copper</span><b>$140, 2 hours</b></figcaption></figure>
+<figure><u style="background-image:url(brunette.jpg);background-position:62% 50%"></u><figcaption><span class="m">Chestnut</span><b>$110, 2 hours</b></figcaption></figure>
+<figure><u style="background-image:url(platinum.jpg)"></u><figcaption><span class="m">Platinum</span><b>$240, 3 hours</b></figcaption></figure></div></div>
+<div class="price"><h2 class="m">What it costs, how long it takes</h2><div data-spot="price" style="margin-top:22px">
+<div class="it"><p>Cut and finish<span class="m">$65</span></p><section><div data-p=".05 .5" style="--w:120px;background-image:url(brunette.jpg)"></div>45 min</section></div>
+<div class="it"><p>Root touch-up<span class="m">$85</span></p><section><div data-p=".05 .5" style="--w:180px;background-image:url(espresso.jpg)"></div>1 hr 15</section></div>
+<div class="it"><p>Balayage<span class="m">$180</span></p><section><div data-p=".05 .5" style="--w:290px;background-image:url(balayage.jpg)"></div>2 hr 30</section></div>
+<div class="it"><p>Blowout<span class="m">$45</span></p><section><div data-p=".05 .5" style="--w:110px;background-image:url(copper.jpg)"></div>40 min</section></div></div></div>
+<div class="say"><div class="im" data-p="0 2"></div><div><div class="m">She talked me out of bangs. I owe her.</div><p>Priya, balayage</p></div></div>
+<div class="end"><div class="m">Come<br>in.</div><p>789 Example Lane, Springfield<br>Tuesday to Saturday, 10 to 6<br>(555) 555-0187</p></div>
+<div id="bar" data-spot="book">Book a chair<span>Online, any hour</span></div>
+<script src="../live.js"></script><script>
+live.film = { frames: 193, open: 0.05, end: 8, speed: 1.2, hold: 0, still: true };
+const shades = $$(".shade span"), figs = $$(".wall figure"), cost = ["$110", "$140", "$240"], turn = [1.9, 4.2];
+live.paint = ({ t, y, vh, go }) => {
+  const f = Math.max(0, t - go) * live.film.speed, k = f < turn[0] ? 0 : f < turn[1] ? 1 : 2;
+  shades.forEach((e, i) => { const a = i ? turn[i - 1] : -9, b = turn[i] ?? 1e9, on = ss(a, a + 0.5, f) * (1 - ss(b - 0.25, b, f)); e.style.opacity = on; e.style.transform = `translateY(${(1 - ss(a, a + 0.5, f)) * 34}px)`; });
+  $("h1 b").textContent = cost[k];
+  const w = $(".wall"), p = clamp((y - w.offsetTop) / (w.offsetHeight - vh)) * (figs.length - 1);
+  figs.forEach((e, i) => { const on = clamp(1 - Math.abs(p - i)); const s = on * on * (3 - 2 * on); e.style.width = `${34 + 246 * s}px`; e.querySelector("figcaption").style.opacity = clamp((s - 0.55) / 0.45); e.querySelector("u").style.filter = `brightness(${0.5 + 0.5 * s})`; });
+};
+</script></body></html>

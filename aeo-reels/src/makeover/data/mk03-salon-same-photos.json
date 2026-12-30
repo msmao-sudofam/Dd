@@ -2,7 +2,7 @@
  "id": "mk03-salon-same-photos",
  "title": "Same salon, same photos, different order",
  "tag": "MAKEOVER",
- "caption": "No new photos, no new logo. The work goes first, then prices, then a button that books at 9 p.m. This salon is made up, but try the same order on a real one near you. The free playbook at the link in my bio walks you through it. #webdesign #salonwebsite #freelancewebdesigner",
+ "caption": "No new photos, no new logo. The work goes first, then prices, then a button that books at 9 p.m. Vesper Row is made up, but try the same order on a real one near you. The free playbook at the link in my bio walks you through it. #webdesign #salonwebsite #freelancewebdesigner",
  "site": "salon",
  "beats": [
   {
@@ -29,12 +29,13 @@
       }
      ]
     }
-   ]
+   ],
+   "go": -1.5
   },
   {
    "k": "scroll",
    "to": 0.44,
-   "vo": "The old one opens with three paragraphs about passion. You came for hair, and there isn't any.",
+   "vo": "So, the old one opens with three paragraphs about passion. You came for hair. There isn't any.",
    "lines": [
     {
      "parts": [
@@ -61,13 +62,13 @@
    "k": "problem",
    "spot": "price",
    "label": "So you try the next salon",
-   "vo": "What does it cost? Call for pricing. So you open the next salon instead."
+   "vo": "What does it cost? Call for pricing. So you go open the next salon instead."
   },
   {
    "k": "problem",
    "spot": "book",
    "label": "Try that at 9 p.m.",
-   "vo": "Want to book? Call, but only Tuesday through Saturday, ten to six."
+   "vo": "Want to book? Call. But only Tuesday through Saturday, ten to six."
   },
   {
    "k": "problem",
@@ -77,7 +78,7 @@
   },
   {
    "k": "swap",
-   "vo": "Now the new one. I didn't take a single new photo.",
+   "vo": "Okay. Now the new one.",
    "lines": [
     {
      "parts": [
@@ -101,6 +102,31 @@
    ]
   },
   {
+   "k": "hero",
+   "go": 0.2,
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Their own photos,"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "now they"
+      },
+      {
+       "t": "move.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "I took their own color photos and made them move. Brown, copper, platinum. You get it before you read anything."
+  },
+  {
    "k": "fix",
    "spot": "photos",
    "label": "The work goes first",
@@ -116,11 +142,12 @@
    "k": "fix",
    "spot": "book",
    "label": "Works at 9 p.m.",
-   "vo": "And a book button that stays on the screen."
+   "vo": "And a book button that stays on the screen, even at nine at night.",
+   "hold": 2.6
   },
   {
    "k": "line",
-   "vo": "Here's what you tell the owner. Your work is great. Your website just saves it for last. I'd put it first.",
+   "vo": "So here's what you tell the owner. Your work is great. Your website just saves it for last. I'd put it first.",
    "lines": [
     {
      "parts": [
@@ -137,7 +164,7 @@
   },
   {
    "k": "cta",
-   "vo": "Want to try this on a salon near you? Start with my free playbook, at the link in my bio.",
+   "vo": "Want to try this on a salon near you? Start with my free playbook. Link in my bio.",
    "lines": [
     {
      "parts": [
@@ -202,62 +229,45 @@
    }
   },
   "after": {
-   "img": "salon-after.jpg",
-   "theme": "#241a15",
-   "h": 3164,
+   "live": "salon",
+   "img": "",
+   "theme": "#0b0908",
+   "h": 5643,
    "spots": {
     "photos": {
-     "x": 18,
-     "y": 78,
-     "w": 354,
-     "h": 520
+     "x": 14,
+     "y": 112,
+     "w": 362,
+     "h": 420
     },
     "price": {
-     "x": 0,
-     "y": 1650.6,
-     "w": 390,
-     "h": 581.4
+     "x": 20,
+     "y": 3708.9,
+     "w": 350,
+     "h": 481.2
     },
     "book": {
-     "x": 16,
-     "y": 13,
-     "w": 358,
-     "h": 60,
+     "x": 20,
+     "y": 750,
+     "w": 350,
+     "h": 66,
      "fixed": true
     }
-   },
-   "bar": {
-    "img": "salon-after-bar.jpg",
-    "h": 106
-   },
-   "hero": {
-    "h": 746,
-    "overs": [
-     "salon-after-hero1.png",
-     "salon-after-hero2.png",
-     "salon-after-hero3.png",
-     "salon-after-hero4.png"
-    ],
-    "imgs": [
-     "salon-hero-brunette.jpg",
-     "salon-hero-copper.jpg",
-     "salon-hero-platinum.jpg",
-     "salon-hero-balayage.jpg"
-    ]
    }
   }
  },
  "dur": [
-  2.7,
-  4.87,
-  3.56,
-  3.5,
-  4.98,
-  2.51,
-  1.84,
-  1.95,
-  1.89,
-  5.69,
-  4.62
+  3.22,
+  5.84,
+  4.04,
+  3.85,
+  5.46,
+  1.32,
+  6.3,
+  2.31,
+  2.18,
+  5.65,
+  5.95,
+  4.11
  ]
 }

@@ -2,7 +2,7 @@
  "id": "mk01-plumber-no-calls",
  "title": "This one gets calls. This one doesn't.",
  "tag": "MAKEOVER",
- "caption": "Your Client Plumbing is made up, but you've seen this site before. Open any plumber's homepage on your phone and look for three things: what they do and where, a review, and a number you can tap. My homepage checklist is free, at the link in my bio. #webdesign #freelancewebdesigner #webdesigntips",
+ "caption": "Nightwell Plumbing is made up, but you've seen this site before. Open any plumber's homepage on your phone and look for three things: what they do and where, a review, and a number you can tap. My homepage checklist is free, at the link in my bio. #webdesign #freelancewebdesigner #webdesigntips",
  "site": "plumber",
  "beats": [
   {
@@ -37,7 +37,7 @@
   {
    "k": "scroll",
    "to": 0.72,
-   "vo": "Look at it like a customer would. There's water on the kitchen floor, and you need a plumber now.",
+   "vo": "Okay, so pretend you're the customer. There's water all over the kitchen floor, and you need a plumber, like, now.",
    "lines": [
     {
      "parts": [
@@ -70,17 +70,17 @@
    "k": "problem",
    "spot": "reviews",
    "label": "Who's clicking this?",
-   "vo": "Two. The reviews are behind a link. The best thing about this plumber, and you have to go looking for it."
+   "vo": "Two. The reviews are behind a link. It's the best thing about this plumber, and you have to go looking for it."
   },
   {
    "k": "problem",
    "spot": "phone",
    "label": "You can't even tap it",
-   "vo": "Three. The phone number. Bottom of the page, small gray type, and you can't even tap it."
+   "vo": "Three. The phone number. It's at the very bottom, it's tiny, and you can't even tap it."
   },
   {
    "k": "swap",
-   "vo": "Same plumber. Same jobs. Here's the fix.",
+   "vo": "Alright. Same plumber, new site.",
    "lines": [
     {
      "parts": [
@@ -93,11 +93,36 @@
     {
      "parts": [
       {
-       "t": "Three things"
+       "t": "New"
       },
       {
-       "t": "fixed.",
+       "t": "site.",
        "style": "hl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "k": "hero",
+   "go": 2.3,
+   "vo": "It opens on the exact night you're having. Then the water stops, the pipe gets fixed, and the sun comes up.",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "It opens on"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the night"
+      },
+      {
+       "t": "you're having.",
+       "style": "serif"
       }
      ]
     }
@@ -106,24 +131,25 @@
   {
    "k": "fix",
    "spot": "headline",
-   "label": "What, where, how soon",
-   "vo": "The headline says what they do, where, and how soon."
+   "label": "What, where, how fast",
+   "vo": "The headline says what they do, where, and how fast."
   },
   {
    "k": "fix",
    "spot": "reviews",
    "label": "Proof before you scroll",
-   "vo": "The stars are right there, before you scroll."
+   "vo": "Reviews? Right there. You didn't even scroll."
   },
   {
    "k": "fix",
    "spot": "call",
    "label": "Always one tap away",
-   "vo": "And the call button follows your thumb the whole way down."
+   "vo": "And the call button never leaves your thumb. The whole way down.",
+   "hold": 2.6
   },
   {
    "k": "line",
-   "vo": "So how do you sell it? Tell the owner, right now people have to hunt for your number. I'd put it under their thumb.",
+   "vo": "So here's what you say to the owner. Right now, people have to hunt for your number. I'd put it under their thumb.",
    "lines": [
     {
      "parts": [
@@ -140,7 +166,7 @@
   },
   {
    "k": "cta",
-   "vo": "Want the homepage checklist? It's free, at the link in my bio.",
+   "vo": "Want my homepage checklist? It's free. Link in my bio.",
    "lines": [
     {
      "parts": [
@@ -200,47 +226,45 @@
    }
   },
   "after": {
-   "img": "plumber-after.jpg",
-   "theme": "#14110e",
-   "h": 2936,
+   "live": "plumber",
+   "img": "",
+   "theme": "#0a0705",
+   "h": 6640,
    "spots": {
     "headline": {
      "x": 20,
-     "y": 279,
-     "w": 326.8,
-     "h": 207.2
+     "y": 497,
+     "w": 357.6,
+     "h": 204.2
     },
     "reviews": {
      "x": 20,
-     "y": 642.7,
-     "w": 294.3,
-     "h": 52.8
+     "y": 462,
+     "w": 295.4,
+     "h": 23.8
     },
     "call": {
-     "x": 16,
-     "y": 13,
-     "w": 210.3,
+     "x": 21,
+     "y": 753,
+     "w": 214.1,
      "h": 58,
      "fixed": true
     }
-   },
-   "bar": {
-    "img": "plumber-after-bar.jpg",
-    "h": 104
    }
   }
  },
  "dur": [
-  2.8,
-  4.79,
-  5.32,
-  5.47,
-  4.58,
-  2.14,
-  2.59,
-  2.13,
-  2.95,
-  5.71,
-  3.22
+  4.52,
+  5.93,
+  6.42,
+  5.44,
+  5.34,
+  1.97,
+  5.39,
+  3.39,
+  2.51,
+  5.84,
+  5.26,
+  2.89
  ]
 }

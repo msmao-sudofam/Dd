@@ -1,7 +1,7 @@
 // Makeover reel: a made-up business's old homepage on a phone, three marked problems, the wipe to the new page, the same spots fixed.
 // One JSON per reel in ./data, same beats[].vo and dur shape as the script reels. Its `pages` block is written by sites/capture.py.
-import React from "react";
-import { AbsoluteFill, Audio, Easing, Img, Loop, OffthreadVideo, Sequence, getStaticFiles, interpolate, staticFile, useCurrentFrame } from "remotion";
+import React, { useLayoutEffect, useRef, useState } from "react";
+import { AbsoluteFill, Audio, Easing, Img, Loop, OffthreadVideo, Sequence, cancelRender, continueRender, delayRender, getStaticFiles, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { ReelScript, beatFrames, reelFrames } from "../engine/ScriptReel";
 import { Card, Paper, Part, Scene, Typed, Words, fade, useSpring } from "../lib/kit";
 import { C, mono, sans, shadow } from "../lib/theme";
@@ -9,8 +9,9 @@ import { C, mono, sans, shadow } from "../lib/theme";
 type Box = { x: number; y: number; w: number; h: number; fixed?: boolean };
 /** A living first screen: `overs` are its words on a clear background, over a looping video or photos that change color. */
 type Hero = { h: number; overs: string[]; video?: string; imgs?: string[] };
-type Page = { img: string; theme: string; h: number; spots: Record<string, Box>; bar?: { img: string; h: number }; slider?: { y: number; h: number; imgs: string[] }; hero?: Hero };
-type Beat = { k: "hook" | "scroll" | "problem" | "swap" | "fix" | "line" | "cta"; vo: string; lines?: { parts: Part[]; size?: number; at?: number }[]; spot?: string; label?: string; to?: number };
+/** `live` is a page from public/makeover/live, run by its own seek(); its boxes count from the top of the screen. */
+type Page = { live?: string; img: string; theme: string; h: number; spots: Record<string, Box>; bar?: { img: string; h: number }; slider?: { y: number; h: number; imgs: string[] }; hero?: Hero };
+type Beat = { k: "hook" | "scroll" | "problem" | "swap" | "hero" | "fix" | "line" | "cta"; vo: string; lines?: { parts: Part[]; size?: number; at?: number }[]; spot?: string; label?: string; to?: number; go?: number };
 export type Makeover = { id: string; title: string; tag: string; caption: string; site: string; pages: { before: Page; after: Page }; beats: Beat[]; dur: number[] };
 
 const frames = (s: Makeover) => beatFrames(s as unknown as ReelScript);
@@ -34,7 +35,7 @@ const mix = (a: Cam, b: Cam, t: number): Cam => {
 const flicks = (t: number, n: number) => Array.from({ length: n }, (_, j) => Easing.bezier(0.3, 0.25, 0.1, 1)(clamp(t * n - j)) / n).reduce((a, b) => a + b, 0);
 const barLift = (scroll: number) => clamp((scroll - 330) / 90); // the sticky bar arrives once the hero button has scrolled away
 /** Where a marked box starts on the phone screen, whatever the scroll. */
-const boxTop = (p: Page, b: Box, scroll: number) => (b.fixed ? SH - p.bar!.h * barLift(scroll) + b.y : TOP + b.y - scroll);
+const boxTop = (p: Page, b: Box, scroll: number) => (p.live ? b.y - (b.fixed ? 0 : scroll) : b.fixed ? SH - p.bar!.h * barLift(scroll) + b.y : TOP + b.y - scroll);
 
 const pageOf = (s: Makeover, b: Beat) => (b.k === "problem" ? s.pages.before : s.pages.after);
 
@@ -42,12 +43,17 @@ const pageOf = (s: Makeover, b: Beat) => (b.k === "problem" ? s.pages.before : s
 const shot = (s: Makeover, b: Beat, f: number, len: number): Cam => {
   const push = 1 + 0.00022 * f;
   if (b.k === "scroll") return { ...REST, scroll: b.to! * (s.pages.before.h - VIEW) * flicks(clamp((f - 10) / (len * 0.78)), 3) };
-  if (b.k === "line") return { ...REST, cy: 912 };
+  const live = s.pages.after.live ? s.pages.after.h - SH : 0; // how far the live page scrolls
+  if (b.k === "line") { // the rest of the new site goes by under the card
+    const from = live ? shot(s, s.beats[s.beats.indexOf(b) - 1], 1e4, 200).scroll : 0;
+    return { ...REST, cy: 912, scroll: from + (live - from) * Easing.inOut(Easing.quad)(clamp((f - MOVE) / (len - MOVE - 10))) };
+  }
   if (b.k === "cta") return { ...REST, z: 1.12, cx: 786, cy: 800 };
   if (b.k === "hook") return { ...REST, z: REST.z * push * (1 + 0.3 * (1 - Easing.out(Easing.cubic)(clamp(f / 26)))) };
   if (!b.spot) return { ...REST, z: REST.z * push };
   const p = pageOf(s, b), box = p.spots[b.spot];
-  const scroll = box.fixed ? 430 + 1250 * flicks(clamp((f - MOVE) / (len - MOVE)), 2) : clamp(box.y + box.h / 2 - 330, 0, p.h - VIEW);
+  if (p.live && box.fixed) return { u: SW / 2, v: box.y + box.h / 2, z: 1.9, cx: 540, cy: 1420, scroll: live * 0.58 * Easing.bezier(0.4, 0, 0.6, 1)(clamp((f - MOVE + 8) / (len - MOVE - 4))) }; // the whole site goes by, the button stays
+  const scroll = p.live ? (box.y + box.h < SH - 40 ? 0 : box.y + box.h / 2 - 400) : box.fixed ? 430 + 1250 * flicks(clamp((f - MOVE) / (len - MOVE)), 2) : clamp(box.y + box.h / 2 - 330, 0, p.h - VIEW);
   return { u: box.x + box.w / 2, v: boxTop(p, box, scroll) + box.h / 2, z: Math.min(850 / box.w, 960 / box.h, 3.6) * push, cx: 510, cy: box.fixed ? 1060 : 800, scroll };
 };
 
@@ -69,13 +75,29 @@ const HeroShot: React.FC<{ hero: Hero; scroll: number; since: number }> = ({ her
   );
 };
 
-const Page: React.FC<{ p: Page; scroll: number; clip?: string; tick: number; since?: number }> = ({ p, scroll, clip, tick, since = 0 }) => {
+type LiveWindow = Window & { live: { ready: Promise<void>; seek: (t: number, scroll: number, go: number) => Promise<void> } };
+/** The real page in a frame. Every reel frame waits until the page has drawn that moment. */
+const Live: React.FC<{ src: string; t: number; go: number; scroll: number }> = ({ src, t, go, scroll }) => {
+  const ref = useRef<HTMLIFrameElement>(null), [up, setUp] = useState(false);
+  const [boot] = useState(() => delayRender(`open ${src}`));
+  useLayoutEffect(() => {
+    if (!up) return;
+    const h = delayRender(`draw ${src}`), w = ref.current!.contentWindow as LiveWindow;
+    let off = false; const done = () => { if (!off) { off = true; continueRender(h); } };
+    w.live.seek(t, scroll, go).then(() => requestAnimationFrame(() => requestAnimationFrame(done)), cancelRender);
+    return done;
+  }, [up, t, scroll, go, src]);
+  return <iframe ref={ref} src={staticFile(`makeover/live/${src}/index.html`)} style={{ position: "absolute", left: 0, top: 0, width: SW, height: SH, border: 0 }} scrolling="no"
+    onLoad={() => (ref.current!.contentWindow as LiveWindow).live.ready.then(() => { setUp(true); continueRender(boot); }, cancelRender)} />;
+};
+
+const Page: React.FC<{ p: Page; scroll: number; clip?: string; tick: number; since?: number; go?: number }> = ({ p, scroll, clip, tick, since = 0, go = 0 }) => {
   const dark = parseInt(p.theme.slice(1, 3), 16) < 128;
   const ink = dark ? "#fff" : "#0b0b0b";
   const n = p.slider?.imgs.length ?? 1, turn = Math.floor(tick / 78), slid = ease(clamp(((tick % 78) - 64) / 14));
   return (
     <div style={{ position: "absolute", inset: 0, clipPath: clip, background: p.theme }}>
-      <Img src={staticFile(`makeover/${p.img}`)} style={{ position: "absolute", left: 0, top: TOP - scroll, width: SW }} />
+      {p.live ? <Live src={p.live} t={since / 30} go={go} scroll={scroll} /> : <Img src={staticFile(`makeover/${p.img}`)} style={{ position: "absolute", left: 0, top: TOP - scroll, width: SW }} />}
       {p.hero && <HeroShot hero={p.hero} scroll={scroll} since={since} />}
       {p.slider && (
         <div style={{ position: "absolute", left: 0, top: TOP + p.slider.y - scroll, width: SW, height: p.slider.h, overflow: "hidden" }}>
@@ -87,7 +109,7 @@ const Page: React.FC<{ p: Page; scroll: number; clip?: string; tick: number; sin
       )}
       {p.bar && <Img src={staticFile(`makeover/${p.bar.img}`)} style={{ position: "absolute", left: 0, top: SH - p.bar.h * barLift(scroll), width: SW }} />}
       <div style={{ position: "absolute", left: 0, top: 0, width: SW, height: TOP, color: ink }}>
-        <div style={{ position: "absolute", inset: 0, background: p.theme, opacity: p.hero ? clamp((scroll - 6) / 50) : 1 }} />
+        <div style={{ position: "absolute", inset: 0, background: p.theme, opacity: p.live ? 0 : p.hero ? clamp((scroll - 6) / 50) : 1 }} />
         <div style={{ position: "absolute", left: 50, top: 17, fontFamily: sans, fontWeight: 650, fontSize: 17, letterSpacing: "-0.02em" }}>9:41</div>
         <svg width={76} height={14} viewBox="0 0 76 14" style={{ position: "absolute", right: 26, top: 21 }} fill={ink}>
           {[4, 6.5, 9, 12].map((h, i) => <rect key={h} x={i * 4.8} y={12.5 - h} width={3.2} height={h} rx={0.9} />)}
@@ -155,10 +177,11 @@ export const MakeoverReel: React.FC<{ script: Makeover }> = ({ script: s }) => {
   // The wipe: a handle comes in from the right, waits at the middle so both pages can be compared, then finishes.
   const swap = s.beats.findIndex((b) => b.k === "swap"), q = (frame - starts[swap]) / fr[swap];
   const wipe = cur === 0 ? interpolate(frame, OPEN, [0, 1], { easing: ease, extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : interpolate(q, [0.26, 0.45, 0.6, 0.84], [1, 0.52, 0.48, 0], { easing: ease, extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const hero = s.beats.findIndex((b) => b.k === "hero"), go = cur === 0 ? s.beats[0].go ?? 99 : hero < 0 ? 0 : (starts[hero] - starts[swap]) / 30 + s.beats[hero].go!; // when the opening film is let go
   const cta = s.beats.length - 1, both = ease(clamp((frame - starts[cta] - 4) / MOVE));
 
   const b = s.beats[cur], spotP = b.spot ? pageOf(s, b) : null;
-  const dim = b.spot ? 0.5 * fade(frame, starts[cur] + MOVE - 8, starts[cur] + MOVE + 8) * (1 - clamp((frame - starts[cur] - fr[cur] + 5) / 5)) : 0;
+  const dim = b.spot && !(spotP!.live && spotP!.spots[b.spot].fixed) ? (spotP!.live ? 0.28 : 0.5) * fade(frame, starts[cur] + MOVE - 8, starts[cur] + MOVE + 8) * (1 - clamp((frame - starts[cur] - fr[cur] + 5) / 5)) : 0;
   const scrollT = b.k === "scroll" ? clamp((frame - starts[cur] - 10) / (fr[cur] * 0.78)) * 3 : 3;
   const touch = (scrollT % 1) * 3.2; // the thumb is down for the first third of each swipe
   const spoken = new Set(getStaticFiles().map((f) => f.src.split("/reels/")[1])); // voice plays as soon as the voice script has made it
@@ -168,7 +191,7 @@ export const MakeoverReel: React.FC<{ script: Makeover }> = ({ script: s }) => {
       {both > 0 && <Phone cam={{ ...REST, z: 1.12, cx: 294 - (1 - both) * 620, cy: 800 }}><Page p={s.pages.before} scroll={0} tick={frame} /></Phone>}
       <Phone cam={cam}>
         {wipe > 0 && <Page p={s.pages.before} scroll={cam.scroll} tick={frame} />}
-        {wipe < 1 && <Page p={s.pages.after} scroll={cam.scroll} clip={`inset(0 0 0 ${wipe * 100}%)`} tick={frame} since={cur === 0 ? frame + 60 : frame - starts[swap]} />}
+        {wipe < 1 && <Page p={s.pages.after} scroll={cam.scroll} clip={`inset(0 0 0 ${wipe * 100}%)`} tick={frame} since={cur === 0 ? frame + (s.pages.after.live ? 0 : 60) : frame - starts[swap]} go={go} />}
         {spotP && dim > 0 && <div style={{ position: "absolute", left: b.spot ? spotP.spots[b.spot].x - 5 : 0, top: boxTop(spotP, spotP.spots[b.spot!], cam.scroll) - 5, width: spotP.spots[b.spot!].w + 10, height: spotP.spots[b.spot!].h + 10, borderRadius: 4, boxShadow: `0 0 0 3000px rgba(11,13,20,${dim})` }} />}
         {scrollT < 3 && touch < 1.3 && <div style={{ position: "absolute", left: 268, top: 610 - 260 * Easing.out(Easing.quad)(clamp(touch)), width: 46, height: 46, borderRadius: 46, background: "rgba(16,19,28,.34)", border: "2px solid rgba(255,255,255,.85)", boxShadow: "0 3px 10px rgba(0,0,0,.35)", opacity: Math.min(clamp(touch * 6), clamp((1.3 - touch) * 4)) }} />}
         {wipe > 0 && wipe < 1 && (

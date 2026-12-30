@@ -2,12 +2,12 @@
  "id": "mk02-dentist-1500",
  "title": "What I'd fix on a dentist's homepage for $1,500",
  "tag": "MAKEOVER",
- "caption": "You don't have to pitch a whole rebuild. Find the spots where a new patient gets stuck, and price just those. Example Dental is made up, and so is the $1,500, so set your own number. The checklist I'd use is in my free playbook, at the link in my bio. #webdesign #freelancewebdesigner #websitepricing",
+ "caption": "You don't have to pitch a whole rebuild. Find the spots where a new patient gets stuck, and price just those. Palewater Dental is made up, and so is the $1,500, so set your own number. The checklist I'd use is in my free playbook, at the link in my bio. #webdesign #freelancewebdesigner #websitepricing",
  "site": "dentist",
  "beats": [
   {
    "k": "hook",
-   "vo": "Here's what I'd actually fix on a dentist's homepage for fifteen hundred dollars.",
+   "vo": "Here's what I'd actually fix on a dentist's homepage, for fifteen hundred dollars.",
    "lines": [
     {
      "parts": [
@@ -28,12 +28,13 @@
       }
      ]
     }
-   ]
+   ],
+   "go": -6.5
   },
   {
    "k": "scroll",
    "to": 0.55,
-   "vo": "Not the logo. Not the colors. Three spots where a new patient gets stuck.",
+   "vo": "Not the logo. Not the colors. Just three spots where a new patient gets stuck.",
    "lines": [
     {
      "parts": [
@@ -60,28 +61,28 @@
    "k": "problem",
    "spot": "first",
    "label": "Gone before you read it",
-   "vo": "First, the slider. It changes before you finish reading, and no slide says they're taking new patients."
+   "vo": "First, the slider. It changes before you're done reading it. And not one slide says they're taking new patients."
   },
   {
    "k": "problem",
    "spot": "booking",
    "label": "Nine boxes, then you wait",
-   "vo": "Second, booking. Nine boxes to fill in, then you wait two or three days for a call back."
+   "vo": "Second, booking. Nine boxes to fill in. And then you wait two or three days for a call back."
   },
   {
    "k": "problem",
    "spot": "insurance",
    "label": "The answer's in a PDF",
-   "vo": "Third, insurance. Everyone wants to know if you take their plan, and the answer's inside a PDF from 2014."
+   "vo": "Third, insurance. Everybody wants to know if you take their plan, and the answer's inside a PDF. From 2014."
   },
   {
    "k": "swap",
-   "vo": "I'd leave the rest alone and fix those three.",
+   "vo": "Okay. Same dentist.",
    "lines": [
     {
      "parts": [
       {
-       "t": "Not a new brand.",
+       "t": "Same dentist.",
        "style": "muted"
       }
      ]
@@ -100,38 +101,60 @@
    ]
   },
   {
+   "k": "hero",
+   "go": 0.2,
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Calm before"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you read"
+      },
+      {
+       "t": "a word.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "It opens calm. Still water, one perfect tooth. You're relaxed before you've read a word."
+  },
+  {
    "k": "fix",
    "spot": "first",
    "label": "One line that holds still",
-   "vo": "One headline that holds still. Taking new patients, in Springfield."
+   "vo": "Then one headline that holds still. Taking new patients, in Springfield."
   },
   {
    "k": "fix",
    "spot": "booking",
    "label": "Pick a time, done",
-   "vo": "Real openings. Tap a time and you're done."
+   "vo": "Real openings. Tap a time, and you're done."
   },
   {
    "k": "fix",
    "spot": "insurance",
    "label": "Nothing to download",
-   "vo": "And the plans, right on the page, with an answer for people who don't have one."
+   "vo": "And the plans are right on the page, with an answer for people who don't have one."
   },
   {
    "k": "line",
-   "vo": "Here's what you say to the owner. You don't need a new website. You need three fixes, so new patients stop getting stuck.",
+   "vo": "So here's what you say to the owner. You don't need a new brand. You need three fixes, so new patients stop getting stuck.",
    "lines": [
     {
      "parts": [
       {
-       "t": "You don't need a new website. You need"
+       "t": "You don't need a new brand. You need three fixes, so new patients"
       },
       {
-       "t": "three fixes,",
+       "t": "stop getting stuck.",
        "style": "hl"
-      },
-      {
-       "t": "so new patients stop getting stuck."
       }
      ]
     }
@@ -199,53 +222,44 @@
    }
   },
   "after": {
-   "img": "dentist-after.jpg",
-   "theme": "#0b2e33",
-   "h": 3574,
+   "live": "dentist",
+   "img": "",
+   "theme": "#c9d6dd",
+   "h": 5986,
    "spots": {
     "first": {
-     "x": 20,
-     "y": 336.4,
-     "w": 249.3,
-     "h": 161.7
+     "x": 22,
+     "y": 108,
+     "w": 288.5,
+     "h": 162.4
     },
     "booking": {
-     "x": 16,
-     "y": 520.1,
-     "w": 358,
-     "h": 207.9
+     "x": 22,
+     "y": 596,
+     "w": 346,
+     "h": 142.8
     },
     "insurance": {
-     "x": 20,
-     "y": 810,
-     "w": 350,
-     "h": 513.5
+     "x": 22,
+     "y": 1179,
+     "w": 346,
+     "h": 427.4
     }
-   },
-   "bar": {
-    "img": "dentist-after-bar.jpg",
-    "h": 104
-   },
-   "hero": {
-    "h": 746,
-    "overs": [
-     "dentist-after-hero1.png"
-    ],
-    "video": "dentist-hero.mp4"
    }
   }
  },
  "dur": [
-  4.37,
-  3.88,
-  5.54,
-  4.72,
-  6.21,
-  2.07,
-  3.46,
-  2.19,
-  3.93,
-  6.26,
-  3.17
+  4.14,
+  4.65,
+  6.12,
+  5.73,
+  6.68,
+  1.65,
+  5.72,
+  4.3,
+  2.52,
+  3.41,
+  5.91,
+  3.45
  ]
 }
