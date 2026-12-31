@@ -185,8 +185,7 @@
    "big": "sales call script?",
    "sub": "every objection, with the answer",
    "keyword": "CALL",
-   "vo": "Want the whole call script, objections included? It's free, at the link in my bio.",
-   "bio": true
+   "vo": "Want the whole call script, objections included? Comment CALL and I'll send it to you."
   }
  ],
  "counter": "5/13",
@@ -200,5 +199,6 @@
   7.08,
   4.74,
   3.95
- ]
+ ],
+ "silent": true
 }

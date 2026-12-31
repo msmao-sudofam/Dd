@@ -163,8 +163,7 @@
    "big": "sales call script?",
    "sub": "every objection, with the answer",
    "keyword": "CALL",
-   "vo": "My sales call script has the follow ups in it too. It's free, at the link in my bio.",
-   "bio": true
+   "vo": "My sales call script has the follow ups in it too. Comment CALL and I'll send it to you."
   }
  ],
  "counter": "8/13",
@@ -178,5 +177,6 @@
   7.29,
   3.92,
   3.97
- ]
+ ],
+ "silent": true
 }

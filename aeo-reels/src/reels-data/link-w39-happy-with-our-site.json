@@ -168,8 +168,7 @@
    "big": "homepage checklist?",
    "sub": "the free check, step by step",
    "keyword": "SITE",
-   "vo": "There's a sixty second version of that check in my free playbook. The link's in my bio.",
-   "bio": true
+   "vo": "There's a sixty second version of that check in my free playbook. Comment SITE and I'll send it to you."
   }
  ],
  "counter": "6/13",
@@ -184,5 +183,6 @@
   7.87,
   3.25,
   3.65
- ]
+ ],
+ "silent": true
 }

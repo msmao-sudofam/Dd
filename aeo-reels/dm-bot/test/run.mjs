@@ -103,7 +103,7 @@ test('keyword comment: exact private reply then public reply request bodies', as
     recipient: { comment_id: `c${n}` },
     message: { attachment: { type: 'template', payload: {
       template_type: 'button',
-      text: "Here's the pricing sheet you asked for 👇\n\nThree tiers ready to copy, the job-value math and the exact words to say the price.\n\nQuick question: are you already selling websites, or getting ready to land your first client?",
+      text: "Here's the pricing sheet you asked for 👇\n\nThree tiers ready to copy, the job-value math and the exact words to say the price.\n\nQuick question: do you want 1-on-1 help landing website clients, or is this enough for now?",
       buttons: [{ type: 'web_url', url: 'https://websiteclosers-playbook.vercel.app/#price', title: 'Open pricing sheet' }],
     } } },
   });

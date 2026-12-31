@@ -185,8 +185,7 @@
    "big": "pricing sheet?",
    "sub": "prices, scope and what to trade",
    "keyword": "PRICE",
-   "vo": "My pricing sheet has the trades already written out. It's free, at the link in my bio.",
-   "bio": true
+   "vo": "My pricing sheet has the trades already written out. Comment PRICE and I'll send it to you."
   }
  ],
  "counter": "7/13",
@@ -200,5 +199,6 @@
   3.02,
   4.63,
   4.05
- ]
+ ],
+ "silent": true
 }

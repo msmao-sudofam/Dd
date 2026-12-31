@@ -37,7 +37,7 @@ Here's the {ASSET} you asked for 👇
 
 [Open the {ASSET}]  ← button, link to its chapter
 
-Quick question: are you already selling websites, or getting ready to land your first client?
+Quick question: do you want 1-on-1 help landing website clients, or is this enough for now?
 ```
 
 One line per asset:
@@ -53,17 +53,31 @@ One line per asset:
 | OFFER | offer template | Four blanks that turn "a website" into an offer, with care plans built in. |
 | NICHE | niche picker | Score 20 niches in 10 minutes and pick the one to build around. |
 
-## 3. Replies to their answer (keyword-free, any reply)
+## 3. From reply to 1-on-1 (a person answers, not the bot)
 
-If they say they're already selling:
+Offer (Mo, Dec 30): 1-on-1 mentoring, 4 calls over one month, $497. Call length is a default of 45 minutes, not confirmed. No income or client promises, ever.
+
+They say yes, or ask about 1-on-1:
 ```text
-Nice. Then start with the call script and the pricing sheet, that's where most of the money is left on the table. What's your usual price right now?
+Cool. Two quick ones so I don't waste your time. Have you sold a website yet? And what's the part you get stuck on: finding people, the call, the price, or the build?
 ```
-If they're starting out:
+They answer, and it's something we can help with:
 ```text
-Perfect timing. Start with the niche picker, then the 7-day roadmap. Which niche are you leaning toward?
+Got it, {their stuck point} is fixable and it's what we'd work on first. 1-on-1 means we go through your outreach, your calls and your pricing together. Want me to tell you how it works and what it costs?
 ```
-(Real replies after this are answered by a person, not the bot.)
+They say yes again:
+```text
+It's $497 for the month. You get four 1-on-1 calls, 45 minutes each, and we work on your real leads, your calls and your prices. I can't promise you clients, that part is on you, but you won't be guessing. Want to do a short call to see if it fits?
+```
+They say it's too much, or not now:
+```text
+No problem. Use the free playbook first, start with {PART}. If you want to pick this up later, just message me here.
+```
+They only want the free thing:
+```text
+All good, enjoy it. If you get stuck on a real call, message me what they said and I'll tell you how I'd answer.
+```
+If they're under 18, or would have to borrow to pay: don't sell. Point them to the free playbook.
 
 ## 4. Follow-up if they don't open it (ManyChat: 23 h later, only if they replied to the DM and didn't click the button)
 

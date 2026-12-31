@@ -3,7 +3,7 @@ const BASE = 'https://websiteclosers-playbook.vercel.app/';
 
 export const COURSE_URL = 'https://closeandkeep.vercel.app/';
 
-const QUESTION = 'Quick question: are you already selling websites, or getting ready to land your first client?';
+const QUESTION = 'Quick question: do you want 1-on-1 help landing website clients, or is this enough for now?';
 
 // button: Instagram button titles, kept to 20 characters or less (Messenger's limit; Instagram's isn't documented).
 export const KEYWORDS = [

@@ -25,7 +25,7 @@ export type Beat = { vo: string; prop?: Prop; note?: string } & (
 export type ReelScript = {
   id: string; title: string; tag?: string; counter?: string; keyword: string; caption?: string;
   phone?: { name: string; rows: string[]; button: string };
-  beats: Beat[]; dur?: number[];
+  beats: Beat[]; dur?: number[]; silent?: boolean; // silent: text and sound effects only
 };
 
 const PAD = 0.35; // seconds of breath after each line
@@ -292,7 +292,7 @@ export const ScriptReel: React.FC<{ script: ReelScript }> = ({ script }) => {
           </Scene>
         )
       ))}
-      {script.dur && script.beats.map((_, i) => (
+      {script.dur && !script.silent && script.beats.map((_, i) => (
         <Sequence key={`a${i}`} from={starts[i] + 2}>
           <Audio src={staticFile(`reels/${script.id}/vo/${String(i + 1).padStart(2, "0")}.wav`)} />
         </Sequence>

@@ -62,7 +62,7 @@ def chapter(i):
            if i + 1 < len(CH) else '<a class="next" href="#top"><span>That\'s all 7</span><b>Back to the start</b><i>&uarr;</i></a>')
     return (f'<section id="{cid}" class="ch" data-label="{html.escape(label)}" data-n="{i+1:02d}">'
             f'<header class="chhead"><p class="eyebrow">Part {i+1:02d} of 07 · {mins(src)} min read</p><h2 class="cht">{html.escape(label)}</h2>'
-            f'<p class="chget">{html.escape(get)}</p></header>'
+            f'<p class="chget">{html.escape(get)}</p><p class="kw">Comment <b>{kw}</b> on any reel and I\'ll DM you this part</p></header>'
             f'<div class="tldr"><p class="lab">The short version</p><ul>{tl}</ul></div>'
             f'<details class="intoc"><summary>In this part ({len(heads)} sections)</summary><ol>{toc}</ol></details>'
             f'<div class="body">{body}</div>{nxt}</section>')
@@ -187,7 +187,7 @@ footer .in{{max-width:720px;margin:0 auto}}footer b{{color:#F6F2EA}}footer a{{co
 <div class="bar"><div class="in"><div class="now" id="now"><span>00</span>Pick a part</div><button type="button" id="open" aria-controls="sheet" aria-expanded="false">All parts</button></div></div>
 <div class="scrim" id="scrim"></div>
 <nav class="sheet" id="sheet" aria-label="All parts"><div class="sh"><p>JUMP TO A PART</p><button type="button" class="x" id="close" aria-label="Close">&times;</button></div>{rail}</nav>
-<div class="layout"><nav class="rail" aria-label="Parts"><p>THE PLAYBOOK</p>{rail}<div class="rnote"><a href="#top">Back to the top &uarr;</a></div></nav>
+<div class="layout"><nav class="rail" aria-label="Parts"><p>THE PLAYBOOK</p>{rail}<div class="rnote">Want a part sent to you? Comment <b>WEB</b> on any reel.<br><a href="#top">Back to the top &uarr;</a></div></nav>
 <main>{chapters}</main></div>
 <footer><div class="in"><p><b>The Website Closers</b> · free playbook · <a href="https://www.instagram.com/thewebsiteclosers/">@thewebsiteclosers</a> on Instagram for a new breakdown most days.</p>
 <p>Every example and price here is an example, not a promise of results. Business names are made up. Follow each platform's rules and the law where you live when you message people (for cold email in the US, CAN-SPAM).</p></div></footer>
