@@ -2,6 +2,9 @@
 
 Paste each block into the matching box. Box names on Whop may differ a little.
 
+**Live on Whop since Jan 1, 2027.** Checkout link (send this one): https://whop.com/checkout/plan_4f6djkjHXlzIf/
+The public product page has no buy button because the price is hidden. Whop limits: headline under 80 characters, 5 FAQs (the refund FAQ is left out; the terms are in the description). Images: `profile-kit/whop.html`.
+
 - Call length: 45 minutes (Mo, Jan 1)
 - Refund: full refund if they ask before call 2 (Mo, Jan 1)
 - Reschedule: 24 hours' notice (default)
@@ -24,7 +27,7 @@ Paste each block into the matching box. Box names on Whop may differ a little.
 ## Headline
 
 ```text
-Four private calls in one month to fix how you sell websites to local businesses.
+Four private calls in a month to fix how you sell websites to local shops.
 ```
 
 ## Description
@@ -112,7 +115,7 @@ Talk soon.
 ## DM that sends the link (after the fit call, when they say yes)
 
 ```text
-Good talking to you. Here's the link to join: {WHOP LINK}
+Good talking to you. Here's the link to join: https://whop.com/checkout/plan_4f6djkjHXlzIf/
 
 It's $497 once, for four calls. If the first call isn't for you, tell me before the second one and you get your money back. Once you're in, send me three times that work for you.
 ```
