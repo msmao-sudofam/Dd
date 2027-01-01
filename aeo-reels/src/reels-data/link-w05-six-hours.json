@@ -187,8 +187,7 @@
    "big": "first-client roadmap?",
    "sub": "the 7-day plan, step by step",
    "keyword": "CLIENT",
-   "vo": "Want my first client roadmap? It's free, at the link in my bio.",
-   "bio": true
+   "vo": "Want my first client roadmap? Comment CLIENT and I'll send it to you."
   }
  ],
  "dur": [
@@ -202,5 +201,6 @@
   7.13,
   6.26,
   3.27
- ]
+ ],
+ "silent": true
 }

@@ -1,10 +1,10 @@
 # Whop listing: 1-on-1 mentoring, $497
 
-Paste each block into the matching box. Box names on Whop may differ a little. Check the three items marked CONFIRM first.
+Paste each block into the matching box. Box names on Whop may differ a little.
 
-- CONFIRM call length: 45 minutes
-- CONFIRM refund rule: full refund if they ask before call 2
-- CONFIRM reschedule rule: 24 hours' notice
+- Call length: 45 minutes (Mo, Jan 1)
+- Refund: full refund if they ask before call 2 (Mo, Jan 1)
+- Reschedule: 24 hours' notice (default)
 
 ## Settings
 

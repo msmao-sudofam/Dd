@@ -14,10 +14,9 @@ for (const f of files) {
     no(name === s.id + ".json", "id must match filename");
     no(t.total >= 18 && t.total <= 32, `runs ${t.total.toFixed(1)} s (want 18-32)`);
     no(!/[—–]/.test(raw), "em or en dash");
-    no(!/\bcomment/i.test(raw), 'says "comment"');
     no(!/\b(real|actual|true) (conversation|chat|client|text|owner|story)/i.test(raw), "claims the chat is real");
     no(!/https?:|www\.|\.com\b/i.test(raw), "web address");
-    no(/link in my bio/i.test(CTA) && /link in my bio/i.test(s.caption), 'needs "link in my bio" on the end card and in the caption');
+    no(/comment call/i.test(CTA) && /comment call/i.test(s.caption) && !/in my bio/i.test(raw + CTA), 'needs "comment CALL" on the end card and in the caption, no link in bio');
     no(s.beats[0].k === "owner" && s.beats[0].text.length <= 42, "first beat must be the owner's line, 42 characters or less");
     no(plain(s.headline).length <= 36, "headline over 36 characters");
     no(plain(s.end).length <= 34, "end line over 34 characters");

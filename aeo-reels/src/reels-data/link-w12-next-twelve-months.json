@@ -167,8 +167,7 @@
    "big": "care plan template?",
    "sub": "the monthly offer, wording included",
    "keyword": "OFFER",
-   "vo": "Want my monthly care plan template? It's free, at the link in my bio.",
-   "bio": true
+   "vo": "Want my monthly care plan template? Comment OFFER and I'll send it to you."
   }
  ],
  "dur": [
@@ -181,5 +180,6 @@
   7.58,
   4.43,
   3.54
- ]
+ ],
+ "silent": true
 }

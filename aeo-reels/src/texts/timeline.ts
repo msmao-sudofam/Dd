@@ -18,7 +18,7 @@ export type Script = {
 export type Item = { kind: "owner" | "me" | "day"; text: string; at: number; first?: boolean; old?: boolean; label?: string; labelAt?: number; react?: string; reactAt?: number; seenAt?: number };
 export type Typing = { text: string; from: number; typed: number; hold: number; to: number; draft: boolean };
 
-export const CTA = "Free playbook: link in my bio";
+export const CTA = "Comment CALL, get the script";
 export const plain = (p: Part[]) => p.map((x) => x.t).join(" ");
 export const read = (s: string) => s.length / CPS + BEAT;
 

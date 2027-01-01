@@ -207,8 +207,7 @@
    "big": "Pick your niche.",
    "sub": "free niche picker",
    "keyword": "NICHE",
-   "vo": "Start with mistake one. My niche picker is free, at the link in my bio.",
-   "bio": true
+   "vo": "Start with mistake one. Comment NICHE and I'll send you my free niche picker."
   }
  ],
  "dur": [
@@ -221,5 +220,6 @@
   4.38,
   4.88,
   3.83
- ]
+ ],
+ "silent": true
 }

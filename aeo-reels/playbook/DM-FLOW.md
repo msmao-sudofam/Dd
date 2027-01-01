@@ -55,7 +55,7 @@ One line per asset:
 
 ## 3. From reply to 1-on-1 (a person answers, not the bot)
 
-Offer (Mo, Dec 30): 1-on-1 mentoring, 4 calls over one month, $497. Call length is a default of 45 minutes, not confirmed. No income or client promises, ever.
+Offer (Mo, Dec 30): 1-on-1 mentoring, 4 calls over one month, $497. Calls are 45 minutes, full refund if they ask before call 2 (Mo, Jan 1). No income or client promises, ever.
 
 They say yes, or ask about 1-on-1:
 ```text
