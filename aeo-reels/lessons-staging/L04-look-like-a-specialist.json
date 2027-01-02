@@ -1,0 +1,636 @@
+{
+ "id": "L04-look-like-a-specialist",
+ "title": "Look like a specialist when an owner checks you out",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 1",
+ "counter": "L04",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "★★★★★ 4.8 · 212 reviews",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "4",
+   "line": [
+    {
+     "t": "places an owner checks.",
+     "style": "muted"
+    },
+    {
+     "t": "One sentence in each.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Your message lands and the owner gets curious. What do they do next? They check you out. This lesson covers the four places they look, and what each should say.",
+   "note": "Four places"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Your social bio",
+    "Your pinned posts",
+    "Your own site and headline",
+    "Your email signature"
+   ],
+   "vo": "Here's the order. Your Instagram or Facebook bio. The posts you pin. Your own site and, for some niches, LinkedIn. Then your email signature.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They tap your name.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Before they reply.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When an owner gets your message, the first thing they do is tap your name. Before they reply, before they open anything, they look at who you are.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Before",
+   "text": "Web designer | Creative | DM for rates",
+   "vo": "Here's a bio you've probably seen. Web designer, creative, DM for rates. It's all about the designer. It tells a plumber nothing about their business.",
+   "note": "Your bio"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A plumber reads it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "and keeps scrolling.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "A plumber reads that and has no reason to keep going. Creative doesn't mean anything to them. And DM for rates sounds like the start of a sales pitch."
+  },
+  {
+   "k": "quote",
+   "who": "After",
+   "text": "Websites for Inland Empire plumbers. More booked calls from the people already searching. Free site check, just ask.",
+   "vo": "Now the same profile, rewritten. Websites for Inland Empire plumbers. More booked calls from the people already searching. Free site check, just ask."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The bio"
+    },
+    {
+     "t": "names",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The niche",
+    "The area",
+    "One outcome"
+   ],
+   "vo": "Look at what it names. The niche, plumbers. The area, the Inland Empire. And one outcome the owner cares about, booked calls. The same three parts as your offer sentence.",
+   "numbered": true
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Old bio",
+    "sub": "about the designer"
+   },
+   "b": {
+    "label": "New bio",
+    "sub": "about the owner's phone"
+   },
+   "vo": "The old bio is about the designer. The new one is about the owner's phone ringing. Your offer sentence from the last lesson already does this work for you."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "More booked calls,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not promised calls.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Notice it says more booked calls, not a number of calls. It names what you build toward. It doesn't promise a result you can't control.",
+   "prop": {
+    "p": "tag",
+    "text": "Name it",
+    "sub": "don't promise it"
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "Not",
+   "struck": "Guaranteed 30 calls a month.",
+   "post": [
+    {
+     "t": "Name the outcome."
+    },
+    {
+     "t": "Skip the number.",
+     "style": "hl"
+    }
+   ],
+   "vo": "So never put a promised number in your bio. No guaranteed calls, no page one on Google. The rules from your price page apply everywhere you show up."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Free site check,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "just ask.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The last line gives the owner an easy next step. Free site check, just ask. It's small, it's low risk, and it tells them what happens if they reply."
+  },
+  {
+   "k": "bignum",
+   "value": "3",
+   "label": [
+    {
+     "t": "pinned posts,",
+     "style": "muted"
+    },
+    {
+     "t": "each one a demo.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Next, your pinned posts. Pin three posts at the top of your profile. Each one is a screenshot of a demo concept for your niche.",
+   "note": "Pinned posts"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Label each one",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Concept",
+       "style": "pill"
+      }
+     ]
+    }
+   ],
+   "vo": "Label each one as a concept, right on the image. That's fine. Owners don't need a long portfolio. They need to see you already understand their trade.",
+   "prop": {
+    "p": "tag",
+    "text": "Concept",
+    "sub": "on every pinned demo"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Pinned: random work",
+    "sub": "a bakery, a gym, a band"
+   },
+   "b": {
+    "label": "Pinned: their trade",
+    "sub": "three plumbing concepts"
+   },
+   "vo": "Three plumbing concepts say more to a plumber than a bakery, a gym and a band. Pin the work that looks like their world."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Public concepts:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "made-up businesses only.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your pinned concepts should use made up business names. Demos for real businesses stay private. You'll set that up properly in week two."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Owners",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Google you too.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Some owners go a step further. They search your name or your studio name on Google. So the second place to get right is your own site.",
+   "note": "Your own site",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Your site's top line",
+   "text": "Websites for Inland Empire plumbers.",
+   "vo": "The top line of your own site should say the same sentence as your bio. Same niche, same area, same outcome. An owner should never wonder if it's the same person."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Bio says plumbers",
+    "sub": "site says 'all businesses'"
+   },
+   "b": {
+    "label": "Bio and site match",
+    "sub": "one clear specialist"
+   },
+   "vo": "If your bio says plumbers and your site says websites for every business, the owner gets two stories. One story, told the same way, looks like a specialist."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One page",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is enough.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your site doesn't need to be big. One page is enough, as long as the sentence at the top matches everything else."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "A one-page"
+    },
+    {
+     "t": "site",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Your offer sentence",
+    "Your demo concepts",
+    "How it works",
+    "How to reach you"
+   ],
+   "vo": "Here's a simple order for that page. Your offer sentence. Your demo concepts. The how it works box from your one pager. Then how to reach you.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "LinkedIn?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Only if your owners use it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, LinkedIn. Only bother if your niche lives there. Law firms and some dental offices do. Most local trades don't, so a plumber probably won't look.",
+   "note": "LinkedIn"
+  },
+  {
+   "k": "stat",
+   "title": "LINKEDIN HEADLINE · EXAMPLE",
+   "rows": [
+    {
+     "label": "Niche",
+     "value": "Estate law firms"
+    },
+    {
+     "label": "Area",
+     "value": "Riverside County"
+    },
+    {
+     "label": "Outcome",
+     "value": "More consult requests"
+    }
+   ],
+   "vo": "If it fits, match your headline to your sentence. For example, websites for Riverside County estate law firms that turn searches into consult requests. Same pattern, new niche."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Email signature:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the fourth place.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The fourth place is your email signature. Every email you send carries it. An owner sees it before they decide whether to answer.",
+   "note": "Email signature"
+  },
+  {
+   "k": "stat",
+   "title": "EMAIL SIGNATURE · EXAMPLE",
+   "rows": [
+    {
+     "label": "Name",
+     "value": "Your name"
+    },
+    {
+     "label": "Offer line",
+     "value": "Websites for Inland Empire plumbers"
+    },
+    {
+     "label": "Phone",
+     "value": "Your business phone"
+    },
+    {
+     "label": "Address",
+     "value": "Your mailing address"
+    }
+   ],
+   "vo": "Four lines. Your name. Your offer line. Your phone. And a physical mailing address. Keep it plain. No quotes, no badges, no long list of links."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The address",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is not optional.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The mailing address matters. You'll need it for cold email anyway, because the rules require it. More on that in week three. Add it now so it's always there.",
+   "prop": {
+    "p": "tag",
+    "text": "Mailing address",
+    "sub": "needed for cold email"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Not your home?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Get a business address.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If you'd rather not show your home address on every email, sort out a business mailing address before week three. Then use that one everywhere."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Four places, four stories",
+    "sub": "the owner gets confused"
+   },
+   "b": {
+    "label": "Four places, one sentence",
+    "sub": "the owner sees a specialist"
+   },
+   "vo": "Here's the whole idea. Four places, one sentence. When the bio, the pins, the site and the signature all say the same thing, you look like a specialist."
+  },
+  {
+   "k": "quote",
+   "who": "The test",
+   "text": "Could an owner tell who you help, where, and what for, in ten seconds?",
+   "vo": "Now check it the way an owner would. Open your profile. Could someone tell who you help, where, and what for, in about ten seconds?",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Check it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "on your phone.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Do that check on your phone, not your laptop. That's where owners look. If you have to scroll or tap to find the sentence, move it higher.",
+   "prop": {
+    "p": "person",
+    "label": "Busy owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Profile"
+    },
+    {
+     "t": "checklist",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Bio: niche + area + outcome",
+    "3 concepts pinned, labelled",
+    "Site top line matches",
+    "LinkedIn matches, if used",
+    "Signature with mailing address"
+   ],
+   "vo": "This is the profile checklist on your offer one pager. Your bio, pinned concepts, site top line, LinkedIn if you use it, and a signature with an address."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Week one self-check:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one profile, fully done.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your week one self-check asks for at least one profile an owner would see, fully done. Start with the one you'll send messages from. The rest can follow."
+  },
+  {
+   "k": "strike",
+   "pre": "Don't wait for",
+   "struck": "a logo and a perfect brand.",
+   "post": [
+    {
+     "t": "Ship the sentence."
+    },
+    {
+     "t": "Polish later.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Don't wait for a logo or a perfect brand. The sentence is the part that matters. A plain profile with a clear sentence beats a pretty one that says nothing."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Open your Instagram or Facebook bio",
+    "Paste in your offer sentence",
+    "Save it before you close this tab"
+   ],
+   "vo": "Do this now. Open your Instagram or Facebook bio and update it with your offer sentence. Do it before you close this tab. It takes two minutes.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ]
+}

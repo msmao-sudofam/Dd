@@ -1,0 +1,775 @@
+{
+ "id": "L22-the-launch-checklist",
+ "title": "The launch checklist, run live",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 6",
+ "counter": "L22",
+ "phone": {
+  "name": "Hollis Creek Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "45",
+   "line": [
+    {
+     "t": "minutes",
+     "style": "muted"
+    },
+    {
+     "t": "before you go live.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Launch day. Before the owner tells everyone they know, you spend about forty five minutes trying to break the site yourself. This lesson runs the whole checklist with you.",
+   "note": "The launch checklist"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Domain and email",
+    "The phone test",
+    "Forms and tracking",
+    "Speed",
+    "Easy to use for everyone",
+    "Content and AI-search basics",
+    "The old site",
+    "Sign-off"
+   ],
+   "vo": "Here's the order. Domain and email. The phone test. Forms and tracking. Speed. Making it easy to use for everyone. Content and AI search basics. The old site. And sign off.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every line:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "pass, fail or n/a.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Open Checklist six E from your week six worksheets. Every line gets one of three marks. Pass, fail, or not applicable. No blanks.",
+   "prop": {
+    "p": "tag",
+    "text": "6E",
+    "sub": "launch checklist"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "\"Screenshot\" lines",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "need a screenshot.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Some lines say screenshot. Take it, and put it in the client folder. If someone asks later if the form worked on launch day, you have the picture."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Before you touch it:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "save the old records.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Start with the domain. Before you change a single record, take a screenshot of what's there now. That's your way back if something breaks.",
+   "note": "Domain and email"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Domain"
+    },
+    {
+     "t": "check",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Loads with www and without",
+    "Padlock shows on both",
+    "No security warning",
+    "Email still sends and arrives"
+   ],
+   "vo": "Then switch it over and check four things. It loads with w w w, and without. Both show the padlock. No warning pops up. And their email still sends and arrives."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Check their email.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Every time.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Don't skip the email one. Website and email settings often sit in the same place. Send them a test, and ask them to reply to it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Give it time.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Skip Friday afternoon.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Domain changes can take a while to show up everywhere. So don't launch on a Friday afternoon, and don't launch an hour before the owner's big announcement."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Now your",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "real phone.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, the phone. Test in the browser at three hundred ninety pixels wide first. Then use a real phone in your hand. The real phone counts.",
+   "note": "The phone test"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "See it. Tap it.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Right number?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One. The call button shows without scrolling. Two. When you tap it, the phone opens the dialler with the right number in it. Read the number out loud.",
+   "prop": {
+    "p": "site",
+    "focus": 1
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Also on"
+    },
+    {
+     "t": "the phone",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Text is readable without zooming",
+    "Nothing runs off the side",
+    "Menu opens and closes",
+    "Every link goes somewhere"
+   ],
+   "vo": "Then go through the rest. You can read it without zooming. Nothing runs off the side. The menu opens and closes. And every link goes somewhere. Yes, tap every single one."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Send one named",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "TEST please ignore",
+       "style": "pill"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the form. Send one yourself. Put test, please ignore, in the name field, so nobody at the business calls it back.",
+   "note": "Forms and tracking"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Did it reach",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the owner's inbox?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "It has to land in the owner's inbox, not yours. Ask them to check, including the spam folder. A form that sends leads to nobody is worse than no form.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Form",
+     "Owner's inbox"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "After sending:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a clear thank-you.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "After you press send, there should be a thank you message on the screen. Otherwise people wonder if it worked, and they send it again."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Visit it yourself.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "See it counted.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then tracking. Open the live report in analytics, visit the site on your phone, and watch yourself show up. Tap the call button. Send the form. Both should count."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No tracking,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "no first report.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If you skip this, your first monthly report is empty. You can't go back and count calls that nobody was counting."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Run it on",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the mobile setting.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, speed. Run a public speed test, on the mobile setting. Write down the score and the date, and read the top two suggestions.",
+   "note": "Speed"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Slow?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Fix the images first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Fix the images first. A photo straight off a camera can be far bigger than a phone screen needs. Shrink them, compress them, and run the test again."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No video",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "that starts talking.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And no video that plays with sound on its own. Picture someone opening the site in a waiting room."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Easy to use"
+    },
+    {
+     "t": "for everyone",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Images have a text description",
+    "Text stands out from background",
+    "Buttons say what they do",
+    "Works with the keyboard only"
+   ],
+   "vo": "Then make sure everyone can use it. Images have a text description. Text stands out from the background. Buttons say what they do. And you can get around with just the keyboard.",
+   "note": "Easy for everyone"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Vague",
+    "sub": "\"Click here\""
+   },
+   "b": {
+    "label": "Clear",
+    "sub": "\"Call now\""
+   },
+   "vo": "Click here doesn't tell anyone what happens. Call now does. That helps people using a screen reader, and it helps everybody else too."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Basics,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not a legal audit.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "These are the basics, not a full accessibility audit. If a client asks whether the site meets a legal standard, that's a question for a specialist."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Hunt for",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "leftover demo text.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the content. Name, phone and address match Google exactly. Search the pages for leftover filler text, and for any demo label you forgot to take out.",
+   "note": "Content + AI-search basics"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "AI-search"
+    },
+    {
+     "t": "basics",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Services written in plain text",
+    "Service area written out",
+    "FAQ with real questions",
+    "Business schema passes a test"
+   ],
+   "vo": "Then the AI search basics. Services in plain text. The service area written out. An F A Q with real questions. And the business schema passes a structured data test."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Easier to understand.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Not a guarantee.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "These make the business easier to understand. They don't guarantee that anyone ranks it or names it, so don't tell the owner that they will."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Google profile:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "new link in.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then open the Google Business Profile and change the website link to the new address. If they have a booking or quote page, add that link too."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Old addresses",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "go to new pages.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If there was an old site, make a list of its pages. Each important old address should send people to the closest new page, so old links don't hit a dead end.",
+   "note": "The old site",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "/old-page",
+     "/new-page"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Keep a copy",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "of the old one.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And keep a copy of the old site before it goes. Sooner or later, someone asks for a paragraph or a photo that was only there."
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Hollis Creek Plumbing",
+   "lines": [
+    "Here's the final version: [link]",
+    "Can you reply \"approved\" so I can put it live on Tuesday?"
+   ],
+   "vo": "Before you go live, get the yes in writing. Here's the final version. Can you reply approved, so I can put it live on Tuesday? Then send the launch payment link.",
+   "note": "Sign-off"
+  },
+  {
+   "k": "stat",
+   "title": "6E · PRACTICE RUN",
+   "rows": [
+    {
+     "label": "Domain",
+     "value": "pass"
+    },
+    {
+     "label": "Phone",
+     "value": "pass"
+    },
+    {
+     "label": "Forms",
+     "value": "fail",
+     "bad": true
+    },
+    {
+     "label": "Speed",
+     "value": "pass"
+    },
+    {
+     "label": "Old site",
+     "value": "n/a"
+    }
+   ],
+   "vo": "Your sheet might end up like this practice run. One fail, on the form. Good. You found it, not a customer. Fix it, test it again, change the mark."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Big edit later?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Run it again.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Run the same list after bigger edits too, not only at launch. Small changes can break forms and menus without anybody noticing."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Week six self-check,"
+    },
+    {
+     "t": "launch",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Every line has a mark",
+    "A note next to each fail",
+    "Phone screenshot saved",
+    "Speed score and date saved",
+    "Test form email saved"
+   ],
+   "vo": "From your week six self check. Every line marked, with a note next to each fail. A phone screenshot. A speed score with the date. And the test form email, saved.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Run Checklist 6E on your demo",
+    "Fix what fails",
+    "Keep the screenshots with your kit"
+   ],
+   "vo": "Do this now. Run Checklist six E on your demo, start to finish. Fix what fails. Then keep the screenshots with your week six kit.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  9.31,
+  9.18,
+  7.05,
+  7.84,
+  7.38,
+  8.54,
+  6.66,
+  8.21,
+  7.34,
+  8.12,
+  9.21,
+  6.35,
+  7.99,
+  6.93,
+  8.66,
+  5.94,
+  6.91,
+  8.04,
+  5.13,
+  9.36,
+  7.22,
+  7.81,
+  8.17,
+  9.01,
+  7.44,
+  7.63,
+  8.13,
+  6.56,
+  8.54,
+  7.67,
+  7.04,
+  8.73,
+  6.87
+ ]
+}

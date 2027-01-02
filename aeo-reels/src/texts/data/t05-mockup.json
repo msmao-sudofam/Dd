@@ -1,0 +1,68 @@
+{
+ "id": "t05-mockup",
+ "situation": "send me a mockup first",
+ "headline": [
+  {
+   "t": "She wants to see it"
+  },
+  {
+   "t": "before she pays.",
+   "style": "serif"
+  }
+ ],
+ "owner": {
+  "name": "Priya",
+  "trade": "dentist"
+ },
+ "beats": [
+  {
+   "k": "owner",
+   "text": "Mockup first. Then we'll talk.",
+   "mood": 0.15
+  },
+  {
+   "k": "draft",
+   "text": "Sorry, I don't work for free."
+  },
+  {
+   "k": "me",
+   "text": "Sure. I'll mock up your homepage, no charge."
+  },
+  {
+   "k": "owner",
+   "text": "great, just email it",
+   "mood": 0.35
+  },
+  {
+   "k": "me",
+   "text": "Can we open it together? Thursday at 10 or Friday at 2?",
+   "win": "Free mockup, booked call."
+  },
+  {
+   "k": "owner",
+   "text": "why can't you just send it",
+   "mood": 0.3
+  },
+  {
+   "k": "me",
+   "text": "I can. But then we'll only talk about the blue."
+  },
+  {
+   "k": "owner",
+   "text": "lol true. Thursday.",
+   "mood": 0.85,
+   "react": "HA",
+   "turn": true
+  }
+ ],
+ "end": [
+  {
+   "t": "Trade the mockup"
+  },
+  {
+   "t": "for a call.",
+   "style": "hl"
+  }
+ ],
+ "caption": "One free homepage mockup is a fair ask. Offer it, then book ten minutes to open it together. A link on its own gets you opinions about colors. Comment CALL and I'll send you the free sales call script. Example chat, written for teaching."
+}

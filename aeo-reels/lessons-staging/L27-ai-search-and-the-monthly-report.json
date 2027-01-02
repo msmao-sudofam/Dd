@@ -1,0 +1,614 @@
+{
+ "id": "L27-ai-search-and-the-monthly-report",
+ "title": "AI-search visibility and the monthly report",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 7",
+ "counter": "L27",
+ "phone": {
+  "name": "Hollis Creek Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "★★★★★ 4.8 · 212 reviews",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "AI",
+   "line": [
+    {
+     "t": "Does it",
+     "style": "muted"
+    },
+    {
+     "t": "know their name?",
+     "style": "serif"
+    }
+   ],
+   "vo": "Owners ask about this now. Does ChatGPT mention my business? This lesson covers how to check, what you can honestly promise, and a one screen report.",
+   "note": "AI search + the report"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The AI check",
+    "What you can promise",
+    "What you can work on",
+    "The monthly report",
+    "The honest note",
+    "Sending it"
+   ],
+   "vo": "Here's the order. The AI check. What you can promise. What you can work on. The monthly report. The honest note. And sending it.",
+   "numbered": true
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You, as a customer",
+     "text": "Who's a good emergency plumber in Fontana?",
+     "right": true
+    }
+   ],
+   "vo": "Open an AI chat tool and ask what a customer would ask. Who's a good emergency plumber in Fontana? Then look at which businesses it names.",
+   "note": "The AI check"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "You're checking.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Not promising.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "You're only checking whether the client gets named. You're looking, the same way you'd look at a map. You're not promising that they'll be there."
+  },
+  {
+   "k": "bignum",
+   "value": "5",
+   "label": [
+    {
+     "t": "questions,",
+     "style": "muted"
+    },
+    {
+     "t": "the same every month.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Write five questions a real customer might ask, and keep the same five every month. If you change the questions, you can't compare the answers."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Five for"
+    },
+    {
+     "t": "Hollis Creek, fictional",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Best emergency plumber near me",
+    "Who fixes water heaters here?",
+    "Plumber open on Saturday",
+    "Who does whole-house repiping?",
+    "Is Hollis Creek any good?"
+   ],
+   "vo": "An emergency plumber. Someone to fix a water heater. A plumber open on Saturday. Whole house repiping. And one with the business name. Put the town in each."
+  },
+  {
+   "k": "stat",
+   "title": "AI CHECK · EXAMPLE",
+   "rows": [
+    {
+     "label": "Q1 emergency",
+     "value": "no"
+    },
+    {
+     "label": "Q2 water heater",
+     "value": "no"
+    },
+    {
+     "label": "Q3 Saturday",
+     "value": "yes"
+    },
+    {
+     "label": "Q4 repiping",
+     "value": "no"
+    },
+    {
+     "label": "Q5 by name",
+     "value": "yes"
+    }
+   ],
+   "vo": "Write down the date, the tool, and yes or no for each question. In this example, they're named in two out of five. Note which websites the answer cites, too."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Start with",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a fresh chat.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Use a fresh chat, and don't mention the client earlier in it. If the tool already knows who you work for, it may just be agreeing with you."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Answers change.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Even the same day.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Ask the same question twice, and you might get two different answers. That's normal. It's one more reason not to make a big deal of any single check."
+  },
+  {
+   "k": "quote",
+   "who": "Say it plainly",
+   "text": "Nobody controls what AI answers say. I check it, I work on it, and I report it.",
+   "vo": "So here's what you tell the owner. Nobody controls what AI answers say. I check it, I work on it, and I report it. That's a promise you can keep.",
+   "note": "What you can promise"
+  },
+  {
+   "k": "strike",
+   "pre": "Never say",
+   "struck": "\"I'll get you in.\"",
+   "post": [
+    {
+     "t": "Nobody can"
+    },
+    {
+     "t": "guarantee that.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Never say, I'll get you into ChatGPT. Nobody can guarantee that. If a competitor does promise it, you can say, ask them to put it in writing."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "What's in",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "your hands.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "What you can do is make the business easy to understand. These are the things that are in your hands.",
+   "note": "What you can work on"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Work on"
+    },
+    {
+     "t": "these",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Services and area in plain text",
+    "An FAQ with real questions",
+    "Business schema on the site",
+    "A complete Google profile",
+    "Reviews, asked for fairly"
+   ],
+   "vo": "Services and service area in plain text. An F A Q with real questions. Business schema. A complete Google profile. And reviews, asked for the fair way, from the last lesson."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Look at",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "what it cites.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The check can point to your next job. If an answer cites a local directory, look at the client's listing there. Is it right? Is it even there?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One screen.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "That's all.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the monthly report. It's Template seven E. It fits on one screen, because that's as much as a busy owner is going to read.",
+   "note": "The monthly report",
+   "prop": {
+    "p": "tag",
+    "text": "7E",
+    "sub": "monthly report"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "They don't count",
+    "sub": "page speed scores"
+   },
+   "b": {
+    "label": "They count",
+    "sub": "calls and form requests"
+   },
+   "vo": "Lead with what the owner counts. Calls and form requests. Your page speed score might be great, but nobody ever paid a bill with it."
+  },
+  {
+   "k": "stat",
+   "title": "COPPER FERN · EXAMPLE NUMBERS",
+   "rows": [
+    {
+     "label": "Calls from the site",
+     "value": "41"
+    },
+    {
+     "label": "Form requests",
+     "value": "12"
+    },
+    {
+     "label": "Booking clicks",
+     "value": "18"
+    },
+    {
+     "label": "New reviews",
+     "value": "4"
+    }
+   ],
+   "vo": "Here's one for Copper Fern Dental, a made up practice, with example numbers. Forty one calls from the site. Twelve form requests. Eighteen booking clicks. Four new reviews."
+  },
+  {
+   "k": "stat",
+   "title": "THIS MONTH / LAST · EXAMPLE",
+   "rows": [
+    {
+     "label": "Calls",
+     "value": "41 / 37"
+    },
+    {
+     "label": "Forms",
+     "value": "12 / 9"
+    },
+    {
+     "label": "Bookings",
+     "value": "18 / 15"
+    },
+    {
+     "label": "Reviews",
+     "value": "4 / 2"
+    }
+   ],
+   "vo": "Then last month next to it, so each number means something. Forty one calls against thirty seven. Don't say your work caused it. You're only showing the count."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Say what you count:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "taps to call.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Be careful with the word calls. What you're counting is taps on the call button. Some won't connect. So write, taps to call, and you'll never have to take it back."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Then"
+    },
+    {
+     "t": "five short parts",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Top 3 searches that found them",
+    "AI check: named in 2 of 5",
+    "What I did this month",
+    "The honest note",
+    "One thing I recommend next"
+   ],
+   "vo": "After the numbers, five short parts. The top three searches. The AI check. What you did this month. The honest note. And one thing you recommend next."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Write what",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "they could check.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "What you did should be things they can see. Added six new photos. Changed the holiday hours. Fixed the slow page. Not, performed ongoing optimization."
+  },
+  {
+   "k": "quote",
+   "who": "The honest note",
+   "text": "Calls were down this month. The form was broken for two days. It's fixed, and I now test it weekly.",
+   "vo": "Now the honest note. If something dropped or broke, you say it first. Calls were down. The form was broken for two days. It's fixed, and I now test it weekly.",
+   "note": "The honest note"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Bad news",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "comes from you.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "It's uncomfortable to write. But the owner may notice anyway, and it's better coming from you. Then the good months are easier to believe."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't know why?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Say so.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If you don't know why something dropped, say that too. I don't know yet, here's what I'm checking. Don't make up a reason to sound smart."
+  },
+  {
+   "k": "quote",
+   "who": "One recommendation",
+   "text": "Add a page for dental implants. People search for it, and you don't have one yet.",
+   "vo": "Finish with one thing you'd do next. Add a page for dental implants. People search for it, and you don't have one yet. If it costs extra, attach the quote."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One idea.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Not ten.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Just one. A list of ten gets ignored. Pick the one with the best reason behind it, and save the others for next month."
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Copper Fern Dental",
+   "lines": [
+    "Subject: Your June numbers",
+    "41 taps to call, 12 forms, 4 new reviews. One idea at the bottom.",
+    "[screenshot of the one-screen report]"
+   ],
+   "vo": "Send it as a short email, with a picture of the report right in it. The main numbers go in the first line. No attachment, and no login.",
+   "note": "Sending it"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Same day,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "every month.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Send it on the same day every month, even when nothing much happened. A quiet month with a report still feels looked after.",
+   "prop": {
+    "p": "tag",
+    "text": "Day 5",
+    "sub": "report goes out"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Not real data?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Label it \"example\".",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "For your demo, use the real test visits and taps you made yourself. Label everything else example. That habit matters, because one day somebody will show this to an owner."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Week seven self-check,"
+    },
+    {
+     "t": "report",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Fits on one screen",
+    "Leads with calls and forms",
+    "Ends with one next step",
+    "Made-up numbers say \"example\""
+   ],
+   "vo": "From your week seven self check. It fits on one screen. It leads with calls and forms. It ends with one next step. And anything that isn't real is labelled example.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Fill Template 7E for your demo",
+    "Use your real test data",
+    "Label the rest \"example\"",
+    "Save it"
+   ],
+   "vo": "Do this now. Fill in Template seven E for your demo, with your real test data. Label everything else as an example. Then save it with your week seven work.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ]
+}

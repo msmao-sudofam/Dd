@@ -1,0 +1,201 @@
+{
+ "id": "w14-instagram-link-test",
+ "title": "\"We get all our clients through Instagram\"",
+ "tag": "OBJECTIONS",
+ "keyword": "SITE",
+ "caption": "Don't fight Instagram. Ask the owner to tap their own link in bio, right now, and see where an interested follower actually lands. Then pitch the site as that landing spot.\n\nComment SITE and I'll send my homepage checklist.",
+ "phone": {
+  "name": "Glow Salon",
+  "rows": [
+   "Book now · next opening Thu 2pm",
+   "Prices · every service listed",
+   "★★★★★ reviews · real client photos"
+  ],
+  "button": "Book now"
+ },
+ "beats": [
+  {
+   "k": "quote",
+   "who": "The owner says",
+   "text": "“We get all our clients through Instagram.”",
+   "vo": "We get all our clients through Instagram. Great. Don't fight that. Use it.",
+   "note": "The Instagram objection",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Ask them to tap",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "their own",
+       "style": "serif"
+      },
+      {
+       "t": "link in bio.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Ask them one thing. Pull up your profile and tap your own link in bio. Right now, on your phone.",
+   "prop": {
+    "p": "site",
+    "focus": 1
+   },
+   "note": "The link test"
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Picture a salon",
+     "style": "muted"
+    },
+    {
+     "t": "owner doing it.",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“It goes to… our old link page.”"
+    },
+    {
+     "who": "The owner",
+     "text": "“Huh. The booking link is broken.”"
+    },
+    {
+     "who": "You",
+     "text": "“That's where every interested follower lands.”",
+     "right": true
+    }
+   ],
+   "vo": "Picture a salon owner doing it. It opens an old link page. The booking link is broken. And that's where every interested follower lands."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Instagram starts",
+       "style": "muted"
+      },
+      {
+       "t": "the interest.",
+       "style": "serif"
+      }
+     ],
+     "size": 60
+    },
+    {
+     "parts": [
+      {
+       "t": "The site finishes it.",
+       "style": "hl"
+      }
+     ],
+     "size": 90
+    }
+   ],
+   "vo": "Instagram is where people find you. The site is where they decide. Prices, reviews, the booking button. It finishes what the post started.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Instagram",
+     "Website",
+     "Booked"
+    ]
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Instagram only",
+    "sub": "you rent the audience"
+   },
+   "b": {
+    "label": "Instagram + a site",
+    "sub": "you own where it lands"
+   },
+   "vo": "And Instagram is rented. One algorithm change and reach drops. The site is the one place they fully own."
+  },
+  {
+   "k": "step",
+   "n": "01",
+   "title": "Booking at the top",
+   "sub": "one tap from the bio link",
+   "focus": 1,
+   "vo": "So pitch the site as the place the bio link goes. One: booking at the very top, one tap from Instagram.",
+   "note": "What to pitch"
+  },
+  {
+   "k": "step",
+   "n": "02",
+   "title": "Prices on the page",
+   "sub": "fewer “how much?” DMs",
+   "focus": 2,
+   "vo": "Two: prices right on the page. That stops a lot of how much DMs from eating their evenings."
+  },
+  {
+   "k": "step",
+   "n": "03",
+   "title": "Reviews and real photos",
+   "sub": "proof for people who don't follow yet",
+   "focus": 3,
+   "vo": "Three: reviews and real photos, for people who heard about them from a friend and don't follow yet."
+  },
+  {
+   "k": "strike",
+   "pre": "Don't replace",
+   "struck": "their Instagram.",
+   "post": [
+    {
+     "t": "Give it"
+    },
+    {
+     "t": "somewhere to land.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You're not replacing their Instagram. You're giving it somewhere to land.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "homepage checklist?",
+   "sub": "what the bio link should open",
+   "keyword": "SITE",
+   "vo": "Want my homepage checklist? Comment site and I'll send it."
+  }
+ ],
+ "dur": [
+  4.45,
+  6.17,
+  8.02,
+  8.4,
+  6.53,
+  7.15,
+  5.39,
+  5.24,
+  3.71,
+  2.78
+ ]
+}

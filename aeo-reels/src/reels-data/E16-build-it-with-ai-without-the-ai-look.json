@@ -1,0 +1,708 @@
+{
+ "id": "E16-build-it-with-ai-without-the-ai-look",
+ "title": "Build it with AI, without the AI look",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E16",
+ "keyword": "SITE",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "DEFAULTS",
+   "line": [
+    {
+     "t": "are the problem,",
+     "style": "muted"
+    },
+    {
+     "t": "not the AI.",
+     "style": "serif"
+    }
+   ],
+   "vo": "You've probably heard that AI built sites look cheap. Some do. But the tool isn't the problem. The defaults are. This lesson shows you how to build fast without the AI look.",
+   "note": "Not the tool"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Why AI sites look alike",
+    "Seven tells and fixes",
+    "What to give the AI",
+    "One section at a time",
+    "The phone check"
+   ],
+   "vo": "Here's the order. Why AI sites look alike. Seven tells and their fixes. What to give the AI first. One section at a time. Then the phone check.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Ask for a website,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "get the average one.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here's why it happens. When you ask an AI for a plumber website and nothing else, it fills every gap with the safest, most common guess. Average in, average out.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Vague ask",
+     "Safe guess",
+     "Same site"
+    ]
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "\"Make a plumber site\"",
+    "sub": "generic hero, three cards"
+   },
+   "b": {
+    "label": "Brief + brand + real copy",
+    "sub": "looks like this business"
+   },
+   "vo": "Same tool, two inputs. Make a plumber site gets you the generic version. A brief, a brand sheet, real copy and real photos gets you something that looks like this one business.",
+   "top": "Same tool, different input"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Claude, Codex,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "or Framer's AI.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "This works the same whether you use Claude, Codex, or the AI inside Framer. Each one is like a fast junior designer. Good with clear direction, generic without it.",
+   "prop": {
+    "p": "person",
+    "label": "Fast junior"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Seven tells",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "that give it away.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the tells. These are the details that make a visitor think, this was made by a machine in five minutes. Spot all seven and fix them before anyone sees it.",
+   "note": "The seven tells",
+   "prop": {
+    "p": "grid",
+    "n": 7,
+    "on": 7
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "Tell one:",
+   "struck": "purple-to-blue gradients.",
+   "post": [
+    {
+     "t": "Fix:"
+    },
+    {
+     "t": "their real colors.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Tell one, the purple to blue gradient glow. Nobody's plumbing truck looks like that. Fix it with the brand sheet. Their real colors, from their sign, their truck or their logo."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Tell two:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the stock-photo hero.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Tell two, the generic stock hero. A smiling model in a clean hard hat. Fix it with one real photo from the client. Their crew, their van, a finished job.",
+   "prop": {
+    "p": "tag",
+    "text": "Real photo",
+    "sub": "not stock"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No AI photos",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "posing as their work.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One more rule, from lesson five. Never use an AI made image as their real crew, truck or job. AI pictures are fine for textures or backgrounds that clearly aren't their work."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Tell three:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "emoji as icons.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Tell three, emoji or clip art as icons. Little rockets and sparkles next to drain cleaning. Use one simple icon set in one style, or no icons at all. Words work fine."
+  },
+  {
+   "k": "quote",
+   "who": "Tell four · the copy",
+   "text": "Elevate your plumbing experience.",
+   "vo": "Tell four, the copy. Elevate your plumbing experience. Seamless solutions for your home. No customer talks like that. Use the owner's real words from your call notes instead."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Tell five:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the same three cards.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Tell five, the same three cards. Icon, bold title, two vague lines, repeated three times. Fix it with your page plan. Show the services they sell, and link each to its page."
+  },
+  {
+   "k": "strike",
+   "pre": "Tell six:",
+   "struck": "fake testimonials.",
+   "post": [
+    {
+     "t": "Fix:"
+    },
+    {
+     "t": "real reviews, or none.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Tell six, and the worst one. Fake testimonials. AI will happily invent Sarah from Fontana and her five star review. Delete every one. Real reviews only, or none at all."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Tell seven:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "leftover placeholders.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Tell seven, leftovers. Lorem ipsum, your tagline here, a fake phone number like five five five, a copyright from two years ago. Search the whole page for them before it goes anywhere.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Lorem ipsum",
+     "Your tagline",
+     "555"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Demo placeholders",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "are on purpose.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One difference. On a demo, a clearly marked placeholder like your price here is honest, as lesson six showed. On a launched client site, none should be left."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Give it four things",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "before it writes a line.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the fix for all seven at once. Before the AI writes a single line, give it four things. The signed brief. The brand sheet. Real copy. And real photos.",
+   "note": "What to give the AI",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Brief",
+     "Brand sheet",
+     "Copy",
+     "Photos"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The brand"
+    },
+    {
+     "t": "sheet",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "2 to 4 colors, exact codes",
+    "2 fonts",
+    "One button style",
+    "A spacing scale",
+    "Words to avoid"
+   ],
+   "vo": "The brand sheet is one page. Two to four colors with exact codes. Two fonts. A button style. Spacing. And words to avoid. The next lesson builds it."
+  },
+  {
+   "k": "dm",
+   "app": "Your prompt",
+   "from": "Claude or Codex",
+   "lines": [
+    "Build only the hero section.",
+    "Use the attached brief and brand sheet.",
+    "Use my copy word for word.",
+    "Use photo 1. Phone first, 390px.",
+    "Ask me if anything's unclear."
+   ],
+   "vo": "The shape of a section prompt. Build only the hero. Use the attached brief and brand sheet. Use my copy word for word. Use photo one. Phone first. Ask if anything's unclear."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then the don'ts,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "in plain words.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then add the don'ts, because defaults sneak back in. No gradients. No emoji. No testimonials unless I give you real ones. No words like elevate or seamless.",
+   "prop": {
+    "p": "tag",
+    "text": "No gradients",
+    "sub": "no emoji · no fake reviews"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Ask before",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you guess.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Add one line to every prompt. If anything is missing or unclear, ask me before you guess. A question costs you ten seconds. A guess is how fake facts get in.",
+   "prop": {
+    "p": "person",
+    "label": "The AI",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Framer's AI?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Same rules, smaller steps.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Using Framer's built in AI instead? Same rules. Give it your colors and fonts first, generate one section, then swap in real copy and real photos by hand."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One section",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "at a time.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the habit that matters most. Build one section at a time. Hero, check it, then services, check it. Ask for the whole site at once and the defaults creep back.",
+   "note": "One section at a time",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Whole site, one prompt",
+    "sub": "fast draft, everything to fix"
+   },
+   "b": {
+    "label": "One section per prompt",
+    "sub": "slower start, fewer fixes"
+   },
+   "vo": "The whole site in one prompt feels faster. Then you end up fixing everything at once. One section per prompt starts slower and usually needs far fewer fixes."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Keep what passed.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Feed it back in.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When a section looks right, keep it. Paste it back in with the next prompt and say, match this. That's how the page stays one design instead of six."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "When it drifts",
+     "style": "muted"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "The buttons changed color. Use the brand sheet button.",
+     "right": true
+    },
+    {
+     "who": "Claude",
+     "text": "Fixed. The main button uses your brand color again."
+    },
+    {
+     "who": "You",
+     "text": "Good. Now the services section, same style.",
+     "right": true
+    }
+   ],
+   "vo": "When it drifts, correct it in one plain line. The buttons changed color. Use the brand sheet button. Short, specific corrections beat long rewrites of the whole prompt."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then check it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "at phone width.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "After every section, check it at phone width, about three hundred ninety pixels. AI tools often design for a big screen first. Text gets tiny, buttons drift below the fold.",
+   "note": "The phone check",
+   "prop": {
+    "p": "slider",
+    "left": "Desktop",
+    "right": "Phone",
+    "from": 0,
+    "to": 1
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Phone"
+    },
+    {
+     "t": "check",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Headline reads, no zoom",
+    "Call button up top",
+    "Nothing off the side",
+    "Thumb-sized buttons",
+    "Tried on a real phone"
+   ],
+   "vo": "Check five things. The headline reads without zooming. The call button shows without scrolling. Nothing runs off the side. Buttons are big enough for a thumb. Then try a real phone."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Last pass:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "read it as the owner.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Last, read every word as if you were the owner. Would they say this out loud to a customer? If a line sounds like a brochure, rewrite it in their words.",
+   "prop": {
+    "p": "person",
+    "label": "The owner"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "If someone says",
+   "text": "AI sites all look the same.",
+   "vo": "So when someone tells you AI sites all look the same, they're half right. The defaults do. Your brief, your brand sheet and real photos are what make yours different."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Brief and brand sheet first",
+    "One section per prompt",
+    "All seven tells fixed",
+    "Checked at 390px and a phone",
+    "Every word sounds like them"
+   ],
+   "vo": "Check it yourself. Brief and brand sheet given first. One section per prompt. All seven tells fixed. Checked at phone width and on a real phone. Every word sounds like the owner.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Copy the section prompt",
+    "Rebuild your demo hero with it",
+    "Run the seven-tell check"
+   ],
+   "vo": "Do this now. Copy the section prompt from the worksheet. Rebuild your demo's hero with it, one section only. Then run the seven tell check and fix whatever it finds.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  9.36,
+  7.58,
+  8.46,
+  9.78,
+  8.68,
+  8.48,
+  9.52,
+  8.21,
+  9.34,
+  9.0,
+  9.56,
+  9.37,
+  9.01,
+  10.03,
+  8.5,
+  8.17,
+  7.68,
+  9.17,
+  8.35,
+  8.34,
+  8.43,
+  8.5,
+  8.62,
+  7.76,
+  8.99,
+  9.46,
+  9.95,
+  7.95,
+  8.67,
+  9.88,
+  8.95
+ ]
+}

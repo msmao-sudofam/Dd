@@ -1,0 +1,182 @@
+{
+ "id": "w19-price-last",
+ "title": "Why $3,000 sounds expensive",
+ "tag": "PRICING",
+ "keyword": "OFFER",
+ "caption": "$3,000 sounds expensive when it's the first number the owner hears. Ask about their goal and what one customer is worth first, and the same price sounds small.\n\nComment OFFER and I'll send my offer template with the question order written out.",
+ "beats": [
+  {
+   "k": "quote",
+   "who": "The owner says",
+   "text": "“$3,000? For a website?”",
+   "vo": "Three thousand dollars? For a website? If you hear that, the problem isn't the price. It's when you said it.",
+   "note": "The price shock",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "You said the number",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "before",
+       "style": "box"
+      },
+      {
+       "t": "the value.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "You said the number before they understood what it does. So they compared it to the cheapest thing they've seen.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Price",
+     "Value"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The right"
+    },
+    {
+     "t": "order",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Their goal",
+    "The cost of doing nothing",
+    "Your plan",
+    "Then the price"
+   ],
+   "numbered": true,
+   "vo": "Flip the order. Their goal first. Then what doing nothing is costing them. Then your plan. The price comes last.",
+   "note": "Flip the order"
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Picture a",
+     "style": "muted"
+    },
+    {
+     "t": "chiropractor.",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“How many new patients a month would make this worth it?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“Honestly? Four.”"
+    },
+    {
+     "who": "You",
+     "text": "“And one patient is worth?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“About $1,200 a year.”"
+    }
+   ],
+   "vo": "Picture a chiropractor. How many new patients a month would make this worth it? Four. And what's one worth over a year? About twelve hundred."
+  },
+  {
+   "k": "stat",
+   "title": "their numbers, not yours",
+   "rows": [
+    {
+     "label": "New patients wanted",
+     "value": "4 / mo"
+    },
+    {
+     "label": "Worth per patient",
+     "value": "$1,200"
+    },
+    {
+     "label": "One month of results",
+     "value": "$4,800"
+    }
+   ],
+   "vo": "Four new patients at twelve hundred each is forty eight hundred dollars. From one month of results."
+  },
+  {
+   "k": "bignum",
+   "value": "$3,000",
+   "label": [
+    {
+     "t": "now sounds",
+     "style": "muted"
+    },
+    {
+     "t": "small.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Now say three thousand. Same number as before. But next to forty eight hundred, it sounds small.",
+   "prop": {
+    "p": "tag",
+    "text": "$3,000",
+    "sub": "next to $4,800"
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "The price didn't",
+   "struck": "drop.",
+   "post": [
+    {
+     "t": "The"
+    },
+    {
+     "t": "context changed.",
+     "style": "hl"
+    }
+   ],
+   "vo": "The price didn't drop. The context changed. And the owner did the math themselves, so they believe it.",
+   "note": "What changed"
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "offer template?",
+   "sub": "the question order, written out",
+   "keyword": "OFFER",
+   "vo": "Want my offer template with the question order written out? Comment offer."
+  }
+ ],
+ "dur": [
+  5.67,
+  5.04,
+  6.79,
+  8.26,
+  5.72,
+  5.65,
+  5.85,
+  3.73
+ ]
+}

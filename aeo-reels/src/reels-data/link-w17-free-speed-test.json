@@ -1,0 +1,166 @@
+{
+ "id": "link-w17-free-speed-test",
+ "title": "38 out of 100 is your opener",
+ "tag": "COLD OUTREACH",
+ "keyword": "SITE",
+ "beats": [
+  {
+   "k": "bignum",
+   "value": "38/100",
+   "label": [
+    {
+     "t": "on Google's speed test."
+    },
+    {
+     "t": "That's your opener.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Picture a plumber's site scoring thirty eight out of a hundred on Google's speed test. That's your opener.",
+   "note": "The free tool"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "It's free:"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "PageSpeed Insights.",
+       "style": "serif"
+      }
+     ],
+     "size": 84
+    }
+   ],
+   "vo": "The tool's free. It's called PageSpeed Insights. Paste in any website, and it tests how that site loads on a phone.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Paste site",
+     "Phone test",
+     "Score"
+    ]
+   }
+  },
+  {
+   "k": "stat",
+   "title": "pagespeed · a plumber's site · mobile",
+   "rows": [
+    {
+     "label": "Top photo",
+     "value": "4.2 MB",
+     "bad": true
+    },
+    {
+     "label": "Accessibility",
+     "value": "71",
+     "bad": true
+    }
+   ],
+   "vo": "It also shows you why. Here, a four megabyte photo at the top. That's something real you can point to."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't send",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the score",
+       "style": "serif"
+      },
+      {
+       "t": "alone.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "But don't send the score alone. Owners don't know what thirty eight means. Translate it into something they care about.",
+   "prop": {
+    "p": "arrow"
+   },
+   "note": "Translate the score"
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Joe · a local plumber",
+   "lines": [
+    "Hi Joe, I ran your site through Google's speed test.",
+    "On phones it scored 38 out of 100.",
+    "The big photo up top is the main reason.",
+    "Want me to send the 3 fixes?"
+   ],
+   "vo": "I ran your site through Google's speed test. On phones it scored thirty eight out of a hundred. The big top photo is the main reason. Want the three fixes?"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Use it in"
+    },
+    {
+     "t": "3 steps",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Test 20 sites in your niche",
+    "Pick the lowest scores",
+    "Send one plain-English fix"
+   ],
+   "numbered": true,
+   "vo": "Run twenty sites in your niche. Pick the lowest scores. Send each owner one fix in plain English. Not a report. One fix.",
+   "note": "Your routine"
+  },
+  {
+   "k": "strike",
+   "pre": "You're not saying",
+   "struck": "“your site is bad.”",
+   "post": [
+    {
+     "t": "You're showing"
+    },
+    {
+     "t": "Google's own test.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You're not saying their site is bad. You're showing them Google's own test. It's not your opinion anymore."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "homepage checklist?",
+   "sub": "what to fix after the test",
+   "keyword": "SITE",
+   "vo": "Once you've run the test, my homepage checklist shows you what to fix. Free, link in my bio.",
+   "bio": true
+  }
+ ],
+ "dur": [
+  5.48,
+  5.97,
+  5.38,
+  6.17,
+  8.25,
+  6.42,
+  5.5,
+  4.7
+ ]
+}

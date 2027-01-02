@@ -1,0 +1,75 @@
+{
+ "id": "c06-burned",
+ "title": "“The last web guy burned me.” What to put in writing",
+ "tag": "OBJECTIONS",
+ "caption": "An owner who got burned is telling you what to put in the proposal. Ask what happened, then answer that one thing in writing. Slide 7 is ready to paste under your price. The list of guarantees you can actually keep is free in my playbook, link in my bio.\n\n#webdesign #webdesigner #freelancewebdesigner #webdesignbusiness #salesobjections",
+ "alt": "Carousel on answering an owner who was let down by their last web designer, with a table that matches each bad story to a line to put in writing.",
+ "slides": [
+  {
+   "k": "cover",
+   "big": "BURNED",
+   "line": [
+    { "t": "by the last web designer.", "style": "muted" },
+    { "t": "What to put", "style": "serif" },
+    { "t": "in writing.", "style": "hl" }
+   ],
+   "sub": "6 bad stories and the line for each one."
+  },
+  {
+   "k": "script",
+   "h": "Ask what happened first",
+   "lines": [
+    { "who": "The owner", "t": "I paid a guy two years ago and never got a website." },
+    { "who": "You", "t": "I’d be careful too. What happened, did he vanish or just never finish?" },
+    { "who": "The owner", "t": "Vanished. And he’s still got my web address." },
+    { "who": "You", "t": "Okay. Then two things go in writing before you pay me anything." }
+   ]
+  },
+  {
+   "k": "text",
+   "h": "Leave the other designer out of it",
+   "body": "You only know one side. And “he was bad, I’m good” is probably what the last one said too. Write down what happened and answer that."
+  },
+  {
+   "k": "table",
+   "h": "Match the line to the story",
+   "cols": ["What happened", "You write"],
+   "rows": [
+    ["He disappeared", "I reply in 1 work day"],
+    ["He kept my web address", "It’s in your name"],
+    ["Paid, got nothing", "Half now, half at launch"],
+    ["It took 8 months", "14 days, or $250 off"],
+    ["I can’t change anything", "You get your own login"],
+    ["Surprise bills", "No extras without a yes"]
+   ]
+  },
+  {
+   "k": "compare",
+   "h": "Only promise what you control",
+   "left": {
+    "label": "Leave out",
+    "items": ["More customers", "Page one of Google", "10 new leads a month"]
+   },
+   "right": {
+    "label": "Put in writing",
+    "items": ["Who owns what", "Dates", "How fast you answer", "What they get if you’re late"]
+   }
+  },
+  {
+   "k": "text",
+   "h": "Then be early once",
+   "body": "Say you’ll send something at 4 and send it at 3:45. Someone who got burned is watching for the first slip. Give them a day where it doesn’t come."
+  },
+  {
+   "k": "template",
+   "h": "Paste this under your price",
+   "body": "WHAT YOU CAN HOLD ME TO\n\nYour web address and logins are in your name from day one.\nHalf to start, half when it’s live.\nI answer within one work day.\nLive 14 days after I get your photos, or the second half drops by $250.\nNo extra charge you haven’t said yes to."
+  },
+  {
+   "k": "cta",
+   "h": "Pick a guarantee you can keep",
+   "sub": "8 of them, already worded. Part 5 of my free playbook. Link in my bio.",
+   "item": "Guarantees you can actually keep"
+  }
+ ]
+}

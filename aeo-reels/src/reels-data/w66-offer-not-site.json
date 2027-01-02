@@ -1,0 +1,157 @@
+{
+ "id": "w66-offer-not-site",
+ "title": "Your offer is the problem, not your sites",
+ "tag": "OFFERS",
+ "keyword": "OFFER",
+ "phone": {
+  "name": "Bright Smile Dental",
+  "rows": [
+   "Live in 14 days",
+   "New patient calls · tracked",
+   "Free edits for 60 days"
+  ],
+  "button": "Book a visit"
+ },
+ "caption": "\"I build modern, responsive websites\" is not an offer. A real offer has a result, a deadline and a safety net, said in one breath. Comment OFFER for the fill-in-the-blank template.",
+ "beats": [
+  {
+   "k": "strike",
+   "pre": "Your",
+   "struck": "websites",
+   "post": [
+    {
+     "t": "aren't the problem."
+    },
+    {
+     "t": "Your offer is.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Your websites aren't the problem. Your offer is.",
+   "note": "The real problem",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Website",
+     "Offer"
+    ],
+    "on": 2
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Most designers offer",
+   "text": "“I build modern, responsive websites.”",
+   "sub": [
+    {
+     "t": "So does everyone.",
+     "style": "muted"
+    }
+   ],
+   "vo": "Most designers offer this. I build modern, responsive websites. So does everyone else on the internet."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A real offer:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "result + deadline +",
+       "style": "pill"
+      },
+      {
+       "t": "safety net.",
+       "style": "hl"
+      }
+     ],
+     "size": 64
+    }
+   ],
+   "vo": "A real offer has three parts. A clear result, a clear deadline, and something that makes saying yes feel safe.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Result",
+     "Deadline",
+     "Safety net"
+    ]
+   },
+   "note": "A real offer"
+  },
+  {
+   "k": "step",
+   "n": "01",
+   "title": "A result they want",
+   "sub": "more booked patients, tracked",
+   "focus": 2,
+   "vo": "One. The result. Not a website. More booked patients, with every call from the site tracked."
+  },
+  {
+   "k": "step",
+   "n": "02",
+   "title": "A deadline you own",
+   "sub": "live in 14 days",
+   "focus": 1,
+   "vo": "Two. The deadline. Live in fourteen days. Owners hate projects that drag on for months."
+  },
+  {
+   "k": "step",
+   "n": "03",
+   "title": "A safety net",
+   "sub": "free edits for 60 days",
+   "focus": 3,
+   "vo": "Three. The safety net. Free edits for sixty days after launch, so they're never stuck with something they don't like."
+  },
+  {
+   "k": "quote",
+   "who": "Your new offer, in one breath",
+   "text": "“More booked patients. Live in 14 days. Free edits for 60.”",
+   "vo": "Now say it in one breath. More booked patients, live in fourteen days, with free edits for sixty days.",
+   "note": "In one breath",
+   "prop": {
+    "p": "tag",
+    "text": "14 days",
+    "sub": "60 days free edits"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "“modern websites”",
+    "sub": "compared on price"
+   },
+   "b": {
+    "label": "a clear offer",
+    "sub": "hard to compare at all"
+   },
+   "vo": "A vague offer gets compared on price. A clear offer is hard to compare to anything."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "offer template?",
+   "sub": "fill in the blanks for your niche",
+   "keyword": "OFFER",
+   "vo": "Want the fill in the blank offer template? Comment offer and I'll send it."
+  }
+ ],
+ "dur": [
+  2.29,
+  6.36,
+  7.17,
+  5.77,
+  6.28,
+  7.38,
+  6.16,
+  5.15,
+  3.57
+ ]
+}

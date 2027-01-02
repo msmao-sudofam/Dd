@@ -1,0 +1,68 @@
+{
+ "id": "t06-vanished",
+ "situation": "we tried a web guy before and he disappeared",
+ "headline": [
+  {
+   "t": "His last web guy"
+  },
+  {
+   "t": "disappeared.",
+   "style": "serif"
+  }
+ ],
+ "owner": {
+  "name": "Tony",
+  "trade": "AC repair"
+ },
+ "beats": [
+  {
+   "k": "owner",
+   "text": "We paid a web guy once. He vanished.",
+   "mood": 0.08
+  },
+  {
+   "k": "draft",
+   "text": "I'd never do that. You can trust me!"
+  },
+  {
+   "k": "me",
+   "text": "That's rough. What did he leave you with?"
+  },
+  {
+   "k": "owner",
+   "text": "nothing. the domain is in HIS name",
+   "mood": 0.2
+  },
+  {
+   "k": "me",
+   "text": "Then yours goes in your name on day one. I just get an invite.",
+   "win": "Fix the exact thing that hurt."
+  },
+  {
+   "k": "owner",
+   "text": "so if you disappear?",
+   "mood": 0.45,
+   "pause": 1,
+   "turn": true
+  },
+  {
+   "k": "me",
+   "text": "You keep everything. And you remove me."
+  },
+  {
+   "k": "owner",
+   "text": "ok. let's talk",
+   "mood": 0.82
+  }
+ ],
+ "end": [
+  {
+   "t": "Skip the promise."
+  },
+  {
+   "t": "Show the setup.",
+   "style": "hl"
+  }
+ ],
+ "caption": "He's heard \"trust me\" before. Ask what went wrong, then show how your setup stops that exact thing. The domain and hosting go in the client's name, and you get invited in. Comment CALL and I'll send you the free sales call script. Example chat, written for teaching."
+}

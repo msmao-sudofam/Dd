@@ -1,0 +1,183 @@
+{
+ "id": "link-w22-interest-moment",
+ "title": "When they say “interesting”",
+ "tag": "WEB DESIGN SALES",
+ "keyword": "DM",
+ "beats": [
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Don't send"
+    },
+    {
+     "t": "this reply.",
+     "style": "hl"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“Interesting. What would that cost?”"
+    },
+    {
+     "who": "You",
+     "text": "“Here's my price list and 6 examples!”",
+     "right": true
+    }
+   ],
+   "vo": "Interesting. What would that cost? Whatever you do, don't send the price list."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "That's where",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the deal dies.",
+       "style": "hl"
+      }
+     ],
+     "size": 96
+    }
+   ],
+   "vo": "That's usually where the deal dies. You turn a warm lead into someone comparing PDFs.",
+   "prop": {
+    "p": "slider",
+    "left": "Warm lead",
+    "right": "Comparing PDFs",
+    "from": 0.1,
+    "to": 0.9
+   },
+   "note": "Where the deal dies"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Interest isn't a",
+       "style": "muted"
+      },
+      {
+       "t": "yes.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "It's an",
+       "style": "muted"
+      },
+      {
+       "t": "opening.",
+       "style": "box"
+      }
+     ]
+    }
+   ],
+   "vo": "Interest isn't a yes. It's an opening. Your only job in the next message is to get a short call on the calendar.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Interest",
+     "Short call"
+    ]
+   }
+  },
+  {
+   "k": "dm",
+   "app": "Instagram DM",
+   "from": "Mike · a local plumber",
+   "lines": [
+    "Good question. It depends on a couple things.",
+    "Can I ask you 3 quick ones on a 10 min call?",
+    "Tomorrow at 10 or Thursday at 2?"
+   ],
+   "vo": "So send this. Good question, it depends on a couple things. Can I ask you three quick ones on a ten minute call? Tomorrow at ten, or Thursday at two?",
+   "note": "What to send"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Why it",
+     "style": "muted"
+    },
+    {
+     "t": "works",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Answers honestly",
+    "Ten minutes feels safe",
+    "Two times, easy pick"
+   ],
+   "vo": "Why it works. You answered honestly. Ten minutes feels safe. And two set times is easier to pick than, when are you free?",
+   "note": "Why it works"
+  },
+  {
+   "k": "list",
+   "numbered": true,
+   "title": [
+    {
+     "t": "On the call,",
+     "style": "muted"
+    },
+    {
+     "t": "ask",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Where do jobs come from?",
+    "What's one job worth?",
+    "What's the site costing you?"
+   ],
+   "vo": "On the call, ask three things. Where do your jobs come from now? What's one job worth to you? And what is the current site costing you?"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "price first",
+    "sub": "they shop around"
+   },
+   "b": {
+    "label": "call first",
+    "sub": "you hear what they need"
+   },
+   "vo": "Price first, and they shop around. Call first, and you hear what they actually need."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "DM script pack?",
+   "sub": "every reply, first message to booked call",
+   "keyword": "DM",
+   "vo": "Every reply, from first message to booked call, is in my free DM pack. Link in my bio.",
+   "bio": true
+  }
+ ],
+ "dur": [
+  4.13,
+  4.58,
+  5.85,
+  7.92,
+  6.47,
+  7.21,
+  4.6,
+  4.41
+ ]
+}

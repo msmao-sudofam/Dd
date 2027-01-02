@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Website Closers carousel template</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script>
+// render.mjs calls build(data): draws every slide side by side, fits the type, runs the thread through, returns what's wrong.
+const $ = (q, r) => r.querySelector(q), $$ = (q, r) => [...r.querySelectorAll(q)];
+const MIN_BODY = 40, MIN_LABEL = 26, FLOOR = 1222; // FLOOR: where the thread runs when it leaves along the bottom
+
+const CHECK = '<svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>';
+const CROSS = '<svg viewBox="0 0 100 100" style="stroke-width:14"><path d="M14 16L86 84M86 14L16 86"/></svg>';
+const ARROW = '<svg viewBox="0 0 68 28"><path d="M3 14h61M53 3l11 11-11 11"/></svg>';
+
+// Curly quotes, a tiny last word kept with the one before it, [placeholders] marked.
+const txt = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+  .replace(/(^|[\s(\[])"/g, '$1“').replace(/"/g, '”').replace(/(^|[\s(\[“])'/g, '$1‘').replace(/'/g, '’')
+  .replace(/ (\S{1,4})$/, '\u00a0$1')
+  .replace(/[^\s“”[\]]+-[^\s“”[\]]+/g, '<span class="keep">$&</span>')
+  .replace(/\[[^\]]+\]/g, '<span class="ph">$&</span>');
+
+// Headlines turn from the heavy sans to the serif at a quote, or at the first colon, comma or full stop.
+const head = h => {
+  const s = txt(h);
+  if (/“[^”]+”/.test(s)) return s.replace(/“([^”]{1,16})”[?!.]?|“[^”]+”[?!.]?/, (q, short) => `<em${short ? ' class="keep"' : ''}>${q}</em>`);
+  return s.replace(/^([^:.,?!]{4,}[:.,?!])[ \u00a0](\S+[ \u00a0].+)$/, '$1 <em class="turn">$2</em>');
+};
+const h = s => `<h2 class="h" data-t>${head(s.h)}</h2>`;
+const label = 'data-t="label"';
+
+const TYPES = {
+  cover: s => `<div class="main"><div class="word" data-t>${'<i></i>'.repeat(4)}</div>
+    <p class="line" data-t>${s.line.map(w => `<span class="${w.style}${w.style === 'hl' && w.t.length < 19 ? ' keep' : ''}">${txt(w.t)}</span>`).join(' ')}</p></div>
+    <div class="tag"><div><i class="hole"></i><p data-t>${txt(s.sub)}</p></div></div>`,
+  text: s => `<div class="main">${h(s)}<p class="body" data-t>${txt(s.body)}</p></div>`,
+  list: s => `<div class="main">${h(s)}<ol class="rows">${s.items.map((it, i) =>
+    `<li><span class="mark ${s.mark}">${s.mark === 'number' ? i + 1 : s.mark === 'cross' ? CROSS : CHECK}</span><span data-t>${txt(it)}</span></li>`).join('')}</ol></div>`,
+  script: s => `<div class="main">${h(s)}<div class="slabs">${s.lines.map((l, i) => {
+    const first = s.lines.findIndex(x => x.who === l.who) === i;
+    return `<div class="slab ${l.who === 'You' ? 'you' : 'owner'}">${first ? `<span class="who" ${label}>${txt(l.who)}</span>` : ''}<p data-t>${txt(l.t)}</p></div>`;
+  }).join('')}</div></div>`,
+  compare: s => {
+    const n = Math.max(s.left.items.length, s.right.items.length);
+    const rows = Array.from({ length: n }, (_, i) => ['left', 'right'].map(k =>
+      s[k].items[i] ? `<p class="${k[0]}" data-t>${txt(s[k].items[i])}</p>` : '<span></span>').join('')).join('');
+    return `<div class="main">${h(s)}<div class="cols" style="grid-template-rows:auto repeat(${n},1fr)"><div class="wrong"></div><div class="right"></div>
+      <b class="l" data-t>${CROSS}${txt(s.left.label)}</b><b class="r" data-t>${CHECK}${txt(s.right.label)}</b>${rows}</div></div>`;
+  },
+  table: s => {
+    // Same voices as the script slide: what they say is serif, what you say is heavy. A row with "(my pick)" gets the highlighter.
+    const cell = c => txt(c).replace(/[ \u00a0]?\(my[ \u00a0]pick\)/i, ' <em class="pick">my pick</em>');
+    const you = c => /^you\b/i.test(c), they = c => /^(they|the owner)\b/i.test(c), two = s.cols.length === 2, spoken = s.cols.some(c => you(c) || they(c));
+    const voice = s.cols.map((c, i) => you(c) ? 'strong' : they(c) ? 'serif' : spoken ? (!two ? '' : s.cols.some(you) ? 'serif' : 'strong') : i === 0 || (!two && i === s.cols.length - 1) ? 'strong' : '');
+    return `<div class="main">${h(s)}<div class="board" style="grid-template-columns:repeat(${s.cols.length},auto);grid-template-rows:auto repeat(${s.rows.length},1fr)">
+      ${s.cols.map(c => `<span class="label" ${label}>${txt(c)}</span>`).join('')}${s.rows.map((r, j) => r.map((c, i) => `<span class="${voice[i]}${j === s.rows.length - 1 ? ' end' : ''}${i === r.length - 1 ? ' last' : ''}"><span data-t>${cell(c)}</span></span>`).join('')).join('')}</div></div>`;
+  },
+  template: s => `<div class="main">${h(s)}<div class="sheet"><span class="copy" ${label}>Copy</span>${s.body.split('\n').map((p, i, all) => !p ? '' :
+    `<p data-t${all[i - 1] === '' ? ' class="gap"' : ''}><mark>${txt(p).replace(/^[A-Z][A-Z \u00a0]{1,}(:|$)/, '<b>$&</b>')}</mark></p>`).join('')}</div></div>`,
+  cta: s => {
+    const sub = s.sub.split(/(?<=[.!?])\s+/).filter(x => !/link in (my )?bio/i.test(x)).join(' '); // it gets its own line on the tag
+    return `<div class="main">${h(s)}</div><div class="tag"><div><i class="hole"></i><p class="item" data-t>${txt(s.item)}</p>
+      <p class="sub" data-t>${txt(sub)}</p><p class="bio" data-t>Link in my bio</p></div></div>`;
+  },
+};
+
+// Client rects are page coordinates; slides sit side by side, so take the slide's own left off.
+const box = (el, slide) => { const a = el.getBoundingClientRect(), x = slide.getBoundingClientRect().left; return { l: a.left - x, r: a.right - x, t: a.top, b: a.bottom, cx: (a.left + a.right) / 2 - x, cy: (a.top + a.bottom) / 2 }; };
+
+// The lines a block really broke into, with how many words landed on each.
+function linesOf(el, slide) {
+  const x = slide.getBoundingClientRect().left, range = document.createRange(), walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), out = [];
+  while (walk.nextNode()) for (const m of walk.currentNode.data.matchAll(/\S+/g)) {
+    range.setStart(walk.currentNode, m.index); range.setEnd(walk.currentNode, m.index + m[0].length);
+    const c = range.getBoundingClientRect(), last = out.at(-1), mid = (c.top + c.bottom) / 2;
+    if (last && mid < last.b && mid > last.t) Object.assign(last, { l: Math.min(last.l, c.left - x), r: Math.max(last.r, c.right - x), t: Math.min(last.t, c.top), b: Math.max(last.b, c.bottom), n: last.n + (c.left - x > last.r + 3) });
+    else out.push({ l: c.left - x, r: c.right - x, t: c.top, b: c.bottom, n: 1, word: m[0] });
+  }
+  return out;
+}
+
+function problems(slide) {
+  const bad = new Set(), main = $('.main', slide), k = slide.dataset.k, seen = [];
+  if (main.scrollHeight > main.clientHeight + 1) bad.add(`overflow: ${main.scrollHeight - main.clientHeight}px too tall`);
+  for (const el of $$('[data-t]', slide)) {
+    const say = `"${el.textContent.trim().slice(0, 34)}"`, ls = linesOf(el, slide), css = getComputedStyle(el), onTag = el.closest('.tag'), edge = k === 'cover' ? 50 : 60;
+    const hostEl = el.closest('.slab,.sheet') || main, host = box(hostEl, slide), pad = getComputedStyle(hostEl);
+    if (parseFloat(css.fontSize) < (el.dataset.t ? MIN_LABEL : MIN_BODY)) bad.add(`too small: ${css.fontSize} ${say}`);
+    for (const l of ls) if (l.l < edge || l.r > 1080 - edge || (!onTag && (l.r > host.r - parseFloat(pad.paddingRight) + 8 || l.l < host.l + parseFloat(pad.paddingLeft) - 14))) bad.add(`overflow: too wide ${say}`);
+    if (el.scrollWidth > el.clientWidth + 8 && css.display !== 'inline') bad.add(`overflow: too wide ${say}`);
+    const widest = Math.max(...ls.map(l => l.r - l.l)), words = ls.reduce((a, l) => a + l.n, 0), tail = ls.at(-1);
+    if (ls.length > 1 && words > 3) {
+      for (const l of k === 'cover' ? ls : [tail]) if (l.n === 1 && l.r - l.l < widest * .45) bad.add(`orphan: "${l.word}" alone on a line of ${say}`);
+      if (el.matches('.h') && ls.some(l => l.n === 1 && l.word.length < 5)) bad.add(`orphan: a short word alone on a line of ${say}`);
+    }
+    // Trim the font's built-in air so tight leading doesn't count as a collision.
+    const trim = parseFloat(css.fontSize) * .2;
+    for (const l of ls) seen.push({ el, say, l: l.l, r: l.r, t: l.t + trim, b: l.b - trim });
+  }
+  const hit = (a, b) => a.l < b.r && a.r > b.l && a.t < b.b && a.b > b.t;
+  seen.forEach((a, i) => { for (const b of seen.slice(i + 1)) if (a.el !== b.el && hit(a, b)) bad.add(`collision: ${a.say} and ${b.say}`); });
+  if ($('.tag', slide)) {
+    const tag = box($('.tag', slide), slide), zone = { l: tag.l - 14, r: 1080, t: stringY(slide) - (k === 'cta' ? 56 : 22), b: tag.b };
+    for (const a of seen) if (!a.el.closest('.tag') && hit(a, k === 'cta' ? { ...zone, l: 0 } : zone)) bad.add(`collision: tag and ${a.say}`);
+  }
+  return [...bad];
+}
+
+// Height of the string the tag hangs from.
+const stringY = s => s.dataset.k === 'cover' ? box($('.hole', s), s).cy - 104 : box($('.tag', s), s).t - 34;
+
+// Biggest type that passes. Squared, so headline and body give way together instead of one hitting its minimum first.
+const STEPS = Array.from({ length: 21 }, (_, i) => i / 20);
+function fit(slide) {
+  const [wt, wu] = { text: [1.6, 1], compare: [1, 1], cta: [1.6, 1] }[slide.dataset.k] ?? [1, 1.6], cost = ([t, u]) => wt * t * t + wu * u * u;
+  const pairs = STEPS.flatMap(t => STEPS.map(u => [t, u])).sort((a, b) => cost(a) - cost(b));
+  for (const [t, u] of pairs) {
+    slide.style.setProperty('--t', t); slide.style.setProperty('--u', u);
+    if (!problems(slide).length) return;
+  }
+}
+
+// The cover word: try every way of breaking it into lines, keep the biggest.
+function setWord(slide, big) {
+  const word = $('.word', slide), corners = '<i></i>'.repeat(4), words = big.trim().split(/\s+/);
+  let best = { size: 0 };
+  for (let mask = 0; mask < 1 << (words.length - 1); mask++) {
+    const lines = words.reduce((a, w, i) => (i && !(mask >> (i - 1) & 1) ? a[a.length - 1] += ' ' + w : a.push(w), a), []);
+    const html = corners + lines.map(l => `<span>${txt(l)}</span>`).join('');
+    word.style.fontSize = '100px'; word.innerHTML = html;
+    const wide = Math.max(...$$('span', word).map(s => { const r = document.createRange(); r.selectNodeContents(s); return r.getBoundingClientRect().width; }));
+    const size = Math.min(862 / wide * 100, 420 / (lines.length * .84));
+    if (size > best.size) best = { size, html };
+  }
+  word.innerHTML = best.html; word.style.fontSize = best.size + 'px';
+  slide.style.setProperty('--clear', box($('.main', slide), slide).b - stringY(slide) + 14 + 'px'); // the line below flows round the tag
+}
+
+// Highlighter stroke, one per line the words landed on.
+function highlight(slide) {
+  const main = $('.main', slide), at = box(main, slide);
+  for (const hl of $$('.hl', main)) for (const l of linesOf(hl, slide)) {
+    const i = document.createElement('i'), H = l.b - l.t;
+    i.className = 'stroke';
+    i.style.cssText = `left:${l.l - at.l - H * .05}px;width:${l.r - l.l + H * .1}px;top:${l.t - at.t + H * .45}px;height:${H * .42}px`;
+    if (slide.matches('.dark,.blue')) { i.style.top = l.t - at.t + H * .09 + 'px'; i.style.height = H * .88 + 'px'; } // ink letters need the whole stroke on a dark ground
+    main.append(i);
+  }
+  const pick = $('.pick', main);
+  if (pick) {
+    const cells = $$('.board > *', main), cols = $$('.board > .label', main).length, at0 = cells.indexOf(pick.closest('.board > *'));
+    const row = cells.slice(at0 - at0 % cols, at0 - at0 % cols + cols).map(c => box(c, slide)), i = document.createElement('i');
+    i.className = 'stroke';
+    i.style.cssText = `left:-30px;right:-30px;top:${row[0].t - at.t + 5}px;height:${row[0].b - row[0].t - 12}px`;
+    main.append(i);
+  }
+}
+
+// ---- The thread. One line through the whole set: each slide takes it where the last one let go (y) and gives it one job.
+const into = (y, to) => Math.abs(y - to) < 1 ? [[0, y]] : [[0, y], [36, y], [36, to]];
+const clamp = (v, lo, hi) => Math.min(Math.max(v, lo), hi);
+// Two slides nearly level: move the line so it runs straight across the edge instead of drawing a kink.
+const meet = (own, other, lo, hi) => other != null && Math.abs(other - own) < 90 ? clamp(other, lo, hi) : own;
+// Still a few pixels apart after that: move the block itself, so the line never draws a tiny step.
+const nudge = (el, d, prop = 'translate') => { if (d > -16 && d < 44) el.style[prop] = prop === 'translate' ? `0 ${d}px` : d + 'px'; };
+const under = s => box($('.h', s), s).b + 30;
+const level = (s, own, y, next, lo, hi) => y >= lo && y <= hi ? y : meet(own, next, lo, hi);
+const stops = s => { const m = $$('.mark', s).map(e => box(e, s)); return { a: m[0], z: m.at(-1), top: Math.min(m[0].t, box($('.rows [data-t]', s), s).t) }; };
+const first = s => linesOf($('.sheet p', s), s)[0];
+const slab = (s, y) => $$('.slab', s).map(e => box(e, s)).map(e => clamp(y, e.t + 16, e.b - 16)).sort((p, q) => Math.abs(p - y) - Math.abs(q - y))[0];
+// Where each type would like the line to arrive, so the slide before can aim for it.
+const ENTRY = {
+  text: s => box($('.body', s), s).t, table: s => box($('.board', s), s).t, template: s => first(s).t - 16,
+  compare: s => box($('.wrong', s), s).t, cta: stringY, script: slab,
+  list: (s, y) => { const { a, z } = stops(s); return y < (a.cy + z.cy) / 2 ? a.cy : FLOOR; },
+};
+const ROUTES = {
+  cover: (s, _, aim) => { const o = box($('.hole', s), s), y = meet(stringY(s), aim(stringY(s)), o.cy - 116, o.cy - 78); return { runs: [[[o.cx, o.cy], [o.cx, y], [1080, y]]], out: y }; },
+  text: (s, y, aim) => { const b = ENTRY.text(s), to = level(s, b, y, aim(b), under(s), b + 26); return { runs: [[...into(y, to), [1080, to]]], out: to }; },
+  table: (s, y, aim) => { const b = ENTRY.table(s), to = level(s, b, y, aim(b), under(s), b + 6); return { runs: [[...into(y, to), [1080, to]]], out: to }; },
+  list: (s, y, aim) => {
+    const { a, z, top } = stops(s);
+    // Enter on whichever side is closer: down through the stops, or up through them.
+    if (y < (a.cy + z.cy) / 2) { const to = meet(a.cy, y, a.t + 14, a.b - 14); return { runs: [[...into(y, to), [a.cx, to], [a.cx, FLOOR], [1080, FLOOR]]], out: FLOOR }; }
+    const own = top - 40, over = meet(own, aim(own), under(s), top - 26);
+    return { runs: [[...into(y, FLOOR), [a.cx, FLOOR], [a.cx, over], [1080, over]]], out: over };
+  },
+  script: (s, y, aim) => {
+    const b = $$('.slab', s).map(e => box(e, s)), z = b.at(-1), to = slab(s, y), out = meet(z.cy, aim(z.cy), z.t + 16, z.b - 16);
+    return { runs: [[...into(y, to), [240, to]], ...b.slice(1).map((e, i) => [[540, b[i].b - 30], [540, e.t + 30]]), [[800, out], [1080, out]]], out };
+  },
+  compare: (s, y) => { nudge($('.wrong', s), y - ENTRY.compare(s), 'marginTop'); const to = ENTRY.compare(s); return { runs: [[...into(y, to), [560, to]]], out: FLOOR }; },
+  template: (s, y, aim) => {
+    const gap = y - first(s).t + 16; if (gap > 8) nudge($('.sheet', s), gap);
+    const a = first(s), z = linesOf($$('.sheet p', s).at(-1), s).at(-1), ax = a.l - 9, zx = z.r + 9;
+    const top = meet(a.t - 16, y, a.t - 40, a.t - 8), low = meet(z.b + 16, aim(z.b + 16), z.b + 8, z.b + 40);
+    return { runs: [[...into(y, top), [ax, top]], [[ax, top], [ax, a.b]], [[zx, z.t], [zx, low]], [[zx, low], [1080, low]]], dots: [[ax, top], [zx, low]], out: low };
+  },
+  cta: (s, y) => { const gap = y - stringY(s); if (gap > 14 && gap < 44) $('.tag > div', s).style.padding = `${186 - gap * .6}px 64px ${70 - gap * .4}px`; const o = box($('.hole', s), s), own = stringY(s), to = meet(own, y, Math.min(own, under(s) + 16), own + 14); return { runs: [[...into(y, to), [o.cx, to], [o.cx, o.cy]]], out: null }; },
+};
+
+function curve(p, r = 34) {
+  let d = 'M' + p[0];
+  for (let i = 1; i < p.length - 1; i++) {
+    const [a, b, c] = [p[i - 1], p[i], p[i + 1]], la = Math.hypot(a[0] - b[0], a[1] - b[1]), lc = Math.hypot(c[0] - b[0], c[1] - b[1]);
+    const q = Math.min(r, la / (i > 1 ? 2 : 1), lc / (i < p.length - 2 ? 2 : 1));
+    const from = [b[0] + (a[0] - b[0]) * q / la, b[1] + (a[1] - b[1]) * q / la], to = [b[0] + (c[0] - b[0]) * q / lc, b[1] + (c[1] - b[1]) * q / lc];
+    const turn = (b[0] - a[0]) * (c[1] - b[1]) - (b[1] - a[1]) * (c[0] - b[0]) > 0 ? 1 : 0;
+    d += `L${from}A${q} ${q} 0 0 ${turn} ${to}`;
+  }
+  return d + 'L' + p.at(-1);
+}
+
+function thread(slides) {
+  const bad = [];
+  let y = 0;
+  slides.forEach((s, i) => {
+    const { runs, dots = [], out } = ROUTES[s.dataset.k](s, y, own => slides[i + 1] && ENTRY[slides[i + 1].dataset.k](slides[i + 1], own));
+    s.insertAdjacentHTML('afterbegin', `<svg class="thread" viewBox="0 0 1080 1350">${runs.map(r => `<path d="${curve(r)}"/>`).join('')}${dots.map(d => `<circle cx="${d[0]}" cy="${d[1]}" r="17"/>`).join('')}</svg>`);
+    // Slabs sit on top of the thread, so only the other types can have it touch words.
+    if (s.dataset.k !== 'script') {
+      const words = $$('[data-t]', s).flatMap(e => linesOf(e, s).map(l => ({ ...l, say: e.textContent.slice(0, 30) })));
+      for (const p of $$('.thread path', s)) for (let d = 0; d < p.getTotalLength(); d += 6) {
+        const { x, y: py } = p.getPointAtLength(d), hit = words.find(w => x > w.l + 6 && x < w.r - 6 && py > w.t + (w.b - w.t) * .16 - 8 && py < w.b - (w.b - w.t) * .16 + 8);
+        if (hit) { bad.push({ slide: i + 1, problem: `collision: thread crosses "${hit.say}"` }); break; }
+      }
+    }
+    y = out;
+  });
+  return bad;
+}
+
+// One ink slide per set: a statement if there is one, else the second of two alike in a row, as near the middle as it gets.
+function pickDark(kinds) {
+  const mid = (kinds.length - 1) / 2, score = (k, i) => Math.abs(i - mid) - (k === 'text' ? 3 : 0) - (k === kinds[i - 1] ? 2 : 0);
+  return kinds.map((k, i) => [i, score(k, i)]).filter(([i]) => i > 1 && !['cover', 'compare', 'cta'].includes(kinds[i])).sort((a, b) => a[1] - b[1])[0]?.[0];
+}
+
+// Cover ground by carousel number: cream, ink, cobalt. Each row of three starts one later, so the profile grid never stacks a colour.
+const ground = id => { const n = (parseInt(id.replace(/\D+/, '')) || 1) - 1; return ['', ' dark', ' blue'][(n + Math.floor(n / 3)) % 3]; };
+
+async function build(data) {
+  await Promise.all([...document.fonts].map(f => f.load()));
+  const n = data.slides.length, dark = pickDark(data.slides.map(s => s.k));
+  document.body.innerHTML = data.slides.map((s, i) => {
+    if (!TYPES[s.k]) throw new Error(`slide ${i + 1}: unknown type "${s.k}"`);
+    return `<section class="slide ${s.k}${i ? (i === dark ? ' dark' : '') : ground(data.id)}" data-k="${s.k}"><i class="ring" style="left:${i % 2 ? 0 : 1080}px"></i>
+      <header><span class="chip">${txt(data.tag)}</span><span class="count">${i + 1} / ${n}</span></header>${TYPES[s.k](s)}
+      <footer><span>@thewebsiteclosers</span>${i < n - 1 ? `<span class="next">${i ? '' : 'Swipe'}${ARROW}</span>` : ''}</footer></section>`;
+  }).join('');
+  const slides = $$('.slide', document);
+  slides.forEach((el, i) => { if (data.slides[i].k === 'cover') setWord(el, data.slides[i].big); fit(el); highlight(el); });
+  const bad = slides.flatMap((el, i) => problems(el).map(problem => ({ slide: i + 1, problem })));
+  if (/\u2014/.test(JSON.stringify(data))) bad.push({ slide: 0, problem: 'copy: em dash' });
+  bad.push(...thread(slides));
+  return { count: n, bad, sizes: slides.map(s => s.style.getPropertyValue('--t') + '/' + s.style.getPropertyValue('--u')) };
+}
+</script>
+</body>
+</html>

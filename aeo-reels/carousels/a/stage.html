@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0">
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+const q = new URLSearchParams(location.search), kw = q.get("kw"), scale = +q.get("scale") || 1;
+const names = JSON.parse(q.get("art") || "[]");
+const art = Object.fromEntries(await Promise.all(names.map(async (n) => { const i = new Image(); i.src = `/carousels/a/.cache/${kw}/${n}.png?${q.get("v")}`; await i.decode(); return [n, i]; })));
+const { default: build } = await import(`/carousels/a/${kw}/scene.js?${q.get("v")}`);
+const stage = await build({ art, scale });
+window.tile = (i, n) => stage.tile(i, n);
+window.READY = true;
+</script>

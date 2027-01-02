@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Close & Keep: sell, deliver and keep website clients</title>
+<meta name="description" content="A self-paced course for web designers who sell to local businesses. 60 short video lessons, worksheets and contract templates. $497, or 2 payments of $259.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#07080C">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js');if(/[?&]nogl\b/.test(location.search))document.documentElement.classList.add('no-gl')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/media/hero.jpg" as="image">
+<link rel="stylesheet" href="assets/home.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<p class="note warn" id="preview-banner" role="status">Preview. Checkout is not connected yet, so the buy buttons do nothing.</p>
+<p class="note" id="locked" hidden role="alert">That page is for members. Bought already? DM <a href="https://instagram.com/thewebsiteclosers">@thewebsiteclosers</a> with your receipt email and we'll send your access link.</p>
+
+<header class="top" id="top">
+  <a class="brand" href="/"><i aria-hidden="true">C&amp;K</i><span>Close &amp; Keep</span></a>
+  <nav aria-label="Page">
+    <a href="#curriculum">Curriculum</a>
+    <a href="#price">Price</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn buy sm" data-buy="full" href="#stripe-link-pending">Buy · $497</a>
+</header>
+
+<main id="main">
+
+<section class="hero" data-mood="night" aria-labelledby="h-hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="label mono"><span class="dot" aria-hidden="true"></span>Self-paced · 60 lessons · about 4 hrs</p>
+      <h1 id="h-hero" class="display">
+        <span class="ln">Sell the $3K site.</span>
+        <span class="ln">Deliver it right.</span>
+        <span class="ln lime">Keep the client every month.</span>
+      </h1>
+      <p class="sub">For web designers who sell to local businesses. The call, the contract, the payment, the launch and the care plan, with every worksheet and template.</p>
+      <div class="btns">
+        <a class="btn buy" data-buy="full" href="#stripe-link-pending">Buy for $497</a>
+        <a class="btn ghost" data-buy="plan" href="#stripe-link-pending">Or 2 × $259</a>
+      </div>
+      <p class="fine">14-day refund if you've opened fewer than 3 of the 8 weeks. <a href="#refund">How it works</a></p>
+    </div>
+    <figure class="screen hero-screen">
+      <video class="autoplay" src="assets/media/hero.mp4" poster="assets/media/hero.jpg" muted loop playsinline preload="auto" aria-label="Clips from real Close and Keep lessons"></video>
+      <figcaption class="mono">Real lesson footage · L05, L25, E04</figcaption>
+    </figure>
+  </div>
+  <ul class="facts wrap mono" aria-label="At a glance">
+    <li><b>60</b> video lessons</li>
+    <li><b>60+</b> worksheets &amp; scripts</li>
+    <li><b>5</b> contract templates</li>
+    <li><b>6 mo</b> community</li>
+  </ul>
+</section>
+
+<section class="tunnel" id="tunnel" data-mood="night" aria-labelledby="h-tunnel">
+  <div class="pin">
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <div class="scrim" aria-hidden="true"></div>
+    <div class="beats">
+      <h2 id="h-tunnel" class="beat display">Most courses stop at the yes.</h2>
+      <p class="beat display">Then the owner <em>starts texting.</em></p>
+      <p class="beat display">No contract. Late content. <em>Cancelled in month three.</em></p>
+      <p class="beat display dark">This course is the part <em>after the yes.</em></p>
+    </div>
+    <div class="answer" role="group" aria-label="What you have by week 8">
+      <p class="mono who"><i></i>By week 8, you have</p>
+      <ul>
+        <li>A niche checked against real Maps data</li>
+        <li>A demo you can re-skin in about an hour</li>
+        <li>A proposal, agreement and payment link, ready to send</li>
+        <li>An onboarding kit and a launch checklist</li>
+        <li>A care plan with real automations behind it</li>
+      </ul>
+      <a class="btn ink" href="#curriculum">See all 8 weeks</a>
+    </div>
+    <p class="hint mono" aria-hidden="true">Scroll</p>
+  </div>
+</section>
+
+<section class="method" id="method" data-mood="night" aria-labelledby="h-method">
+  <div class="stage">
+    <div class="sticky">
+      <article class="panel p0">
+        <div class="wrap panel-grid">
+          <div>
+            <p class="label mono">The method · 01 / 04</p>
+            <h2 id="h-method" class="display">Pick and prove.</h2>
+            <p class="lede">One niche, checked against 100 real businesses on Google Maps. One offer they can count.</p>
+            <p class="mono weeks">Weeks 0–1</p>
+          </div>
+          <figure class="screen"><video class="autoplay" src="assets/media/w1.mp4" poster="assets/media/w1.jpg" muted loop playsinline preload="none" aria-label="Clip from lesson L02"></video></figure>
+        </div>
+      </article>
+      <article class="panel p1">
+        <div class="wrap panel-grid">
+          <div>
+            <p class="label mono">The method · 02 / 04</p>
+            <h3 class="display">Show, don't pitch.</h3>
+            <p class="lede">A demo template you can re-skin for any business in your niche in about an hour.</p>
+            <p class="mono weeks">Week 2</p>
+          </div>
+          <figure class="screen"><video class="autoplay" src="assets/media/w2.mp4" poster="assets/media/w2.jpg" muted loop playsinline preload="none" aria-label="Clip from lesson L05"></video></figure>
+        </div>
+      </article>
+      <article class="panel p2">
+        <div class="wrap panel-grid">
+          <div>
+            <p class="label mono">The method · 03 / 04</p>
+            <h3 class="display">Close on a call.</h3>
+            <p class="lede">A pipeline across four channels. A call you've practiced on tape. A proposal, contract and payment link ready the same day.</p>
+            <p class="mono weeks">Weeks 3–5</p>
+          </div>
+          <figure class="screen"><video class="autoplay" src="assets/media/w4.mp4" poster="assets/media/w4.jpg" muted loop playsinline preload="none" aria-label="Clip from lesson L13"></video></figure>
+        </div>
+      </article>
+      <article class="panel p3">
+        <div class="wrap panel-grid">
+          <div>
+            <p class="label mono">The method · 04 / 04</p>
+            <h3 class="display">Deliver and keep.</h3>
+            <p class="lede">Onboarding, launch, handoff. Then a care plan with real automations behind it, so the monthly fee is worth paying.</p>
+            <p class="mono weeks">Weeks 6–8</p>
+          </div>
+          <figure class="screen"><video class="autoplay" src="assets/media/w7.mp4" poster="assets/media/w7.jpg" muted loop playsinline preload="none" aria-label="Clip from lesson L24"></video></figure>
+        </div>
+      </article>
+      <div class="progress" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+  <p class="wrap source">Built from the agreement, onboarding kit, launch checklist and care plan a working web studio uses with its own clients.</p>
+</section>
+
+<section class="curr" id="curriculum" data-mood="cobalt" aria-labelledby="h-curr">
+  <div class="wrap head">
+    <p class="label mono">Curriculum</p>
+    <h2 id="h-curr" class="display">60 short lessons. About 4 hours of video in total.</h2>
+    <p class="lede">Each week: short lessons, one assignment, one thing you keep. Every lesson ends with a "do this now" step.</p>
+    <div class="rail-nav"><button type="button" class="rb" data-dir="-1" aria-label="Previous weeks">←</button><button type="button" class="rb" data-dir="1" aria-label="Next weeks">→</button></div>
+  </div>
+  <div class="rail" tabindex="0" aria-label="Weeks, scroll sideways">
+
+<div class="week"><figure class="thumb"><video src="assets/media/w0.mp4" poster="assets/media/w0.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></figure><div class="wk-body"><h3><span class="wk mono">Week 0</span>Kickoff</h3><p class="chips mono"></p><ol>
+<li><span class="id">L01</span>How Close & Keep works<span class="min">3 min</span></li></ol><p class="keep">You keep: your starting sheet.</p></div></div>
+<div class="week"><figure class="thumb"><video src="assets/media/w1.mp4" poster="assets/media/w1.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></figure><div class="wk-body"><h3><span class="wk mono">Week 1</span>Niche and offer</h3><p class="chips mono"></p><ol>
+<li><span class="id">L02</span>Pick your niche from 3 finalists with real Maps data<span class="min">7 min</span></li>
+<li><span class="id">L03</span>Your offer sentence and your price page<span class="min">6 min</span></li>
+<li><span class="id">L04</span>Look like a specialist when an owner checks you out<span class="min">4 min</span></li></ol><p class="keep">You keep: a market sheet and an offer page.</p></div></div>
+<div class="week"><figure class="thumb"><video src="assets/media/w2.mp4" poster="assets/media/w2.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></figure><div class="wk-body"><h3><span class="wk mono">Week 2</span>The demo system</h3><p class="chips mono"></p><ol>
+<li><span class="id">L05</span>One demo template you can re-skin in under an hour<span class="min">5 min</span></li>
+<li><span class="id">L06</span>What goes on the demo, including AI-search basics<span class="min">5 min</span></li>
+<li><span class="id">L07</span>The 60-second walkthrough video<span class="min">4 min</span></li>
+<li><span class="id">L08</span>Hosting demos privately and honestly<span class="min">4 min</span></li></ol><p class="keep">You keep: a reusable demo and 3 demo links.</p></div></div>
+<div class="week"><figure class="thumb"><video src="assets/media/w3.mp4" poster="assets/media/w3.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></figure><div class="wk-body"><h3><span class="wk mono">Week 3</span>The pipeline</h3><p class="chips mono"></p><ol>
+<li><span class="id">L09</span>Your tracker: one row, one status, one next step<span class="min">4 min</span></li>
+<li><span class="id">L10</span>The daily block<span class="min">4 min</span></li>
+<li><span class="id">L11</span>Four channels, used legally<span class="min">6 min</span></li>
+<li><span class="id">L12</span>Reading replies: call, nurture or drop<span class="min">4 min</span></li></ol><p class="keep">You keep: a live pipeline of 150 businesses.</p></div></div>
+<div class="week"><figure class="thumb"><video src="assets/media/w4.mp4" poster="assets/media/w4.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></figure><div class="wk-body"><h3><span class="wk mono">Week 4</span>The sales call, on tape</h3><p class="chips mono"></p><ol>
+<li><span class="id">L13</span>The call is a diagnosis (and how to record it legally)<span class="min">5 min</span></li>
+<li><span class="id">L14</span>Running the job-value math live<span class="min">4 min</span></li>
+<li><span class="id">L15</span>Your three objections, out loud<span class="min">5 min</span></li></ol><p class="keep">You keep: a recorded practice call and your own objection sheet.</p></div></div>
+<div class="week"><figure class="thumb"><video src="assets/media/w5.mp4" poster="assets/media/w5.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></figure><div class="wk-body"><h3><span class="wk mono">Week 5</span>Proposal, contract, payment</h3><p class="chips mono"></p><ol>
+<li><span class="id">L16</span>Same-day proposal: from call notes to sent in 90 minutes<span class="min">4 min</span></li>
+<li><span class="id">L17</span>The agreement, section by section<span class="min">4 min</span></li>
+<li><span class="id">L18</span>Getting paid: links, plans and failed payments<span class="min">4 min</span></li>
+<li><span class="id">L19</span>Scope creep: change orders and "that's phase two"<span class="min">4 min</span></li></ol><p class="keep">You keep: a proposal, agreement and payment setup ready to send.</p></div></div>
+<div class="week"><figure class="thumb"><video src="assets/media/w6.mp4" poster="assets/media/w6.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></figure><div class="wk-body"><h3><span class="wk mono">Week 6</span>Delivery without the mess</h3><p class="chips mono"></p><ol>
+<li><span class="id">L20</span>Onboarding: the first 48 hours after the deposit<span class="min">4 min</span></li>
+<li><span class="id">L21</span>Ownership done right: invites, not passwords<span class="min">4 min</span></li>
+<li><span class="id">L22</span>The launch checklist, run live<span class="min">4 min</span></li>
+<li><span class="id">L23</span>Handoff and white-label: finishing well, and when not to build it yourself<span class="min">4 min</span></li></ol><p class="keep">You keep: an onboarding kit and launch checklist.</p></div></div>
+<div class="week"><figure class="thumb"><video src="assets/media/w7.mp4" poster="assets/media/w7.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></figure><div class="wk-body"><h3><span class="wk mono">Week 7</span>Care plans and automations</h3><p class="chips mono"></p><ol>
+<li><span class="id">L24</span>Care plans worth paying for, delivered in 2 hours a month<span class="min">4 min</span></li>
+<li><span class="id">L25</span>Missed-call text-back, the compliant way<span class="min">4 min</span></li>
+<li><span class="id">L26</span>Review requests and estimate follow-up<span class="min">4 min</span></li>
+<li><span class="id">L27</span>AI-search visibility and the monthly report<span class="min">4 min</span></li></ol><p class="keep">You keep: a care plan page, one working automation, a report template.</p></div></div>
+<div class="week"><figure class="thumb"><video src="assets/media/w8.mp4" poster="assets/media/w8.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></figure><div class="wk-body"><h3><span class="wk mono">Week 8</span>Proof, referrals, next 90 days</h3><p class="chips mono"></p><ol>
+<li><span class="id">L28</span>The honest case study<span class="min">4 min</span></li>
+<li><span class="id">L29</span>Asking for reviews and referrals<span class="min">4 min</span></li>
+<li><span class="id">L30</span>Pricing up and your 90-day plan<span class="min">4 min</span></li></ol><p class="keep">You keep: a case study template, a referral script, a 90-day plan.</p></div></div>
+<div class="week extra"><figure class="thumb"><video src="assets/media/w9.mp4" poster="assets/media/w9.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></figure><div class="wk-body"><h3><span class="wk mono">Extra</span>Foundations and outreach</h3><p class="chips mono"></p><ol>
+<li><span class="id">E01</span>Start here: how to use these extra lessons<span class="min">2 min</span></li>
+<li><span class="id">E02</span>The seven parts a web design business runs on<span class="min">4 min</span></li>
+<li><span class="id">E03</span>Your niche and the one outcome you sell first<span class="min">4 min</span></li>
+<li><span class="id">E04</span>Your offer and your price ladder<span class="min">5 min</span></li>
+<li><span class="id">E05</span>What a cheap price really costs you<span class="min">5 min</span></li>
+<li><span class="id">E06</span>Give them a reason to trust you first<span class="min">4 min</span></li>
+<li><span class="id">E07</span>Your brand kit in one afternoon<span class="min">4 min</span></li>
+<li><span class="id">E08</span>A LinkedIn profile that does some selling<span class="min">5 min</span></li>
+<li><span class="id">E09</span>Your first 7 days on LinkedIn<span class="min">4 min</span></li>
+<li><span class="id">E10</span>How outreach really works<span class="min">4 min</span></li>
+<li><span class="id">E11</span>DMs and follow-ups that don't pitch<span class="min">4 min</span></li>
+<li><span class="id">E12</span>Finding 20 leads every day<span class="min">4 min</span></li></ol><p class="keep">You keep: a positioning sentence, a brand sheet, a LinkedIn profile and your own DM scripts.</p></div></div>
+<div class="week extra"><figure class="thumb"><video src="assets/media/w10.mp4" poster="assets/media/w10.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></figure><div class="wk-body"><h3><span class="wk mono">Extra</span>Build, calls and growth</h3><p class="chips mono"></p><ol>
+<li><span class="id">E13</span>Pick your build tool, and who owns it<span class="min">5 min</span></li>
+<li><span class="id">E14</span>From call notes to a page plan<span class="min">5 min</span></li>
+<li><span class="id">E15</span>The sections that turn a visit into a call<span class="min">5 min</span></li>
+<li><span class="id">E16</span>Build it with AI, without the AI look<span class="min">5 min</span></li>
+<li><span class="id">E17</span>Your build kit: reusable sections and a style sheet<span class="min">5 min</span></li>
+<li><span class="id">E18</span>Domain, DNS and email, set up in the client's name<span class="min">5 min</span></li>
+<li><span class="id">E19</span>On-page SEO for a local business site<span class="min">5 min</span></li>
+<li><span class="id">E20</span>Google Business Profile: the listing that sends calls<span class="min">5 min</span></li>
+<li><span class="id">E21</span>Cold calling: the first ten seconds<span class="min">4 min</span></li>
+<li><span class="id">E22</span>A cold call script that sounds like a person<span class="min">4 min</span></li>
+<li><span class="id">E23</span>Gatekeepers: getting to the owner, politely<span class="min">4 min</span></li>
+<li><span class="id">E24</span>The objection bank: eleven answers you can say out loud<span class="min">4 min</span></li>
+<li><span class="id">E25</span>Your call log, voicemails and the numbers to watch<span class="min">5 min</span></li>
+<li><span class="id">E26</span>After the call: the recap and the follow-ups to a yes<span class="min">5 min</span></li>
+<li><span class="id">E27</span>Add-ons worth selling, and when to say no<span class="min">5 min</span></li>
+<li><span class="id">E28</span>Past solo: checklists, a builder you pay, and keeping quality<span class="min">5 min</span></li>
+<li><span class="id">E29</span>Your AI prompt kit, with worked answers<span class="min">5 min</span></li>
+<li><span class="id">E30</span>The free mini-audit that opens doors<span class="min">5 min</span></li></ol><p class="keep">You keep: a page plan, a build kit, a cold call script, an objection bank, an add-on menu and a prompt kit.</p></div></div>
+
+  </div>
+</section>
+
+<section class="sec" id="included" data-mood="night" aria-labelledby="h-incl">
+  <div class="wrap">
+    <p class="label mono">What's included</p>
+    <h2 id="h-incl" class="display">Everything you need to run the job.</h2>
+    <ol class="incl">
+      <li><span class="n mono">01</span><div><h3>60 video lessons</h3><p>Short animated lessons with voiceover. Watch at your own pace.</p></div></li>
+      <li><span class="n mono">02</span><div><h3>60+ worksheets and scripts</h3><p>Market sheet, tracker, call notes, objection sheet, launch checklist, monthly report, 90-day plan and more.</p></div></li>
+      <li><span class="n mono">03</span><div><h3>Contract templates</h3><p>Client website agreement, change order, care plan agreement, proposal, onboarding questionnaire.</p></div></li>
+      <li><span class="n mono">04</span><div><h3>Community for 6 months</h3><p>A place to ask questions while you work through the weeks.</p></div></li>
+      <li><span class="n mono">05</span><div><h3>A monthly open Q&amp;A call</h3><p>Bring your questions. Open to every member.</p></div></li>
+    </ol>
+    <p class="small">Weeks 0 to 4 are ready when you join. Weeks 5 to 8 each have a set date and are recorded at least 7 days before they open. The agreements are templates, not legal advice. Have a lawyer in your state look at them once.</p>
+  </div>
+</section>
+
+<section class="sec price" id="price" data-mood="citrus" aria-labelledby="h-price">
+  <div class="wrap">
+    <p class="label mono">Price</p>
+    <h2 id="h-price" class="display">One price. Two ways to pay.</h2>
+    <div class="offer">
+      <div class="offer-l">
+        <p class="mono tag">Self-paced</p>
+        <p class="big display">$497</p>
+        <p class="alt">or 2 monthly payments of $259</p>
+      </div>
+      <div class="offer-r">
+        <ul class="ticks">
+          <li>All 60 lessons</li>
+          <li>Every worksheet and template</li>
+          <li>Community for 6 months</li>
+          <li>Monthly open Q&amp;A call</li>
+        </ul>
+        <div class="btns">
+          <a class="btn ink" data-buy="full" href="#stripe-link-pending">Buy for $497</a>
+          <a class="btn ghost-ink" data-buy="plan" href="#stripe-link-pending">2 × $259</a>
+        </div>
+        <p class="fine">Payment plans cost a little more in total. By buying you agree to the <a href="terms.html">Member Terms</a> and the <a href="#disclaimer">earnings disclaimer</a>.</p>
+      </div>
+    </div>
+    <div class="later">
+      <p class="mono tag">Opening later</p>
+      <h3>Group and Done-with-you</h3>
+      <p>Live calls, reviews of your real work, and white-label builds by our studio. These tiers are not open yet and have no date. We'll post on <a href="https://instagram.com/thewebsiteclosers">@thewebsiteclosers</a> when they do.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="fit" data-mood="night" aria-labelledby="h-fit">
+  <div class="wrap">
+    <p class="label mono">Fit</p>
+    <h2 id="h-fit" class="display">Who this is for.</h2>
+    <div class="fit">
+      <div class="card yes"><h3>For you if</h3><ul>
+        <li>You can build a decent site</li>
+        <li>You have 6 to 10 hours a week</li>
+        <li>You'll message real owners and get on real calls</li>
+        <li>You want fewer, better projects and clients who pay monthly</li></ul></div>
+      <div class="card no"><h3>Not for you if</h3><ul>
+        <li>You want passive income</li>
+        <li>You won't do outreach</li>
+        <li>You need money from this in the next few weeks to pay bills</li>
+        <li>You'd have to borrow to join</li>
+        <li>You want to promise owners "page one" or fake results</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="refund" data-mood="night" aria-labelledby="h-refund">
+  <div class="wrap narrow">
+    <p class="label mono">Refund</p>
+    <h2 id="h-refund" class="display">14-day refund.</h2>
+    <p class="lede">Full refund within 14 days if you've opened fewer than 3 of the 8 weeks.</p>
+    <p>Ask by DM to <a href="https://instagram.com/thewebsiteclosers">@thewebsiteclosers</a>. No forms, no arguing. The money goes back to the card you paid with within 10 business days. On the payment plan, we refund what you've paid and cancel the rest. After 14 days, payments aren't refundable, except where the law requires otherwise.</p>
+    <p>We don't guarantee clients, income, rankings or AI mentions. Nobody honestly can.</p>
+  </div>
+</section>
+
+<section class="sec" id="faq" data-mood="night" aria-labelledby="h-faq">
+  <div class="wrap narrow">
+    <p class="label mono">Questions</p>
+    <h2 id="h-faq" class="display">FAQ.</h2>
+    <div class="faq">
+<details><summary>I already have the free playbook. Isn't this the same?</summary><div><p>No. The playbook covers how to get the yes. This covers checking your niche against real data, the contract, payment, delivery, care plans and automations. The playbook stops where the client says yes.</p></div></details>
+<details><summary>Can't I learn this on YouTube?</summary><div><p>Most of the pieces, yes. What you get here is one path in order, and the working templates a studio actually uses, so you don't build them from scratch.</p></div></details>
+<details><summary>How fast will I get a client?</summary><div><p>We don't know, and anyone who tells you a number is guessing. It depends on your niche, your market, your work and how many owners you talk to. What we can tell you is what you'll have built by week 8.</p></div></details>
+<details><summary>How much time does it take?</summary><div><p>Plan on 6 to 10 hours a week if you follow the 8 weeks. It's self-paced, so you can go slower. Lessons are short.</p></div></details>
+<details><summary>I've never had a client. Is that OK?</summary><div><p>Yes, if you can build a decent site. If you've never built anything, this isn't the right fit yet.</p></div></details>
+<details><summary>I can't build. Can I still do this?</summary><div><p>The self-paced course assumes you can build. Builds by our studio under your name come with the Group tier, which opens later.</p></div></details>
+<details><summary>Is there any live help?</summary><div><p>Yes: the community for 6 months and a monthly open Q&amp;A call. Reviews of your work and weekly live calls are part of the Group tier, which opens later.</p></div></details>
+<details><summary>$497 is a lot.</summary><div><p>It's a real amount. Don't borrow for this. If it's not the right time, wait.</p></div></details>
+<details><summary>Is the contract legal where I live?</summary><div><p>It's a working template, not legal advice. Have a lawyer in your state review it once. That's cheap compared to a dispute.</p></div></details>
+<details><summary>Do you give me leads?</summary><div><p>No. We teach you to find them. We never hand out clients or leads.</p></div></details>
+<details><summary>I'm outside the US.</summary><div><p>The method works anywhere there are local businesses. Email and texting rules in the lessons are US rules. You'll need to check your country's.</p></div></details>
+<details><summary>What happens after I pay?</summary><div><p>Stripe sends you straight to the course and unlocks it in that browser. If you switch devices or lose access, DM <a href="https://instagram.com/thewebsiteclosers">@thewebsiteclosers</a> with the email on your receipt and we'll send a new access link.</p></div></details>
+<details><summary>What if a plan payment fails?</summary><div><p>We email you and retry. If it's still unpaid after 7 days, access pauses until it goes through. No late fees.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="end" data-mood="citrus" aria-labelledby="h-end">
+  <div class="wrap">
+    <h2 id="h-end" class="display giant">Stop starting from zero every month.</h2>
+    <p class="lede">$497 once, or 2 payments of $259.</p>
+    <div class="btns">
+      <a class="btn buy" data-buy="full" href="#stripe-link-pending">Buy the course for $497</a>
+      <a class="btn ghost" data-buy="plan" href="#stripe-link-pending">Pay in 2 parts</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="bar" aria-label="Buy">
+  <p><b>Close &amp; Keep</b><span>$497 · or 2 × $259</span></p>
+  <a class="btn buy sm" data-buy="full" href="#stripe-link-pending">Buy</a>
+</div>
+
+<footer>
+<div class="wrap">
+<p id="disclaimer"><b>Earnings disclaimer.</b> Close & Keep is training, not a business opportunity. We don't promise you'll earn any money or get any clients. Prices and project values shown are examples, not typical results. Your results depend on your work, skills and market. Many people who buy training make little or no money from it. We don't supply clients or leads. <a href="terms.html#s7">Full disclaimer</a></p>
+<nav aria-label="Footer">
+<a href="terms.html">Member Terms</a>
+<a href="privacy.html">Privacy</a>
+<a href="https://instagram.com/thewebsiteclosers">Instagram: @thewebsiteclosers</a>
+</nav>
+<p class="copy mono">© Close &amp; Keep</p>
+</div>
+</footer>
+<script src="config.js"></script>
+<script>if (new URLSearchParams(location.search).has("locked")) document.getElementById("locked").hidden = false;</script>
+<script type="module" src="assets/fx/home.js"></script>
+</body>
+</html>

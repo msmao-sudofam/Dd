@@ -1,0 +1,265 @@
+{
+ "id": "mk02-dentist-1500",
+ "title": "What I'd fix on a dentist's homepage for $1,500",
+ "tag": "MAKEOVER",
+ "caption": "You don't have to pitch a whole rebuild. Find the spots where a new patient gets stuck, and price just those. Palewater Dental is made up, and so is the $1,500, so set your own number. The checklist I'd use is in my free playbook, at the link in my bio. #webdesign #freelancewebdesigner #websitepricing",
+ "site": "dentist",
+ "beats": [
+  {
+   "k": "hook",
+   "vo": "Here's what I'd actually fix on a dentist's homepage, for fifteen hundred dollars.",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "What I'd actually fix",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "for"
+      },
+      {
+       "t": "$1,500",
+       "style": "box"
+      }
+     ]
+    }
+   ],
+   "go": -6.5
+  },
+  {
+   "k": "scroll",
+   "to": 0.55,
+   "vo": "Not the logo. Not the colors. Just three spots where a new patient gets stuck.",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Three spots where",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "patients"
+      },
+      {
+       "t": "get stuck.",
+       "style": "serif"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "k": "problem",
+   "spot": "first",
+   "label": "Gone before you read it",
+   "vo": "First, the slider. It changes before you're done reading it. And not one slide says they're taking new patients."
+  },
+  {
+   "k": "problem",
+   "spot": "booking",
+   "label": "Nine boxes, then you wait",
+   "vo": "Second, booking. Nine boxes to fill in. And then you wait two or three days for a call back."
+  },
+  {
+   "k": "problem",
+   "spot": "insurance",
+   "label": "The answer's in a PDF",
+   "vo": "Third, insurance. Everybody wants to know if you take their plan, and the answer's inside a PDF. From 2014."
+  },
+  {
+   "k": "swap",
+   "vo": "Okay. Same dentist.",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Same dentist.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Three"
+      },
+      {
+       "t": "fixes.",
+       "style": "hl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "k": "hero",
+   "go": 0.2,
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Calm before"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you read"
+      },
+      {
+       "t": "a word.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "It opens calm. Still water, one perfect tooth. You're relaxed before you've read a word."
+  },
+  {
+   "k": "fix",
+   "spot": "first",
+   "label": "One line that holds still",
+   "vo": "Then one headline that holds still. Taking new patients, in Springfield."
+  },
+  {
+   "k": "fix",
+   "spot": "booking",
+   "label": "Pick a time, done",
+   "vo": "Real openings. Tap a time, and you're done."
+  },
+  {
+   "k": "fix",
+   "spot": "insurance",
+   "label": "Nothing to download",
+   "vo": "And the plans are right on the page, with an answer for people who don't have one."
+  },
+  {
+   "k": "line",
+   "vo": "So here's what you say to the owner. You don't need a new brand. You need three fixes, so new patients stop getting stuck.",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "You don't need a new brand. You need three fixes, so new patients"
+      },
+      {
+       "t": "stop getting stuck.",
+       "style": "hl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "k": "cta",
+   "vo": "The checklist I'd use is in my free playbook. Link in my bio.",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The checklist",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "I'd use,"
+      },
+      {
+       "t": "free.",
+       "style": "serif"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": {
+  "before": {
+   "img": "dentist-before.jpg",
+   "theme": "#1b6f78",
+   "h": 1760,
+   "spots": {
+    "first": {
+     "x": 0,
+     "y": 125,
+     "w": 390,
+     "h": 214
+    },
+    "booking": {
+     "x": 16,
+     "y": 1065.2,
+     "w": 358,
+     "h": 360.9
+    },
+    "insurance": {
+     "x": 16,
+     "y": 1558.2,
+     "w": 262.5,
+     "h": 19
+    }
+   },
+   "slider": {
+    "y": 125,
+    "h": 214,
+    "imgs": [
+     "dentist-before-s1.jpg",
+     "dentist-before-s2.jpg",
+     "dentist-before-s3.jpg"
+    ]
+   }
+  },
+  "after": {
+   "live": "dentist",
+   "img": "",
+   "theme": "#c9d6dd",
+   "h": 5986,
+   "spots": {
+    "first": {
+     "x": 22,
+     "y": 108,
+     "w": 288.5,
+     "h": 162.4
+    },
+    "booking": {
+     "x": 22,
+     "y": 596,
+     "w": 346,
+     "h": 142.8
+    },
+    "insurance": {
+     "x": 22,
+     "y": 1179,
+     "w": 346,
+     "h": 427.4
+    }
+   }
+  }
+ },
+ "dur": [
+  4.14,
+  4.65,
+  6.12,
+  5.73,
+  6.68,
+  1.65,
+  5.72,
+  4.3,
+  2.52,
+  3.41,
+  5.91,
+  3.45
+ ]
+}

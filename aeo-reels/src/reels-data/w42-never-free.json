@@ -1,0 +1,222 @@
+{
+ "id": "w42-never-free",
+ "title": "Never build your first site for free",
+ "tag": "FIRST CLIENT",
+ "keyword": "PRICE",
+ "caption": "Free work gets treated like it's worth nothing. Offer an honest founding rate instead, and trade the discount for a review and a case study. Comment PRICE and I'll send my free pricing sheet.",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "NEVER",
+   "line": [
+    {
+     "t": "build your first",
+     "style": "muted"
+    },
+    {
+     "t": "site"
+    },
+    {
+     "t": "for free.",
+     "style": "serif"
+    }
+   ],
+   "vo": "If you're new, never build your first website for free. Even when it feels like the only way in."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Free tells them",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "it's worth",
+       "style": "muted"
+      },
+      {
+       "t": "nothing.",
+       "style": "hl"
+      }
+     ],
+     "size": 96
+    }
+   ],
+   "vo": "Free tells the owner it's worth nothing. So they treat it like nothing. They skip calls, send photos late, and change their mind every week.",
+   "prop": {
+    "p": "tag",
+    "text": "$0",
+    "sub": "worth nothing"
+   },
+   "note": "Why free backfires"
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Free site,",
+     "style": "muted"
+    },
+    {
+     "t": "week six:",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“Can we redo the homepage again?”"
+    },
+    {
+     "who": "The owner",
+     "text": "“Also my nephew says it should be purple.”"
+    },
+    {
+     "who": "You",
+     "text": "“…sure.”",
+     "right": true
+    }
+   ],
+   "vo": "Week six of a free site sounds like this. Can we redo the homepage again? Also my nephew thinks it should be purple. And you say, sure."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Charge something."
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Just not",
+       "style": "muted"
+      },
+      {
+       "t": "full price.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "So charge something. Just not full price. Call it a founding client rate, and be honest about why it's lower.",
+   "prop": {
+    "p": "slider",
+    "left": "Free",
+    "right": "Full price",
+    "to": 0.4,
+    "from": 0
+   },
+   "note": "The fix"
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "Full price",
+     "price": "$2,500",
+     "items": [
+      "5-page site",
+      "Call tracking"
+     ]
+    },
+    {
+     "name": "Founding rate",
+     "price": "$900",
+     "items": [
+      "Same site",
+      "They leave a review",
+      "You get a case study"
+     ],
+     "pick": true
+    }
+   ],
+   "vo": "Say your full price is twenty five hundred. Your founding rate is nine hundred, same site. In return, they give you a review and let you use them as a case study."
+  },
+  {
+   "k": "quote",
+   "who": "Say it straight",
+   "text": "“You're my founding client, so you get a lower rate. In exchange, I need a review and a case study.”",
+   "vo": "Say it straight. You're my founding client, so you get a lower rate. In exchange I need a written review and permission to show the results."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Now they",
+       "style": "muted"
+      },
+      {
+       "t": "paid.",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "So they",
+       "style": "muted"
+      },
+      {
+       "t": "show up.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Now they've paid. So they show up, they answer emails, and they care whether the site works.",
+   "prop": {
+    "p": "person",
+    "label": "Paid client",
+    "mark": "✓"
+   },
+   "note": "Why it works"
+  },
+  {
+   "k": "strike",
+   "pre": "Your first client isn't",
+   "struck": "a favor.",
+   "post": [
+    {
+     "t": "It's your"
+    },
+    {
+     "t": "first proof.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Your first client isn't a favor you do. It's the first proof your business works, and proof is what sells client number two."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "pricing sheet?",
+   "sub": "founding rate and full price",
+   "keyword": "PRICE",
+   "vo": "Want my free pricing sheet, with founding and full rates laid out? Comment price and I'll send it."
+  }
+ ],
+ "dur": [
+  5.66,
+  8.27,
+  8.38,
+  6.56,
+  8.95,
+  7.49,
+  5.46,
+  7.28,
+  4.74
+ ]
+}

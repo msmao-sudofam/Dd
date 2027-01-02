@@ -1,0 +1,759 @@
+{
+ "id": "E30-the-free-mini-audit",
+ "title": "The free mini-audit that opens doors",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E30",
+ "keyword": "CLIENT",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "FREE",
+   "line": [
+    {
+     "t": "ten minutes,",
+     "style": "muted"
+    },
+    {
+     "t": "three findings.",
+     "style": "serif"
+    }
+   ],
+   "note": "Where it fits",
+   "vo": "The easiest way into a conversation with an owner is to give them something useful first. A ten minute check of their site and listing, sent free. This lesson is the method."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Where it fits",
+    "The ten minute check",
+    "Picking three findings",
+    "Writing it kindly",
+    "No fake urgency",
+    "The soft ask"
+   ],
+   "vo": "Here's the order. Where it fits in your outreach. The ten minute check. Picking three findings. Writing them kindly. No fake urgency. And the soft ask at the end.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Ask first,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "then send.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Where it fits. Your first message still asks one easy question, like extra lesson eleven. When they reply, you offer the audit. You never send it cold.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Question",
+     "Reply",
+     "Audit",
+     "Call"
+    ]
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Your offer, after they reply",
+   "text": "I took a quick look at your site and Google listing. Want the three things I'd fix first?",
+   "vo": "It sounds like this. I took a quick look at your site and Google listing. Want me to send the three things I'd fix first? Free, no strings attached."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Same rules",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "as lesson eleven.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Every channel rule from lesson eleven still applies. Public business details only, written and sent by you, one owner at a time. If they say no thanks, that's the end of it."
+  },
+  {
+   "k": "bignum",
+   "value": "10 min",
+   "label": [
+    {
+     "t": "timer on,",
+     "style": "muted"
+    },
+    {
+     "t": "then stop.",
+     "style": "serif"
+    }
+   ],
+   "note": "The ten minute check",
+   "vo": "Now the check. Set a timer for ten minutes. Go longer and you'll find everything, and the note turns into a lecture. Ten minutes, six checks, then stop."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The six"
+    },
+    {
+     "t": "checks",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Phone test",
+    "Tap to call",
+    "Speed feel",
+    "Title in Google",
+    "Listing completeness",
+    "Review recency"
+   ],
+   "vo": "Here are the six. The phone test. Tap to call. How fast it feels. The title in Google. How complete the listing is. And how recent the reviews are.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the phone test.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One. Open the site on your phone, not a laptop. On the first screen, can you tell what they do and where? That's the sixty second phone test from the homepage checklist.",
+   "prop": {
+    "p": "person",
+    "label": "Customer",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Two:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "tap the number.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Two. Tap the phone number. Does the dialler open with the right number in it? A number shown as a picture, or one you can't tap, is a common find."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Three:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "how fast it feels.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Three. Load it on mobile data and count. Does something useful appear quickly, or do you stare at a white screen? A public speed test helps, but describe what a customer feels.",
+   "prop": {
+    "p": "slider",
+    "left": "Instant",
+    "right": "Gave up",
+    "from": 0.1,
+    "to": 0.7
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Four:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "what Google shows.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Four. Search their business name and read the blue headline Google shows. If it just says home, or the name of a theme, that's a quick fix worth mentioning."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Five:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the listing.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Five. Open their Google listing. Are the hours filled in? Is the category specific? Are there recent real photos? Does the website link work? The listing lesson has the full list.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Hours",
+     "Category",
+     "Photos",
+     "Link"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Six:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the newest review.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Six. Look at the date of the newest review, and whether the owner replies. A last review from many months ago is worth a line. Don't comment on what customers wrote."
+  },
+  {
+   "k": "strike",
+   "pre": "Look,",
+   "struck": "don't poke.",
+   "post": [
+    {
+     "t": "Public pages,"
+    },
+    {
+     "t": "customer's eyes.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Stay public. Don't send test messages through their contact form, don't try to log in anywhere, and don't run tools that hammer their site. Look the way a customer would."
+  },
+  {
+   "k": "stat",
+   "title": "FENWICK ELECTRIC · MADE-UP CHECK",
+   "rows": [
+    {
+     "label": "Tap to call",
+     "value": "number is an image",
+     "bad": true
+    },
+    {
+     "label": "Title in Google",
+     "value": "just says Home",
+     "bad": true
+    },
+    {
+     "label": "Listing",
+     "value": "website link is broken",
+     "bad": true
+    },
+    {
+     "label": "Newest review",
+     "value": "last week, with a reply"
+    }
+   ],
+   "note": "Picking and writing three",
+   "vo": "A made up check for Fenwick Electric. The number is an image you can't tap. Google's title just says home. The listing's website link is broken. Reviews are recent and answered."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Pick three,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not twelve.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "You'll usually find more than three. Send three anyway. Twelve problems feels like an attack. Three feels like help, and it leaves the rest for the call.",
+   "prop": {
+    "p": "grid",
+    "n": 12,
+    "on": 3
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "How to"
+    },
+    {
+     "t": "pick",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Closest to a phone call",
+    "They can see it themselves",
+    "Quick to fix"
+   ],
+   "vo": "Pick the three closest to the phone ringing. Things they can see for themselves on their own phone. And things that are quick to fix, so the note feels doable, not heavy."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Open with",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "something true and good.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Start with one genuine good thing. In the example, the reviews are recent and every one has a reply. That's real, and it shows you actually looked."
+  },
+  {
+   "k": "versus",
+   "top": "Same finding, two ways",
+   "a": {
+    "label": "Judging",
+    "sub": "\"Your site is broken.\""
+   },
+   "b": {
+    "label": "Customer's view",
+    "sub": "\"I tapped your number. Nothing.\""
+   },
+   "vo": "Then describe what a customer experiences. Your site is broken puts them on the defence. When I tapped your number on my phone, nothing happened, just reports what you saw."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Every finding,"
+    },
+    {
+     "t": "three lines",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "What I saw",
+    "Why a customer cares",
+    "The fix, in one line"
+   ],
+   "vo": "Write each finding in three short lines. What I saw. Why a customer would care. And the fix, in one line. No jargon. No schema, no title tags, no speed scores.",
+   "numbered": true
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Fenwick Electric",
+   "lines": [
+    "Saw: your number is an image.",
+    "Why: phone visitors can't tap to call.",
+    "Fix: make it a tap-to-call link."
+   ],
+   "vo": "Like this. I saw your phone number is an image. People on phones can't tap it to call you. The fix is a real tap to call link. It's a small job."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "\"ugly\" or \"outdated.\"",
+   "post": [
+    {
+     "t": "Describe,"
+    },
+    {
+     "t": "don't judge.",
+     "style": "hl"
+    }
+   ],
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "!"
+   },
+   "vo": "Skip judging words. Ugly, outdated, amateur. Someone they like may have built it, maybe their kid. Describe what happens, and let them reach the conclusion on their own."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No fake",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "urgency.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the line you don't cross. No you're losing thousands a month. No Google is about to penalise you. You don't know those things, so you don't say them.",
+   "note": "No fake urgency"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Never in"
+    },
+    {
+     "t": "the note",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Made-up money lost",
+    "Penalty threats",
+    "Only two spots left",
+    "Offers that expire tonight",
+    "Digs at competitors"
+   ],
+   "vo": "None of these, ever. Made up dollar figures. Penalty threats. Only two spots left. Offers that expire tonight. Or digs at a competitor. Honest findings are persuasive enough.",
+   "bad": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Free",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "means free.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And free means free. Say plainly that the notes are theirs. They can fix it themselves, hand it to a nephew, or hire someone else. That honesty is what builds trust.",
+   "prop": {
+    "p": "tag",
+    "text": "$0",
+    "sub": "no strings"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Note or",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "60-second video.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Send it as a one page note, or a sixty second screen recording on your phone, like the walkthrough in lesson seven. A video shows the problem happening, which a note can't.",
+   "note": "Sending it, and the ask",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "One-page note",
+     "60-sec video"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Talk like you're",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "standing next to them.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "For a video, open their site on your phone, show the three findings in order, and talk like you're standing beside them. No face needed. Under a minute, one take is fine."
+  },
+  {
+   "k": "dm",
+   "app": "Instagram DM",
+   "from": "Fenwick Electric",
+   "lines": [
+    "Here are the 3 things I found.",
+    "The notes are yours either way.",
+    "Happy to walk through the fixes.",
+    "15 min, Tue at 10 or Thu at 3?"
+   ],
+   "vo": "Last, the soft ask. Here are the three things. The notes are yours either way. Happy to walk through the fixes. Fifteen minutes, Tuesday at ten or Thursday at three?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Two times,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not a booking link.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Two times, same as extra lesson eleven. Not a calendar link, not a pitch, not a price. The call is where you diagnose, like lesson thirteen. The note just opens the door.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One nudge,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "then stop.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "No reply? One short nudge after three or four days. Did the notes come through okay? Then stop. Log it in the tracker with the date, and move to the next owner."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The findings become",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the call's agenda.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If they book, the three findings are your agenda. And if you built them a demo in week two, that's what you show once you've walked through the fixes.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Audit",
+     "Call",
+     "Demo"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Asked before sending",
+    "Ten minute timer",
+    "One good thing, three findings",
+    "Customer's view, no jargon",
+    "No fake urgency",
+    "Two times, one nudge"
+   ],
+   "vo": "Check it yourself. You asked before sending. Ten minutes on the timer. One good thing, then three findings. The customer's view, no jargon. No fake urgency. Two times, then one nudge.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Check 3 leads in 10 min each",
+    "Write one 3-finding note",
+    "Offer it after the next reply"
+   ],
+   "vo": "Do this now. Run the ten minute check on three leads from your tracker. Write one three finding note with the template. Then offer it to the next owner who replies.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  9.13,
+  8.77,
+  8.04,
+  7.84,
+  9.19,
+  8.09,
+  7.93,
+  9.03,
+  7.75,
+  9.67,
+  8.5,
+  9.77,
+  9.02,
+  9.27,
+  9.47,
+  8.05,
+  8.9,
+  7.9,
+  9.36,
+  8.25,
+  7.3,
+  9.19,
+  7.85,
+  9.46,
+  8.94,
+  9.28,
+  9.06,
+  8.64,
+  9.23,
+  8.54,
+  7.55,
+  10.0,
+  8.81
+ ]
+}

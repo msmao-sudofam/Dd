@@ -1,0 +1,214 @@
+{
+ "id": "w43-no-jargon",
+ "title": "Stop saying SEO to a plumber",
+ "tag": "WEB DESIGN SALES",
+ "keyword": "CALL",
+ "caption": "Jargon doesn't make you sound expert. It makes you sound expensive and confusing. Translate every term into calls, jobs and dollars. Comment CALL and I'll send my free sales call script.",
+ "beats": [
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "SEO."
+      },
+      {
+       "t": "CTA.",
+       "style": "muted"
+      },
+      {
+       "t": "CRO.",
+       "style": "serif"
+      }
+     ],
+     "size": 100
+    },
+    {
+     "parts": [
+      {
+       "t": "UX. KPI.",
+       "style": "muted"
+      }
+     ],
+     "size": 80
+    }
+   ],
+   "vo": "SEO. CTA. CRO. UX. If that's how you talk on a sales call, you're losing the room.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "SEO",
+     "CTA",
+     "CRO",
+     "UX"
+    ]
+   },
+   "note": "The mistake"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "You think it sounds",
+       "style": "muted"
+      },
+      {
+       "t": "smart.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "They hear",
+       "style": "muted"
+      },
+      {
+       "t": "expensive.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "You think it makes you sound smart. The owner hears expensive and confusing, and nobody buys what they don't understand.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "What they say",
+   "text": "“Let me think about it.”",
+   "sub": [
+    {
+     "t": "= I didn't follow any of that",
+     "style": "muted"
+    }
+   ],
+   "vo": "And when they're lost, they won't admit it. They just say, let me think about it. Which really means, I didn't follow a word."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Translate it"
+    }
+   ],
+   "items": [
+    "SEO → show up on Google",
+    "CTA → the call button",
+    "CRO → more calls, same visitors",
+    "UX → easy on a phone"
+   ],
+   "vo": "So translate everything. SEO means you show up when people search. A CTA is the call button. CRO is more calls from the same visitors. UX means it's easy on a phone.",
+   "note": "Translate it"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "“We'll optimize your SEO”",
+    "sub": "blank stare"
+   },
+   "b": {
+    "label": "“You'll show up for roofer near me”",
+    "sub": "a nod"
+   },
+   "vo": "Compare. We'll optimize your SEO gets a blank stare. You'll show up when someone searches roofer near me gets a nod."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Talk in",
+       "style": "muted"
+      },
+      {
+       "t": "their numbers.",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Calls. Jobs. Dollars.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Better yet, talk in their numbers. Calls, booked jobs, dollars. A roofer knows exactly what one extra roof is worth.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Calls",
+     "Jobs",
+     "Dollars"
+    ]
+   },
+   "note": "Use their numbers"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“If the site brought in two more roofs a month, what's that worth?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“About twenty grand.”"
+    },
+    {
+     "who": "You",
+     "text": "“And the site is three thousand.”",
+     "right": true
+    }
+   ],
+   "vo": "Try this. If the site brought in two more roofs a month, what's that worth to you? They do the math. Now three thousand dollars sounds small."
+  },
+  {
+   "k": "strike",
+   "pre": "You don't need to sound",
+   "struck": "technical.",
+   "post": [
+    {
+     "t": "You need to sound"
+    },
+    {
+     "t": "clear.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You don't need to sound technical. You need to sound clear. Clear is what closes."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "sales call script?",
+   "sub": "plain-English answers to every question",
+   "keyword": "CALL",
+   "vo": "Want my free sales call script, written in plain English? Comment call and I'll send it."
+  }
+ ],
+ "dur": [
+  7.92,
+  6.63,
+  7.32,
+  11.89,
+  6.66,
+  7.49,
+  10.28,
+  5.08,
+  4.49
+ ]
+}

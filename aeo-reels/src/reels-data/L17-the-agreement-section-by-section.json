@@ -1,0 +1,689 @@
+{
+ "id": "L17-the-agreement-section-by-section",
+ "title": "The agreement, section by section",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 5",
+ "counter": "L17",
+ "phone": {
+  "name": "Hollis Creek Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "11",
+   "line": [
+    {
+     "t": "sections,",
+     "style": "muted"
+    },
+    {
+     "t": "in plain English.",
+     "style": "serif"
+    }
+   ],
+   "vo": "They said yes. Before any work starts, you both sign a short agreement. This lesson walks through every section, so you can explain it to an owner in plain English.",
+   "note": "The agreement"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "This is a template.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Have a lawyer review it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One thing first. The template is a starting point. It isn't legal advice, and neither is this lesson. Have a lawyer in your state review it before you use it.",
+   "prop": {
+    "p": "tag",
+    "text": "Lawyer",
+    "sub": "before your first send"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One review.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Then you reuse it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Contract rules differ by state and country. You pay for one review, make the changes, and then you have a version you can reuse."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Scope and content",
+    "Timeline and revisions",
+    "Who owns what",
+    "Payment",
+    "When a client goes quiet",
+    "The last sections",
+    "When the owner asks why"
+   ],
+   "vo": "Here's the order. Scope and content. Timeline and revisions. Who owns what. Payment. What happens when a client goes quiet. The last few sections. And answers for when the owner asks why.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No brackets left",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "when you send it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Open Template five C from your week five worksheets. Anything in brackets is a blank for you to fill. Don't send it with a single bracket left.",
+   "prop": {
+    "p": "tag",
+    "text": "5C",
+    "sub": "website agreement"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Not a scope",
+    "sub": "\"A website\""
+   },
+   "b": {
+    "label": "A scope",
+    "sub": "\"Five pages, listed by name\""
+   },
+   "vo": "Section one is scope. A website isn't a scope. It could mean anything. Five pages, listed by name, is a scope.",
+   "note": "Scope and content"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Hollis Creek"
+    },
+    {
+     "t": "fictional",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Home",
+    "Drain cleaning",
+    "Water heaters",
+    "Repiping",
+    "Contact"
+   ],
+   "vo": "For our made up plumber, that's home, drain cleaning, water heaters, repiping and contact. If a sixth page comes up later, everyone can see it wasn't on the list."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Also list",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "what's not included.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then list what's not included. Online booking, a store, logo design, photography. Written down now, it's friendly. Brought up later, it sounds like an excuse."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Section 2:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "what they send you.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Section two is content. The client supplies the logo, the photos, the service list and the licence numbers. You'll send them a checklist for that in week six."
+  },
+  {
+   "k": "strike",
+   "pre": "The clock starts",
+   "struck": "when they sign.",
+   "post": [
+    {
+     "t": "It starts when"
+    },
+    {
+     "t": "content is in.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Section three is the timeline. The clock doesn't start when they sign. It starts when everything on the content checklist has arrived.",
+   "note": "Timeline and revisions"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No content yet?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "No clock yet.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Otherwise you could promise two weeks, wait three weeks for photos, and be late on a job you couldn't start."
+  },
+  {
+   "k": "bignum",
+   "value": "2",
+   "label": [
+    {
+     "t": "revision rounds,",
+     "style": "muted"
+    },
+    {
+     "t": "in the template.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Section four is revisions. The template says two rounds. Change that if your price page or proposal says something else. All your documents have to match."
+  },
+  {
+   "k": "quote",
+   "who": "What a round is",
+   "text": "One round is one list of changes, sent in one message.",
+   "vo": "And define a round. One round is one list of changes, sent in one message. That one sentence can save you more hours than any other line in the document."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "One round",
+    "sub": "one list, one message"
+   },
+   "b": {
+    "label": "Not one round",
+    "sub": "14 texts over 9 days"
+   },
+   "vo": "Without it, a round can turn into fourteen texts over nine days. With it, you can say, send me the full list and I'll do it all together.",
+   "win": "a"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They own it.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "You're invited.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Section five is ownership. The client owns the domain, the hosting account, the Google Business Profile and the analytics. You get invited in as a user.",
+   "note": "Who owns what",
+   "prop": {
+    "p": "people",
+    "a": "Client",
+    "b": "You"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Hold their domain",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "and you lose their trust.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why give up that control? When it's in their name, they can trust you. If you hold it, you look like you're keeping a hostage, even when you mean well."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Paid in full?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "The site is theirs.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "On full payment, they also own the finished design and the copy. You keep your general templates and know how, so you can use them on the next job."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Section 6:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "can you show it?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Section six is your portfolio. Can you show the finished site? Yes, yes after a written okay, or no. Ask now, because it's an easy question at the start."
+  },
+  {
+   "k": "stat",
+   "title": "PAYMENT · PICK ONE",
+   "rows": [
+    {
+     "label": "Two parts",
+     "value": "two dates"
+    },
+    {
+     "label": "Three parts",
+     "value": "three dates"
+    }
+   ],
+   "vo": "Section seven is payment. Half to start and half at launch. Or three payments, at the start, at first draft, and at launch. Tick one box.",
+   "note": "Payment"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "7 days late?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Work pauses.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "In the template, if a payment is more than seven days late, work pauses until it's paid. You'll set up the payment links to match in the next lesson."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "What if",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "they go quiet?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Section eight is the one people forget. What happens when a client goes quiet. You're waiting on photos, and the messages just stop.",
+   "note": "When it goes quiet",
+   "prop": {
+    "p": "person",
+    "label": "Client",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "stat",
+   "title": "CLIENT GOES QUIET · TEMPLATE",
+   "rows": [
+    {
+     "label": "After 30 days",
+     "value": "paused"
+    },
+    {
+     "label": "After 60 days",
+     "value": "closed"
+    }
+   ],
+   "vo": "In the template, after thirty days of waiting, the project pauses and may need a new start date. After sixty, it closes, and payment is due for work done so far."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Pick a number.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Agree on it early.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Ask your lawyer about those day counts. What matters is that there's a number, and that both of you saw it on day one."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Extra work?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Quoted in writing.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Section nine is change orders. Extra work gets quoted in writing, and starts after the client signs. That's all of lesson nineteen.",
+   "note": "The last sections"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Care plan:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a clear yes or no.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Section ten is the care plan. They tick yes or no. It's month to month, with thirty days' notice to cancel. If they say no, write down what edits will cost."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Section 11:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "what you don't promise.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Section eleven is limits. You don't promise rankings, AI mentions, calls or revenue. The liability and governing law wording comes from your lawyer. Don't write that part yourself."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They'll ask why.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Have short answers.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now, some owners will question it. That's fair. They're about to sign something. Script five D has short answers for the common ones.",
+   "note": "When they ask why"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "Do we really need a contract for a website?"
+    },
+    {
+     "who": "You",
+     "text": "It's two pages. It says what you're getting, when, and what you own. It protects you as much as me.",
+     "right": true
+    }
+   ],
+   "vo": "Do we really need a contract for a website? It's two pages. It says what you're getting, when, and what you own. It protects you as much as me."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "Two rounds? What if I need more?"
+    },
+    {
+     "who": "You",
+     "text": "It's a flat price per round, written down before I start it.",
+     "right": true
+    }
+   ],
+   "vo": "Two rounds? What if I need more? It's a flat price per round, written down before I start it."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "Can my lawyer look at it?"
+    },
+    {
+     "who": "You",
+     "text": "Of course. Send me any changes and I'll look at them.",
+     "right": true
+    }
+   ],
+   "vo": "Can my lawyer look at it? Of course. Send me any changes and I'll look at them. Never rush someone past that question."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Week five self-check,"
+    },
+    {
+     "t": "agreement",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "All 11 sections filled in",
+    "Revision rounds counted + defined",
+    "Accounts in the client's name",
+    "Quiet clause has a day count",
+    "Lawyer review status written down"
+   ],
+   "vo": "Your week five self check. All eleven sections filled. Rounds counted and defined. Accounts in the client's name. A quiet clause with days. And your lawyer review status, written down.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Make a copy of Template 5C",
+    "Fill it for your practice client",
+    "Book a lawyer review"
+   ],
+   "vo": "Do this now. Make a copy of Template five C. Fill it in for your practice client. Then book a lawyer review, even a short one, before your first real send.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.91,
+  8.38,
+  6.74,
+  10.18,
+  7.67,
+  5.81,
+  8.83,
+  8.38,
+  8.65,
+  7.29,
+  5.51,
+  8.49,
+  8.27,
+  7.06,
+  8.33,
+  7.53,
+  7.68,
+  8.16,
+  7.34,
+  7.76,
+  6.99,
+  8.55,
+  6.0,
+  7.21,
+  8.34,
+  9.69,
+  6.99,
+  7.15,
+  4.89,
+  6.05,
+  10.05,
+  8.35
+ ]
+}

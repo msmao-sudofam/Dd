@@ -1,0 +1,69 @@
+{
+ "id": "t03-facebook",
+ "situation": "we already have a Facebook page",
+ "headline": [
+  {
+   "t": "He thinks Facebook"
+  },
+  {
+   "t": "is enough.",
+   "style": "serif"
+  }
+ ],
+ "owner": {
+  "name": "Luis",
+  "trade": "plumber"
+ },
+ "beats": [
+  {
+   "k": "owner",
+   "text": "We have a Facebook page. We're good.",
+   "mood": 0.1
+  },
+  {
+   "k": "draft",
+   "text": "Nobody's on Facebook anymore."
+  },
+  {
+   "k": "me",
+   "text": "Keep it. It's great for people who know you."
+  },
+  {
+   "k": "owner",
+   "text": "exactly",
+   "mood": 0.3
+  },
+  {
+   "k": "me",
+   "text": "Now search \"plumber near me\" like you're a stranger.",
+   "win": "He checks. You don't argue."
+  },
+  {
+   "k": "owner",
+   "text": "my old boss is first",
+   "mood": 0.5,
+   "pause": 1.3,
+   "turn": true
+  },
+  {
+   "k": "owner",
+   "text": "I'm not even on here",
+   "mood": 0.65
+  },
+  {
+   "k": "owner",
+   "text": "how do I get on this??",
+   "mood": 0.85
+  }
+ ],
+ "end": [
+  {
+   "t": "Don't argue."
+  },
+  {
+   "t": "Let them search.",
+   "style": "hl"
+  }
+ ],
+ "caption": "Facebook reaches people who already know them. Search reaches people who need a plumber tonight. Don't argue it. Ask them to look, then help them fix what they saw. Comment CALL and I'll send you the free sales call script. Example chat, written for teaching."
+}

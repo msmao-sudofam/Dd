@@ -1,0 +1,175 @@
+{
+ "id": "w51-budget-ready",
+ "title": "Find owners who already spend",
+ "tag": "FIRST CLIENT",
+ "keyword": "CLIENT",
+ "caption": "The easiest client isn't the one with no marketing. It's the one already paying for ads or leads that land on a weak page. Click their ad, then offer to fix where it goes. Comment CLIENT and I'll send my free first-client roadmap.",
+ "beats": [
+  {
+   "k": "stat",
+   "title": "the owner you want",
+   "rows": [
+    {
+     "label": "Budget",
+     "value": "$5,000 ready"
+    },
+    {
+     "label": "Already paying for",
+     "value": "ads + lead sites"
+    },
+    {
+     "label": "Where the clicks go",
+     "value": "a weak homepage",
+     "bad": true
+    }
+   ],
+   "vo": "The best client isn't the one with no website. It's the one already spending money on marketing that isn't working."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Non-spenders need",
+       "style": "muted"
+      },
+      {
+       "t": "convincing.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Spenders need",
+       "style": "muted"
+      },
+      {
+       "t": "a fix.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "An owner who spends nothing needs to be convinced marketing matters. An owner who already spends just needs a fix. That's a much shorter sale.",
+   "prop": {
+    "p": "slider",
+    "left": "Needs convincing",
+    "right": "Needs a fix",
+    "to": 0.9,
+    "from": 0.1
+   },
+   "note": "The best client"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Signs they have budget"
+    }
+   ],
+   "items": [
+    "Google or Facebook ads",
+    "Paying Angi or Thumbtack",
+    "Wrapped trucks, yard signs",
+    "Hiring right now"
+   ],
+   "vo": "Look for signs. They run Google or Facebook ads. They pay for leads on Angi or Thumbtack. Their trucks are wrapped. Or they're hiring.",
+   "note": "The signs"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then click",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "their ad.",
+       "style": "hl"
+      }
+     ],
+     "size": 104
+    }
+   ],
+   "vo": "Then click their ad and see where it sends people. Often it's a slow homepage with no clear way to call.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Ad",
+     "Homepage",
+     "No call"
+    ]
+   }
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Owner, Apex HVAC",
+   "lines": [
+    "Saw your Google ad for AC repair.",
+    "It sends people to your homepage,",
+    "not a page about AC repair.",
+    "Want a quick mockup of one?"
+   ],
+   "vo": "Then write this. Saw your ad for AC repair. It sends people to your homepage, not a page about AC repair. Want a quick mockup of one?"
+  },
+  {
+   "k": "strike",
+   "pre": "You're not asking for",
+   "struck": "new money.",
+   "post": [
+    {
+     "t": "You're fixing"
+    },
+    {
+     "t": "money they already spend.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Now you're not asking them to spend new money. You're fixing money they already spend every month.",
+   "note": "The pitch",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "no budget",
+    "sub": "“why do I need this?”"
+   },
+   "b": {
+    "label": "already spending",
+    "sub": "“how fast can you fix it?”"
+   },
+   "vo": "One owner asks, why do I need this? The other asks, how fast can you fix it? Go find the second one."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "first-client roadmap?",
+   "sub": "where to find owners with budget",
+   "keyword": "CLIENT",
+   "vo": "Want my free first client roadmap, with where to find these owners? Comment client and I'll send it."
+  }
+ ],
+ "dur": [
+  6.09,
+  8.02,
+  8.89,
+  6.07,
+  8.72,
+  5.42,
+  7.44,
+  4.82
+ ]
+}

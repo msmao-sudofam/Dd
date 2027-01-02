@@ -1,0 +1,69 @@
+{
+ "id": "t08-slow",
+ "situation": "business is slow right now",
+ "headline": [
+  {
+   "t": "Business is slow."
+  },
+  {
+   "t": "Do you back off?",
+   "style": "serif"
+  }
+ ],
+ "owner": {
+  "name": "Walt",
+  "trade": "house painter"
+ },
+ "beats": [
+  {
+   "k": "owner",
+   "text": "Can't. Business is slow right now.",
+   "mood": 0.1
+  },
+  {
+   "k": "draft",
+   "text": "That's why you need a website!"
+  },
+  {
+   "k": "me",
+   "text": "Makes sense. When does it pick up?"
+  },
+  {
+   "k": "owner",
+   "text": "April. then it's nuts",
+   "mood": 0.35
+  },
+  {
+   "k": "me",
+   "text": "So we start March 1st and it's live before April. Three payments, same total.",
+   "win": "Turn \"not now\" into a date."
+  },
+  {
+   "k": "owner",
+   "text": "huh. I could do that",
+   "mood": 0.65,
+   "pause": 1,
+   "turn": true
+  },
+  {
+   "k": "me",
+   "text": "Want me to hold March 1st?"
+  },
+  {
+   "k": "owner",
+   "text": "hold it",
+   "mood": 0.88,
+   "react": "OK"
+  }
+ ],
+ "end": [
+  {
+   "t": "Slow isn't no."
+  },
+  {
+   "t": "Get a date.",
+   "style": "hl"
+  }
+ ],
+ "caption": "Slow season means money is tight. Busy season means no time. So ask when it picks up, count back a month, and offer a real start date. Split the payments and keep the total. Comment CALL and I'll send you the free sales call script. Example chat, written for teaching."
+}

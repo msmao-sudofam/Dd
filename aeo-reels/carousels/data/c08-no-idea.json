@@ -1,0 +1,71 @@
+{
+ "id": "c08-no-idea",
+ "title": "“No idea.” How to find out what a customer is worth",
+ "tag": "SALES CALLS",
+ "caption": "Ask an owner what one customer is worth and you’ll often hear “no idea.” Ask what they charged on the last job and you’ll get a number. Slide 7 is the sheet to fill in while they talk. The job-value math is worked out for 6 niches in my free playbook, link in my bio.\n\n#webdesign #webdesigner #freelancewebdesigner #webdesignbusiness #sellingwebsites",
+ "alt": "Carousel with four easier questions to ask when an owner can’t say what a customer is worth, and a fill-in sheet for the math.",
+ "slides": [
+  {
+   "k": "cover",
+   "big": "“NO IDEA.”",
+   "line": [
+    { "t": "They can’t tell you", "style": "muted" },
+    { "t": "what a customer is worth.", "style": "serif" },
+    { "t": "Ask this.", "style": "hl" }
+   ],
+   "sub": "4 easier questions, and the math after."
+  },
+  {
+   "k": "script",
+   "h": "Ask about the last one instead",
+   "lines": [
+    { "who": "You", "t": "What’s one new customer worth to you?" },
+    { "who": "The owner", "t": "No idea. Every job’s different." },
+    { "who": "You", "t": "Fair. What did you charge on the last one you finished?" },
+    { "who": "The owner", "t": "That one? About $2,800." }
+   ]
+  },
+  {
+   "k": "list",
+   "h": "4 questions anyone can answer",
+   "items": [
+    "What did you charge on the last job you finished?",
+    "What’s a small one? What’s a big one?",
+    "How many of those do you do in a month?",
+    "Do people come back, or is it one and done?"
+   ],
+   "mark": "number"
+  },
+  {
+   "k": "text",
+   "h": "Write down the small number",
+   "body": "If they say $900 to $6,000, use $900. If your price makes sense at the low end, nobody can say you dreamed it up."
+  },
+  {
+   "k": "script",
+   "h": "Then put your price next to it",
+   "lines": [
+    { "who": "You", "t": "So a small job is about $900. The site’s $2,500. That’s three small jobs to cover it." },
+    { "who": "The owner", "t": "Huh. Three." },
+    { "who": "You", "t": "Does three more in a year sound realistic to you?" },
+    { "who": "The owner", "t": "Yeah, I’d hope so." }
+   ]
+  },
+  {
+   "k": "text",
+   "h": "If they ask “will it bring three?”",
+   "body": "Don’t say yes. You can’t control that. Say “I can’t promise a number. I can count the calls from the site with you every month, so you’ll know.”"
+  },
+  {
+   "k": "template",
+   "h": "Keep this sheet by the phone",
+   "body": "Last job: $____\nSmall job: $____\nBig job: $____\nJobs a month: ____\nCome back? yes / no\n\nMy price ÷ small job = ____\n\n“That’s ____ small jobs to cover it. Does that sound realistic over a year?”"
+  },
+  {
+   "k": "cta",
+   "h": "See it worked out for 6 niches",
+   "sub": "Roofers to hair salons. Part 4 of my free playbook. Link in my bio.",
+   "item": "The job-value math"
+  }
+ ]
+}

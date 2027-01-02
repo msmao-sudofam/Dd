@@ -1,0 +1,151 @@
+/* Website Closers carousel slides, 1080x1350. The why is in DESIGN.md.
+   --t (headline) and --u (everything else) run 0 to 1: template.html raises them until the copy fits,
+   so every size here reads "biggest minus range". */
+@font-face { font-family: InterTight; src: url(../../public/fonts/InterTight-var.woff2); font-weight: 100 900; }
+@font-face { font-family: Instrument; src: url(../../public/fonts/InstrumentSerif-Italic.woff2); font-style: italic; }
+@font-face { font-family: JetBrains; src: url(../../public/fonts/JetBrainsMono-var.woff2); font-weight: 100 800; }
+
+:root {
+  --paper: #F6F2EA; --deep: #ECE6DA; --ink: #10131C; --soft: #3A3F4E; --muted: #7C8092;
+  --cobalt: #3D3BF3; --citrus: #D9FF43; --red: #E5484D;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { display: flex; width: max-content; }
+
+.slide {
+  --t: 0; --u: 0; --bg: var(--paper); --fg: var(--ink); --sub: var(--soft); --rule: rgba(16, 19, 28, .16); --ring: rgba(16, 19, 28, .045);
+  position: relative; flex: none; width: 1080px; height: 1350px; contain: strict;
+  background: var(--bg); color: var(--fg); font-family: InterTight; font-kerning: normal;
+}
+.slide.dark { --bg: var(--ink); --fg: #fff; --sub: #C3C7D6; --rule: rgba(255, 255, 255, .2); --ring: rgba(255, 255, 255, .07); }
+
+/* Series mark: chip, count, handle */
+header, footer { position: absolute; left: 72px; right: 72px; z-index: 3; display: flex; justify-content: space-between; align-items: center; }
+header { top: 60px; }
+footer { bottom: 54px; font: 600 28px/1 InterTight; color: var(--sub); }
+.chip { background: var(--citrus); color: var(--ink); font: 800 28px/1 InterTight; letter-spacing: 2px; padding: 12px 18px; border-radius: 10px; }
+.count { font: 500 28px/1 JetBrains; color: var(--sub); }
+footer svg { width: 68px; height: 28px; margin-left: 20px; }
+footer .next { display: flex; align-items: center; color: var(--fg); }
+svg { fill: none; stroke: currentColor; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+
+.main { position: absolute; inset: 172px 72px 156px; z-index: 1; isolation: isolate; display: flex; flex-direction: column; }
+.h { font-weight: 800; line-height: .95; letter-spacing: -.036em; word-spacing: .02em; text-wrap: balance; }
+.h em, .serif { font-family: Instrument; font-style: italic; font-weight: 400; letter-spacing: -.012em; word-spacing: 0; }
+.h em { font-size: 1.07em; }
+.h em.turn { display: block; }
+.keep { white-space: nowrap; }
+.ph { color: var(--cobalt); font-weight: 600; }
+.stroke { position: absolute; z-index: -1; background: var(--citrus); clip-path: polygon(0 10%, 99.4% 0, 100% 90%, .5% 100%); }
+
+/* The thread and the ring that sits across a slide edge */
+.thread { position: absolute; inset: 0; width: 1080px; height: 1350px; z-index: 0; color: var(--cobalt); stroke-width: 8; }
+.thread circle { fill: var(--cobalt); stroke: none; }
+.cover .thread, .cta .thread, .template .thread, .compare .thread { z-index: 2; }
+.ring { position: absolute; top: 675px; width: 0; height: 0; }
+.ring::before, .ring::after { content: ""; position: absolute; border: 2px solid var(--ring); border-radius: 50%; inset: -302px; }
+.ring::after { inset: -432px; }
+
+/* Hang tag */
+.tag { filter: drop-shadow(0 26px 30px rgba(16, 19, 28, .24)); }
+.tag > div { background: var(--ink); color: #fff; clip-path: polygon(50% 0, 100% 18%, 100% 100%, 0 100%, 0 18%); border-radius: 18px; }
+.hole { position: absolute; left: 50%; transform: translateX(-50%); border-radius: 50%; background: var(--bg); }
+
+/* 1. Cover: bracketed word, mixed line, small tag that starts the thread */
+.word { position: relative; align-self: flex-start; padding: 34px 40px 30px 34px; color: var(--cobalt); font-weight: 800; letter-spacing: -.042em; word-spacing: .09em; line-height: .84; white-space: nowrap; }
+.word span { display: block; }
+.word i { position: absolute; width: 58px; height: 58px; border: 6px solid var(--ink); }
+.word i:nth-of-type(1) { left: 0; top: 0; border-right: 0; border-bottom: 0; }
+.word i:nth-of-type(2) { right: 0; top: 0; border-left: 0; border-bottom: 0; }
+.word i:nth-of-type(3) { left: 0; bottom: 0; border-right: 0; border-top: 0; }
+.word i:nth-of-type(4) { right: 0; bottom: 0; border-left: 0; border-top: 0; }
+.line { flex: 1; min-height: 0; margin-top: 42px; font-size: calc(156px - 88px * var(--u)); line-height: 1; letter-spacing: -.034em; }
+.cover.blue { --bg: var(--cobalt); --fg: #fff; --sub: #fff; --ring: rgba(255, 255, 255, .13); }
+.cover.dark .word, .cover.blue .word { color: #fff; }
+.cover.dark .word i, .cover.blue .word i { border-color: #fff; }
+.cover.dark .muted { color: #A3A8B8; }
+.cover.blue .muted { color: #DADAFF; }
+.cover.dark .line, .cover.blue .line { line-height: 1.06; }
+.cover.dark .hl, .cover.blue .hl { color: var(--ink); }
+.cover.blue .thread { color: #fff; }
+.cover.dark .tag > div { background: var(--paper); color: var(--ink); }
+.line::before { content: ""; float: right; width: 440px; height: 100%; shape-outside: inset(calc(100% - var(--clear)) 0 0 0); }
+.line .muted { color: var(--muted); font-weight: 400; }
+.line .bold, .line .hl { font-weight: 800; }
+.line .serif { font-size: 1.07em; }
+.cover .tag { position: absolute; right: 78px; bottom: 138px; width: 400px; z-index: 1; transform: rotate(-4deg); }
+.cover .tag > div { padding: 104px 34px 52px; text-align: center; font: italic 400 52px/1.04 Instrument; text-wrap: balance; }
+.cover .hole { top: 44px; width: 36px; height: 36px; }
+
+/* 2. Text: one huge statement, thread as the divider, body pushed right */
+.text .h { font-size: calc(290px - 206px * var(--t)); margin-bottom: 52px; }
+.text .body { margin: auto 0 0 160px; padding-top: 52px; font: 500 calc(60px - 18px * var(--u))/1.32 InterTight; letter-spacing: -.014em; color: var(--sub); text-wrap: pretty; }
+
+/* 3. List: a route, the thread runs through the stops */
+.list .h { font-size: calc(156px - 80px * var(--t)); }
+.rows { flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; gap: .56em; margin-top: 80px; list-style: none; font-size: calc(92px - 50px * var(--u)); }
+.rows li { display: grid; grid-template-columns: 76px 1fr; gap: 34px; align-items: center; font-weight: 600; line-height: 1.1; letter-spacing: -.028em; text-wrap: balance; }
+.mark { width: 76px; height: 76px; border-radius: 50%; background: var(--ink); color: var(--citrus); display: grid; place-items: center; font: 600 34px/1 JetBrains; letter-spacing: 0; }
+.dark .mark { background: var(--citrus); color: var(--ink); }
+.mark.cross { background: var(--red); color: #fff; }
+.mark svg { width: 42px; height: 42px; stroke-width: 3.4; }
+
+/* 4. Script: slabs from both edges, theirs in the serif, yours in the sans */
+.script .main { left: 0; right: 0; }
+.script .h { margin: 0 72px; font-size: calc(140px - 80px * var(--t)); }
+.slabs { flex: 1; display: flex; flex-direction: column; gap: calc(32px - 12px * var(--u)); margin-top: calc(56px - 16px * var(--u)); }
+.slab { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; }
+.slab p { text-wrap: balance; }
+.slab.owner { margin-right: 108px; padding: calc(38px - 18px * var(--u)) 52px calc(40px - 19px * var(--u)) 72px; border-radius: 0 44px 44px 0; background: #fff; color: var(--ink); box-shadow: 0 18px 40px -14px rgba(16, 19, 28, .2); font: italic 400 calc(124px - 78px * var(--u))/1.05 Instrument; }
+.slab.you { margin-left: 108px; padding: calc(38px - 18px * var(--u)) 72px calc(40px - 19px * var(--u)) 56px; border-radius: 44px 0 0 44px; background: var(--ink); color: #fff; font: 600 calc(100px - 60px * var(--u))/1.14 InterTight; letter-spacing: -.025em; }
+.dark .slab.you { background: var(--cobalt); }
+.slab .ph { color: var(--citrus); }
+.slab.owner .ph { color: var(--cobalt); }
+.who { font: 500 28px/1 JetBrains; letter-spacing: 0; margin-bottom: calc(22px - 12px * var(--u)); opacity: .72; }
+
+/* 5. Compare: the thread runs along the wrong side and swells into the right one */
+.compare .main { inset: 172px 0 0; }
+.compare .h { margin: 0 72px; font-size: calc(140px - 76px * var(--t)); }
+.cols { flex: 1; display: grid; grid-template-columns: 540px 540px; margin-top: calc(56px - 20px * var(--u)); padding-bottom: 120px; position: relative; }
+.cols .wrong, .cols .right { position: absolute; bottom: 0; width: 540px; z-index: -1; }
+.cols .wrong { left: 0; top: 60px; background: var(--deep); }
+.cols .right { right: 0; top: 0; background: var(--cobalt); }
+.cols b { padding: calc(112px - 22px * var(--u)) 32px calc(36px - 14px * var(--u)) 72px; font: 800 calc(56px - 14px * var(--u))/1.04 InterTight; letter-spacing: -.03em; text-wrap: balance; }
+.cols p { margin: 0 32px 0 72px; padding: calc(26px - 18px * var(--u)) 0 calc(30px - 21px * var(--u)); border-top: 2px solid var(--rule); color: var(--soft); font: 500 calc(84px - 44px * var(--u))/1.1 InterTight; letter-spacing: -.025em; text-wrap: balance; }
+.cols .r { color: #fff; }
+.cols b.r { padding-left: 44px; }
+.cols p.r { margin: 0 60px 0 44px; border-color: rgba(255, 255, 255, .34); font-weight: 700; }
+.cols b svg { display: block; width: 62px; height: 62px; margin: 0 0 calc(20px - 10px * var(--u)) -6px; color: var(--red); }
+.cols b.r svg { color: var(--citrus); stroke-width: 3.4; }
+.compare footer .next { color: #fff; }
+
+/* 6. Table: set like a board, thread as the top rule, no box */
+.table .h { font-size: calc(140px - 78px * var(--t)); }
+.board { flex: 1; display: grid; margin-top: 56px; align-content: stretch; }
+.board > * { display: flex; align-items: center; padding: calc(18px - 10px * var(--u)) calc(48px - 24px * var(--u)) calc(20px - 10px * var(--u)) 0; border-bottom: 2px solid var(--rule); font: 500 calc(84px - 44px * var(--u))/1.08 InterTight; letter-spacing: -.025em; text-wrap: balance; }
+.board > .label { font: 500 28px/1 JetBrains; letter-spacing: 0; color: var(--sub); padding: 32px 20px calc(26px - 8px * var(--u)) 0; }
+.board > .strong { font-weight: 800; letter-spacing: -.035em; }
+.board > .serif { font: italic 400 calc(98px - 52px * var(--u))/1.02 Instrument; letter-spacing: -.008em; }
+.board > .last { padding-right: 0; }
+.pick { display: block; font: italic 400 .86em/1 Instrument; letter-spacing: -.008em; }
+.board > .end { border-bottom: 0; }
+
+/* 7. Template: a message already selected, the thread is the selection */
+.template .h { font-size: calc(140px - 76px * var(--t)); }
+.sheet { position: relative; margin: 76px 0 auto; padding: 66px 52px 70px; background: #fff; color: var(--ink); border-radius: 34px; box-shadow: 0 2px 0 rgba(16, 19, 28, .06), 0 26px 50px -18px rgba(16, 19, 28, .26); }
+.sheet p { font: 500 calc(100px - 60px * var(--u))/1.34 InterTight; letter-spacing: -.014em; text-wrap: pretty; }
+.sheet p + p { margin-top: .2em; }
+.sheet p + p.gap { margin-top: .62em; }
+.sheet b { font-weight: 800; letter-spacing: 0; }
+.sheet mark { background: #E3E2FF; color: inherit; -webkit-box-decoration-break: clone; box-decoration-break: clone; padding: .07em .12em; margin: 0 -.12em; }
+.copy { position: absolute; top: -40px; right: 52px; background: var(--cobalt); color: #fff; font: 700 34px/1 InterTight; padding: 22px 32px; border-radius: 18px; }
+.copy::after { content: ""; position: absolute; left: 50%; bottom: -13px; width: 28px; height: 28px; margin-left: -14px; background: inherit; transform: rotate(45deg); border-radius: 5px; }
+
+/* 8. CTA: the cover's tag at full size, where the thread is tied off */
+.cta .h { font-size: calc(150px - 82px * var(--t)); }
+.cta .tag { position: absolute; left: 108px; right: 108px; bottom: 150px; z-index: 1; transform: rotate(-3deg); }
+.cta .tag > div { padding: 186px 64px 70px; border-radius: 34px; }
+.cta .hole { top: 78px; width: 60px; height: 60px; }
+.item { font: italic 400 calc(184px - 88px * var(--u))/.94 Instrument; letter-spacing: -.015em; text-wrap: balance; }
+.cta .sub { margin-top: 30px; font: 500 calc(50px - 10px * var(--u))/1.28 InterTight; letter-spacing: -.012em; color: #C3C7D6; text-wrap: pretty; }
+.bio { display: inline-block; margin-top: 38px; background: var(--citrus); color: var(--ink); font: 800 calc(92px - 20px * var(--u))/1 InterTight; letter-spacing: -.036em; padding: 16px 26px 22px; clip-path: polygon(0 5%, 99.6% 0, 100% 95%, .4% 100%); }

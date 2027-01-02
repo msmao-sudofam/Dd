@@ -1,0 +1,13 @@
+{
+  "id": "x-broken",
+  "title": "Test: must fail. Slide 2 is far too long, slide 3 has one unbreakable word",
+  "tag": "PRICING",
+  "caption": "Test copy, not for posting.",
+  "alt": "Test copy, not for posting.",
+  "slides": [
+    { "k": "cover", "big": "NO", "line": [ { "t": "this must fail", "style": "bold" } ], "sub": "on purpose" },
+    { "k": "text", "h": "This headline is written to be far too long for any slide so that the overflow check has something real to catch when somebody pastes a whole paragraph in here by mistake", "body": "And the body is far past the limit too. It goes on and on, well past one hundred and seventy characters, because somebody pasted the caption into the wrong field and nobody noticed. It goes on and on, well past one hundred and seventy characters, because somebody pasted the caption into the wrong field and nobody noticed. It keeps going on and on after that. And then it keeps going a little more, just to be completely sure that nothing on this slide could ever fit at a size people can read on a phone. One more sentence for luck, and one more after that one." },
+    { "k": "list", "h": "One word too wide", "items": ["Short", "Donaudampfschifffahrtselektrizitätenhauptbetriebswerk", "Short"], "mark": "check" },
+    { "k": "cta", "h": "Fail", "sub": "On purpose.", "item": "The playbook" }
+  ]
+}

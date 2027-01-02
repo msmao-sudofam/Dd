@@ -1,0 +1,214 @@
+{
+ "id": "link-w26-offer-not-site",
+ "title": "They loved it. Didn't buy.",
+ "tag": "OFFERS",
+ "keyword": "OFFER",
+ "beats": [
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They loved your work."
+      }
+     ],
+     "size": 84
+    },
+    {
+     "parts": [
+      {
+       "t": "They still"
+      },
+      {
+       "t": "didn't buy.",
+       "style": "hl"
+      }
+     ],
+     "size": 84
+    }
+   ],
+   "vo": "They loved your work. And they still didn't buy.",
+   "prop": {
+    "p": "slider",
+    "left": "Praise",
+    "right": "Sale",
+    "from": 0.9,
+    "to": 0.1
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Good work",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "isn't an offer.",
+       "style": "hl"
+      }
+     ],
+     "size": 96
+    }
+   ],
+   "vo": "Because good work isn't an offer. A website is a thing. An offer is a reason to say yes this week.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "A website",
+     "An offer"
+    ],
+    "on": 2
+   },
+   "note": "A site is not an offer"
+  },
+  {
+   "k": "quote",
+   "who": "Most designers offer",
+   "text": "“A custom 5-page website.”",
+   "sub": [
+    {
+     "t": "the owner thinks: so what?",
+     "style": "muted"
+    }
+   ],
+   "vo": "Most designers offer a custom five page website. The owner thinks, so what?"
+  },
+  {
+   "k": "list",
+   "numbered": true,
+   "title": [
+    {
+     "t": "An offer has",
+     "style": "muted"
+    },
+    {
+     "t": "four parts",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Who it's for",
+    "The result",
+    "How fast",
+    "What if it fails"
+   ],
+   "vo": "A real offer has four parts. Who it's for. The result they get. How fast. And what happens if it doesn't work.",
+   "note": "Four parts"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "For plumbers:",
+       "style": "muted"
+      }
+     ],
+     "size": 64
+    },
+    {
+     "parts": [
+      {
+       "t": "built to book jobs,",
+       "style": "serif"
+      }
+     ],
+     "size": 64
+    },
+    {
+     "parts": [
+      {
+       "t": "live in 10 days.",
+       "style": "hl"
+      }
+     ],
+     "size": 80
+    }
+   ],
+   "vo": "Put together, it sounds like this. For plumbers. A site built to book jobs from Google, live in ten days, or you don't pay the second half.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "For plumbers",
+     "Built to book",
+     "Live in 10 days"
+    ]
+   },
+   "note": "An example offer"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "a 5-page website",
+    "sub": "compared to cheaper designers"
+   },
+   "b": {
+    "label": "live in 10 days, or half off",
+    "sub": "compared to doing nothing"
+   },
+   "vo": "A five page website gets compared to the cheaper guy. Live in ten days or half off gets compared to doing nothing."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Take the risk off them,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "price matters",
+       "style": "muted"
+      },
+      {
+       "t": "less.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And when you take the risk off them, the price matters a lot less. They're not betting on you. You're betting on yourself.",
+   "prop": {
+    "p": "slider",
+    "left": "Their risk",
+    "right": "Your risk",
+    "from": 0.1,
+    "to": 0.9
+   },
+   "note": "Take the risk off them"
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "offer template?",
+   "sub": "four blanks, one offer",
+   "keyword": "OFFER",
+   "vo": "Fill in four blanks, and your offer's done. The template is free. Link in my bio.",
+   "bio": true
+  }
+ ],
+ "dur": [
+  2.42,
+  4.95,
+  3.97,
+  5.65,
+  7.32,
+  6.14,
+  6.21,
+  4.29
+ ]
+}

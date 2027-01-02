@@ -1,0 +1,204 @@
+{
+ "id": "link-w64-already-have-a-guy",
+ "title": "When they say 'we already have a guy'",
+ "tag": "OBJECTIONS",
+ "keyword": "CALL",
+ "beats": [
+  {
+   "k": "quote",
+   "who": "The owner says",
+   "text": "“We already have a guy who does our website.”",
+   "sub": [
+    {
+     "t": "objection 5 of 13",
+     "style": "muted"
+    }
+   ],
+   "vo": "We already have a guy who does our website. You'll hear this one halfway through a good call.",
+   "note": "The objection",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Most designers",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "fold right here.",
+       "style": "serif"
+      }
+     ],
+     "size": 96
+    }
+   ],
+   "vo": "Most designers either fold right there, or start trashing the other guy. Both lose the deal.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Fold",
+     "Trash the other guy"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't compete.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Get",
+       "style": "pill"
+      },
+      {
+       "t": "curious.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "Don't compete with him. Get curious instead.",
+   "prop": {
+    "p": "person",
+    "label": "You",
+    "mark": "?"
+   },
+   "note": "Get curious"
+  },
+  {
+   "k": "quote",
+   "who": "Ask this",
+   "text": "“Great. When did he last send you numbers on calls from the site?”",
+   "sub": [
+    {
+     "t": "calls, forms, searches",
+     "style": "muted"
+    }
+   ],
+   "vo": "Say, great, that's good to have. When's the last time he sent you numbers on calls from the site?"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“Numbers? He just fixes stuff when I ask.”"
+    },
+    {
+     "who": "You",
+     "text": "“So nobody's tracking what it brings in?”",
+     "right": true
+    }
+   ],
+   "vo": "Usually the answer is, he just fixes stuff when I ask. Then you say, so nobody's tracking what it actually brings in?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "He's the",
+       "style": "muted"
+      },
+      {
+       "t": "fix-it guy.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "You're the"
+      },
+      {
+       "t": "growth guy.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now you're not replacing him. He's the fix it guy. You're the one who grows the phone calls.",
+   "prop": {
+    "p": "people",
+    "a": "Fix-it guy",
+    "b": "Growth guy"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Offer"
+    },
+    {
+     "t": "this",
+     "style": "hl"
+    }
+   ],
+   "numbered": true,
+   "items": [
+    "Keep your guy for fixes",
+    "I handle calls and leads",
+    "Numbers sent every month",
+    "Judge me after 90 days"
+   ],
+   "vo": "Then offer this. Keep your guy for small fixes. I'll handle calls and leads, send you numbers monthly, and you judge me after ninety days.",
+   "note": "The offer"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "replace their guy",
+    "sub": "a loyalty fight"
+   },
+   "b": {
+    "label": "work beside him",
+    "sub": "an easy yes"
+   },
+   "vo": "Trying to replace their guy is a loyalty fight. Working beside him is an easy yes."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "sales call script?",
+   "sub": "every objection, with the answer",
+   "keyword": "CALL",
+   "vo": "Want the whole call script, objections included? Comment CALL and I'll send it to you."
+  }
+ ],
+ "counter": "5/13",
+ "dur": [
+  4.25,
+  4.95,
+  2.48,
+  4.71,
+  6.79,
+  4.54,
+  7.08,
+  4.74,
+  3.95
+ ],
+ "silent": true
+}

@@ -1,0 +1,18 @@
+{
+  "id": "t03-shortest",
+  "title": "Test: every field at its shortest",
+  "tag": "OFFERS",
+  "caption": "Test copy, not for posting.",
+  "alt": "Test copy, not for posting.",
+  "slides": [
+    { "k": "cover", "big": "7", "line": [ { "t": "words that", "style": "muted" }, { "t": "kill the sale.", "style": "hl" } ], "sub": "Stop saying them" },
+    { "k": "list", "h": "Never say", "items": ["Just checking in", "Does that sound okay?", "It's only $3,000"], "mark": "cross" },
+    { "k": "text", "h": "Say less.", "body": "Name the price. Then wait." },
+    { "k": "script", "h": "Try this", "lines": [ { "who": "You", "t": "It's $3,000." }, { "who": "The owner", "t": "Okay. When can you start?" } ] },
+    { "k": "table", "h": "Swap these", "cols": ["Not this", "This"], "rows": [["Cost", "Investment"], ["Contract", "Agreement"], ["Problem", "Fix"]] },
+    { "k": "list", "h": "Do say", "items": ["Here's the number.", "Here's what it fixes.", "Which day works?"], "mark": "check" },
+    { "k": "compare", "h": "One word", "left": { "label": "No", "items": ["Maybe", "Sorry"] }, "right": { "label": "Yes", "items": ["Tuesday", "Nine"] } },
+    { "k": "template", "h": "Send this", "body": "Hi [name], Tuesday at nine?" },
+    { "k": "cta", "h": "Get the rest", "sub": "It's free.", "item": "The playbook" }
+  ]
+}

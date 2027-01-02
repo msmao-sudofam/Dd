@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Welcome: Close & Keep</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@800;900&family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<main class="wrap doc">
+<a class="brand" href="/" style="color:var(--muted)"><i aria-hidden="true">C&amp;K</i>Close &amp; Keep</a>
+
+<div id="ok">
+  <h1>Thanks. You're in.</h1>
+  <p class="lede" id="status" role="status">Unlocking your course now. This takes a second.</p>
+  <p><a class="btn ink" id="go" href="/learn/">Open the course</a></p>
+  <noscript><p>Turn on JavaScript to unlock the course on this page, or DM us (below).</p></noscript>
+</div>
+
+<div id="err" hidden>
+  <h1>We couldn't unlock the course</h1>
+  <p class="lede" id="why" role="alert">Something went wrong checking your payment.</p>
+  <p>If you paid, your money is safe. DM us and we'll send a new access link.</p>
+</div>
+
+<h2>Lost access?</h2>
+<p>Access is saved in the browser you bought with. On a new phone or laptop, or after clearing your browser, DM <a href="https://instagram.com/thewebsiteclosers">@thewebsiteclosers</a> on Instagram with the email on your Stripe receipt. We'll send you a fresh link.</p>
+</main>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var reasons = {
+    badlink: "This link is missing its payment code.",
+    notfound: "We couldn't find that payment.",
+    notpaid: "Your payment hasn't gone through yet. Bank payments can take a few days.",
+    stripe: "We couldn't reach the payment system. Try again in a minute.",
+    setup: "The site isn't fully set up yet."
+  };
+  if (q.has("error")) {
+    document.getElementById("ok").hidden = true;
+    document.getElementById("err").hidden = false;
+    document.getElementById("why").textContent = reasons[q.get("error")] || reasons.stripe;
+    return;
+  }
+  var id = q.get("session_id");
+  if (!id) { document.getElementById("status").textContent = "Already unlocked? Open the course below."; return; }
+  var url = "/api/access?session_id=" + encodeURIComponent(id);
+  document.getElementById("go").href = url;
+  location.replace(url);
+})();
+</script>
+</body>
+</html>

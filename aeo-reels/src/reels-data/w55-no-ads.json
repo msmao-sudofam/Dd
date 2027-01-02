@@ -1,0 +1,234 @@
+{
+ "id": "w55-no-ads",
+ "title": "Your first client, zero ad spend",
+ "tag": "FIRST CLIENT",
+ "keyword": "CLIENT",
+ "caption": "Five ways to land a first web design client without spending on ads: Google Maps, walking in, partners, local groups, and the people you already know. None of it costs money, just nerve. Comment CLIENT and I'll send my free first-client roadmap.",
+ "beats": [
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "First client,"
+    },
+    {
+     "t": "$0 in ads",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Google Maps, no website",
+    "Walk into three shops",
+    "Partner with a logo designer",
+    "Local Facebook groups",
+    "Text everyone you know"
+   ],
+   "numbered": true,
+   "vo": "Five ways to land your first web design client without spending a dollar on ads. Save this one."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One.",
+       "style": "muted"
+      },
+      {
+       "t": "Google Maps.",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Good reviews, no website.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "One. Open Google Maps, search a trade in your town, and look for businesses with good reviews and no website button.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Good reviews",
+     "No website"
+    ]
+   },
+   "note": "Way one"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Two.",
+       "style": "muted"
+      },
+      {
+       "t": "Walk in.",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Ask for the owner.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Two. Walk in. Pick three shops near you, ask for the owner, and mention something you noticed on their Google listing. Almost nobody does this.",
+   "prop": {
+    "p": "grid",
+    "n": 3,
+    "on": 3,
+    "icon": "person"
+   },
+   "note": "Way two"
+  },
+  {
+   "k": "quote",
+   "who": "At the counter",
+   "text": "“I build sites for local shops. Your hours don't show on Google. Want me to show you?”",
+   "vo": "Say, I build sites for local shops. I noticed your hours don't show on Google. Want me to show you? It takes ten seconds and it's hard to ignore."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Three.",
+       "style": "muted"
+      },
+      {
+       "t": "Partner up.",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Logo, signs, bookkeeping.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Three. Partner with someone who meets owners first. A logo designer, a sign shop, a bookkeeper. They get asked about websites all the time.",
+   "prop": {
+    "p": "people",
+    "a": "Designer",
+    "b": "Owner"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Four.",
+       "style": "muted"
+      },
+      {
+       "t": "Local groups.",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Answer, don't advertise.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Four. Local Facebook groups. Don't post ads. Answer questions when someone asks who builds websites, and be useful.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Answer",
+     "Be useful"
+    ],
+    "on": 2
+   }
+  },
+  {
+   "k": "dm",
+   "app": "Text message",
+   "from": "Everyone you know",
+   "lines": [
+    "Hey! I'm building websites for local businesses now.",
+    "Know an owner whose site is old or missing?",
+    "I'll do a free mockup for them."
+   ],
+   "vo": "Five. Text everyone you know. I'm building sites for local businesses now. Know any owner with an old site? I'll do a free mockup for them.",
+   "note": "Way five"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "None of this",
+       "style": "muted"
+      },
+      {
+       "t": "costs money.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "All of it",
+       "style": "muted"
+      },
+      {
+       "t": "costs nerve.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "None of this costs money. All of it costs a little nerve. That's the real price of a first client.",
+   "prop": {
+    "p": "tag",
+    "text": "Nerve",
+    "sub": "the real price"
+   }
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "first-client roadmap?",
+   "sub": "all 5, step by step",
+   "keyword": "CLIENT",
+   "vo": "Want my free first client roadmap, with all five laid out step by step? Comment client and I'll send it."
+  }
+ ],
+ "dur": [
+  6,
+  6.73,
+  8.2,
+  8.64,
+  8.72,
+  7.5,
+  8.4,
+  5.43,
+  6.01
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "t01-nephew",
+ "situation": "my nephew can do it for $200",
+ "headline": [
+  {
+   "t": "How do you beat a"
+  },
+  {
+   "t": "$200 nephew?",
+   "style": "serif"
+  }
+ ],
+ "owner": {
+  "name": "Ray",
+  "trade": "roofer"
+ },
+ "before": "It's $2,500, live in 14 days.",
+ "beats": [
+  {
+   "k": "owner",
+   "text": "My nephew can do it for $200.",
+   "mood": 0.1
+  },
+  {
+   "k": "draft",
+   "text": "You get what you pay for, Ray."
+  },
+  {
+   "k": "me",
+   "text": "Honestly? Let him."
+  },
+  {
+   "k": "owner",
+   "text": "wait, really?",
+   "mood": 0.35
+  },
+  {
+   "k": "me",
+   "text": "Sure. Just ask who fixes the quote form when it breaks in storm season.",
+   "win": "Never fight family. Ask."
+  },
+  {
+   "k": "owner",
+   "text": "He leaves for college in August lol",
+   "mood": 0.65,
+   "react": "HA",
+   "turn": true
+  },
+  {
+   "k": "owner",
+   "text": "ok what's in the $2,500",
+   "mood": 0.85
+  }
+ ],
+ "end": [
+  {
+   "t": "Don't fight the nephew."
+  },
+  {
+   "t": "Ask.",
+   "style": "hl"
+  }
+ ],
+ "caption": "When an owner brings up the nephew, don't run him down. Be fine with it, then ask one question about after launch. Let the owner answer it. Comment CALL and I'll send you the free sales call script. Example chat, written for teaching."
+}

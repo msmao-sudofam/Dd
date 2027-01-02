@@ -1,0 +1,765 @@
+{
+ "id": "E15-the-sections-that-turn-a-visit-into-a-call",
+ "title": "The sections that turn a visit into a call",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E15",
+ "keyword": "SITE",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Water heaters · Fontana",
+   "Call or text us",
+   "Real job photos"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "TOP",
+   "line": [
+    {
+     "t": "to bottom,",
+     "style": "muted"
+    },
+    {
+     "t": "built for one tap.",
+     "style": "serif"
+    }
+   ],
+   "vo": "A local homepage has one job. Turn a visit into a call or a text. This lesson walks the page top to bottom, on a phone, and shows you what to cut.",
+   "note": "Visit to call"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Why phone first",
+    "The first screen",
+    "Proof, services, steps",
+    "Area, photos, FAQ",
+    "The last ask and call bar",
+    "What to cut"
+   ],
+   "vo": "Here's the order. Why phone first. The first screen. Proof, services and how it works. Area, photos and the FAQ. The final ask and the call bar. Then what to cut.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Picture the customer",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "in a wet kitchen.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Picture who's on the page. Someone with water on the kitchen floor, phone in one hand. They're not browsing. They want to know, can you come, and how do I reach you?",
+   "prop": {
+    "p": "person",
+    "label": "Customer",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Design at 390 pixels",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "wide, first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "So design the phone version first, at about three hundred ninety pixels wide. Then let it grow into the desktop. Doing it the other way around is how buttons end up buried."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Headline:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "service + town.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Start with the headline. Say the service and the town, in words a customer would use. Water heater repair in Fontana. Not, quality you can trust.",
+   "note": "The first screen",
+   "prop": {
+    "p": "site",
+    "focus": 1,
+    "label": {
+     "n": "1",
+     "title": "Headline",
+     "sub": "service + town"
+    }
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Excellence in every drop",
+    "sub": "sounds nice, says nothing"
+   },
+   "b": {
+    "label": "Water heater repair in Fontana",
+    "sub": "do you do my job, here?"
+   },
+   "vo": "Here's the difference. Excellence in every drop sounds nice and says nothing. Water heater repair in Fontana answers the first question at a glance. Do you do my job, here?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then two buttons:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "call and text.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Right under it, two buttons. Call, and text. Some people can't talk at work, so a text option matters. Both buttons should show without scrolling on a small phone.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Call",
+     "Text"
+    ],
+    "on": 1
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Only offer text",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "if someone answers it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One honest catch. Only add a text button if their number can take texts, and someone actually replies. Lesson twenty five covers business texting rules before you set it up."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Finish with",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one real photo.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Finish the first screen with one real photo. Their truck, their crew, a finished job. Not a stock model holding a wrench. A real photo tells them this business exists.",
+   "prop": {
+    "p": "site",
+    "focus": 3,
+    "label": {
+     "n": "3",
+     "title": "Real photo",
+     "sub": "not stock"
+    }
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "First screen"
+    },
+    {
+     "t": "checklist",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Service + town headline",
+    "Call and text buttons",
+    "One real photo",
+    "Nothing else fighting"
+   ],
+   "vo": "So the first screen holds four things. The service and town. Call and text buttons. One real photo. And nothing else fighting. No slider, no pop up, no chat bubble on top."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Next, proof:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "real reviews only.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "After the first screen comes a proof strip. A few short quotes from real customer reviews, with first names. Pulled from their actual Google reviews, never written by you.",
+   "note": "The middle",
+   "prop": {
+    "p": "tag",
+    "text": "Real reviews",
+    "sub": "from their listing"
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "a review you wrote yourself.",
+   "post": [
+    {
+     "t": "Show"
+    },
+    {
+     "t": "only what's true.",
+     "style": "hl"
+    }
+   ],
+   "vo": "No reviews yet? Don't invent them, and don't put a star rating you can't back up. Use what's true instead. Their license, verified years in business, or a guarantee they really offer."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Services:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "cards that link to pages.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then services. Three to five cards, one per core service from your page plan. Each card is a short sentence and a link to that service's own page. No walls of bullets.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Water heaters",
+     "Drains",
+     "Leaks",
+     "Repipes"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "How it"
+    },
+    {
+     "t": "works",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Call or text",
+    "Price before any work",
+    "Job done, area cleaned"
+   ],
+   "vo": "Then how it works, in three steps. Call or text. They come out and give a price before any work starts. The job gets done and the area gets cleaned up.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Steps calm",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a nervous buyer.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why bother with steps? Hiring a stranger for your house is stressful. Steps show there's a process, and nothing surprising happens. Use only steps the business really follows.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Call",
+     "Price",
+     "Done"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Service area:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "towns in plain text.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, the service area. List the towns in plain text, not only on a map image. People scan for their town, and plain text is easier for search engines to read too.",
+   "prop": {
+    "p": "tag",
+    "text": "Fontana · Rialto · Upland"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Photos:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "their real work.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then a photo section of real work. Before and after shots, the crew, the trucks. Ask for these on day one with the content checklist. Phone photos are fine if they're sharp."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "FAQ:"
+    },
+    {
+     "t": "their real questions",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Do you charge to come out?",
+    "Do you work weekends?",
+    "How fast can you get here?",
+    "Which towns do you cover?"
+   ],
+   "vo": "Then the FAQ. Four to six questions customers really ask, from the call notes and their reviews. Lesson six showed where to find them. Answer each one in two plain sentences."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Answer the price",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "question honestly.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Don't dodge the price question. If they have a call out fee or a starting price, say it. If it varies, say what it depends on. Vague answers send people elsewhere."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "End with",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one clear ask.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Last section, the final call to action. Repeat the one job. Need a water heater fixed in Fontana? Call or text now. Same two buttons, same number, nothing new.",
+   "note": "The last ask",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then a sticky",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "call bar on phones.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And on phones, add a sticky call bar along the bottom. Call on one side, text on the other. It stays while they scroll, so calling is always one tap.",
+   "prop": {
+    "p": "site",
+    "focus": 2,
+    "label": {
+     "n": "4",
+     "title": "Sticky call bar",
+     "sub": "call · text"
+    }
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Check the bar",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "covers nothing.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Test it on a real phone. The bar shouldn't hide the cookie notice, the form button or the last line of text. Add bottom padding so nothing hides underneath."
+  },
+  {
+   "k": "stat",
+   "title": "THE PAGE · TOP TO BOTTOM",
+   "rows": [
+    {
+     "label": "First screen",
+     "value": "headline, call, text, photo"
+    },
+    {
+     "label": "Middle",
+     "value": "proof, services, how it works"
+    },
+    {
+     "label": "Lower",
+     "value": "area, real photos, FAQ"
+    },
+    {
+     "label": "End",
+     "value": "one ask + sticky call bar"
+    }
+   ],
+   "vo": "Here's the whole page at a glance. First screen. Then proof, services and how it works. Then area, photos and the FAQ. Then one last ask, with the call bar always there."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Now cut",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "what doesn't help.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the part that's easy to skip. Cutting. Every section has to help a stranger call. If it doesn't, it goes, no matter how nice it looks in your portfolio.",
+   "note": "What to cut",
+   "prop": {
+    "p": "slider",
+    "left": "Looks nice",
+    "right": "Gets calls",
+    "to": 0.85
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Usually"
+    },
+    {
+     "t": "cut",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Auto-playing sliders",
+    "Mission statements",
+    "Pop-ups on load",
+    "Live social feeds",
+    "Stock team photos"
+   ],
+   "vo": "The usual cuts. Image sliders that move on their own. Long mission statements. Pop ups the second the page loads. Live social feeds. And stock photos dressed up as their team.",
+   "bad": true
+  },
+  {
+   "k": "strike",
+   "pre": "Don't add",
+   "struck": "a section to fill space.",
+   "post": [
+    {
+     "t": "Clear"
+    },
+    {
+     "t": "beats long.",
+     "style": "hl"
+    }
+   ],
+   "vo": "And don't add a section just because the page feels short. A short page that answers every question is fine. Long isn't better. Clear is better."
+  },
+  {
+   "k": "quote",
+   "who": "Ask of every section",
+   "text": "Does this help a stranger call?",
+   "vo": "When you're not sure, ask one question of each section. Does this help a stranger decide to call? Yes, it stays. Maybe, it moves lower. No, it goes.",
+   "prop": {
+    "p": "person",
+    "label": "A stranger",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Desktop is",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the phone, wider.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then widen it for desktop. Same order, same sections, same one job. Put the call and text buttons in the header too. The desktop version is the phone version, given more room."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then run",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the phone test.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Before anyone sees it, run the phone test from lesson twenty two. Tap the call button, read the number out loud, send the form. The sections only work if the buttons do.",
+   "prop": {
+    "p": "tag",
+    "text": "Checklist 6E",
+    "sub": "phone test"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Service + town headline",
+    "Call and text up top",
+    "Real reviews or none",
+    "FAQ with real questions",
+    "Call bar tested on a phone"
+   ],
+   "vo": "Check it yourself. Service and town in the headline. Call and text above the fold. Only real reviews. An FAQ with real questions. A sticky call bar you've tested on a phone.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Open your demo on a phone",
+    "Tick the section checklist",
+    "Cut one section that doesn't help"
+   ],
+   "vo": "Do this now. Open your demo template on a real phone. Go down the homepage section checklist. Then cut at least one section that doesn't help a stranger call.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  7.68,
+  8.67,
+  8.68,
+  9.38,
+  7.98,
+  9.36,
+  8.87,
+  9.36,
+  8.95,
+  9.31,
+  9.23,
+  9.76,
+  9.04,
+  7.88,
+  9.64,
+  8.69,
+  9.32,
+  9.46,
+  8.75,
+  8.58,
+  7.93,
+  8.37,
+  9.02,
+  8.2,
+  9.42,
+  7.64,
+  7.7,
+  9.36,
+  8.93,
+  9.5,
+  8.48
+ ]
+}

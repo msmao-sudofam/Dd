@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>AI build prompts and tell check | Close &amp; Keep</title><link rel="icon" href="/assets/favicon.svg"><style>
+body{margin:0;background:#F6F1E7;color:#10131C;font:17px/1.6 Inter,system-ui,sans-serif}main{max-width:820px;margin:0 auto;padding:20px 18px 70px}h1{font-size:clamp(28px,6vw,42px);line-height:1.1;letter-spacing:-.03em;margin:18px 0}h2,h3,h4{line-height:1.25;margin:28px 0 8px}
+pre{background:#fff;border:1px solid #ddd6c8;border-radius:14px;padding:18px;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 "JetBrains Mono",ui-monospace,Consolas,monospace}.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff;font-size:15px}td,th{border:1px solid #ddd6c8;padding:9px;text-align:left;vertical-align:top;min-width:90px}ul.t{list-style:none;padding:0}
+.bar{display:flex;gap:10px;flex-wrap:wrap}.bar a,.bar button{min-height:46px;padding:0 20px;border-radius:99px;border:2px solid #10131C;background:none;color:#10131C;font-family:inherit;font-weight:700;font-size:16px;line-height:1;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}.bar button.p{background:#D8FF3E}
+@media print{.bar{display:none}body{background:#fff}main{padding:0;max-width:none}pre{border:0;padding:0}}</style></head><body><main><div class="bar"><a href="/learn/">Back to the course</a><button class="p" id="c">Copy it all</button><button onclick="print()">Print or save PDF</button></div><h1>AI build prompts and tell check</h1><div id="b"><pre><code class="language-text">AI BUILD PROMPTS AND TELL CHECK · for Claude, Codex or Framer's AI
+Give it the brief, the brand sheet, real copy and real photos.
+One section per prompt. Check at 390px wide after each one.
+
+PROMPT 1 · SET-UP (send once, at the start)
+------------------------------------------------------------------
+You're helping me build a website for a real local business.
+I'll give you one section at a time.
+
+Attached:
+1. The signed one-page brief (pages, each page's one job, towns, services).
+2. The brand sheet (colors with hex codes, two fonts, spacing scale,
+   button style, words to avoid).
+3. Real copy, written from the owner's own words. Use it word for word.
+4. Real photos from the business, numbered.
+
+Rules for every section:
+- Phone first: design at 390px wide, then let it grow to desktop.
+- Use only the brand sheet's colors, fonts, spacing and button style.
+  No gradients unless the brand sheet has one.
+- No emoji or clip-art icons. Use [icon set] or no icons.
+- Never invent facts: no reviews, ratings, prices, years, awards,
+  guarantees, staff names or phone numbers I didn't give you.
+- No testimonials unless I paste real ones.
+- Never show a stock or AI image as their crew, truck, office or work.
+- Don't use these words: elevate, seamless, solutions, unlock,
+  world-class, cutting-edge, [add your own].
+- If anything is missing or unclear, ask me before you guess.
+
+Reply &quot;ready&quot; and wait for the first section.
+------------------------------------------------------------------
+
+PROMPT 2 · ONE SECTION (repeat for each section)
+------------------------------------------------------------------
+Build only the [hero / proof strip / services / how it works /
+service area / photos / FAQ / final call to action / footer] section.
+Its job: [get a call / get a text / book a visit].
+Copy, use exactly: [paste]
+Photos: [photo numbers]
+Layout: [kit variant, e.g. hero A: one big real photo, text below]
+Match the sections we already approved: [paste the approved section].
+Output only this section. Ask if anything is unclear.
+------------------------------------------------------------------
+
+PROMPT 3 · FIX A DRIFT (one plain line)
+------------------------------------------------------------------
+[What changed]. Use the brand sheet's [button / color / font / spacing]
+instead. Change nothing else.
+------------------------------------------------------------------
+Example: &quot;The buttons changed color. Use the brand sheet button.
+Change nothing else.&quot;
+
+PROMPT 4 · PHONE CHECK (attach a 390px screenshot)
+------------------------------------------------------------------
+This is the section at 390px wide. List anything that's too small to
+read, runs off the side, stacks badly, or pushes the call button below
+the first screen. Then fix only those things.
+------------------------------------------------------------------
+
+USING FRAMER'S AI INSTEAD
+[ ] Set color styles and text styles from the brand sheet first
+[ ] Generate one section at a time
+[ ] Swap in real copy and real photos by hand
+[ ] Delete anything it added that you didn't ask for
+
+THE SEVEN-TELL CHECK (run before anyone sees the page)
+1 [ ] Purple-to-blue gradients or glows
+      Fix: their real colors, from the brand sheet
+2 [ ] Generic stock hero
+      Fix: one real photo from the client
+3 [ ] Emoji or clip-art icons
+      Fix: one simple icon set in one style, or no icons
+4 [ ] &quot;Elevate your...&quot; / &quot;seamless solutions&quot; copy
+      Fix: the owner's own words from your call notes
+5 [ ] The same three vague cards
+      Fix: their real core services, each linking to its own page
+6 [ ] Fake testimonials, ratings or reviewer names
+      Fix: delete them. Real reviews only, or none.
+7 [ ] Leftovers: lorem ipsum, &quot;your tagline here&quot;, 555 numbers,
+      an old copyright year
+      Fix: search the whole site and remove every one
+Demo vs client site: a clearly marked placeholder for an unknown fact
+(&quot;your price here&quot;) is honest on a demo (lesson 6). On a launched
+client site, none are left.
+
+PHONE CHECK (390px, then a real phone)
+[ ] Headline reads without zooming
+[ ] Call button shows without scrolling
+[ ] Nothing runs off the side
+[ ] Buttons are big enough for a thumb
+[ ] Tested on a real phone, not only the browser
+
+LAST PASS
+[ ] Read every line as the owner. Would they say it to a customer?
+    If a line sounds like a brochure, rewrite it in their words.
+</code></pre></div></main><script>
+document.getElementById("c").onclick=function(){var e=this;navigator.clipboard.writeText(document.getElementById("b").innerText).then(function(){e.textContent="Copied"},function(){e.textContent="Select the text and copy"})}</script></body></html>

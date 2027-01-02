@@ -1,0 +1,203 @@
+{
+ "id": "w22-interest-moment",
+ "title": "When they say “interesting”",
+ "tag": "WEB DESIGN SALES",
+ "keyword": "DM",
+ "caption": "The moment an owner shows interest is not the moment to send a price list. Book a short call with two set times instead. Here's the exact reply. Comment DM and I'll send the full script pack.",
+ "beats": [
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "The owner just",
+     "style": "muted"
+    },
+    {
+     "t": "replied.",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“Interesting. What would that cost?”"
+    },
+    {
+     "who": "You",
+     "text": "“Here's my price list and 6 examples!”",
+     "right": true
+    }
+   ],
+   "vo": "The owner replies, interesting, what would that cost? And most designers fire back a price list and six examples."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "That's where",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the deal dies.",
+       "style": "hl"
+      }
+     ],
+     "size": 96
+    }
+   ],
+   "vo": "That's usually where the deal dies. You just turned a warm lead into someone comparing PDFs.",
+   "prop": {
+    "p": "slider",
+    "left": "Warm lead",
+    "right": "Comparing PDFs",
+    "from": 0.1,
+    "to": 0.9
+   },
+   "note": "Where the deal dies"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Interest isn't a",
+       "style": "muted"
+      },
+      {
+       "t": "yes.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "It's an",
+       "style": "muted"
+      },
+      {
+       "t": "opening.",
+       "style": "box"
+      }
+     ]
+    }
+   ],
+   "vo": "Interest isn't a yes. It's an opening. Your only job in the next message is to get a short call on the calendar.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Interest",
+     "Short call"
+    ]
+   }
+  },
+  {
+   "k": "dm",
+   "app": "Instagram DM",
+   "from": "Mike · Mike's Plumbing",
+   "lines": [
+    "Good question. It depends on a couple things.",
+    "Can I ask you 3 quick ones on a 10 min call?",
+    "Tomorrow at 10 or Thursday at 2?"
+   ],
+   "vo": "So send this. Good question, it depends on a couple things. Can I ask you three quick ones on a ten minute call? Tomorrow at ten, or Thursday at two?",
+   "note": "What to send"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Why it",
+     "style": "muted"
+    },
+    {
+     "t": "works",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Answers honestly",
+    "Ten minutes feels safe",
+    "Two times, easy pick"
+   ],
+   "vo": "Why it works. You answered honestly. Ten minutes feels safe. And two set times is easier to pick than, when are you free?",
+   "note": "Why it works"
+  },
+  {
+   "k": "list",
+   "numbered": true,
+   "title": [
+    {
+     "t": "On the call,",
+     "style": "muted"
+    },
+    {
+     "t": "ask",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Where do jobs come from?",
+    "What's one job worth?",
+    "What's the site costing you?"
+   ],
+   "vo": "On the call, ask three things. Where do your jobs come from now? What's one job worth to you? And what is the current site costing you?"
+  },
+  {
+   "k": "strike",
+   "pre": "You're not sending",
+   "struck": "a price list.",
+   "post": [
+    {
+     "t": "You're booking"
+    },
+    {
+     "t": "a conversation.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You're not sending a price list anymore. You're booking a conversation.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "price first",
+    "sub": "they shop around"
+   },
+   "b": {
+    "label": "call first",
+    "sub": "they only talk to you"
+   },
+   "vo": "Price first, and they shop around. Call first, and you're the only one they're talking to."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "DM script pack?",
+   "sub": "every reply, first message to booked call",
+   "keyword": "DM",
+   "vo": "Want every reply, from first message to booked call? Comment DM and I'll send you the script pack."
+  }
+ ],
+ "dur": [
+  6.49,
+  5.09,
+  6.74,
+  8.69,
+  7.3,
+  7.93,
+  3.78,
+  5.13,
+  4.88
+ ]
+}

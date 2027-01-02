@@ -1,0 +1,18 @@
+{
+  "id": "t01-typical",
+  "title": "Test: a normal set, every slide type",
+  "tag": "PRICING",
+  "caption": "Test copy, not for posting.",
+  "alt": "Test copy, not for posting.",
+  "slides": [
+    { "k": "cover", "big": "$3,000", "line": [ { "t": "sounds high until", "style": "muted" }, { "t": "you say", "style": "bold" }, { "t": "what it fixes.", "style": "serif" } ], "sub": "5 lines to say out loud" },
+    { "k": "text", "h": "They don't buy pages. They buy the phone ringing.", "body": "So stop listing pages, plugins and logins. Say what the owner gets back on a Tuesday morning, then say the price." },
+    { "k": "list", "h": "Say it in this order", "items": ["The job they keep missing", "What one missed job costs them", "How the site catches it", "The price, once, then quiet"], "mark": "number" },
+    { "k": "script", "h": "When they flinch at the price", "lines": [ { "who": "The owner", "t": "Three thousand? My cousin said he'd do it for four hundred." }, { "who": "You", "t": "He might. Will he pick up when the form breaks in June?" }, { "who": "The owner", "t": "Okay. Fair point." } ] },
+    { "k": "text", "h": "Drop the scope, never the price.", "body": "If the number is too big, take the blog out. Take the booking page out. Leave your price per piece exactly where it was." },
+    { "k": "compare", "h": "How you send the price", "left": { "label": "Wrong", "items": ["Email a PDF and hope", "One price, take it or leave it", "Say sorry for the number"] }, "right": { "label": "Right", "items": ["Say it live on the call", "Three options, middle one marked", "Say it, then stop talking"] } },
+    { "k": "table", "h": "What goes in each option", "cols": ["Option", "Price", "Who it's for"], "rows": [["Starter", "$1,500", "One service, one town"], ["Standard", "$3,000", "Wants more calls"], ["Full year", "$5,400", "Wants it handled"]] },
+    { "k": "template", "h": "Copy this follow-up", "body": "Hi [name], thanks for the call today.\n\nThe standard option is $3,000. It covers the five pages we talked about and the missed-call text.\n\nWant me to hold the [date] start for you?" },
+    { "k": "cta", "h": "Get the whole price talk", "sub": "Every line, in order, with what to say when they push back.", "item": "The free playbook" }
+  ]
+}

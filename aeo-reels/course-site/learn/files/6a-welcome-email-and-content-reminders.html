@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Welcome email and content reminders | Close &amp; Keep</title><link rel="icon" href="/assets/favicon.svg"><style>
+body{margin:0;background:#F6F1E7;color:#10131C;font:17px/1.6 Inter,system-ui,sans-serif}main{max-width:820px;margin:0 auto;padding:20px 18px 70px}h1{font-size:clamp(28px,6vw,42px);line-height:1.1;letter-spacing:-.03em;margin:18px 0}h2,h3,h4{line-height:1.25;margin:28px 0 8px}
+pre{background:#fff;border:1px solid #ddd6c8;border-radius:14px;padding:18px;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 "JetBrains Mono",ui-monospace,Consolas,monospace}.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;background:#fff;font-size:15px}td,th{border:1px solid #ddd6c8;padding:9px;text-align:left;vertical-align:top;min-width:90px}ul.t{list-style:none;padding:0}
+.bar{display:flex;gap:10px;flex-wrap:wrap}.bar a,.bar button{min-height:46px;padding:0 20px;border-radius:99px;border:2px solid #10131C;background:none;color:#10131C;font-family:inherit;font-weight:700;font-size:16px;line-height:1;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}.bar button.p{background:#D8FF3E}
+@media print{.bar{display:none}body{background:#fff}main{padding:0;max-width:none}pre{border:0;padding:0}}</style></head><body><main><div class="bar"><a href="/learn/">Back to the course</a><button class="p" id="c">Copy it all</button><button onclick="print()">Print or save PDF</button></div><h1>Welcome email and content reminders</h1><div id="b"><pre><code class="language-text">Subject: Welcome! Here's what happens next
+
+Hi [First name],
+
+Thanks for trusting me with your site. Here's the next two weeks:
+
+1. Today: fill in this content checklist (about 20 minutes): [link]
+2. This week: a 30-minute kickoff call. Pick a time: [link]
+3. Once I have everything on the checklist: first draft in [X] business days.
+
+You'll also get two short invites from me (Google and your domain).
+Please accept them. I'll never ask for your passwords.
+
+Any questions, reply here or text [phone].
+[Your name]
+</code></pre>
+<p>Reminders:
+- Day 3: "Quick nudge on the content checklist: [link]. The [photos / service list] are the big ones."
+- Day 7: "Still waiting on [items]. Want to do it together on a 15-minute call? [link]"
+- Day 14: "No rush on your side, but I'll pause the project until the checklist is in so your launch date stays honest. Reply whenever you're ready."</p></div></main><script>
+document.getElementById("c").onclick=function(){var e=this;navigator.clipboard.writeText(document.getElementById("b").innerText).then(function(){e.textContent="Copied"},function(){e.textContent="Select the text and copy"})}</script></body></html>

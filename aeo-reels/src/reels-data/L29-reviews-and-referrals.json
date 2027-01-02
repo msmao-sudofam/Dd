@@ -1,0 +1,640 @@
+{
+ "id": "L29-reviews-and-referrals",
+ "title": "Asking for reviews and referrals",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 8",
+ "counter": "L29",
+ "phone": {
+  "name": "Hollis Creek Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "ASK",
+   "line": [
+    {
+     "t": "at the",
+     "style": "muted"
+    },
+    {
+     "t": "right moment.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Your clients may be glad to help you, but they're busy, and they won't think of it. So you ask. This lesson covers when, and the exact words.",
+   "note": "Reviews and referrals"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The three moments",
+    "The review ask",
+    "The referral ask",
+    "The intro they forward",
+    "Saying thank you",
+    "Tracking it"
+   ],
+   "vo": "Here's the order. The three good moments. The review ask. The referral ask. An intro they can forward. Saying thank you. And keeping track.",
+   "numbered": true
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Bad moment",
+    "sub": "a random Tuesday"
+   },
+   "b": {
+    "label": "Good moment",
+    "sub": "right after a win"
+   },
+   "vo": "The words matter less than the timing. On a random Tuesday, it's a favour out of nowhere. Right after something good, it's a natural next sentence.",
+   "note": "Three moments"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Three"
+    },
+    {
+     "t": "good moments",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Launch day, when they love it",
+    "A report they're pleased with",
+    "When they thank you for something"
+   ],
+   "vo": "There are three to watch for. Launch day, when they love it. A monthly report they're pleased with. And any time they thank you, like for a quick edit.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "\"Wow, that was fast.\"",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "That's your moment.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The third one is the easiest to miss. They write, wow, that was fast, thank you. You write, no problem. And the moment's gone.",
+   "prop": {
+    "p": "person",
+    "label": "Client",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Something's wrong?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Fix it. Don't ask.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Don't ask when something's broken, when a payment is late, or when they're waiting on you. Fix that first. Then wait for the next good moment."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One ask",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "at a time.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And don't ask for both at once. A review one time, a referral another time. Two favours in one message feels like a bill."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "First,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the review ask.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The review ask is part one of Script eight C. It's a text or an email, and it takes them a minute.",
+   "note": "The review ask",
+   "prop": {
+    "p": "tag",
+    "text": "8C",
+    "sub": "review + referral asks"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "Hi Rob, really glad the site's working for you. If you have a minute, a Google review would mean a lot: [link]. No pressure at all.",
+     "right": true
+    }
+   ],
+   "vo": "Hi Rob, really glad the site's working for you. If you have a minute, a Google review would mean a lot. Then the link. No pressure at all."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your profile.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Your link.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "This link goes to your own Google profile, not theirs. So set one up for your business if you haven't. Then test the link on your phone."
+  },
+  {
+   "k": "stat",
+   "title": "REVIEW ASK",
+   "rows": [
+    {
+     "label": "After a good moment",
+     "value": "ask"
+    },
+    {
+     "label": "5 days later",
+     "value": "one reminder"
+    },
+    {
+     "label": "After that",
+     "value": "stop"
+    }
+   ],
+   "vo": "Same shape as the one you built for their customers. Ask once. Remind once, about five days later. Then stop, even if you're sure they meant to."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Same rules",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "for your own reviews.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The fair rules apply to you too. Ask every client you finish work for, not just the cheerful ones. Don't write it for them. Don't trade anything for it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "\"What should I say?\"",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "\"What it was like.\"",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If they ask what to write, don't hand them a script. Say, just what it was like to work together. Honest is better than perfect."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Referrals:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "ask on a call.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now referrals. This one is better on a call, because you can hear if it's a good time. Wait for the good moment, then ask.",
+   "note": "The referral ask"
+  },
+  {
+   "k": "quote",
+   "who": "The referral ask",
+   "text": "Do you know another plumber, not a competitor, who's frustrated with their website?",
+   "vo": "Can I ask a favour? Do you know another plumber, not a competitor, who's frustrated with their website or missing calls? If one comes to mind, I'd be grateful for an intro."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Too wide",
+    "sub": "\"Know anyone who needs a site?\""
+   },
+   "b": {
+    "label": "Specific",
+    "sub": "\"Another plumber, a town over\""
+   },
+   "vo": "Know anyone who needs a site gets a shrug. Another plumber, a town over, makes them picture a face. The more specific you are, the easier it is to answer."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Say it first:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not a competitor.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Not a competitor matters. Nobody wants to help the shop across the street. Say it first, so they can stop worrying about it and think."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Nobody comes to mind?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Let it go.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then be quiet and let them think. If nobody comes to mind, say, no problem, thanks for thinking about it. Then talk about something else."
+  },
+  {
+   "k": "quote",
+   "who": "If they name someone",
+   "text": "Thank you. Would it be easier if I sent you a short note you can forward?",
+   "vo": "If they do name someone, make it easy. Thank you. Would it be easier if I sent you a short note you can forward?",
+   "note": "The forwardable intro"
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Rob's friend",
+   "lines": [
+    "Subject: Intro: Alex (websites for plumbers)",
+    "Alex built our new site and handles the updates for us. Easy to work with.",
+    "Thought of you because you said you're missing calls. No pressure."
+   ],
+   "vo": "It's written as if it's from them. Alex built our new site and handles the updates. Easy to work with. Thought of you because you said you're missing calls. No pressure."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Their name on it.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "They edit it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Tell them to change anything they like. If they wouldn't say easy to work with, they should take it out. It has to be true, coming from them."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Wait for",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the intro.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Don't message the friend first. Wait until the intro has been sent. Then reply to it the same day, and start with a question about their business.",
+   "prop": {
+    "p": "people",
+    "a": "Client",
+    "b": "Friend"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Thank them",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the same day.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then say thank you. The same day, whether or not anything comes of it. They did you a favour the moment they gave you a name.",
+   "note": "Saying thank you"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "After a sale",
+    "sub": "feels like a commission"
+   },
+   "b": {
+    "label": "The same day",
+    "sub": "feels like thanks"
+   },
+   "vo": "If you only thank them when their friend buys, it feels like a commission. If you thank them that day, it feels like thanks. A short text or a card is enough."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Offer a reward?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Same for everyone.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "You can offer something for referrals, like a credit on their care plan. If you do, make it the same for everyone, and write it down."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Rewards can need",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "disclosure.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One caution. If someone got a reward from you and later reviews or recommends you, they may need to say so. Read the FTC's guidance, and have a lawyer review it.",
+   "prop": {
+    "p": "tag",
+    "text": "Read",
+    "sub": "FTC endorsement guide"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Never reward",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a review.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Never tie a reward to a review. Referral thank yous and reviews stay completely separate."
+  },
+  {
+   "k": "stat",
+   "title": "TRACKER · FICTIONAL",
+   "rows": [
+    {
+     "label": "Referred by",
+     "value": "Hollis Creek"
+    },
+    {
+     "label": "Name",
+     "value": "Bell & Daughter"
+    },
+    {
+     "label": "Date",
+     "value": "June 12"
+    },
+    {
+     "label": "Thanked",
+     "value": "yes"
+    }
+   ],
+   "vo": "Last, keep track. Add a few columns to your tracker. Who referred whom, the date, and whether you've thanked them. A forgotten thank you costs you the next one.",
+   "note": "Tracking it"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "In your words,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "for your niche.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your week eight self check asks for your referral script in your own words, for your niche. So change it until you'd say it out loud without feeling odd.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Write Script 8C in your own words",
+    "Say it out loud once",
+    "Send your review ask to clients"
+   ],
+   "vo": "Do this now. Write Script eight C in your own words. Say it out loud once. Then send the review ask to any client you've finished work for.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  7.36,
+  7.6,
+  7.75,
+  7.7,
+  6.43,
+  7.26,
+  6.4,
+  4.9,
+  7.21,
+  7.2,
+  7.79,
+  7.88,
+  6.71,
+  6.21,
+  8.88,
+  7.96,
+  6.99,
+  7.16,
+  5.75,
+  8.9,
+  7.32,
+  7.63,
+  6.38,
+  8.32,
+  7.05,
+  8.61,
+  4.7,
+  8.51,
+  7.98,
+  7.24
+ ]
+}

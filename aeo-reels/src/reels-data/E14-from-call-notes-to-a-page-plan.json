@@ -1,0 +1,715 @@
+{
+ "id": "E14-from-call-notes-to-a-page-plan",
+ "title": "From call notes to a page plan",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E14",
+ "keyword": "SITE",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "PLAN",
+   "line": [
+    {
+     "t": "before",
+     "style": "muted"
+    },
+    {
+     "t": "you open the builder.",
+     "style": "serif"
+    }
+   ],
+   "vo": "The fastest builds start with a plan, not a blank canvas. This lesson turns your diagnosis call notes into a page plan and a one page brief the owner signs.",
+   "note": "Notes to a page plan"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Read your call notes",
+    "The pages most need",
+    "What each page answers",
+    "One job per page",
+    "The one-page brief",
+    "Getting the sign-off"
+   ],
+   "vo": "Here's the order. Reading your call notes. The pages most local businesses need. What each page must answer. One job per page. The one page brief. And the sign off.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your call notes",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "already hold the plan.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If you ran the call from lesson thirteen, most of the plan is already written. The owner told you their goal, their gap and what customers ask. You just sort it.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Call notes",
+     "Page plan",
+     "Brief",
+     "Build"
+    ]
+   }
+  },
+  {
+   "k": "stat",
+   "title": "CALL NOTES → PAGE PLAN",
+   "rows": [
+    {
+     "label": "Their goal",
+     "value": "shapes the headline"
+    },
+    {
+     "label": "Must-haves",
+     "value": "the pages you build now"
+    },
+    {
+     "label": "Nice-to-haves",
+     "value": "the phase two list"
+    },
+    {
+     "label": "Customer questions",
+     "value": "the FAQ"
+    }
+   ],
+   "vo": "The call notes map over like this. Their goal shapes the homepage headline. Must haves become pages. Nice to haves go on the phase two list. Customer questions become the FAQ."
+  },
+  {
+   "k": "quote",
+   "who": "In their words",
+   "text": "Mostly leaks. I want more full roofs.",
+   "vo": "Use their words. Picture a roofer who said, most of my calls are small leak fixes, but I want more full roof replacements. That one line decides your page order.",
+   "prop": {
+    "p": "person",
+    "label": "The owner",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Most local businesses need",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "about six kinds of page.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the pages. Most local service businesses need the same short set. Not twenty pages. About six kinds, and one of them repeats once per core service.",
+   "note": "The pages",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Home",
+     "Services",
+     "About",
+     "Reviews",
+     "Contact"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The core"
+    },
+    {
+     "t": "set",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Home",
+    "One page per core service",
+    "Area pages, only if real",
+    "About",
+    "Reviews and proof",
+    "Contact"
+   ],
+   "vo": "Here's the set. A home page. One page for each core service. Service area pages, but only if they're real. An about page. Reviews and proof. And contact."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One page",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "per core service.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why a page per service? Someone searching for a roof replacement wants a page about exactly that. Not a list where it's line seven. Give each core service its own page.",
+   "prop": {
+    "p": "tag",
+    "text": "Roof replacement",
+    "sub": "its own page"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Core means",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the jobs they want more of.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Core means the jobs they want more of, not every job they've ever done. Usually three to five. The small stuff can live as a line on the services page."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "copy-paste town pages.",
+   "post": [
+    {
+     "t": "Only towns"
+    },
+    {
+     "t": "they really serve.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Service area pages are where people cut corners. Never copy one page twenty times and swap the town name. Only build them for towns they really serve, with something real to say."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "A real"
+    },
+    {
+     "t": "area page has",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Jobs done in that town",
+    "Local details, like permits",
+    "Their real drive time",
+    "Photos from that area"
+   ],
+   "vo": "Real means the page has something only that town gets. Jobs they've done there. Local details like permits. How long it takes them to get there. Photos from that area."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No real details?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "One towns list is fine.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If you don't have those details, skip the separate pages. A clear list of towns on the home page and the contact page does the job honestly. You can add pages later.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A blog isn't",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "on the core list.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And a blog? It's not on the core list. If the owner won't write, an empty blog looks worse than none. Put it on phase two until someone commits to writing."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every page answers",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the visitor's question.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, what each page has to answer. Every visitor lands with a question. If the page answers it in the first screen, they keep going. If not, they leave.",
+   "note": "What each page answers"
+  },
+  {
+   "k": "stat",
+   "title": "PAGE · THE QUESTION IT ANSWERS",
+   "rows": [
+    {
+     "label": "Home",
+     "value": "Do you do my job, here?"
+    },
+    {
+     "label": "Service",
+     "value": "How does it work, roughly what?"
+    },
+    {
+     "label": "About",
+     "value": "Who's coming to my house?"
+    },
+    {
+     "label": "Reviews",
+     "value": "Did it go well for others?"
+    }
+   ],
+   "vo": "Home answers, do you do my job, here? Service pages, how does it work and roughly what? About, who's coming to my house? Reviews, did it go well?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Contact answers:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "how do I reach you?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And contact answers, how do I reach you, and how fast will you get back to me? Phone, text, a short form, hours, and the towns they cover. Nothing else.",
+   "prop": {
+    "p": "person",
+    "label": "Visitor",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every page has",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one job.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the rule that keeps pages clean. Every page gets one job, written down before you design it. Usually that job is a call, a text, or a booked visit.",
+   "note": "One job per page"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Page with five goals",
+    "sub": "call, email, follow, blog, list"
+   },
+   "b": {
+    "label": "Page with one job",
+    "sub": "one clear next step"
+   },
+   "vo": "A page that asks for five things makes the visitor choose. Call, email, follow, read the blog, join the list. Pick one job, and point everything else at it."
+  },
+  {
+   "k": "stat",
+   "title": "LARKSPUR ROOFING · EXAMPLE PLAN",
+   "rows": [
+    {
+     "label": "Home",
+     "value": "job: call for a roof check"
+    },
+    {
+     "label": "Roof replacement",
+     "value": "job: book an estimate"
+    },
+    {
+     "label": "Leak repair",
+     "value": "job: call now"
+    },
+    {
+     "label": "About and reviews",
+     "value": "job: point to the call"
+    }
+   ],
+   "vo": "Here's a made up example, Larkspur Roofing. Home's job is a call. The roof replacement page books estimates. Leak repair is call now. About and reviews both point back to calling."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The job decides",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the button.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Once a page has a job, design gets easier. The job picks the main button, the headline, and what goes first. If something doesn't help the job, it moves or goes.",
+   "prop": {
+    "p": "slider",
+    "left": "Nice to have",
+    "right": "Helps the job",
+    "to": 0.8
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Five pages",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "are fine.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Don't worry if the plan is small. A five page site that answers every question is better than a twenty page site nobody finishes. You can always add pages in phase two."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Then write",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a one-page brief.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now put the plan on one page. That's the brief. It's what the owner reads and signs before you build anything. One page, so they'll actually read it.",
+   "note": "The one-page brief",
+   "prop": {
+    "p": "tag",
+    "text": "One page",
+    "sub": "signed first"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "What's on"
+    },
+    {
+     "t": "the brief",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The goal, in their words",
+    "Pages, each with one job",
+    "Towns and core services",
+    "Content they'll send, by when",
+    "What's phase two"
+   ],
+   "vo": "It holds their goal in their own words. The page list, each with its job. The towns and core services. What content they'll send, and by when. And what's phase two."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Phase two",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "goes in writing too.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That phase two line matters. When they ask for a blog in week three, you point at the brief. It's already on the list, for later. Lesson nineteen covers the rest.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Larkspur Roofing",
+   "lines": [
+    "Here's the one-page plan for your site.",
+    "Six pages, each with one job.",
+    "Can you reply approved, or send changes?",
+    "I start the day I hear back."
+   ],
+   "vo": "Send it like this. Here's the one page plan for your site. Can you reply approved, or send me changes? I start building the day I hear back from you."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No sign-off,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "no build.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then wait for the yes. A written approved, in an email or text you can find later. If the brief changes after that, it's a change order, not a quiet favor.",
+   "prop": {
+    "p": "person",
+    "label": "Approved",
+    "mark": "✓"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "If the owner says",
+   "text": "Just build it, I trust you.",
+   "vo": "Some owners will say, just build it, I trust you. Lovely. Still send the brief. It takes them two minutes, and it saves you both a lot of guessing later."
+  },
+  {
+   "k": "bignum",
+   "value": "20 min",
+   "label": [
+    {
+     "t": "to write the brief",
+     "style": "muted"
+    },
+    {
+     "t": "from good notes.",
+     "style": "serif"
+    }
+   ],
+   "vo": "With good call notes, the plan and brief take about twenty minutes. That's an example time. If it takes much longer, the call probably missed a question. Note which one."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Brief approved?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Now the build.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Once it's approved, the brief drives the build. The page list is your sitemap. Each job sets the main button. And the next lesson builds the homepage, section by section.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Brief",
+     "Sitemap",
+     "Sections"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Every page from the notes",
+    "One job per page",
+    "Area pages only if real",
+    "Phase two written down",
+    "Approved in writing"
+   ],
+   "vo": "Check it yourself. Every page comes from the call notes. Each page has one job. Area pages only where real. Phase two written down. And the brief, approved in writing.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Fill the page plan worksheet",
+    "Give each page one job",
+    "Send the brief for approval"
+   ],
+   "vo": "Do this now. Take your practice call notes and fill in the page plan worksheet. Give every page one job. Then send the one page brief and ask for a written approved.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.46,
+  8.83,
+  8.48,
+  9.64,
+  8.63,
+  8.22,
+  8.25,
+  8.87,
+  7.84,
+  9.73,
+  8.93,
+  8.82,
+  8.13,
+  8.02,
+  7.64,
+  8.0,
+  7.77,
+  8.23,
+  9.7,
+  8.56,
+  9.02,
+  7.88,
+  8.66,
+  8.42,
+  7.94,
+  8.15,
+  8.14,
+  9.22,
+  9.19,
+  9.02,
+  8.94
+ ]
+}

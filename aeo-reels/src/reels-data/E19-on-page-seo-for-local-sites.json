@@ -1,0 +1,762 @@
+{
+ "id": "E19-on-page-seo-for-local-sites",
+ "title": "On-page SEO for a local business site",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E19",
+ "keyword": "SITE",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "FINDABLE",
+   "line": [
+    {
+     "t": "done right,",
+     "style": "muted"
+    },
+    {
+     "t": "then measured.",
+     "style": "serif"
+    }
+   ],
+   "note": "What you can promise",
+   "vo": "On page SEO isn't a trick. It's a list of plain jobs you do on every page, so people and search engines understand the business. This lesson is the whole list."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "What you can promise",
+    "One page per service",
+    "Titles and descriptions",
+    "Headings people ask",
+    "Name, address, phone",
+    "Links, images, schema",
+    "Sitemap and Search Console"
+   ],
+   "vo": "Here's the order. What you can promise. One page per service. Titles and descriptions. Headings. Name, address and phone. Links, images and schema. Then the sitemap and Search Console.",
+   "numbered": true
+  },
+  {
+   "k": "versus",
+   "top": "The promise",
+   "a": {
+    "label": "Can't promise",
+    "sub": "rankings, page one, calls"
+   },
+   "b": {
+    "label": "Can promise",
+    "sub": "done right, findable, measured"
+   },
+   "vo": "Start with the promise, because it shapes the sale. You can't promise rankings. Nobody can. You can promise the work is done right, the site can be found, and results get measured."
+  },
+  {
+   "k": "quote",
+   "who": "Say this on the call",
+   "text": "I'll build every page the way Google's own guidelines describe, and show you what happens each month.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "✓"
+   },
+   "vo": "On a call, it sounds like this. I'll build every page the way Google's own guidelines describe, and show you what happens each month. True, and easy to keep."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One service,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one page.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the work. Every main service gets its own page. AC repair, furnace repair and duct cleaning are three pages, not three bullet points on the homepage.",
+   "note": "Pages, titles, headings",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "AC repair",
+     "Furnace",
+     "Ducts"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Each page answers",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one search.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Someone searching furnace repair in Corona wants a page about exactly that. A page that answers one search clearly has a better chance than a page that tries to answer ten."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Every service"
+    },
+    {
+     "t": "page",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "What the job is",
+    "Towns covered",
+    "Price or how quotes work",
+    "Photos of real jobs",
+    "A short FAQ",
+    "A call button"
+   ],
+   "vo": "Each service page needs six things. What the job is. Which towns. A rough price, or how quotes work. Photos of real jobs. A short FAQ. And a call button."
+  },
+  {
+   "k": "strike",
+   "pre": "Not",
+   "struck": "a page for every town.",
+   "post": [
+    {
+     "t": "Real pages,"
+    },
+    {
+     "t": "real differences.",
+     "style": "hl"
+    }
+   ],
+   "vo": "One warning. Don't clone a page for every town with only the name swapped. Google's spam rules call those doorway pages. Only add a town page when there's something real to say."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The title",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is the headline in Google.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, the title tag. It's the blue headline people see in search results, and the text on the browser tab. Write it for a person in that town, not for a robot.",
+   "prop": {
+    "p": "tag",
+    "text": "Title tag",
+    "sub": "the blue headline"
+   }
+  },
+  {
+   "k": "stat",
+   "title": "TITLE TAG · MADE-UP EXAMPLE",
+   "rows": [
+    {
+     "label": "Says nothing",
+     "value": "Home | Kestrel",
+     "bad": true
+    },
+    {
+     "label": "Keyword pile",
+     "value": "HVAC AC Furnace Corona Cheap",
+     "bad": true
+    },
+    {
+     "label": "Clear",
+     "value": "Furnace Repair in Corona | Kestrel"
+    }
+   ],
+   "vo": "Three made up examples. Home, then the name, says nothing. A pile of keywords reads like spam. Furnace repair in Corona, then the name, tells a person what's there."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Service, town,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "business name.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Keep titles short, roughly fifty to sixty characters, so they're less likely to get cut off. Service, town, business name. And every page gets a different one."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The description",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "earns the click.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then the meta description, the grey text under the title. It doesn't directly move rankings, but it can earn the click. One or two plain sentences, with a reason to call.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Example description",
+   "text": "Furnace repair in Corona and nearby towns, with a quote before any work starts. Call Kestrel Heating and Air.",
+   "vo": "Like this. Furnace repair in Corona and nearby towns, with a quote before any work starts. Only claim what's true. Google sometimes rewrites titles and descriptions, so write them well anyway."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One main heading",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "per page.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now headings. Each page gets one main heading, the H1. It says what the page is about, in a customer's words. Furnace repair in Corona. Not welcome to our website."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Headings"
+    },
+    {
+     "t": "people ask",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "What does it cost?",
+    "Do you work weekends?",
+    "How fast can you come?",
+    "Which towns do you cover?"
+   ],
+   "vo": "Under it, smaller headings that match how people ask. What does furnace repair cost? Do you work weekends? How fast can you come out? Then answer each one right underneath."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Question, heading,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "answer.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Lesson six used questions like these for the FAQ. Here they also shape the page. One clear answer under each heading is easy for people and machines to read.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Question",
+     "Heading",
+     "Answer"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Name, address, phone,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "letter for letter.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, name, address and phone. They match the Google Business Profile exactly, everywhere on the site. Same spelling, same suite, same number. Lesson six made the same rule for schema.",
+   "note": "Details, links, images, schema",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Name",
+     "Address",
+     "Phone"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Service area business?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "No street address.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If the business works at customers' homes and hides its address on Google, don't publish it on the site either. List the towns served instead. The name and phone still match exactly."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Link pages",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "like a helpful person.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now internal links. The homepage links to every service page. Each service page links to related services and to contact. That's how visitors, and search engines, find their way around."
+  },
+  {
+   "k": "strike",
+   "pre": "Not",
+   "struck": "\"click here.\"",
+   "post": [
+    {
+     "t": "Say where"
+    },
+    {
+     "t": "it goes.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Write link text that says where it goes. See our furnace repair prices beats click here. It's clearer for visitors, and it tells search engines what the next page is about."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Alt text",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "describes the photo.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Every meaningful photo gets alt text, a short description for people who can't see it. Technician replacing a furnace filter in a Corona garage. Plain, true, and no keyword lists.",
+   "prop": {
+    "p": "tag",
+    "text": "Alt text",
+    "sub": "what's in the photo"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Small files,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "plain file names.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Shrink photos before upload, like lesson twenty two said. And name the files in plain words, like furnace repair Corona, instead of the camera's number. Small things, done every time."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Schema that",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "matches the listing.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, schema. You added LocalBusiness schema to the demo in lesson six. On the real site, keep it matching the listing, with hours and towns served if you have them."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Readable",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "isn't ranked.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Test it again after launch. And keep the line from lesson six. Schema helps machines read the page. It doesn't make Google rank it, or show anything special.",
+   "prop": {
+    "p": "slider",
+    "left": "Readable",
+    "right": "Ranked",
+    "from": 0.1,
+    "to": 0.35
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A sitemap,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "then Search Console.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the last piece. A sitemap is a file listing every page you want found. Most site builders make one for you. Check it exists, and that it lists only real pages.",
+   "note": "Sitemap and Search Console"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Search"
+    },
+    {
+     "t": "Console",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Owner creates it",
+    "You're added as a user",
+    "Verify the domain",
+    "Submit the sitemap",
+    "Check indexed pages"
+   ],
+   "vo": "Then Search Console. The owner creates it in their name and adds you, as lesson twenty one said. Verify the domain. Submit the sitemap. Then watch which pages get indexed.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Indexed",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "isn't ranked either.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Indexed means Google has the page on file. It doesn't mean it ranks. New pages can take weeks to appear, and Google decides what to include. Fix errors, then be patient.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Sitemap",
+     "Indexed",
+     "Shown"
+    ]
+   }
+  },
+  {
+   "k": "stat",
+   "title": "BEFORE LAUNCH · WRITE IT DOWN",
+   "rows": [
+    {
+     "label": "Pages indexed",
+     "value": "____"
+    },
+    {
+     "label": "Search clicks, last 28 days",
+     "value": "____"
+    },
+    {
+     "label": "Calls from the old site",
+     "value": "____"
+    }
+   ],
+   "note": "Measure it, honestly",
+   "vo": "Before launch, write down a baseline. Pages indexed. Search clicks for the last twenty eight days. Calls from the old site, if anyone counted them. Then you can show change honestly."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Search Console goes",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "in the monthly report.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "After launch, Search Console shows which searches showed the site, and how often people clicked. Those go in the monthly report from lesson twenty seven, next to calls and forms.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Searches",
+     "Clicks",
+     "Calls"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The same work",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "helps AI search.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And AI search? The same work helps. Clear service pages, real questions answered, matching details and schema make the business easier to understand. Lesson twenty seven covers checking it."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "\"guaranteed page one.\"",
+   "post": [
+    {
+     "t": "Done right,"
+    },
+    {
+     "t": "findable, measured.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Same honesty here. Never sell guaranteed page one, or guaranteed mentions in ChatGPT. Sell the work done right, a site that can be found, and numbers reported every month."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "One page per service",
+    "A different title per page",
+    "One main heading per page",
+    "Details match the listing",
+    "Alt text on real photos",
+    "Sitemap submitted"
+   ],
+   "vo": "Check it yourself. One page per service. A different title on every page. One main heading per page. Details that match the listing. Alt text on real photos. And a sitemap submitted.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Rewrite one site's titles",
+    "Run the on-page checklist",
+    "Submit the sitemap, note the date"
+   ],
+   "vo": "Do this now. Rewrite the titles on one site as service, town, name. Run the on-page checklist on every page. Then submit the sitemap in Search Console and note the date.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.47,
+  10.14,
+  9.81,
+  8.42,
+  8.31,
+  9.29,
+  8.21,
+  9.53,
+  8.38,
+  8.73,
+  8.75,
+  8.96,
+  10.5,
+  8.91,
+  9.23,
+  8.7,
+  9.96,
+  9.76,
+  10.12,
+  9.07,
+  9.65,
+  10.23,
+  8.85,
+  8.37,
+  8.73,
+  9.31,
+  9.03,
+  9.85,
+  9.57,
+  10.52,
+  9.53,
+  10.13,
+  9.23
+ ]
+}

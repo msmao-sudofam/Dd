@@ -1,0 +1,90 @@
+<!doctype html><meta charset="utf-8"><title>Stories, Dec 28 to Jan 10</title><link rel="stylesheet" href="style.css">
+<style>
+.frame { width: 1080px; height: 1920px; }
+.head { position: absolute; left: 72px; top: 272px; }
+.body { position: absolute; left: 72px; right: 72px; top: 380px; }
+.zone { position: absolute; color: var(--ink); } .cobalt .zone, .ink .zone { color: #fff; }
+.quiz { left: 110px; width: 860px; top: 930px; height: 630px; } .link { left: 160px; width: 760px; top: 1340px; height: 210px; }
+.h { font-size: 128px; } .big { font-size: 172px; } p { font-size: 56px; line-height: 1.24; letter-spacing: -.02em; color: var(--sub); margin-top: 44px; text-wrap: pretty; }
+p b { color: var(--ink); } .ink p b, .cobalt p b { color: #fff; }
+.owner { margin-left: -72px; width: 960px; padding: 56px 60px 64px 72px; border-radius: 0 48px 48px 0; font-size: 124px; line-height: .98; }
+.you { margin: 44px -72px 0 auto; width: 900px; padding: 46px 72px 50px 54px; border-radius: 48px 0 0 48px; font-size: 68px; line-height: 1.1; }
+.who { font-size: 48px; color: var(--sub); margin: 0 0 34px; }
+.bubble { background: #fff; color: var(--ink); border-radius: 44px 44px 44px 10px; padding: 40px 48px; font-size: 64px; line-height: 1.14; letter-spacing: -.025em; font-weight: 500; box-shadow: 0 18px 40px -14px rgba(16,19,28,.22); }
+.part { font: 700 34px/1 JetBrains; color: var(--citrus); }
+.list { margin-top: 48px; } .list div { display: flex; gap: 34px; align-items: baseline; border-top: 3px solid rgba(255,255,255,.22); padding: 26px 0; font-size: 56px; line-height: 1.12; letter-spacing: -.025em; font-weight: 600; } .list span { color: #A5A9B8; font-weight: 500; flex: none; width: 200px; }
+.strike { text-decoration: line-through; text-decoration-color: var(--red); text-decoration-thickness: .09em; }
+.row { display: flex; gap: 36px; }
+.phone { width: 340px; height: 500px; background: var(--ink); border-radius: 50px 50px 0 0; padding: 14px 14px 0; } .phone > div { background: #fff; color: var(--ink); height: 100%; border-radius: 38px 38px 0 0; padding: 46px 26px 0; }
+.tag > div { padding: 124px 0 54px; } .tag b { display: block; font-weight: 800; font-size: 108px; letter-spacing: -.05em; line-height: 1; } .tag small { display: block; font-size: 42px; margin-top: 14px; color: #C3C7D6; }
+</style>
+<body><script>
+const Z = '<i></i><i></i><i></i><i></i>';
+const add = (id, cls, chip, body, zone) => document.body.insertAdjacentHTML('beforeend',
+  `<div class="frame ${cls}" id="${id}"><div class="head"><div class="chip">${chip}</div></div><div class="body">${body}</div>${zone ? `<div class="zone ${zone}">${Z}</div>` : ''}</div>`);
+const ask = (id, chip, body) => add(id, '', chip, body, 'quiz');
+const reel = (id, body) => add(id, 'cobalt', 'WATCH THIS', body, 'link');
+const part = (id, n, title, body) => add(id, 'ink', 'FREE PLAYBOOK', `<div class="part">PART ${n}</div><div class="h" style="margin-top:24px">${title}</div>${body}`, 'link');
+const say = (id, chip, body) => add(id, 'deep', chip, body);
+const list = rows => `<div class="list">${rows.map(([a, b]) => `<div><span>${a}</span>${b}</div>`).join('')}</div>`;
+const owner = (t, who = 'The owner says:') => `<p class="who">${who}</p><div class="owner">${t}</div>`;
+const tag = (big, small, w, bg = '') => `<div class="tag" style="width:${w}px;--hole:var(--cobalt)"><div style="${bg}"><b>${big}</b><small>${small}</small></div></div>`;
+
+ask('d01-dec28-1-quiz', 'YOUR MOVE', owner('"Everyone says my site looks amazing."').replace('"owner"', '"owner" style="font-size:112px;padding-top:44px;padding-bottom:50px"'));
+reel('d01-dec28-2-reel-w01', '<p style="margin:0">Picture this site.</p><div class="h" style="font-size:210px;margin-top:40px">1,200 visitors.</div><div class="word" style="font-size:230px;margin-top:56px">' + Z + '3 calls.</div>');
+part('d01-dec28-3-playbook', 1, 'Does the site <em>do its job?</em>', list([['Check 1', 'What you do and where, on the first screen'], ['Check 2', 'Tap to call, on every screen'], ['Check 3', 'Proof before the pitch']]) + '<p style="margin-top:14px">Six more in Part 1.</p>');
+
+ask('d02-dec29-1-quiz', 'YOUR MOVE', owner('"Just send me some info."'));
+reel('d02-dec29-2-reel-w02', '<p class="who">When they say</p><div class="owner">"All our work comes from referrals."</div><div class="h" style="margin-top:70px">Don\'t argue.<br>Ask <em>one question.</em></div>');
+say('d02-dec29-3-lesson', 'ANY OBJECTION', '<div class="h big" style="font-size:190px">Agree first.</div><div class="h big" style="margin-top:80px;color:var(--cobalt);font-size:190px">Ask one question.</div><div class="h big" style="margin-top:80px;font-size:190px"><em>Let them say the answer.</em></div>');
+
+ask('d03-dec30-1-poll', 'BE HONEST', '<div class="h" style="font-size:146px">You get one free evening.</div><p>What do you do with it?</p>');
+reel('d03-dec30-2-reel-w05', '<div class="h" style="font-size:212px;white-space:nowrap">6 hours</div><p style="margin-top:14px">designing</p><div class="h" style="font-size:212px;margin-top:80px;white-space:nowrap">0 owners</div><p style="margin-top:14px">contacted</p>');
+part('d03-dec30-3-playbook', 7, 'Seven days, <em>one job a day.</em>', list([['Day 1', 'Pick a niche, build one demo'], ['Day 2', 'List 50 businesses'], ['Day 3', 'Open every site on your phone'], ['Day 4', 'Send the first 25 messages']]));
+
+ask('d04-dec31-1-quiz', 'YOUR MOVE', '<p class="who">An owner messages you:</p><div class="bubble" style="font-size:112px;line-height:1.02;font-weight:600;padding:56px 60px 64px">How much for a website?</div>');
+reel('d04-dec31-2-reel-w03', '<div class="h big">One price gets you a yes or&nbsp;a&nbsp;no.</div><div style="margin:56px 0 0 6px;transform:rotate(-3deg);width:460px">' + tag('$2,500', 'take it or leave it', 460) + '</div>');
+say('d04-dec31-3-lesson', 'ON THE CALL', '<div class="h" style="font-size:200px">Say the price once.</div><p style="font-size:68px">Then count to five in your head.</p><div class="row" style="margin-top:70px;gap:0;justify-content:space-between;font-weight:800;font-size:220px;letter-spacing:-.05em;color:var(--cobalt);line-height:1"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div><p style="font-size:68px">Let <b>them</b> talk first.</p>');
+
+ask('d05-jan01-1-question', 'NEW YEAR', '<div class="h" style="font-size:150px">First website client in 2027.</div><p>What\'s in your way? Type it below.</p>');
+reel('d05-jan01-2-reel-w10', '<div class="h" style="font-size:300px;line-height:.8">7</div><div class="h" style="font-size:134px;margin-top:40px">mistakes new web designers make.</div><p style="font-size:68px"><b>None of them is design.</b></p>');
+part('d05-jan01-3-playbook', 6, 'Can\'t pick a niche? <em>Score it.</em>', '<p>Seven questions, 1 to 3 points each. Start with these:</p>' + list([['1 to 3', 'Is one customer worth a lot?'], ['1 to 3', 'Are there plenty near you?'], ['1 to 3', 'Do you know this world?']]));
+
+ask('d06-jan02-1-quiz', 'PICK ONE', '<p class="who">You own a salon. Two messages come in.</p><div class="bubble" style="font-size:52px"><b>A.</b> Hi! We build modern, stunning websites for businesses like yours.</div><div class="bubble" style="font-size:52px;margin-top:28px"><b>B.</b> Hi, your Book button opens a blank page on my phone.</div>');
+reel('d06-jan02-2-reel-w04', '<div class="h big">4 lines.<br>No link.<br><em>No pitch.</em></div><div style="margin-top:64px;background:#fff;border-radius:44px 44px 44px 10px;padding:52px;display:grid;gap:26px;width:820px"><div style="height:40px;width:42%;background:#3D3BF3;border-radius:10px"></div><div style="height:40px;width:94%;background:#D5D7E0;border-radius:10px"></div><div style="height:40px;width:80%;background:#D5D7E0;border-radius:10px"></div><div style="height:40px;width:56%;background:#D5D7E0;border-radius:10px"></div></div>');
+say('d06-jan02-3-lesson', 'SWAP THIS', '<div class="h" style="font-size:130px;color:#6B7080;font-weight:500"><span class="strike">"When are you free?"</span></div><div class="h" style="font-size:172px;margin-top:90px;color:var(--cobalt)">"Tomorrow at 10 or Thursday at&nbsp;2?"</div><p style="font-size:64px;margin-top:60px">Two times are easier to answer.</p>');
+
+ask('d07-jan03-1-quiz', 'TIMING', '<div class="h" style="font-size:140px">You also sell a monthly plan.</div><p>When do you bring it up?</p>');
+reel('d07-jan03-2-reel-w12', '<div class="h" style="font-size:128px">Same client.<br><em>Two ways to charge.</em></div><div class="row" style="margin-top:50px;gap:44px">' + tag('$2,000', 'site only', 440) + tag('$3,800', 'site + $150 a month', 440, 'background:#fff;color:var(--ink)').replace('<small>', '<small style="color:#3A3F4E">') + '</div><p>Example, first year.</p>');
+part('d07-jan03-3-playbook', 5, 'Fill in <em>four blanks.</em>', list([['Who', 'Roofers in one town'], ['Problem', 'Calls go to voicemail'], ['Result', 'Quotes booked from a phone'], ['Trust', 'Live in 14 days']]) + '<p style="margin-top:18px">That\'s your whole offer.</p>');
+
+const phone = (l, inner) => `<div><div style="font-weight:800;font-size:60px;margin-bottom:20px">${l}</div><div class="phone"><div data-art>${inner}</div></div></div>`;
+ask('d08-jan04-1-quiz', 'PICK ONE', '<div class="row" style="justify-content:space-around;margin-top:-108px;padding-left:220px">' +
+  phone('A', '<div style="font:italic 400 58px/1 Instrument">Welcome to our website</div><div style="font-size:26px;line-height:1.3;color:#6B7080;margin-top:24px">We are passionate about quality and committed to excellence in everything we do.</div><div style="border:3px solid #10131C;padding:14px;text-align:center;font-size:26px;margin-top:28px">Learn more</div>') +
+  phone('B', '<div style="font-weight:800;font-size:56px;line-height:.98;letter-spacing:-.045em">Roof repair in your town.</div><div style="font-size:28px;line-height:1.25;color:#3A3F4E;margin-top:20px">Free quote today.</div><div style="background:#3D3BF3;color:#fff;border-radius:16px;padding:26px 0;text-align:center;font-weight:700;font-size:34px;margin-top:28px">Tap to call</div>') + '</div>');
+reel('d08-jan04-2-reel-w54', '<div class="h" style="font-size:190px">Two sites.<br>Same roofer.</div><div class="h" style="font-size:230px;margin-top:60px"><em>One sells.</em></div>');
+say('d08-jan04-3-lesson', 'TRY THIS NOW', '<div class="h" style="font-size:160px">Open any local site on your phone.</div><div class="h" style="font-size:160px;color:var(--cobalt);margin-top:56px">Tap the phone number.</div><p style="font-size:68px;margin-top:56px">Nothing happens? <b>Message them about it.</b></p>');
+
+ask('d09-jan05-1-quiz', 'YOUR MOVE', owner('"That\'s more than I expected."'));
+reel('d09-jan05-2-reel-w11', '<div class="h" style="font-size:268px">$5,000</div><p style="font-size:72px;margin-top:30px">Gone in</p><div class="word" style="font-size:270px;margin-top:46px">' + Z + '10 sec.</div>');
+part('d09-jan05-3-playbook', 3, 'Ask this before <em>any price.</em>', '<div class="owner" style="margin-top:56px;font-size:118px">"What\'s one new customer worth to you?"</div>');
+
+ask('d10-jan06-1-quiz', 'NICHE CHECK', '<div class="h" style="font-size:118px">You waited tables for three years.</div><p>Two niches score the same. Which do you pitch first?</p>');
+reel('d10-jan06-2-reel-w08', '<div class="h big">3 things you need to sell a&nbsp;site.</div>' + '<p style="font-size:76px;margin-top:70px"><b>A portfolio isn\'t one of them.</b></p>');
+say('d10-jan06-3-lesson', '30-SECOND TEST', '<div class="h" style="font-size:164px">Name 20 of them near you.</div><p style="font-size:68px;margin-top:60px">Dentists, roofers, gyms, whatever you picked.</p><div class="h" style="font-size:164px;color:var(--cobalt);margin-top:70px">Stuck at six?</div><p style="font-size:68px;margin-top:50px"><b>Pick a different niche.</b></p>');
+
+ask('d11-jan07-1-quiz', 'QUICK MATH', '<div class="h" style="font-size:122px">The site costs $4,000.</div><div class="h" style="font-size:122px;margin-top:32px;color:var(--cobalt)">One job pays them $900.</div>');
+reel('d11-jan07-2-reel-w07', '<div class="h big">Two designers.<br>Same skills.</div><div class="row" style="margin-top:84px;gap:44px">' + tag('$500', 'designer A', 440) + tag('$4,000', 'designer B', 440, 'background:#fff;color:var(--ink)').replace('<small>', '<small style="color:#3A3F4E">') + '</div>');
+part('d11-jan07-3-playbook', 4, 'Show three prices, <em>not one.</em>', list([['$1,500', 'Starter'], ['$2,500', 'Growth. Suggest this.'], ['$4,500', 'Pro']]) + '<p>Example prices.</p>');
+
+ask('d12-jan08-1-poll', 'WORST FEEDBACK', '<div class="h" style="font-size:180px">Which one hurts more?</div>');
+reel('d12-jan08-2-reel-w15', '<div class="bubble" style="font-size:100px;line-height:1.04;font-weight:600;padding:56px 60px 64px">Let me know what you&nbsp;think.</div><div class="h" style="font-size:150px;margin-top:84px">Six words.<br><em>Two weeks of revisions.</em></div>');
+say('d12-jan08-3-lesson', 'END OF THE CALL', '<div class="h" style="font-size:190px;color:#6B7080;font-weight:500"><span class="strike">"Talk soon."</span></div><p style="font-size:68px;margin-top:40px">That\'s a hope.</p><div class="h" style="font-size:200px;color:var(--cobalt);margin-top:110px">"Thursday at&nbsp;10."</div><p style="font-size:68px;margin-top:40px"><b>That\'s a plan.</b> Don\'t hang up without one.</p>');
+
+ask('d13-jan09-1-quiz', 'NO REPLY', '<div class="h" style="font-size:140px">You sent a good message.</div><div class="h" style="font-size:150px;margin-top:20px;color:#6B7080"><em>Silence.</em></div>');
+reel('d13-jan09-2-reel-w06', '<div class="h" style="font-size:158px;white-space:nowrap">7 messages.</div><div style="display:grid;gap:16px;margin:40px 0">' + [62, 74, 56, 70, 60, 78, 66].map(w => `<div style="height:36px;width:${w}%;background:#fff;border-radius:23px 23px 23px 6px"></div>`).join('') + '</div><div class="h" style="font-size:124px">Six make the <em>same mistake.</em></div>');
+part('d13-jan09-3-playbook', 2, 'Under 40 words, <em>four parts.</em>', list([['1', 'Their name'], ['2', 'What you searched'], ['3', 'One real problem you saw'], ['4', 'A yes or no question']]).replaceAll('<span>', '<span style="width:70px">'));
+
+ask('d14-jan10-1-quiz', 'BE CAREFUL', '<div class="h" style="font-size:140px">The owner wants a promise.</div><p>Which one can you keep?</p>');
+reel('d14-jan10-2-reel-w26', '<p class="who">The owner says:</p><div class="owner">"I love it."</div><div class="h" style="font-size:190px;margin-top:90px">Then they <em>didn\'t buy.</em></div>');
+</script>

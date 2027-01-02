@@ -1,0 +1,76 @@
+{
+ "id": "c10-not-dentists",
+ "title": "6 trades to pitch that aren’t dentists",
+ "tag": "NICHES",
+ "caption": "Six trades to try before you message another dentist. These are my picks, not a study, so check your own town on Google Maps first. Job prices are rough numbers from public US cost guides. The niche picker has a score sheet and 20 more, free in my playbook, link in my bio.\n\n#webdesign #webdesigner #freelancewebdesigner #webdesignbusiness #firstclient",
+ "alt": "Carousel with six trades to pitch websites to, what to check on each site, and how many jobs it takes to cover a $2,500 website.",
+ "slides": [
+  {
+   "k": "cover",
+   "big": "NOT DENTISTS",
+   "line": [
+    { "t": "6 trades to pitch", "style": "muted" },
+    { "t": "this week.", "style": "hl" }
+   ],
+   "sub": "And the gap to look for on each site."
+  },
+  {
+   "k": "table",
+   "h": "6 trades, and what to check for",
+   "cols": ["Trade", "Check for"],
+   "rows": [
+    ["Deck builders", "No finished decks shown"],
+    ["Concrete driveways", "Only a Facebook page"],
+    ["Fence installers", "No price per foot"],
+    ["Garage floor coating", "No before and after"],
+    ["Gutter installers", "No list of towns"],
+    ["Septic pumping", "No after-hours number"]
+   ]
+  },
+  {
+   "k": "text",
+   "h": "Why skip dentists for now",
+   "body": "Dentists are fine clients. They’ve also got a front desk screening calls and plenty of agencies in their inbox. A fence installer often answers the phone from the truck."
+  },
+  {
+   "k": "list",
+   "h": "Check your town in 5 minutes",
+   "items": [
+    "Search the trade and your town on Google Maps",
+    "Open the first 10 listings on your phone",
+    "Count the ones with 50+ reviews and a weak site",
+    "Found 3 or more? Pitch it. If not, try the next trade"
+   ],
+   "mark": "number"
+  },
+  {
+   "k": "template",
+   "h": "The first message, two ways",
+   "body": "HAS A SITE: Hi [name], you’ve got [160] good reviews, so I looked you up. I couldn’t find [a price per foot] on your site. Did I miss it?\n\nONLY FACEBOOK: Hi [name], I went looking for your website and only found the Facebook page. Is there a site I missed?"
+  },
+  {
+   "k": "text",
+   "h": "A job price isn’t profit",
+   "body": "The next slide uses rough job prices. An $8,000 deck is lumber and a crew before it’s money. Ask “what do you keep on one like that?” and redo the math with their answer."
+  },
+  {
+   "k": "table",
+   "h": "Jobs it takes to cover a $2,500 site",
+   "cols": ["Trade", "One job", "Jobs to cover"],
+   "rows": [
+    ["Deck", "$8,000", "1"],
+    ["Concrete driveway", "$5,000", "1"],
+    ["Fence", "$3,000", "1"],
+    ["Garage floor", "$2,500", "1"],
+    ["Gutters", "$2,000", "2"],
+    ["Septic pump-out", "$400", "7"]
+   ]
+  },
+  {
+   "k": "cta",
+   "h": "Score them against each other",
+   "sub": "A score sheet and 20 more niches. Part 6 of my free playbook. Link in my bio.",
+   "item": "The niche picker"
+  }
+ ]
+}

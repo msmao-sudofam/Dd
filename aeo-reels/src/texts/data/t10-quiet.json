@@ -1,0 +1,70 @@
+{
+ "id": "t10-quiet",
+ "situation": "the client who went quiet after the proposal",
+ "headline": [
+  {
+   "t": "She said this"
+  },
+  {
+   "t": "ten days ago.",
+   "style": "serif"
+  }
+ ],
+ "owner": {
+  "name": "Renee",
+  "trade": "electrician"
+ },
+ "before": "Here's the proposal. Any questions?",
+ "beats": [
+  {
+   "k": "owner",
+   "text": "Looks great! I'll get back to you.",
+   "mood": 0.55
+  },
+  {
+   "k": "day",
+   "text": "Day 10. Two follow-ups. Nothing."
+  },
+  {
+   "k": "draft",
+   "text": "Hey! Just checking in again :)"
+  },
+  {
+   "k": "me",
+   "text": "Is this still on your list, or should I close the file?",
+   "win": "One word can answer it."
+  },
+  {
+   "k": "owner",
+   "text": "don't close it!!",
+   "mood": 0.6,
+   "pause": 1.6,
+   "turn": true
+  },
+  {
+   "k": "owner",
+   "text": "been on a job site all week. sorry",
+   "mood": 0.7
+  },
+  {
+   "k": "me",
+   "text": "No problem. Start on the 1st or the 15th?"
+  },
+  {
+   "k": "owner",
+   "text": "the 1st",
+   "mood": 0.9,
+   "react": "OK"
+  }
+ ],
+ "end": [
+  {
+   "t": "Never just check in."
+  },
+  {
+   "t": "Ask.",
+   "style": "hl"
+  }
+ ],
+ "caption": "\"Just checking in\" gives them nothing to answer. Ask one question they can reply to in a word. If it's still quiet after that, close the file politely and move on. Comment CALL and I'll send you the free sales call script. Example chat, written for teaching."
+}

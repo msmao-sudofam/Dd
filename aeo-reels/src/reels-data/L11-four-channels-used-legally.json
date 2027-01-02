@@ -1,0 +1,933 @@
+{
+ "id": "L11-four-channels-used-legally",
+ "title": "Four channels, used legally",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 3",
+ "counter": "L11",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "4",
+   "line": [
+    {
+     "t": "channels,",
+     "style": "muted"
+    },
+    {
+     "t": "used legally.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Four ways to reach an owner. DM, email, phone and walk in. When to use each one, and the rules that keep you on the right side of the law.",
+   "note": "Four channels"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "General information,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not legal advice.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One note first. This is general information, not legal advice. It's based on US rules. Outside the US? Check your own country's rules before you send anything.",
+   "prop": {
+    "p": "tag",
+    "text": "Outside the US?",
+    "sub": "check your own rules"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Picking the channel",
+    "DMs",
+    "Email",
+    "Phone",
+    "Walk-ins",
+    "LinkedIn",
+    "The one rule for all"
+   ],
+   "vo": "Here's the order. Picking a channel. Then DMs, email, phone and walk ins, each with its rules. A short word on LinkedIn. Then the one rule that ties them together.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Pick the channel",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the owner actually uses.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The first rule is simple. Pick the channel the owner actually uses. Not the one you're most comfortable with. The one where they already are.",
+   "note": "Picking a channel"
+  },
+  {
+   "k": "stat",
+   "title": "WHO GETS WHAT · EXAMPLES",
+   "rows": [
+    {
+     "label": "Roofer posting job photos",
+     "value": "DM"
+    },
+    {
+     "label": "Law office with a contact email",
+     "value": "Email"
+    },
+    {
+     "label": "Plumber, no site, busy trucks",
+     "value": "Phone"
+    }
+   ],
+   "vo": "A roofer posting job photos on Instagram gets a DM. A law office with a contact email gets an email. A plumber with no site and busy trucks gets a call."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Look for",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "their latest activity.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "How do you tell? Look at what they've used lately. Recent posts, a published email, a phone number front and centre. Go where the activity is."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One channel",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "per row.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Pick one channel per row to start, and write it in the tracker's channel column. Then you always know how you reached them, and where to follow up."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "DMs:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you write it, you send it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now DMs, on Instagram or Facebook. The rule is simple. You write each one, and you send each one. One business at a time.",
+   "note": "DMs"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "DM"
+    },
+    {
+     "t": "rules",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "One business at a time",
+    "Typed by you",
+    "No bots or auto-DM tools",
+    "No bought follower lists"
+   ],
+   "vo": "No bots. No auto DM tools. No bought follower lists. Every message is typed by you, to one business, about something real you found."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Got a warning?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Stop for the day.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Instagram and Facebook limit cold messages. If the platform ever warns you, stop for the day. Don't push through it. Come back tomorrow, slower.",
+   "prop": {
+    "p": "tag",
+    "text": "Platform warning",
+    "sub": "stop for the day"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "What to write",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is in the free playbook.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "What to write is in the free playbook chapter called DMs. Under forty words, one real problem, a yes or no question, and no link in the first message.",
+   "prop": {
+    "p": "tag",
+    "text": "Free playbook",
+    "sub": "DMs"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Email:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "allowed, with rules.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now email. In the US, cold email to businesses is allowed under a law called CAN SPAM, as long as you follow its rules. They're not hard.",
+   "note": "Email"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "CAN-SPAM"
+    },
+    {
+     "t": "basics",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Your real name and business in From",
+    "A truthful subject line",
+    "Your physical mailing address",
+    "A clear way to opt out"
+   ],
+   "vo": "Your real name and business in the from line. A truthful subject line. Your physical mailing address. And a clear way to opt out. Every email, every time.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Honour opt-outs",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the same day.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And honour opt outs fast. The law allows up to ten business days. Don't use them. Do it the same day. It costs you nothing."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "How you"
+    },
+    {
+     "t": "send",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "From your own inbox",
+    "One at a time",
+    "To the business email they publish"
+   ],
+   "vo": "Send from your own inbox, one at a time. Use the business email they publish on their site or listing. Nothing else."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "scraped lists or guessed emails.",
+   "post": [
+    {
+     "t": "Their"
+    },
+    {
+     "t": "published email only.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Never scraped lists. Never a guessed personal email, like a first name at their domain. If they don't publish an email, email isn't their channel."
+  },
+  {
+   "k": "quote",
+   "who": "Subject · example",
+   "text": "Your Google listing, Ridgeline Plumbing",
+   "vo": "Here's a good one for our made up plumber. The subject line says, your Google listing, Ridgeline Plumbing. Truthful, and about them."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The body:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "under 60 words.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Keep the body under sixty words. One problem you found. One question. No attachments, and no long story about you."
+  },
+  {
+   "k": "stat",
+   "title": "FOOTER · EXAMPLE",
+   "rows": [
+    {
+     "label": "Name",
+     "value": "[Your name]"
+    },
+    {
+     "label": "Business",
+     "value": "[Your business]"
+    },
+    {
+     "label": "Address",
+     "value": "[Mailing address]"
+    },
+    {
+     "label": "Opt-out",
+     "value": "Reply 'no thanks' and I won't email again."
+    }
+   ],
+   "vo": "Then the footer. Your name, your business, your mailing address. And a plain English opt out. Not interested? Reply no thanks and I won't email again."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Plain English",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "beats tiny links.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "A plain sentence is clearer than a tiny unsubscribe link. The owner knows exactly what to do, and their answer lands in your own inbox."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Phone:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you dial, by hand.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the phone. You, a phone, and their public business number. You dial it yourself, by hand, every time.",
+   "note": "Phone"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Phone"
+    },
+    {
+     "t": "rules",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The published business number",
+    "9 to 5, their time",
+    "No prerecorded messages",
+    "No AI voices",
+    "No autodialers",
+    "No cold texts"
+   ],
+   "vo": "The published business number only. Business hours, their time. No prerecorded messages. No AI voices. No autodialers. And no cold texts."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "These carry",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "real legal risk.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Those last four carry real legal risk under federal and state law. Robocalls, AI callers and cold texts are not worth it. Not once, not as a test.",
+   "prop": {
+    "p": "tag",
+    "text": "Federal and state law"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Might be a cell?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Check Do Not Call.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Some small businesses list a personal cell as their business number. If it could be a cell, check it against the national and your state's Do Not Call rules first."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "\"Don't call again\"",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "means logged.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If someone says don't call again, log it in the tracker and don't. Mark them do not contact. That's the end of it."
+  },
+  {
+   "k": "quote",
+   "who": "Phone opener · example",
+   "text": "Hi, is this the owner? I'll be quick. I searched plumber near Fontana and noticed [problem]. Is now a bad time?",
+   "vo": "Your opener is your DM, said out loud. Hi, is this the owner? I'll be quick. I searched plumber near Fontana and noticed a problem. Is now a bad time?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Ask if it's",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a bad time.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Asking if it's a bad time sounds odd, but it's polite and easy to answer. If it is a bad time, ask when to call back."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "Yeah, I'm on a job."
+    },
+    {
+     "who": "You",
+     "text": "No problem. When's better, Thursday morning?",
+     "right": true
+    }
+   ],
+   "vo": "Then put that callback straight into the tracker. Next step, call back Thursday. A busy owner who gave you a time is not a no."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Walk-ins:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "shops with a front desk.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now walk ins. They work well for shops with a front desk. Salons, dental offices, auto shops. Places where walking in is normal.",
+   "note": "Walk-ins"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Walk-in"
+    },
+    {
+     "t": "rules",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Business hours, not their rush",
+    "Respect 'No soliciting' signs",
+    "Under 3 minutes",
+    "Leave a printout of their demo"
+   ],
+   "vo": "Go during business hours, but not their rush. If there's a no soliciting sign, don't go in. Keep it under three minutes. Leave a one page printout of their demo."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Quiet time,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not their rush.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Pick a quiet time, when someone at the desk can actually look up from what they're doing. Not when there's a line out the door."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The printout:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "demo + your contact info.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The printout is one page. A screenshot of their demo, your name and how to reach you. The person at the desk can pass it to the owner later."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "LinkedIn:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "only if they're on it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Last, LinkedIn. Only use it if your niche's owners are actually there. Law, some dental, some business to business trades. Most local trades aren't.",
+   "note": "LinkedIn"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "LinkedIn"
+    },
+    {
+     "t": "rules",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Only niches that use it",
+    "Note under 300 characters",
+    "No pitch"
+   ],
+   "vo": "If you use it, keep the connection note under three hundred characters, and don't pitch in it. Just a short, true note about why you're connecting."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One rule",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "ties it all together.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the one rule that ties all of this together. It applies to every channel, every time, with no exceptions.",
+   "note": "The one rule"
+  },
+  {
+   "k": "quote",
+   "who": "The rule",
+   "text": "Opt-out on one channel is opt-out on all of them.",
+   "vo": "If someone says no on any channel, they're off every channel. Said no by DM? No email. No call. No walk in. Mark them do not contact and move on."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Channel"
+    },
+    {
+     "t": "rules card",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "All: one business at a time, typed by you",
+    "DM: no bots, stop on a warning",
+    "Email: name, address, opt-out",
+    "Phone: by hand, 9 to 5, no texts",
+    "Walk-in: quiet hours, under 3 min"
+   ],
+   "vo": "All of this fits on one card. It's the channel rules card in your week three worksheets. Keep it open while you send, and glance at it before every message."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Check your first 10",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "before you send.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Before your first fifty sends, check your first ten drafts yourself. Use the DM review format sheet. Open each business's link and compare it to your message, line by line.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "For each draft,"
+    },
+    {
+     "t": "check",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "One real, checkable problem",
+    "Under 40 words, yes or no question",
+    "No link in the first message",
+    "Nothing about you",
+    "No promised results"
+   ],
+   "vo": "For each draft, check these. One real problem you can point to. Under forty words, ending in a yes or no question. No link. Nothing about you. No promised results."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Emails get",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one more check.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Email drafts get one more check. Real name, truthful subject, mailing address and a plain opt out line. If any piece is missing, it doesn't go."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "\"A customer of yours told me...\"",
+   "post": [
+    {
+     "t": "No fake"
+    },
+    {
+     "t": "connections.",
+     "style": "hl"
+    }
+   ],
+   "vo": "And no fake connections. Never say a customer of theirs sent you, or a friend mentioned them, unless it's true. It's dishonest, and owners can tell."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Self-check"
+    },
+    {
+     "t": "channels",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Only DM, email, phone, walk-in or LinkedIn",
+    "No cold texts, bulk sends or AI calls",
+    "Opt-outs marked on every channel"
+   ],
+   "vo": "Your week three self-check asks for this. Only these channels. No cold texts, no bulk sending, no recorded or AI calls. And every opt out marked on every channel."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Open your tracker",
+    "Look at your first 50 rows",
+    "Write one channel next to each"
+   ],
+   "vo": "Do this now. Open your tracker. Next to each of your first fifty rows, pick the one channel you'll use, and write it in the channel column.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  7.13,
+  8.6,
+  8.86,
+  7.49,
+  8.01,
+  7.64,
+  7.86,
+  6.38,
+  7.09,
+  7.65,
+  7.88,
+  7.07,
+  8.38,
+  6.31,
+  6.21,
+  7.73,
+  7.14,
+  6.2,
+  7.9,
+  7.09,
+  5.52,
+  7.6,
+  7.91,
+  8.81,
+  5.79,
+  7.93,
+  6.07,
+  6.83,
+  6.88,
+  8.42,
+  6.41,
+  7.37,
+  7.92,
+  7.63,
+  5.42,
+  7.61,
+  8.37,
+  9.54,
+  8.87,
+  7.56,
+  7.84,
+  8.76,
+  7.51
+ ]
+}

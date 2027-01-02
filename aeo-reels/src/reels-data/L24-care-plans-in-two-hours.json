@@ -1,0 +1,711 @@
+{
+ "id": "L24-care-plans-in-two-hours",
+ "title": "Care plans worth paying for, delivered in 2 hours a month",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 7",
+ "counter": "L24",
+ "phone": {
+  "name": "Hollis Creek Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "5",
+   "line": [
+    {
+     "t": "days a month,",
+     "style": "muted"
+    },
+    {
+     "t": "on the calendar.",
+     "style": "serif"
+    }
+   ],
+   "vo": "A care plan is easy to sell and easy to neglect. This lesson shows you what goes in each one, and a fixed monthly routine, so you deliver what you sold.",
+   "note": "Care plans"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "What each plan includes",
+    "What's not included",
+    "The monthly routine",
+    "Your time budget",
+    "Handling edit requests",
+    "How they cancel"
+   ],
+   "vo": "Here's the order. What each plan includes. What it doesn't. The monthly routine. Your time budget. How you handle edit requests. And how a client cancels.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "You have the plans.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Now deliver them.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The free playbook chapter called price has the care plans and example prices. You added yours to your price page in week one. This lesson is about delivering them.",
+   "prop": {
+    "p": "tag",
+    "text": "Playbook",
+    "sub": "price"
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "Never sell",
+   "struck": "\"ongoing support.\"",
+   "post": [
+    {
+     "t": "Say what happens,"
+    },
+    {
+     "t": "and how often.",
+     "style": "hl"
+    }
+   ],
+   "vo": "The words to avoid are ongoing support. Nobody knows what that buys. Say what happens, and how often it happens.",
+   "note": "What's in each plan"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Vague",
+    "sub": "\"We keep an eye on things\""
+   },
+   "b": {
+    "label": "Clear",
+    "sub": "\"Backups checked every month\""
+   },
+   "vo": "We keep an eye on things sounds nice and means nothing. Backups checked every month is something they can hold you to."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your page:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Template 7A.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Template seven A is the care plan page. Copy it, and change the lines to match what you'll really do. Three plans is plenty. Two is fine.",
+   "prop": {
+    "p": "tag",
+    "text": "7A",
+    "sub": "care plan page"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Basic"
+    },
+    {
+     "t": "keeps it working",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Hosting, backups, updates checked",
+    "Up to 30 minutes of small edits",
+    "Edits done in 5 business days",
+    "Site checked on a phone"
+   ],
+   "vo": "Basic keeps the site working. Hosting, backups and updates checked. Up to thirty minutes of small edits, done within five business days. And the site checked on a phone, every month."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Growth"
+    },
+    {
+     "t": "adds",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Edits done in 2 business days",
+    "New photos and reviews added",
+    "A Google profile post",
+    "A monthly report"
+   ],
+   "vo": "Growth adds more. Edits within two business days. New photos and reviews added each month. A post on their Google profile. And a monthly report with one recommended next step."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Pro"
+    },
+    {
+     "t": "adds",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Review request texts sent",
+    "Missed-call text-back",
+    "One new page each quarter",
+    "A 20-minute call each quarter"
+   ],
+   "vo": "Pro adds the automations you'll build in the next two lessons. Review requests, and missed call text back. Plus one new page each quarter, and a twenty minute call."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Not built yet?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Don't sell it yet.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Only sell what you've already set up once. If you haven't built a text back yet, leave that line off until you have."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Also write",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "what's not included.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the box people forget. What's not included. New sections, logo work, paid ads, photography. Those are quoted separately.",
+   "note": "What's not included"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "An edit",
+    "sub": "change the hours"
+   },
+   "b": {
+    "label": "A change order",
+    "sub": "a whole new page"
+   },
+   "vo": "Changing the opening hours is an edit. A whole new page is a change order. Give an example of each on the page, so nobody has to argue about it later."
+  },
+  {
+   "k": "quote",
+   "who": "On the page itself",
+   "text": "We promise the work above, done on time, and an honest report.",
+   "vo": "And say what you don't promise. No rankings, no AI mentions, no number of calls. We promise the work above, done on time, and an honest report."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Same jobs.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Same days.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, delivery. The trick is boring. Do the same jobs on the same days, every month, for every client.",
+   "note": "The monthly routine"
+  },
+  {
+   "k": "stat",
+   "title": "MONTHLY ROUTINE",
+   "rows": [
+    {
+     "label": "Day 1",
+     "value": "backups + forms"
+    },
+    {
+     "label": "Day 1 to 3",
+     "value": "close edits"
+    },
+    {
+     "label": "Day 3",
+     "value": "photos + reviews"
+    },
+    {
+     "label": "Day 4",
+     "value": "pull numbers"
+    },
+    {
+     "label": "Day 5",
+     "value": "send report"
+    }
+   ],
+   "vo": "Day one, backups, updates and a form test. By day three, last month's edits are closed. Day three, photos and reviews. Day four, pull the numbers. Day five, the report goes out."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One sheet",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "per client, per month.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That's Worksheet seven B, the care routine. One copy per client, per month. Tick the boxes as you go, so you always know what's been done.",
+   "prop": {
+    "p": "tag",
+    "text": "7B",
+    "sub": "care routine"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Day one:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "find it before they do.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Day one matters most. Open the site on your phone. Send a test through the form. If it's been broken for a week, you want to be the one who finds it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A backup exists?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Is it recent?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Check that a backup exists, and that it's recent. Once in a while, try restoring one somewhere safe. If you've never restored a backup, you don't know that it works."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Reviews go in",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "word for word.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When you add new reviews to the site, copy them word for word, and keep the name the way Google shows it. Don't polish them."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every plan",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "has a time budget.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now your time. Without a budget, one friendly client can eat your whole week. So give each plan a number of minutes.",
+   "note": "Your time budget"
+  },
+  {
+   "k": "stat",
+   "title": "TIME PER MONTH · EXAMPLES",
+   "rows": [
+    {
+     "label": "Basic",
+     "value": "30 min"
+    },
+    {
+     "label": "Growth",
+     "value": "90 min"
+    },
+    {
+     "label": "Pro",
+     "value": "3 hours"
+    }
+   ],
+   "vo": "Here are example budgets. Basic, thirty minutes a month. Growth, ninety minutes. Pro, about three hours. Yours will be different, and that's fine."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Track it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "for two months.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Write your real time at the bottom of the sheet for two months. If a plan always runs over, change what's in it, or change the price for new clients.",
+   "prop": {
+    "p": "bars",
+    "values": [
+     30,
+     42,
+     38,
+     55
+    ],
+    "label": "example minutes per month"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One channel",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "for every edit.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now edit requests. Pick one channel for them. An email address or a simple form. If they text you, answer kindly, and add it to the list yourself.",
+   "note": "Edit requests"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "Can you change our Saturday hours to 9 to 1?"
+    },
+    {
+     "who": "You",
+     "text": "Got it. Done by Thursday.",
+     "right": true
+    }
+   ],
+   "vo": "Can you change our Saturday hours to nine to one? Got it. Done by Thursday. You reply the same day, with a date. The work itself can wait for the date."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "To do. Doing.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Done.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Each request becomes a card on a simple board. To do, doing, done. You don't need software for this. A list on paper works, if you look at it every day.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "To do",
+     "Doing",
+     "Done"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Finished?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Tell them.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When it's done, tell them, with the link. A client who never hears that a job is finished will assume it isn't."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Month to month.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "30 days' notice.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Last, how they leave. Month to month, with thirty days' notice. Put it at the top of the page, not in the small print.",
+   "note": "How they cancel"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Easy to leave.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Easier to say yes.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "It can feel risky to make it that easy. But being easy to leave makes it easier to say yes. And it keeps you honest about the work."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Care plan agreement?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Have a lawyer review it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "There's a care plan agreement in your course files too. Like the website agreement, have a lawyer review it before you use it with a real client.",
+   "prop": {
+    "p": "tag",
+    "text": "Lawyer",
+    "sub": "before your first plan"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Week seven self-check,"
+    },
+    {
+     "t": "care plans",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "2 or 3 plans, each with a price",
+    "A plain list of monthly work",
+    "Edit time in business days",
+    "How to cancel",
+    "No promised results"
+   ],
+   "vo": "From your week seven self check. Two or three plans, each with a price. A plain list of monthly work. Edit time in business days. How to cancel. No promised results.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Fill Template 7A for your niche",
+    "Run one month's routine on a demo",
+    "Time yourself doing it"
+   ],
+   "vo": "Do this now. Fill in Template seven A for your niche. Then run one month's routine on your demo, and time yourself doing it.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.14,
+  8.15,
+  8.9,
+  6.01,
+  5.98,
+  7.4,
+  9.9,
+  9.74,
+  9.03,
+  5.83,
+  6.65,
+  7.9,
+  7.65,
+  5.24,
+  9.54,
+  7.22,
+  7.72,
+  8.59,
+  6.56,
+  6.18,
+  8.07,
+  7.73,
+  7.76,
+  7.95,
+  7.79,
+  5.74,
+  6.02,
+  6.89,
+  7.58,
+  9.01,
+  6.7
+ ]
+}

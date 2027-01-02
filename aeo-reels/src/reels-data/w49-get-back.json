@@ -1,0 +1,205 @@
+{
+ "id": "w49-get-back",
+ "title": "“Let me get back to you”",
+ "tag": "WEB DESIGN SALES",
+ "keyword": "CALL",
+ "caption": "“Let me get back to you” usually means the call ended without a next step. Find the real concern, book a date, and give them permission to say no. Comment CALL and I'll send my free sales call script.",
+ "beats": [
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "You just sent",
+     "style": "muted"
+    },
+    {
+     "t": "the proposal.",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“Looks great. Let me get back to you.”"
+    },
+    {
+     "who": "You",
+     "text": "“Sounds good!”",
+     "right": true
+    }
+   ],
+   "vo": "You send the proposal. They say, looks great, let me get back to you. You say, sounds good. And that's the last time you hear from them."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "“Get back to you”",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "means",
+       "style": "muted"
+      },
+      {
+       "t": "no next step.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Let me get back to you doesn't mean no. It means you ended the call without a next step, and now it's on them.",
+   "prop": {
+    "p": "person",
+    "label": "Client",
+    "mark": "?"
+   },
+   "note": "What it really means"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Never hang up",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "without a",
+       "style": "muted"
+      },
+      {
+       "t": "date.",
+       "style": "hl"
+      }
+     ],
+     "size": 104
+    }
+   ],
+   "vo": "So here's the rule. Never end a sales call without a date on the calendar. Not a maybe. A date.",
+   "prop": {
+    "p": "tag",
+    "text": "Thursday",
+    "sub": "a date, not a maybe"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“Let me think about it.”"
+    },
+    {
+     "who": "You",
+     "text": "“Of course. What part do you want to think through?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“Mostly the price.”"
+    }
+   ],
+   "vo": "When they say let me think about it, ask one question. Of course. What part do you want to think through? Now you know the real issue.",
+   "note": "The question"
+  },
+  {
+   "k": "quote",
+   "who": "Then say",
+   "text": "“Let's put 15 minutes on Thursday. If it's a no, just tell me then.”",
+   "vo": "Then book it. Let's put fifteen minutes on Thursday. If it's a no, just tell me then, no hard feelings."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Permission to",
+       "style": "muted"
+      },
+      {
+       "t": "say no",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "gets you a real answer.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Giving them permission to say no sounds backwards. But it's what gets you a real answer instead of silence.",
+   "prop": {
+    "p": "slider",
+    "left": "Silence",
+    "right": "Real answer",
+    "to": 0.9,
+    "from": 0.1
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Before you hang up"
+    }
+   ],
+   "items": [
+    "Name the real concern",
+    "Answer it on the call",
+    "Book the next date",
+    "Send a recap tonight"
+   ],
+   "numbered": true,
+   "vo": "Before you hang up, check four boxes. Name the real concern. Answer it right there. Book the next date. And send a short recap that night.",
+   "note": "The checklist"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "“Sounds good!”",
+    "sub": "then silence"
+   },
+   "b": {
+    "label": "“Thursday at 2?”",
+    "sub": "a yes or a no"
+   },
+   "vo": "Sounds good leads to silence. Thursday at two leads to a yes or a no. Both beat waiting."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "sales call script?",
+   "sub": "the full close, word for word",
+   "keyword": "CALL",
+   "vo": "Want my free sales call script, with the close word for word? Comment call and I'll send it."
+  }
+ ],
+ "dur": [
+  7.9,
+  5.63,
+  5.94,
+  7.83,
+  6,
+  5.59,
+  9.04,
+  5.92,
+  4.98
+ ]
+}

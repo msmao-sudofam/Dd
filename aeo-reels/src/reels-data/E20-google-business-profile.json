@@ -1,0 +1,740 @@
+{
+ "id": "E20-google-business-profile",
+ "title": "Google Business Profile: the listing that sends calls",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E20",
+ "keyword": "OFFER",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "LISTING",
+   "line": [
+    {
+     "t": "often gets the call",
+     "style": "muted"
+    },
+    {
+     "t": "before the website.",
+     "style": "serif"
+    }
+   ],
+   "note": "Why the listing matters",
+   "vo": "When someone nearby searches for a plumber, the map and its listings often show up before any website. For a lot of local calls, that listing is the front door."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Why it sends calls",
+    "Setup and verification",
+    "Name, category, services",
+    "Hours, photos, posts",
+    "Website and booking links",
+    "Reviews done right",
+    "Selling it honestly"
+   ],
+   "vo": "Here's the order. Why it sends calls. Setup and verification. Name, categories and services. Hours, photos and posts. The website and booking links. Reviews done right. And selling it honestly.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "People call",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "straight from the map.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Picture someone with a burst pipe. They search, tap a listing on the map, and hit call. They might never open a website at all. The listing did the selling.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Search",
+     "Map",
+     "Listing",
+     "Call"
+    ]
+   }
+  },
+  {
+   "k": "versus",
+   "top": "Where people look first",
+   "a": {
+    "label": "Only the site",
+    "sub": "built once, checked later"
+   },
+   "b": {
+    "label": "Site + listing",
+    "sub": "seen first, kept up"
+   },
+   "vo": "So don't treat the listing as an extra. For many local businesses it's what people see first. The website still matters. It's where careful customers go to check before they call."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Their Google account,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you're the manager.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Setup follows lesson twenty one. The owner creates or claims the profile with their own Google account, then adds you as a manager. It never lives in your account.",
+   "note": "Setup in the owner's name",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "✓"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Search first.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "There may be one already.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Before creating anything, search for the business on Google Maps. Many already have a listing, made by Google or by an old employee. Claim that one. Duplicates cause trouble later."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "How"
+    },
+    {
+     "t": "verification goes",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Google picks the method",
+    "Often a short video",
+    "Sometimes a call, text or email",
+    "It can take days",
+    "Owner does it, you guide"
+   ],
+   "vo": "Then comes verification, and Google picks the method. Often it's a short video of the location or the work. Sometimes a call, a text or an email. It can take days."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "verify with your details.",
+   "post": [
+    {
+     "t": "Their business,"
+    },
+    {
+     "t": "their details.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Never verify with your own address or phone. The owner does it, with you guiding on a call. And don't promise a date. Google decides how long verification takes."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The real name.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Nothing added.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Use the real business name, exactly as it's on the truck and signs. Adding keywords or towns, like best plumber Hemet, breaks Google's rules and can get the listing suspended.",
+   "note": "Filling in the profile",
+   "prop": {
+    "p": "tag",
+    "text": "Oakmoss Plumbing",
+    "sub": "not Best Plumber Hemet"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One main category,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "as specific as it gets.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then categories. Pick one main category, the most specific one that fits. Plumber, not contractor. Add a few more only if they're real parts of the business.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Plumber",
+     "Water heaters",
+     "Drains"
+    ],
+    "on": 1
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Work at their homes?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Hide the address.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If they go to customers and don't serve people at their own location, hide the address and list the areas they cover instead. That's Google's rule. A storefront shows its address."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Services,"
+    },
+    {
+     "t": "one per job",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Water heater replacement",
+    "Drain cleaning",
+    "Leak repair",
+    "Repiping"
+   ],
+   "vo": "Then add services, one per job they really do, each with a plain sentence. Use the same names as the service pages on the site, so the listing and the site agree."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Hours that",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "match the site.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Hours must match the website and how the phone is answered. Add holiday hours before every holiday. Few things lose trust faster than calling a business the listing says is open."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Real photos",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "of real work.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Photos next. Real jobs, the real team, the trucks, the storefront if there is one. Phone photos are fine. No stock, and nothing made with AI shown as their work.",
+   "prop": {
+    "p": "grid",
+    "n": 6,
+    "on": 6
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A few new ones",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "every month.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Add new ones every month. Ask the owner to text you two or three after a good job. It keeps the listing current, and it's an easy care plan task."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Posts:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "short, true, useful.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Posts are short updates on the listing. A tip, a recent job, a seasonal offer. They don't promise rankings, but they show the business is active. Every week or two is plenty."
+  },
+  {
+   "k": "dm",
+   "app": "Google post",
+   "from": "Oakmoss Plumbing",
+   "lines": [
+    "Winter tip: find your main",
+    "water shutoff before you need it.",
+    "Not sure where it is?",
+    "Call us and we'll show you."
+   ],
+   "vo": "Like this one. Winter tip. Find your main water shutoff before you need it. Not sure where it is? Call us and we'll show you. One real photo, one plain message."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Website link,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "booking link.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The website link goes to the homepage, or the right location page. If they take bookings online, add the booking link too, so people can book straight from the listing.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Listing",
+     "Site",
+     "Booking"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Tag the link",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "so you can count it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Add a tracking tag to the website link. Then analytics shows visits that came from the listing, apart from everything else. Your monthly report gets honest and specific."
+  },
+  {
+   "k": "stat",
+   "title": "THE LISTING'S NUMBERS · MADE-UP EXAMPLE",
+   "rows": [
+    {
+     "label": "Calls",
+     "value": "34"
+    },
+    {
+     "label": "Website clicks",
+     "value": "51"
+    },
+    {
+     "label": "Direction requests",
+     "value": "9"
+    }
+   ],
+   "vo": "The profile also shows its own numbers. Calls, website clicks, direction requests. In this made up example, thirty four calls, fifty one clicks and nine requests. Report them every month."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Reviews:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "ask everyone, the same way.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Reviews next. Lesson twenty six has the full system, so here's the short version. Ask every customer, the same way, with the same link. Not just the happy ones.",
+   "note": "Reviews done right",
+   "prop": {
+    "p": "person",
+    "label": "Every customer"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Never"
+    },
+    {
+     "t": "do these",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Send unhappy ones elsewhere",
+    "Trade anything for a review",
+    "Ask staff or family",
+    "Write one for anyone"
+   ],
+   "vo": "Never do these. Send happy customers to Google and unhappy ones to a private form. Offer anything in return for a review. Ask staff or family. Or write one for anyone.",
+   "bad": true
+  },
+  {
+   "k": "strike",
+   "pre": "Not",
+   "struck": "\"a five star review.\"",
+   "post": [
+    {
+     "t": "Ask for"
+    },
+    {
+     "t": "an honest review.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Google's policies forbid all of those, and the FTC has rules against fake reviews. Watch the wording too. Ask for a review, never a five star review."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Customer review",
+     "text": "Took two visits, but the leak is finally fixed."
+    },
+    {
+     "who": "Owner reply",
+     "text": "Thanks, Dana. Sorry it took two trips. Glad it's sorted.",
+     "right": true
+    }
+   ],
+   "vo": "Reply to every review, good or bad. Short, calm, specific. Thank them, name the job, own what went wrong. The next customer reads it too. For dental and law, stay general."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Selling it:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "setup, then upkeep.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now selling it. Two parts. A one time setup or cleanup. Then upkeep, which fits neatly in a care plan. Photos, posts, review replies, and the monthly numbers.",
+   "note": "Selling it, honestly",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "Listing setup",
+     "price": "$350",
+     "items": [
+      "claim and verify",
+      "category and services",
+      "photos and links"
+     ]
+    },
+    {
+     "name": "Growth care",
+     "price": "$197/mo",
+     "items": [
+      "a monthly post",
+      "new photos",
+      "review reply drafts"
+     ],
+     "pick": true
+    }
+   ],
+   "vo": "Here's an example. A one time listing setup at three hundred fifty dollars. Then upkeep inside a Growth care plan like lesson twenty four. Example prices only. Yours depend on your market."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Anything in their name,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "they approve.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Posts and replies go out in the owner's name, so agree how it works. You draft and they approve, or they list what you can post without asking. Write that down."
+  },
+  {
+   "k": "quote",
+   "who": "When they ask about results",
+   "text": "Will this get me into the top three on the map?",
+   "sub": [
+    {
+     "t": "Nobody can honestly promise that.",
+     "style": "muted"
+    }
+   ],
+   "vo": "Owners will ask, will this get me into the top three on the map? Be straight. Nobody can honestly promise that. How close the searcher is matters, and you don't control that."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Promise the work,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "report the numbers.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then say what you can promise. The listing will be complete, accurate and kept active. And every month I'll show you calls, clicks and direction requests from it, next to last month.",
+   "prop": {
+    "p": "tag",
+    "text": "Complete · accurate · active"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Big edits",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one at a time.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One caution. Big changes to the name, address or category can make Google ask for verification again. Make them one at a time, and only when they're true."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Owner owns, you manage",
+    "Real name, nothing added",
+    "Specific main category",
+    "Hours match the site",
+    "Real photos added",
+    "Every review answered"
+   ],
+   "vo": "Check it yourself. The owner owns it and you manage it. The real name, nothing added. A specific main category. Hours that match the site. Real photos. And every review answered.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Look up a client on Maps",
+    "Run the profile checklist",
+    "Add a tagged website link"
+   ],
+   "vo": "Do this now. Look up one client or prospect on Google Maps. Run the profile checklist against their listing. Then add a tagged website link, so next month's report can count it.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.45,
+  10.74,
+  8.29,
+  9.42,
+  8.83,
+  9.86,
+  8.71,
+  8.71,
+  9.48,
+  8.4,
+  9.65,
+  8.6,
+  9.67,
+  8.63,
+  7.62,
+  9.48,
+  8.45,
+  8.96,
+  9.18,
+  10.2,
+  8.5,
+  9.11,
+  8.04,
+  9.12,
+  8.53,
+  10.42,
+  8.58,
+  9.29,
+  9.65,
+  8.28,
+  9.8,
+  9.65
+ ]
+}

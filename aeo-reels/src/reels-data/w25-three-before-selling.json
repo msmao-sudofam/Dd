@@ -1,0 +1,225 @@
+{
+ "id": "w25-three-before-selling",
+ "title": "3 things before you sell",
+ "tag": "FIRST CLIENT",
+ "keyword": "CLIENT",
+ "caption": "You don't need a logo, business cards or a fancy portfolio to sell your first site. You need one niche, one demo for a real business, and one clear offer. Comment CLIENT and I'll send the first-client roadmap.",
+ "beats": [
+  {
+   "k": "bignum",
+   "value": "3",
+   "label": [
+    {
+     "t": "things you need",
+     "style": "muted"
+    },
+    {
+     "t": "before you sell",
+     "style": "hl"
+    },
+    {
+     "t": "a single site.",
+     "style": "muted"
+    }
+   ],
+   "vo": "Three things you need before you try to sell a single website."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Most beginners start with",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a logo.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Most beginners start with a logo, business cards and their own portfolio site. None of that gets you a client.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Logo",
+     "Cards",
+     "Portfolio"
+    ]
+   },
+   "note": "What beginners do"
+  },
+  {
+   "k": "list",
+   "numbered": true,
+   "title": [
+    {
+     "t": "What you",
+     "style": "muted"
+    },
+    {
+     "t": "actually",
+     "style": "hl"
+    },
+    {
+     "t": "need",
+     "style": "muted"
+    }
+   ],
+   "items": [
+    "One niche",
+    "One demo site",
+    "One clear offer"
+   ],
+   "vo": "Here's what you actually need. One niche. One demo site. And one clear offer.",
+   "note": "What you need"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "“sites for anyone”",
+    "sub": "sounds like no one"
+   },
+   "b": {
+    "label": "“sites for roofers”",
+    "sub": "sounds like an expert"
+   },
+   "vo": "First, the niche. I build sites for anyone sounds like no one. I build sites for roofers sounds like someone who knows roofing."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Build one demo",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "for a",
+       "style": "muted"
+      },
+      {
+       "t": "real business.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Second, the demo. Pick a real roofer near you with a weak site, and build the version they should have. Now you have proof.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Weak site",
+     "Your demo",
+     "Proof"
+    ]
+   },
+   "note": "Second: the demo"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Live in 14 days.",
+       "style": "serif"
+      }
+     ],
+     "size": 72
+    },
+    {
+     "parts": [
+      {
+       "t": "Pay the rest",
+       "style": "muted"
+      },
+      {
+       "t": "when you love it.",
+       "style": "hl"
+      }
+     ],
+     "size": 72
+    }
+   ],
+   "vo": "Third, the offer. One sentence. A site that makes the phone ring, live in fourteen days, and they pay the rest only when they love it.",
+   "prop": {
+    "p": "tag",
+    "text": "14 days",
+    "sub": "pay the rest when you love it"
+   },
+   "note": "Third: the offer"
+  },
+  {
+   "k": "stat",
+   "title": "what to skip for now",
+   "rows": [
+    {
+     "label": "A logo for yourself",
+     "value": "skip",
+     "bad": true
+    },
+    {
+     "label": "Your own fancy site",
+     "value": "skip",
+     "bad": true
+    },
+    {
+     "label": "Business cards",
+     "value": "skip",
+     "bad": true
+    },
+    {
+     "label": "Demo for a real roofer",
+     "value": "do it"
+    }
+   ],
+   "vo": "So skip your own logo, your own fancy site, and the business cards. Do the demo."
+  },
+  {
+   "k": "strike",
+   "pre": "You don't need",
+   "struck": "a brand.",
+   "post": [
+    {
+     "t": "You need"
+    },
+    {
+     "t": "proof.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You don't need a brand yet. You need proof."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "first-client roadmap?",
+   "sub": "niche, demo and offer, step by step",
+   "keyword": "CLIENT",
+   "vo": "Want the full roadmap from zero to your first client? Comment client and I'll send it."
+  }
+ ],
+ "dur": [
+  3.13,
+  6.38,
+  5.04,
+  7.33,
+  7.19,
+  7.86,
+  5.22,
+  2.23,
+  4.92
+ ]
+}

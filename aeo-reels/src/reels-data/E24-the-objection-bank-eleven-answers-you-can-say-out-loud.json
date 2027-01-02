@@ -1,0 +1,553 @@
+{
+ "id": "E24-the-objection-bank-eleven-answers-you-can-say-out-loud",
+ "title": "The objection bank: eleven answers you can say out loud",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E24",
+ "keyword": "CALL",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "ELEVEN",
+   "line": [
+    {
+     "t": "objections,",
+     "style": "muted"
+    },
+    {
+     "t": "eleven honest answers.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Owners say the same few things on cold calls and sales calls. Here are eleven of the most common, each with a short honest answer and the question to ask next.",
+   "note": "The bank"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "How this fits lesson fifteen",
+    "\"We've got it covered\"",
+    "Brush-offs",
+    "Money",
+    "Trust and decisions"
+   ],
+   "vo": "Here's the order. How this fits lesson fifteen. Then the eleven, in four groups. We've got it covered. Brush offs. Money. And trust and decisions.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Lesson fifteen:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "your three come first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Lesson fifteen had you find your own three objections and practise them out loud. Keep doing that. This bank is for everything else that comes up.",
+   "prop": {
+    "p": "grid",
+    "n": 3,
+    "on": 3
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Same"
+    },
+    {
+     "t": "shape",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Agree with what's true",
+    "Ask one question",
+    "Answer in two sentences"
+   ],
+   "vo": "Every answer here uses lesson fifteen's shape. Agree with what's true. Ask one question. Answer in two sentences or less. Then a next question, so the call keeps moving."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't memorise",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "all eleven.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Don't memorise all eleven tonight. Read them, pick the ones that sound like your niche, and copy them onto the objection bank worksheet in your own words.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Website",
+     "Referrals",
+     "Email",
+     "Busy",
+     "Price"
+    ]
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Objection 1",
+   "text": "We already have a website.",
+   "vo": "One. We already have a website. Good, that's true, so agree with it. Then ask about the thing you found, not about their site in general.",
+   "note": "We've got it covered",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "✓"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "Good. When did you last open it on your phone? The hours on it say closed today.",
+     "right": true
+    },
+    {
+     "who": "Owner",
+     "text": "Huh. No idea."
+    },
+    {
+     "who": "You",
+     "text": "Want me to send you a screenshot?",
+     "right": true
+    }
+   ],
+   "vo": "Good. When did you last open it on your phone? I noticed the hours say you're closed today. Then the next question. Want me to send you a screenshot?"
+  },
+  {
+   "k": "quote",
+   "who": "Objection 2",
+   "text": "We get all our work from word of mouth.",
+   "vo": "Two. We get all our work from word of mouth. It's often true, and it's a good sign. Don't argue with it. Ask what happens after the referral.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Referral",
+     "Search",
+     "Site",
+     "Call"
+    ]
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "That's the best kind of work. When a friend passes on your name, what do people do next?",
+     "right": true
+    },
+    {
+     "who": "Owner",
+     "text": "Look us up, I guess."
+    },
+    {
+     "who": "You",
+     "text": "And what do they find?",
+     "right": true
+    }
+   ],
+   "vo": "That's the best kind of work. When someone gets your name from a friend, what do they do next? Usually, they look you up. So, what do they find?"
+  },
+  {
+   "k": "quote",
+   "who": "Objection 3",
+   "text": "My nephew does our website.",
+   "vo": "Three. My nephew does our website. Lesson twelve said don't argue with family. On a call, it's the same. Be glad for them, and leave the door open."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "That's great, family's good help. If he ever gets busy, can I send the demo to keep?",
+     "right": true
+    },
+    {
+     "who": "Owner",
+     "text": "Sure, send it."
+    }
+   ],
+   "vo": "That's great, family's good help. If he ever gets too busy, could I send you the demo to keep on file? No pressure, no comparison. Then nurture, sixty to ninety days."
+  },
+  {
+   "k": "quote",
+   "who": "Objection 4",
+   "text": "Just send me an email.",
+   "vo": "Four. Just send me an email. Sometimes it's real. Sometimes it's a polite way to end the call. Lesson twelve covered the DM version. Here's the call version.",
+   "note": "Brush-offs"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "Happy to. So I send the right thing, what matters more right now, more calls or fewer time wasters?",
+     "right": true
+    },
+    {
+     "who": "Owner",
+     "text": "More calls, honestly."
+    },
+    {
+     "who": "You",
+     "text": "Got it. Best email?",
+     "right": true
+    }
+   ],
+   "vo": "Happy to. So I send the right thing, what matters more right now, more calls or fewer time wasters? Their answer shapes the email. Then confirm the address and read it back."
+  },
+  {
+   "k": "quote",
+   "who": "Objection 5",
+   "text": "I'm too busy right now.",
+   "vo": "Five. I'm too busy right now. On a cold call, believe them. You interrupted their day. Don't squeeze in a pitch. Get a better time.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "Totally fair, I caught you mid-job. Later today, or tomorrow morning?",
+     "right": true
+    },
+    {
+     "who": "Owner",
+     "text": "Tomorrow, around ten."
+    }
+   ],
+   "vo": "Totally fair, I caught you mid job. Later today, or tomorrow morning? Two choices, both easy. Then call exactly when you said, and log it."
+  },
+  {
+   "k": "quote",
+   "who": "Objection 6",
+   "text": "Not right now. Maybe next year.",
+   "vo": "Six. Not right now, maybe next year. That's a not yet, like the nurture pile in lesson twelve. Your job is to find out when, and why then."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "Makes sense. What changes next year?",
+     "right": true
+    },
+    {
+     "who": "Owner",
+     "text": "We're adding a second crew in spring."
+    },
+    {
+     "who": "You",
+     "text": "Good to know. Can I check back in February?",
+     "right": true
+    }
+   ],
+   "vo": "Makes sense. What changes next year that makes it a better time? We're adding a second crew in spring. Good to know. Can I check back in February?"
+  },
+  {
+   "k": "quote",
+   "who": "Objection 7",
+   "text": "What does it cost?",
+   "vo": "Seven. What does it cost? It's a fair question, and a good sign. But don't quote a full price on a cold call. You don't know what they need yet.",
+   "note": "Money"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "Fair question. It depends on what you need. Fifteen minutes Thursday and I'll give you a real number?",
+     "right": true
+    },
+    {
+     "who": "Owner",
+     "text": "Just a ballpark?"
+    },
+    {
+     "who": "You",
+     "text": "My starter sites begin at $1,500. Thursday at three?",
+     "right": true
+    }
+   ],
+   "vo": "It depends on what you need, and that's what fifteen minutes is for. If they push for a ballpark, give your starting price from your price page. Once, plainly."
+  },
+  {
+   "k": "quote",
+   "who": "Objection 8",
+   "text": "That's too expensive.",
+   "vo": "Eight. That's too expensive. This one usually comes on the sales call, after the price. Don't drop it. Lesson fifteen said a discount tells them your first price wasn't real.",
+   "prop": {
+    "p": "tag",
+    "text": "$2,500",
+    "sub": "hold the price"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "Fair. Too expensive compared to what?",
+     "right": true
+    },
+    {
+     "who": "Owner",
+     "text": "The last quote was half that."
+    },
+    {
+     "who": "You",
+     "text": "Want me to show you what the smaller tier includes, side by side?",
+     "right": true
+    }
+   ],
+   "vo": "Fair. Too expensive compared to what? Then listen. Another quote? Compare like for like. Their budget? Show the smaller tier. You change the scope, never the price for the same work."
+  },
+  {
+   "k": "quote",
+   "who": "Objection 9",
+   "text": "I had a bad experience with a web guy.",
+   "vo": "Nine. I had a bad experience with a web guy. Believe them. They may have paid for something that never worked, or lost access to their own site.",
+   "note": "Trust and decisions",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "I'm sorry, that's rough. What went wrong?",
+     "right": true
+    },
+    {
+     "who": "Owner",
+     "text": "He vanished and we couldn't log in."
+    },
+    {
+     "who": "You",
+     "text": "That's why everything would be in your name from day one.",
+     "right": true
+    }
+   ],
+   "vo": "I'm sorry, that's rough. What went wrong? Then answer that exact thing. Locked out? Everything's in your name from day one, like lesson twenty one. And they see a demo first."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "trash the last guy.",
+   "post": [
+    {
+     "t": "Fix what"
+    },
+    {
+     "t": "went wrong.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Don't pile on the last designer. You don't know their side. Just show how your setup avoids that exact problem, and let them judge.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Objection 10",
+   "text": "How do I know it'll work?",
+   "vo": "Ten. How do I know it'll work? The honest answer is that nobody can promise results. So don't. Promise what you'll do, and how they'll see it.",
+   "prop": {
+    "p": "tag",
+    "text": "No promises",
+    "sub": "show the work instead"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "Fair. I can't promise calls. You'd see the demo first, then a short report each month.",
+     "right": true
+    },
+    {
+     "who": "You",
+     "text": "What would working look like for you?",
+     "right": true
+    }
+   ],
+   "vo": "Fair. I can't promise calls, and don't trust anyone who does. You see the demo first, then a monthly report. Then ask, what would working look like for you?"
+  },
+  {
+   "k": "quote",
+   "who": "Objection 11",
+   "text": "I need to talk to my partner.",
+   "vo": "Eleven. I need to talk to my partner. That's often real, and it's a good thing. Don't push for a decision now. Help them have that conversation.",
+   "prop": {
+    "p": "people",
+    "a": "Owner",
+    "b": "Partner"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "Of course. Want me to put the key points on one page for that talk? The problem, the fix and the price.",
+     "right": true
+    },
+    {
+     "who": "Owner",
+     "text": "That'd help."
+    },
+    {
+     "who": "You",
+     "text": "Could the three of us take ten minutes Friday?",
+     "right": true
+    }
+   ],
+   "vo": "Of course. Want me to put the key points on one page for that talk? The problem, the fix, the price. Then offer a short call with both of them."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Something new?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Agree, ask, answer short.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "You'll hear things that aren't in this bank. Use the shape. Agree with what's true, ask one question, answer short. Then log their exact words for your own bank."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Agree before you answer",
+    "One question every time",
+    "Two sentences or less",
+    "No discounts, no promises",
+    "Exact words logged"
+   ],
+   "vo": "Check it yourself. You agree before you answer. You ask one question every time. Answers stay two sentences or less. No discounts, no promised results. And their exact words get logged.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Pick the five for your niche",
+    "Rewrite them in your words",
+    "Say each out loud ten times"
+   ],
+   "vo": "Do this now. Pick the five from this bank that fit your niche best. Rewrite them on the worksheet in your own words. Then say each one out loud ten times.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.46,
+  7.94,
+  7.84,
+  9.21,
+  8.26,
+  7.33,
+  8.0,
+  7.37,
+  7.53,
+  7.89,
+  8.67,
+  8.57,
+  9.5,
+  6.99,
+  7.46,
+  7.4,
+  7.69,
+  7.43,
+  8.47,
+  9.39,
+  9.92,
+  7.49,
+  9.29,
+  6.87,
+  7.55,
+  8.39,
+  7.41,
+  7.59,
+  8.45,
+  10.13,
+  8.17
+ ]
+}

@@ -1,0 +1,727 @@
+{
+ "id": "L23-handoff-and-white-label",
+ "title": "Handoff and white-label: finishing well, and when not to build it yourself",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 6",
+ "counter": "L23",
+ "phone": {
+  "name": "Hollis Creek Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "LIVE",
+   "line": [
+    {
+     "t": "is not",
+     "style": "muted"
+    },
+    {
+     "t": "the last step.",
+     "style": "serif"
+    }
+   ],
+   "vo": "The site is live. One more hour of work turns a finished job into a client who tells people about you. After that, we'll look at when to let someone else build.",
+   "note": "Finishing well"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The launch email",
+    "The training video",
+    "The one-page handoff",
+    "Build it or white-label it?",
+    "How white-label works",
+    "The rules"
+   ],
+   "vo": "Here's the order. The launch email. A short training video. The one page handoff. Then white label. When it makes sense, how it works, and the rules that keep it clean.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Write it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "to be forwarded.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The launch email may get forwarded. To a spouse, a business partner, the office manager. So write it for someone who's never heard of you.",
+   "note": "The launch email",
+   "prop": {
+    "p": "people",
+    "a": "Owner",
+    "b": "Partner"
+   }
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Hollis Creek Plumbing",
+   "lines": [
+    "Subject: Hollis Creek Plumbing is live",
+    "Your new site is live: [link]",
+    "What you own, all in your name: domain, hosting, Google profile, analytics."
+   ],
+   "vo": "It's Template six F. Your new site is live, with the link. Then what they own, all in their name. The domain, the hosting, the Google profile and the analytics."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "List what they own.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "By name.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Naming each thing they own does something quiet but important. It tells them you're not holding anything back."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One way",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "to ask for changes.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next line. How to ask for a change. Pick one way, an email or a form, and say how long edits take. If you give them five ways, they'll use all five."
+  },
+  {
+   "k": "quote",
+   "who": "Set the next date",
+   "text": "Your first monthly report arrives on the 5th.",
+   "vo": "Then the next date. Your first monthly report arrives on the fifth. Now there's something to expect. If they have a care plan, use its real date."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Say thanks.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "No pitch.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And say thank you. One line, no pitch. Any new offer can wait for the first report."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Two minutes.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Five at most.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the training video. Record your screen, using their real site. Two minutes is great. Five is the limit. A long video sits unwatched.",
+   "note": "The training video",
+   "prop": {
+    "p": "slider",
+    "left": "0 min",
+    "right": "5 min",
+    "to": 0.4
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The video"
+    },
+    {
+     "t": "shows",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Where calls and forms show up",
+    "How to ask for an edit",
+    "What not to touch"
+   ],
+   "vo": "Three things go in it. Where their calls and form messages show up. How to ask you for an edit. And what not to touch.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Talk like",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "they're next to you.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Talk the way you'd talk if they were sitting next to you. Say their business name. Don't edit out every um. A real person is easier to follow."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One page",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "for a year from now.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then the one page handoff, Template six G. Save it as a P D F. It's for the day, a year from now, when someone asks who runs the website.",
+   "note": "The handoff page",
+   "prop": {
+    "p": "tag",
+    "text": "6G",
+    "sub": "handoff doc"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The handoff"
+    },
+    {
+     "t": "page",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Every account and who pays",
+    "When the domain renews",
+    "Where calls and forms go",
+    "How to get help, and how fast",
+    "Their care plan, if any",
+    "What not to touch"
+   ],
+   "vo": "It lists every account, and who pays for it. When the domain renews. Where calls and forms go. How to get help. Their care plan. And what not to touch."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't touch?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Please ask first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The don't touch list should be short. Domain settings, and anything else that breaks easily. Say please ask first, not a warning in red letters."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Email. Video. Page.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Done.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That's the finish. An email, a video and a page. Because they're templates, the second client goes a lot quicker than the first.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Email",
+     "Video",
+     "Page"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "White-label:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "they build, you deliver.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the other question. Should you be the one building every site? White label means another studio builds it, and you deliver it under your own name.",
+   "note": "Build or white-label?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "An option.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Not a must.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "You'd find and choose that studio yourself, and pay them directly. It's an option for later. You can run your whole business without ever using it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Three questions,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one project.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Worksheet six H helps you decide. Three questions, for one project at a time.",
+   "prop": {
+    "p": "tag",
+    "text": "6H",
+    "sub": "build or white-label"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Ask"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Can I build this well this month?",
+    "Is my time better spent selling?",
+    "Do the numbers still work?"
+   ],
+   "vo": "One. Can you build this well this month? Two. Is your time better spent on outreach and calls? Three. Do the numbers still work after you pay a studio?",
+   "numbered": true
+  },
+  {
+   "k": "stat",
+   "title": "EXAMPLE NUMBERS ONLY",
+   "rows": [
+    {
+     "label": "Client pays you",
+     "value": "$2,500"
+    },
+    {
+     "label": "Studio charges you",
+     "value": "$900"
+    },
+    {
+     "label": "What's left",
+     "value": "$1,600"
+    }
+   ],
+   "vo": "Here's the third question with example numbers. The client pays twenty five hundred. A studio charges you nine hundred. That leaves sixteen hundred."
+  },
+  {
+   "k": "strike",
+   "pre": "What's left isn't",
+   "struck": "free money.",
+   "post": [
+    {
+     "t": "It pays for"
+    },
+    {
+     "t": "your work.",
+     "style": "hl"
+    }
+   ],
+   "vo": "What's left isn't free money. It covers selling the job, collecting the content, checking the build, and every message from the client. Count those hours before you decide."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Studio's price first.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Then your quote.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If two of the three point to white label, get the scope and a price from the studio before you quote the client. Never the other way around."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Big job, busy month?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Scope it first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Say Bell and Daughter Roofing, made up, wants a big site in your busiest month. You scope it with your studio, get a price in writing, and then you quote."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Five steps.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "You're in four of them.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The flow has five steps. You write the scope with the studio. You quote your client. You collect the content. The studio builds. You hand it off.",
+   "note": "How it works",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Scope",
+     "Quote",
+     "Content",
+     "Studio builds",
+     "Handoff"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your name on it.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Your checklist.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "You still run the launch checklist yourself. Your name is on it. If the call button dials the wrong number, the client calls you, not the studio."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The rules"
+    },
+    {
+     "t": "for you and the studio",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The client is yours",
+    "The studio talks only to you",
+    "They never contact your client",
+    "Clock starts when content is in",
+    "Accounts in the client's name"
+   ],
+   "vo": "Agree the rules first. The client is yours. The studio talks only to you, and never contacts your client. The clock starts when content is in. Accounts stay in the client's name.",
+   "note": "The rules"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Separate agreement.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Have a lawyer review it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Put that in a separate white label agreement. Scope, timeline, revisions, payment and confidentiality. Have a lawyer review that one too.",
+   "prop": {
+    "p": "tag",
+    "text": "Lawyer",
+    "sub": "white-label agreement"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "If they ask,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "tell the truth.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And be honest if a client asks. You don't have to name the studio, but don't claim you built it alone. I run the project, and I work with a build team."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Test them",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "on something small.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Before you trust a studio with a client, give them something small. A demo, or one page. See if it arrives on time and passes your checklist."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Week six self-check,"
+    },
+    {
+     "t": "handoff",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Email names what they own",
+    "It says where to find each thing",
+    "Video is under 5 minutes",
+    "Video shows how to ask for edits"
+   ],
+   "vo": "From your week six self check. The email names what they own, and where it is. The video is under five minutes, and shows how to ask for an edit.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Send 6F to yourself, demo link in",
+    "Record your training video",
+    "Fill 6H for your next project"
+   ],
+   "vo": "Do this now. Send Template six F to yourself, with your demo link in it. Record your training video. Then fill in Worksheet six H for your next likely project.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.23,
+  9.13,
+  7.23,
+  8.35,
+  5.74,
+  7.59,
+  7.65,
+  4.43,
+  7.25,
+  6.15,
+  7.29,
+  7.11,
+  7.89,
+  7.83,
+  6.83,
+  7.92,
+  7.59,
+  4.06,
+  7.98,
+  8.16,
+  9.37,
+  7.36,
+  8.26,
+  7.64,
+  7.8,
+  9.66,
+  7.52,
+  7.74,
+  7.61,
+  7.7,
+  8.65
+ ]
+}

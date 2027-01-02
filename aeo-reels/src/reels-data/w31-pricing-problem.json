@@ -1,0 +1,210 @@
+{
+ "id": "w31-pricing-problem",
+ "title": "It's a pricing problem",
+ "tag": "PRICING",
+ "keyword": "PRICE",
+ "caption": "If you price by hours and pages, you'll always feel expensive. Price by what one job is worth to the owner, and a $3,000 site becomes an easy yes. Comment PRICE and I'll send my pricing sheet with the job-value math.",
+ "beats": [
+  {
+   "k": "strike",
+   "pre": "You don't have",
+   "struck": "a client problem.",
+   "post": [
+    {
+     "t": "You have a"
+    },
+    {
+     "t": "pricing problem.",
+     "style": "hl"
+    }
+   ],
+   "vo": "You don't have a client problem. You have a pricing problem.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "You price",
+       "style": "muted"
+      },
+      {
+       "t": "hours.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "They pay for",
+       "style": "muted"
+      },
+      {
+       "t": "jobs.",
+       "style": "box"
+      }
+     ]
+    }
+   ],
+   "vo": "You're pricing by hours and pages. The owner is thinking about jobs and money.",
+   "prop": {
+    "p": "people",
+    "a": "You: hours",
+    "b": "Owner: jobs"
+   },
+   "note": "Hours vs jobs"
+  },
+  {
+   "k": "stat",
+   "title": "how you priced it",
+   "rows": [
+    {
+     "label": "Pages",
+     "value": "5"
+    },
+    {
+     "label": "Hours",
+     "value": "20"
+    },
+    {
+     "label": "Rate",
+     "value": "$40/hr"
+    },
+    {
+     "label": "Price",
+     "value": "$800",
+     "bad": true
+    }
+   ],
+   "vo": "Five pages, twenty hours, forty an hour. Eight hundred bucks. Sounds fair to you."
+  },
+  {
+   "k": "stat",
+   "title": "how an HVAC owner sees it",
+   "rows": [
+    {
+     "label": "One install, say",
+     "value": "$6,000"
+    },
+    {
+     "label": "Extra installs a year",
+     "value": "2"
+    },
+    {
+     "label": "Worth to them",
+     "value": "$12,000"
+    }
+   ],
+   "vo": "Now picture an HVAC company. Say one install is six thousand. If the site brings in just two extra a year, that's twelve thousand dollars to them.",
+   "note": "The HVAC math"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Against $12,000,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "$3,000 is",
+       "style": "muted"
+      },
+      {
+       "t": "easy.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Against twelve thousand, a three thousand dollar site is an easy yes. Against your hours, even eight hundred feels like a lot.",
+   "prop": {
+    "p": "bars",
+    "values": [
+     800,
+     3000,
+     12000
+    ],
+    "label": "$800 · $3,000 · $12,000"
+   }
+  },
+  {
+   "k": "list",
+   "numbered": true,
+   "title": [
+    {
+     "t": "Price it in",
+     "style": "muted"
+    },
+    {
+     "t": "three questions",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "What's one job worth?",
+    "How many more a year?",
+    "Charge a fair slice"
+   ],
+   "vo": "So price it with three questions. What's one job worth? How many more could a good site bring in a year? Then charge a fair slice of that.",
+   "note": "Three questions"
+  },
+  {
+   "k": "quote",
+   "who": "The client says",
+   "text": "“That's more than I expected.”",
+   "sub": [
+    {
+     "t": "you say:",
+     "style": "muted"
+    },
+    {
+     "t": "“It's half of one install.”",
+     "style": "serif"
+    }
+   ],
+   "vo": "When they say, that's more than I expected, you say, it's half of one install. And it keeps working every night."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "priced by hours",
+    "sub": "you're a cost"
+   },
+   "b": {
+    "label": "priced by jobs",
+    "sub": "you're an investment"
+   },
+   "vo": "Price by hours, and you're a cost. Price by jobs, and you're an investment."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "pricing sheet?",
+   "sub": "the job-value math, done for you",
+   "keyword": "PRICE",
+   "vo": "Want my pricing sheet, with the job value math laid out for common niches? Comment price and I'll send it."
+  }
+ ],
+ "dur": [
+  2.93,
+  4.74,
+  5.27,
+  9.29,
+  7.89,
+  9.25,
+  6.75,
+  4.55,
+  5.82
+ ]
+}

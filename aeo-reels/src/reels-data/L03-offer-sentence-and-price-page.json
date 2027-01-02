@@ -1,0 +1,899 @@
+{
+ "id": "L03-offer-sentence-and-price-page",
+ "title": "Your offer sentence and your price page",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 1",
+ "counter": "L03",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "ONE",
+   "line": [
+    {
+     "t": "sentence.",
+     "style": "muted"
+    },
+    {
+     "t": "One page.",
+     "style": "serif"
+    }
+   ],
+   "vo": "This lesson gives you two things you'll use for the rest of the program. One offer sentence, and one price page with your whole ladder on it.",
+   "note": "Two things today"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The offer sentence",
+    "The countable result",
+    "The price page",
+    "The how-it-works box"
+   ],
+   "vo": "Here's the order. First the offer sentence and the result inside it. Then the price page, what never goes on it, and a short box on how working with you goes.",
+   "numbered": true
+  },
+  {
+   "k": "quote",
+   "who": "Sentence one",
+   "text": "I make beautiful, modern websites for small businesses.",
+   "vo": "Here's a sentence you've probably seen a hundred times. I make beautiful, modern websites for small businesses. It sounds fine. Now hear the next one.",
+   "note": "The offer sentence"
+  },
+  {
+   "k": "quote",
+   "who": "Sentence two",
+   "text": "I build plumbing sites for the Inland Empire that turn 'plumber near me' searches into booked calls.",
+   "vo": "I build plumbing sites for the Inland Empire that turn plumber near me searches into booked calls. Same job. Completely different sentence."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Sentence one",
+    "sub": "about you"
+   },
+   "b": {
+    "label": "Sentence two",
+    "sub": "about the owner's phone"
+   },
+   "vo": "The first one is about you and your taste. The second one is about the owner's phone ringing. Owners care about the second thing."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Your sentence"
+    },
+    {
+     "t": "names",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The niche",
+    "The area",
+    "One thing the owner can count"
+   ],
+   "vo": "Your sentence names three things. The niche, the area, and one result the owner can count. Here that's plumbing, the Inland Empire, and booked calls.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Why the niche?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "It sounds like their world.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why name the niche? Because a plumber reading about plumbing sites feels like you already know their world. A general web designer has to prove that from scratch.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "✓"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Why the area?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Local feels reachable.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why name the area? Because local owners want someone who knows their towns and their customers. It also tells them you're a real person nearby."
+  },
+  {
+   "k": "bignum",
+   "value": "1",
+   "label": [
+    {
+     "t": "result the owner",
+     "style": "muted"
+    },
+    {
+     "t": "can count.",
+     "style": "serif"
+    }
+   ],
+   "vo": "And the result. Pick one thing the owner could count at the end of the month. Just one. Two results in one sentence makes it twice as hard to read."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Free playbook:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "offer template,",
+       "style": "hl"
+      },
+      {
+       "t": "blanks 1 to 3.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Use the free playbook chapter called offer. It has a template with four blanks. Today you only need blanks one to three, written as one sentence.",
+   "note": "Use the template",
+   "prop": {
+    "p": "tag",
+    "text": "Offer template",
+    "sub": "free playbook"
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "< 25",
+   "label": [
+    {
+     "t": "words.",
+     "style": "muted"
+    },
+    {
+     "t": "Count them.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Then count the words. Under twenty five. If it's longer, cut until it fits. Long sentences hide what you actually do."
+  },
+  {
+   "k": "strike",
+   "pre": "No",
+   "struck": "SEO, conversion, UX, funnel.",
+   "post": [
+    {
+     "t": "Words an owner"
+    },
+    {
+     "t": "actually uses.",
+     "style": "hl"
+    }
+   ],
+   "vo": "And no jargon. No SEO, no conversion, no UX, no funnel. Those words make sense to you. To a busy plumber, they sound like a sales pitch."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Results an owner"
+    },
+    {
+     "t": "can count",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Calls from the site",
+    "Booked appointments",
+    "Quote requests",
+    "Form leads"
+   ],
+   "vo": "Here are results an owner can count. Calls from the site. Booked appointments. Quote requests. Leads from a form. They can see each one for themselves.",
+   "note": "Countable results"
+  },
+  {
+   "k": "strike",
+   "pre": "Not",
+   "struck": "brand presence, online visibility, better SEO.",
+   "post": [
+    {
+     "t": "Can't count it?"
+    },
+    {
+     "t": "Cut it.",
+     "style": "hl"
+    }
+   ],
+   "vo": "And here are ones they can't count. Brand presence. Online visibility. Better SEO. They sound nice, but nobody can check them at the end of the month."
+  },
+  {
+   "k": "quote",
+   "who": "The test",
+   "text": "If the owner can't count it at the end of the month, it doesn't go in the sentence.",
+   "vo": "So here's the test. If the owner can't count it at the end of the month, it doesn't go in the sentence. Simple as that."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Naming a result",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is not promising a number.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One thing to be clear on. Naming a result is not promising a number. You're saying what you build toward, not how many calls they'll get."
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Read it to",
+     "style": "muted"
+    },
+    {
+     "t": "an owner.",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "I build plumbing sites for the Inland Empire that turn searches into booked calls.",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "Booked calls? Okay. How?"
+    }
+   ],
+   "vo": "A good sentence gets a question back, not a polite nod. If an owner hears it and asks how, the sentence did its job."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Say it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "in one breath.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Another quick test. Say it in one breath. If you run out of air before the end, it's too long, no matter what the word count says."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The price page:"
+    },
+    {
+     "t": "one page",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Three site tiers",
+    "One care plan"
+   ],
+   "vo": "Now the price page. Three site tiers and one care plan, on one page. Not a long proposal, not a menu of twenty extras. Three tiers and one plan.",
+   "note": "The price page"
+  },
+  {
+   "k": "price",
+   "tiers": [
+    {
+     "name": "Starter",
+     "price": "$1,500",
+     "items": [
+      "5 pages",
+      "call button",
+      "mobile ready"
+     ]
+    },
+    {
+     "name": "Growth",
+     "price": "$2,500",
+     "items": [
+      "everything in Starter",
+      "Google Business setup",
+      "review requests"
+     ],
+     "pick": true
+    },
+    {
+     "name": "Pro",
+     "price": "$4,500",
+     "items": [
+      "everything in Growth",
+      "online booking",
+      "monthly call report"
+     ]
+    }
+   ],
+   "vo": "Here's how it can look, using the free playbook's example prices. Starter at fifteen hundred dollars, Growth at twenty five hundred, and Pro at forty five hundred.",
+   "note": "Example prices"
+  },
+  {
+   "k": "bignum",
+   "value": "$197/mo",
+   "label": [
+    {
+     "t": "care plan ·",
+     "style": "muted"
+    },
+    {
+     "t": "example price.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Then a care plan, here an example of one hundred ninety seven dollars a month. These are example numbers from the free playbook, not a target for you."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your prices depend on",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "your market and your skill.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Your prices depend on your market and your skill. A beginner in a small town and a seasoned builder in a big city will land in different places.",
+   "prop": {
+    "p": "slider",
+    "left": "Small market",
+    "right": "Big market",
+    "from": 0.3,
+    "to": 0.7
+   }
+  },
+  {
+   "k": "quote",
+   "who": "What matters",
+   "text": "Each step up adds something the owner can feel.",
+   "vo": "The structure is what matters. Each step up adds something the owner can feel. Not more pages for the sake of it. Something that changes their week."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Weak step up",
+    "sub": "two more pages"
+   },
+   "b": {
+    "label": "Strong step up",
+    "sub": "online booking"
+   },
+   "vo": "Two extra pages is a weak step up, because the owner won't feel it. Online booking is a strong one. Customers can book while the owner is on a job."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "What's the difference between Growth and Pro?"
+    },
+    {
+     "who": "You",
+     "text": "Pro adds online booking, so customers book while you're on a job.",
+     "right": true
+    }
+   ],
+   "vo": "When an owner asks about the difference between two tiers, answer in one sentence about their day, not with a list of features."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The middle tier",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is your real offer.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Build the middle tier as the one you most want to sell. The tiers on either side are there to make that choice easy to see.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Starter",
+     "Growth",
+     "Pro"
+    ],
+    "on": 2
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The"
+    },
+    {
+     "t": "care plan",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Hosting and updates",
+    "Small changes each month",
+    "A short monthly report"
+   ],
+   "vo": "The care plan is what keeps you working together after launch. Think hosting, small changes, and a short monthly report on what you delivered."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Never"
+    },
+    {
+     "t": "on the page",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Page one on Google",
+    "Guaranteed calls",
+    "Ranked in AI answers",
+    "Pays for itself"
+   ],
+   "vo": "Now the most important part. Some lines never go on this page. Page one on Google. Guaranteed calls. Ranked in AI answers. Pays for itself.",
+   "note": "Never promise",
+   "bad": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "You don't control",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Google or AI.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why? Because you don't control any of those. Google decides rankings. AI tools decide what they mention. The owner's market decides how many calls come.",
+   "prop": {
+    "p": "tag",
+    "text": "Not yours to promise"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "You can promise",
+    "sub": "what you deliver and report"
+   },
+   "b": {
+    "label": "You can't promise",
+    "sub": "what Google or an AI does"
+   },
+   "vo": "Here's the line. You can promise what you deliver and what you'll report. You can't promise what Google does, or what an AI does.",
+   "win": "a"
+  },
+  {
+   "k": "strike",
+   "pre": "Not",
+   "struck": "\"You'll get 30 calls a month.\"",
+   "post": [
+    {
+     "t": "Say:"
+    },
+    {
+     "t": "\"I'll track every call and show you.\"",
+     "style": "hl"
+    }
+   ],
+   "vo": "So instead of saying you'll get thirty calls a month, say I'll track every call from the site and show you the count each month."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Promise the work,",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not the weather.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Think of it this way. You promise the work, the way a roofer promises the roof. Nobody promises the weather."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A promise on the page",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "fails your checklist.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That's also on your checklist. Any line that promises rankings, AI mentions, calls, or revenue is a fail. Check every line before you call the page done."
+  },
+  {
+   "k": "bignum",
+   "value": "3",
+   "label": [
+    {
+     "t": "lines on",
+     "style": "muted"
+    },
+    {
+     "t": "how it works.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Next, add three lines to the one pager on what it's like to work with you. The timeline, the revision rounds, and what the owner needs to provide.",
+   "note": "How it works box"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Owners fear",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "projects that never end.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Owners are scared of projects that never end. They've heard the stories about a site that took a whole year. A timeline and a revision count calm that down.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "stat",
+   "title": "HOW IT WORKS · EXAMPLE",
+   "rows": [
+    {
+     "label": "Timeline",
+     "value": "3 weeks"
+    },
+    {
+     "label": "Revision rounds",
+     "value": "2"
+    },
+    {
+     "label": "Owner provides",
+     "value": "photos + logo"
+    }
+   ],
+   "vo": "Here's an example. Three weeks from start to launch. Two rounds of changes. The owner provides photos and a logo. Use your own real numbers, and be specific."
+  },
+  {
+   "k": "quote",
+   "who": "Be specific",
+   "text": "Three weeks feels like a plan. A few weeks feels like a risk.",
+   "vo": "Specific beats vague. About a few weeks feels risky to an owner. Three weeks feels like a plan. Say what you'll actually do."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Keep it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "on one page.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Keep the whole one pager to one page. Sentence at the top, price ladder in the middle, how it works at the bottom. If it spills over, cut.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Sentence",
+     "Price ladder",
+     "How it works"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Cover the page.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Read the top line cold.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now check it yourself. Cover everything on the page except the sentence at the top. Read only that line, like a busy owner seeing it for the first time.",
+   "note": "Check it yourself",
+   "prop": {
+    "p": "person",
+    "label": "Busy owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "Read twice?",
+   "struck": "Too long.",
+   "post": [
+    {
+     "t": "If a stranger reads it twice, it"
+    },
+    {
+     "t": "fails.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Here's the bar. If a stranger would have to read your sentence twice to get it, it fails. That's not harsh. An owner won't read it twice either."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Your week one"
+    },
+    {
+     "t": "checklist",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Niche, area, one countable result",
+    "Under 25 words, no jargon",
+    "3 tiers + 1 care plan",
+    "No promised rankings, calls or revenue"
+   ],
+   "vo": "Here's what your checklist asks this week. Niche, area and a countable result. Under twenty five words, no jargon. Three tiers and a care plan. No promises."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Shown in public?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Label it \"example\".",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One more check. If any number on your page is shown in public, label it as an example. That keeps you honest and keeps the page out of trouble."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Written",
+    "sub": "looks fine on paper"
+   },
+   "b": {
+    "label": "Read out loud",
+    "sub": "sounds like you, or not"
+   },
+   "vo": "Last tip before your step. Sentences that look fine on paper often sound stiff out loud. Your ear will catch what your eyes miss."
+  },
+  {
+   "k": "quote",
+   "who": "The goal",
+   "text": "It should sound like you, talking to an owner at their truck.",
+   "vo": "The goal is a sentence that sounds like you, talking to an owner at their truck. If you'd never say it out loud, rewrite it until you would."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Write three versions of your sentence",
+    "Read each one out loud",
+    "Keep the one that sounds like you"
+   ],
+   "vo": "Do this now. Write three versions of your offer sentence. Read each one out loud. Keep the one that sounds like you talking, and put it at the top.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  7.41,
+  8.35,
+  8.12,
+  7.53,
+  6.74,
+  7.88,
+  8.56,
+  7.48,
+  7.65,
+  7.79,
+  6.21,
+  7.21,
+  8.31,
+  7.97,
+  5.95,
+  7.19,
+  5.97,
+  6.75,
+  7.62,
+  8.85,
+  7.82,
+  7.56,
+  7.76,
+  7.84,
+  6.68,
+  6.32,
+  7.59,
+  7.41,
+  8.28,
+  6.73,
+  6.28,
+  5.69,
+  8.16,
+  7.53,
+  8.18,
+  8.35,
+  6.82,
+  7.2,
+  8.1,
+  7.54,
+  8.36,
+  7.39,
+  6.97,
+  7.12,
+  7.92
+ ]
+}

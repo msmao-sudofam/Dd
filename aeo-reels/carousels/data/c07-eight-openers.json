@@ -1,0 +1,61 @@
+{
+ "id": "c07-eight-openers",
+ "title": "8 first lines for a cold DM, sorted by what’s broken",
+ "tag": "COLD DMS",
+ "caption": "Each of these takes about a minute to check on your phone. Find the problem first, then send the line that matches it. If you didn’t see it yourself, don’t send it. The cold DM pack is free in my playbook, link in my bio.\n\n#webdesign #webdesigner #freelancewebdesigner #webdesignbusiness #coldoutreach",
+ "alt": "Carousel with eight opening lines for a cold DM, grouped by the problem you found on the owner’s website or Google listing.",
+ "slides": [
+  {
+   "k": "cover",
+   "big": "8 OPENERS",
+   "line": [
+    { "t": "for a cold DM, sorted by", "style": "muted" },
+    { "t": "what’s broken", "style": "hl" },
+    { "t": "on their site.", "style": "serif" }
+   ],
+   "sub": "Find it on your phone, then send the line."
+  },
+  {
+   "k": "template",
+   "h": "If it’s the phone number",
+   "body": "1. Hi [name], I tapped the number on your site and nothing happened. Did you know it isn’t a button?\n\n2. Hi [name], Google has one phone number for you and your site has another. Which one should people call?"
+  },
+  {
+   "k": "template",
+   "h": "If it’s the Google listing",
+   "body": "3. Hi [name], Google says you’re open Saturday and your site says closed. Which one’s right?\n\n4. Hi [name], the Website button on your Google listing goes to an error page. Did your web address change?"
+  },
+  {
+   "k": "template",
+   "h": "If it’s the first thing you see",
+   "body": "5. Hi [name], my phone says “Not secure” when I open your site. Has anyone told you that?\n\n6. Hi [name], your homepage still has the holiday hours up. Are you back to normal?"
+  },
+  {
+   "k": "template",
+   "h": "If something’s missing",
+   "body": "7. Hi [name], you’ve got [140] good Google reviews and none of them are on your site. Was that on purpose?\n\n8. Hi [name], your truck says drain cleaning and your site doesn’t mention it. Do you still do it?"
+  },
+  {
+   "k": "list",
+   "h": "Before you send one",
+   "items": [
+    "You saw it yourself, on your phone, today",
+    "You took a screenshot, because they’ll ask for it",
+    "One problem per message. Save the others",
+    "No link, and no “I’m a web designer”"
+   ],
+   "mark": "check"
+  },
+  {
+   "k": "template",
+   "h": "Write your own",
+   "body": "Hi [name], I [what you did on your phone] and [what happened]. [A question only they can answer]?\n\nLike this: Hi [name], I tried to book a Friday on your site and every day was grayed out. Are you full, or is it stuck?"
+  },
+  {
+   "k": "cta",
+   "h": "When they write back",
+   "sub": "Every reply up to the booked call. Part 2 of my free playbook. Link in my bio.",
+   "item": "The cold DM pack"
+  }
+ ]
+}

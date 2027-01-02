@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Palewater Dental (made-up example)</title><meta name="theme-color" content="#c9d6dd"><style>
+@font-face{font-family:F;src:url(../fonts/funnel.woff2);font-weight:300 800}
+:root{--ink:#122c3b;--deep:#5b7a90;--peach:#f7dfc6}
+*{box-sizing:border-box;margin:0}html{background:#5f7c91}body{color:var(--ink);font:500 18px/1.4 F;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,.d{font-weight:600;letter-spacing:-.045em;line-height:.95}i{font-style:normal}
+.hero{position:relative;height:844px;overflow:hidden}
+#film{position:absolute;left:-55px;top:0;width:500px;height:889px}
+.hero>div{position:absolute;left:22px;right:22px}
+.top{top:60px;display:flex;justify-content:space-between;align-items:center;font-size:16px;font-weight:600}.top b{font-size:21px;font-weight:700;letter-spacing:-.035em}
+h1{font-size:57px;width:max-content}
+.card{padding:16px;border-radius:26px;background:rgba(255,255,255,.34);backdrop-filter:blur(26px) saturate(1.3);box-shadow:inset 0 0 0 1px rgba(255,255,255,.65),0 20px 50px rgba(18,44,59,.25)}
+.card p{font-size:17px;font-weight:650;padding:0 4px 11px;display:flex;justify-content:space-between}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.slots a{height:76px;border-radius:17px;background:rgba(255,255,255,.72);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:25px;font-weight:700;letter-spacing:-.03em;line-height:1.1}.slots small{font-size:15px;font-weight:600;letter-spacing:0;color:#46606f}.slots .on{background:var(--ink);color:#fff}.slots .on small{color:#cfe0ea}
+/* plans, under the surface */
+.plans{position:relative;background:linear-gradient(#64809500,#26485ccc 45%,#122c3b),linear-gradient(#5f7c91,#5f7c91);color:#fff;padding:120px 22px 120px}
+.plans h2{font-size:60px}.pl{margin-top:44px}
+.pl div{font-size:39px;font-weight:600;letter-spacing:-.04em;line-height:1;padding:21px 0 19px;border-bottom:1.5px solid rgba(255,255,255,.32);display:flex;justify-content:space-between;align-items:center;transform:translateY(calc(46px - 46px*var(--p,1)));opacity:calc(.1 + .9*var(--p,1))}
+.pearl{margin-top:26px;border-radius:30px;padding:24px 24px 22px;color:var(--ink);background:radial-gradient(120% 140% at 18% 0,#fff,#f7e7d6 46%,#c9d6dd 100%);font-size:19px;font-weight:600;line-height:1.3}.pearl b{display:block;white-space:nowrap;font-size:56px;font-weight:650;letter-spacing:-.06em;line-height:1;margin:2px 0 8px}
+/* the water comes up as the visit goes on */
+.rise{height:2500px;position:relative;background:#122c3b}.rise>div{position:sticky;top:0;height:844px;overflow:hidden}
+.lay{position:absolute;inset:0;padding:92px 22px}.sky{background:linear-gradient(#cfdbe1,#f7dfc6 70%,#f2cda6)}.sea{background:linear-gradient(#5f8ba3,#17384b);color:#fff}
+.lay h2{font-size:33px}.st{display:grid;grid-template-columns:76px 1fr;align-items:baseline;margin-top:42px;font-size:19px;font-weight:600;line-height:1.3}.st b{font-size:29px;letter-spacing:-.04em}.st i{display:block;padding-bottom:7px;font-size:69px;font-weight:650;letter-spacing:-.05em;line-height:.95}
+/* nervous */
+.desk{position:relative;height:844px;overflow:hidden}.desk .im{position:absolute;inset:-70px 0;background:url(f/006.jpg) 50% 50%/cover;transform:translateY(calc(50px - 100px*var(--p,0)))}
+.desk div+div{position:absolute;z-index:1;left:22px;right:22px;top:104px}.desk .d{font-size:61px}.desk p{margin-top:16px;font-size:20px}
+.end{position:relative;padding:92px 22px 118px;background:url(f/190.jpg) 50% 0/cover}.end .card{padding:8px 20px 18px;margin-top:250px;background:rgba(255,255,255,.62)}.end h2{font-size:60px}.pr{display:flex;justify-content:space-between;align-items:baseline;padding:19px 0 17px;border-bottom:1.5px solid rgba(18,44,59,.25);font-size:21px;font-weight:600}.pr b{font-size:40px;font-weight:650;letter-spacing:-.05em;line-height:1}
+.pr:last-of-type{border:0}footer{margin-top:8px;font-size:17px;color:#35505f}
+#bar{position:fixed;z-index:9;left:22px;right:22px;bottom:28px;height:62px;border-radius:62px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:650;letter-spacing:-.02em;box-shadow:0 16px 40px rgba(18,44,59,.4),inset 0 0 0 1px rgba(255,255,255,.18)}
+</style></head><body>
+<div class="hero"><canvas id="film" width="720" height="1280"></canvas>
+<div class="top"><b>Palewater Dental</b><span>4.9 from 318 patients</span></div>
+<div style="top:108px"><h1 data-spot="first">Taking new<br>patients in<br>Springfield.</h1></div>
+<div class="card" data-spot="booking" style="top:596px"><p>Next open visits</p><div class="slots"><a class="on"><small>Tue</small>9:20</a><a><small>Wed</small>2:00</a><a><small>Thu</small>4:40</a></div></div></div>
+<div class="plans"><h2>We probably take your insurance.</h2><div data-spot="insurance"><div class="pl"><div data-p=".08 .4">Most PPO plans</div><div data-p=".08 .4">Plans from work</div><div data-p=".08 .4">State plans, kids</div></div>
+<div class="pearl">No insurance?<b>$29 a month</b>Two cleanings, exams, X&#8209;rays.</div></div></div>
+<div class="rise"><div><div class="lay sky"><h2>Your first visit</h2><div class="st"><b>0:00</b><span><i>Sit down</i>Tell us what’s bugging you.</span></div><div class="st"><b>0:10</b><span><i>X-rays</i>And a good look around.</span></div><div class="st"><b>0:25</b><span><i>Clean</i>Half an hour, no surprises.</span></div><div class="st"><b>0:55</b><span><i>Done</i>A plan and prices, on paper.</span></div></div></div></div>
+<div class="desk"><div class="im" data-p="0 2"></div><div><div class="d">Nervous?<br>Say so when<br>you book.</div><p>We block extra time and tell you each step before it happens.</p></div></div>
+<div class="end"><h2>What it costs</h2><div class="card"><div class="pr">Exam and cleaning<b>$149</b></div><div class="pr">Filling, from<b>$180</b></div><div class="pr">Crown, from<b>$950</b></div><div class="pr">Something hurts today<b>$95</b></div><footer>456 Example Avenue, Springfield<br>(555) 555-0163</footer></div></div>
+<div id="bar">Book a visit</div>
+<script src="../live.js"></script><script>
+live.film = { frames: 193, open: 0.05, end: 8, speed: 1.15, hold: 0, still: true };
+const pin = $(".rise>div"), sea = $(".sky").cloneNode(true); sea.className = "lay sea"; pin.append(sea);
+live.paint = ({ t, y, vh }) => {
+  const r = $(".rise"), p = clamp((y - r.offsetTop) / (r.offsetHeight - vh)), level = lerp(108, -8, ss(0.05, 0.95, p));
+  const pts = Array.from({ length: 27 }, (_, i) => `${i * 15}px calc(${level}% + ${(Math.sin(i * 0.5 + t * 2.2) * 9 + Math.sin(i * 0.23 - t * 1.4) * 8).toFixed(1)}px)`);
+  sea.style.clipPath = `polygon(${pts.join(",")},390px 100%,0 100%)`;
+};
+</script></body></html>

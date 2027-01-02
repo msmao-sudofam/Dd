@@ -1,0 +1,1057 @@
+{
+ "id": "L02-pick-your-niche-with-maps-data",
+ "title": "Pick your niche from 3 finalists with real Maps data",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 1",
+ "counter": "L02",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "3 → 1",
+   "line": [
+    {
+     "t": "finalists in,",
+     "style": "muted"
+    },
+    {
+     "t": "one niche out.",
+     "style": "serif"
+    }
+   ],
+   "vo": "You come into this lesson with three niche finalists. You leave with one niche, picked from numbers you saw with your own eyes.",
+   "note": "Three finalists"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "This week's"
+    },
+    {
+     "t": "three sheets",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Niche scorecard: 3 finalists, Maps data",
+    "Market sheet: 100 businesses",
+    "Offer one-pager"
+   ],
+   "vo": "Here's the whole week in three sheets. A niche scorecard with three finalists, a market sheet of one hundred businesses, and your offer one pager.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "This lesson covers",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the first two.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "This lesson covers the first two. The offer one pager is the next lesson. By the end of this one, you'll know exactly what to do tonight."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No finalists yet?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Score your list first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If you don't have three finalists yet, pause here and score your list in the free playbook niche picker first. This lesson needs those three names.",
+   "prop": {
+    "p": "tag",
+    "text": "Free playbook",
+    "sub": "niche picker"
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "Not",
+   "struck": "gut feel.",
+   "post": [
+    {
+     "t": "Numbers"
+    },
+    {
+     "t": "you saw yourself.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Gut feel is how niches usually get picked. You'll pick yours from data you collected yourself, one listing at a time."
+  },
+  {
+   "k": "stat",
+   "title": "NICHE PICKER · EXAMPLE GUT SCORES",
+   "rows": [
+    {
+     "label": "Plumbing",
+     "value": "18"
+    },
+    {
+     "label": "Dental",
+     "value": "17"
+    },
+    {
+     "label": "Pest control",
+     "value": "16"
+    }
+   ],
+   "vo": "Start from the free playbook chapter called niche picker. Score your list there, then bring your top three here. In this example, plumbing scored eighteen.",
+   "note": "Start with gut scores"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Dental 17.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Pest control 16.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Example scores.",
+       "style": "pill"
+      }
+     ]
+    }
+   ],
+   "vo": "Dental scored seventeen, and pest control scored sixteen. Those are example scores. Your three will be different, and that's the point of checking them.",
+   "prop": {
+    "p": "bars",
+    "values": [
+     18,
+     17,
+     16
+    ],
+    "label": "Example gut scores"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Remember",
+   "text": "Gut scores are a starting point. Today we check them.",
+   "vo": "Gut scores are a starting point. They tell you what you think. Today we find out what the market in your area actually looks like."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Search the niche",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "near you.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Open Google Maps and search the niche near you. In this example, plumber near Fontana, California. Use your own town, or the one you want to work in.",
+   "note": "The 10-listing tally",
+   "prop": {
+    "p": "tag",
+    "text": "plumber near Fontana CA",
+    "sub": "example search"
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "10",
+   "label": [
+    {
+     "t": "listings,",
+     "style": "muted"
+    },
+    {
+     "t": "opened one at a time.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Open the first ten listings, one at a time, by hand. Not twenty, not fifty. Ten is enough to see a pattern, and small enough to finish tonight."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Scraping Maps",
+    "sub": "against Google's terms"
+   },
+   "b": {
+    "label": "Looking by hand",
+    "sub": "you learn the trade"
+   },
+   "vo": "We don't scrape Maps. It's against Google's terms, and you'd miss the best part. When you look by hand, you start to learn how this trade shows up online."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "For each listing,"
+    },
+    {
+     "t": "write down",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Review count",
+    "Rating",
+    "Website: yes or no",
+    "Phone test result",
+    "Signs they pay for leads"
+   ],
+   "vo": "For each listing, write down five things. The review count, the rating, whether there's a website, the phone test result, and any sign they pay for leads.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Review count:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "how many customers",
+       "style": "hl"
+      },
+      {
+       "t": "spoke up.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "Review count tells you how many customers bothered to talk about them. A plumber with two hundred reviews has real, steady work coming through the door.",
+   "prop": {
+    "p": "grid",
+    "n": 20,
+    "on": 14,
+    "icon": "person"
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "4.8",
+   "label": [
+    {
+     "t": "the rating:",
+     "style": "muted"
+    },
+    {
+     "t": "do customers love them?",
+     "style": "serif"
+    }
+   ],
+   "vo": "The rating tells you if those customers are happy. A four point eight with lots of reviews means people like this business. That matters for what comes next."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Website:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "yes or no?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then the website. Is there one at all? Tap the website button on the listing. Sometimes there's no button, and sometimes it leads to a dead page.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "No site",
+     "Broken site",
+     "Decent site"
+    ],
+    "on": 0
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The 60-second"
+    },
+    {
+     "t": "phone test",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "What do they do?",
+    "Where do they work?",
+    "How do I call them?"
+   ],
+   "vo": "If there is a site, run the sixty second phone test from the free playbook chapter called homepage checklist. Open it on your phone and start a timer."
+  },
+  {
+   "k": "quote",
+   "who": "The question",
+   "text": "Could a customer tell what they do, where, and how to call, inside a minute?",
+   "vo": "Can you tell what they do, where they work, and how to call them, inside sixty seconds? If you're squinting or pinching to zoom, write that down."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Write it short:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "pass, or fail + why.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Keep the phone test notes short. Pass, or fail plus a reason, like no call button, or the site took forever to load. You'll use those reasons later."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Signs they"
+    },
+    {
+     "t": "pay for leads",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Sponsored results",
+    "Lead-site badges on the listing",
+    "Wrapped trucks in the photos"
+   ],
+   "vo": "Last, look for signs they already pay to get customers. Sponsored results at the top, badges from lead sites on the listing, or wrapped trucks in their photos."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "They already",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "spend on leads.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why does that matter? A business that already pays for leads knows what a new customer is worth. You won't have to convince them that customers cost money.",
+   "prop": {
+    "p": "tag",
+    "text": "Pays for leads",
+    "sub": "a good sign"
+   }
+  },
+  {
+   "k": "stat",
+   "title": "ONE TALLY ROW · FICTIONAL",
+   "rows": [
+    {
+     "label": "Ridgeline Plumbing",
+     "value": "212 reviews"
+    },
+    {
+     "label": "Rating",
+     "value": "4.8"
+    },
+    {
+     "label": "Website",
+     "value": "none",
+     "bad": true
+    },
+    {
+     "label": "Paying for ads",
+     "value": "yes"
+    }
+   ],
+   "vo": "Here's one row, on a made up business called Ridgeline Plumbing. Two hundred twelve reviews, a four point eight rating, no website, and signs of paid ads."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Loved offline.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Missing online.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Look at that row. Customers love this business, it already spends money to get work, and there's nowhere online to send anyone. That is what we're hunting for.",
+   "note": "What a gap looks like",
+   "prop": {
+    "p": "site",
+    "label": {
+     "n": "?",
+     "title": "No site to send anyone",
+     "sub": "a gap"
+    }
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "A gap"
+    },
+    {
+     "t": "is",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "50+ reviews",
+    "4.5+ rating",
+    "No site, or a broken one",
+    "Still open and answering"
+   ],
+   "vo": "Here's the rule. A gap is a listing with fifty or more reviews, a rating of four point five or higher, and no website or a broken one."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Still answering",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the phone.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "And the business is still clearly running. Recent reviews, current hours, a phone number on the listing. A closed business is not a gap, it's just closed.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "✓"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "In one sentence",
+   "text": "A business customers love that's hard to find or hard to use online.",
+   "vo": "Put simply, a gap is a business customers love that's hard to find or hard to use online. That's the owner you can help the most."
+  },
+  {
+   "k": "bignum",
+   "value": "? / 10",
+   "label": [
+    {
+     "t": "count your",
+     "style": "muted"
+    },
+    {
+     "t": "gaps.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Count your gaps out of ten. Write the number at the bottom of the tally. Then do the same ten listing tally for your other two finalists."
+  },
+  {
+   "k": "strike",
+   "pre": "Don't count",
+   "struck": "every ugly site.",
+   "post": [
+    {
+     "t": "Count only"
+    },
+    {
+     "t": "loved businesses.",
+     "style": "hl"
+    }
+   ],
+   "vo": "One warning. Don't count every ugly site as a gap. If the reviews are thin or the rating is low, a new site won't fix their real problem."
+  },
+  {
+   "k": "stat",
+   "title": "GAPS OUT OF 10 · EXAMPLE COUNTS",
+   "rows": [
+    {
+     "label": "Plumbing",
+     "value": "4"
+    },
+    {
+     "label": "Dental",
+     "value": "1",
+     "bad": true
+    },
+    {
+     "label": "Pest control",
+     "value": "3"
+    }
+   ],
+   "vo": "Now put the three totals side by side. In this example, plumbing had four gaps, dental had one, and pest control had three. These are example counts.",
+   "note": "Compare the finalists"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Gut score",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "+ gap count",
+       "style": "pill"
+      }
+     ]
+    }
+   ],
+   "vo": "Add each gap count to that finalist's gut score. Plumbing goes from eighteen to twenty two. Pest control goes to nineteen. Dental only reaches eighteen.",
+   "prop": {
+    "p": "bars",
+    "values": [
+     22,
+     18,
+     19
+    ],
+    "label": "Example totals"
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Dental on paper",
+    "sub": "17, looked strong"
+   },
+   "b": {
+    "label": "Dental on Maps",
+    "sub": "1 gap in 10"
+   },
+   "vo": "Notice what happened to dental. It scored well on paper. But on Maps, most of these ten offices already had decent sites, so there was little to fix."
+  },
+  {
+   "k": "quote",
+   "who": "The lesson",
+   "text": "You only learn that by looking.",
+   "vo": "That's the kind of thing you only learn by looking. No scoring sheet would have told you. A short session on Maps kept you out of a market that's already served."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A tie?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Pick the trade you'd rather talk to.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If two finalists end up tied, pick the trade you'd rather talk to all week. You'll be reading their reviews and their sites for a while."
+  },
+  {
+   "k": "bignum",
+   "value": "3+",
+   "label": [
+    {
+     "t": "gaps",
+     "style": "muted"
+    },
+    {
+     "t": "for the winner.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Your checklist asks one thing here. The winner should have three or more gaps out of ten. If it has fewer, you can still pick it.",
+   "note": "The checklist rule"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Fewer than 3?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Explain why.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Just explain why in one or two lines. Maybe you've worked in that trade for years, or you already know a few owners. That's a real reason."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Pick the winner.",
+       "style": "hl"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Close the other two.",
+       "style": "muted"
+      }
+     ]
+    }
+   ],
+   "vo": "Pick the winner and write it at the top of your scorecard. Don't keep all three open. One niche this week, so everything after this gets simpler.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Plumbing",
+     "Dental",
+     "Pest control"
+    ],
+    "on": 1
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "100",
+   "label": [
+    {
+     "t": "businesses",
+     "style": "muted"
+    },
+    {
+     "t": "in your area.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Now build the market sheet. One hundred businesses in your winning niche, in your area. This is the list you'll work from in week three.",
+   "note": "The market sheet"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Where the"
+    },
+    {
+     "t": "100 come from",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Your town",
+    "Neighbouring towns",
+    "Entered by hand, one row at a time"
+   ],
+   "vo": "Neighbouring towns count. If your own town runs out at forty, keep going into the next town over. Every row gets entered by hand, one at a time."
+  },
+  {
+   "k": "stat",
+   "title": "MARKET SHEET · COLUMNS",
+   "rows": [
+    {
+     "label": "Business name",
+     "value": "✓"
+    },
+    {
+     "label": "Public business phone",
+     "value": "✓"
+    },
+    {
+     "label": "Website",
+     "value": "✓"
+    },
+    {
+     "label": "Review count",
+     "value": "✓"
+    },
+    {
+     "label": "What you noticed",
+     "value": "✓"
+    }
+   ],
+   "vo": "Use these columns. Business name, the business's public phone, the website, the review count, and a short note on what you noticed."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "What you noticed",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "becomes your first line.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why the note? In week three, that note becomes the first line of your message. Something like, no site link on your listing, or the call button was hidden.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Public business"
+    },
+    {
+     "t": "info only",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Business name",
+    "Public business phone",
+    "Website",
+    "Public listing data"
+   ],
+   "vo": "One rule matters more than the rest. Public business information only. The name, the business phone, the website, and what's on the public listing.",
+   "note": "Public info only"
+  },
+  {
+   "k": "strike",
+   "pre": "Never save",
+   "struck": "personal info.",
+   "post": [
+    {
+     "t": "Business info"
+    },
+    {
+     "t": "only.",
+     "style": "hl"
+    }
+   ],
+   "vo": "No personal cell numbers. No home addresses. No owner's personal email, even if you find it somewhere. Those don't go on the sheet."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No public contact?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Leave it blank.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If you can't find a public business contact, leave that cell blank. Don't dig for one. A blank cell is better than a number you shouldn't have."
+  },
+  {
+   "k": "quote",
+   "who": "Why it matters",
+   "text": "Clean data now means clean outreach later.",
+   "vo": "This keeps your outreach clean and legal later. It's on your checklist too. A sheet with personal numbers on it fails, even if everything else is perfect."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Three"
+    },
+    {
+     "t": "mistakes",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Pasting from a bought or downloaded list",
+    "Businesses outside your niche",
+    "Personal numbers on the sheet"
+   ],
+   "vo": "Three mistakes to avoid on the sheet. Pasting from a bought or downloaded list, adding businesses outside your niche, and saving personal numbers.",
+   "numbered": true
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "A list you bought",
+    "sub": "strangers, no notes"
+   },
+   "b": {
+    "label": "A list you built",
+    "sub": "every row has a reason"
+   },
+   "vo": "A list you build by hand is different from a list you buy. Every row on yours has a reason behind it, and that reason is what you'll talk about."
+  },
+  {
+   "k": "bignum",
+   "value": "20 min",
+   "label": [
+    {
+     "t": "for ten rows,",
+     "style": "muted"
+    },
+    {
+     "t": "once you're quick.",
+     "style": "serif"
+    }
+   ],
+   "vo": "How long does it take? About twenty minutes for ten rows, once you're quick. Your first ten will be slower, and that's normal.",
+   "note": "Plan your week"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "100 rows =",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "5 sittings this week.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Plan five sittings this week. Twenty rows each, well under an hour at a time. Put them on your calendar now, the same way you'd book a client.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Sit 1",
+     "Sit 2",
+     "Sit 3",
+     "Sit 4",
+     "Sit 5"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Your week one"
+    },
+    {
+     "t": "order",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Tally finalist 1",
+    "Tally finalists 2 and 3",
+    "Pick the winner",
+    "Fill 100 rows"
+   ],
+   "vo": "Here's the order. Tally your first finalist, then the other two. Pick the winner using the totals. Then fill your hundred rows across the week.",
+   "numbered": true
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Skip the tally",
+    "sub": "pick by feel, find out later"
+   },
+   "b": {
+    "label": "Do the tally",
+    "sub": "pick from what you saw"
+   },
+   "vo": "It's tempting to skip the tally and jump to the sheet. Don't. The tally is the whole reason your niche choice holds up when you check it."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Search finalist 1 near you",
+    "Open the first 10 listings",
+    "Tally them and count the gaps"
+   ],
+   "vo": "Do this now. Run the ten listing tally for your first finalist, count the gaps, and write the number down before you watch the next lesson.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  6.67,
+  7.94,
+  7.22,
+  7.83,
+  6.18,
+  8.46,
+  8.22,
+  6.77,
+  8.0,
+  7.58,
+  8.17,
+  8.25,
+  8.09,
+  8.33,
+  7.57,
+  8.03,
+  7.7,
+  7.92,
+  8.54,
+  8.25,
+  8.15,
+  8.45,
+  7.13,
+  8.17,
+  6.69,
+  7.39,
+  7.14,
+  8.09,
+  8.23,
+  7.81,
+  8.5,
+  7.11,
+  6.62,
+  7.21,
+  7.65,
+  7.23,
+  7.62,
+  7.04,
+  8.0,
+  7.87,
+  7.04,
+  7.38,
+  8.22,
+  8.18,
+  7.57,
+  6.6,
+  7.49,
+  7.79,
+  7.01,
+  7.59
+ ]
+}

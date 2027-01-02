@@ -1,0 +1,707 @@
+{
+ "id": "E29-ai-prompt-kit-with-worked-answers",
+ "title": "Your AI prompt kit, with worked answers",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E29",
+ "keyword": "NICHE",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "DRAFTS",
+   "line": [
+    {
+     "t": "AI writes the first draft.",
+     "style": "muted"
+    },
+    {
+     "t": "You decide what ships.",
+     "style": "serif"
+    }
+   ],
+   "vo": "AI can save you hours in this business. It can also put made up facts in front of a client. This lesson gives you prompts that do real work, with good answers."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The rule and the recipe",
+    "Niche finder",
+    "Offer lines",
+    "LinkedIn and DMs",
+    "Page plan and site copy",
+    "Review replies"
+   ],
+   "vo": "Here's the order. The rule, and how a good prompt is built. The niche finder. Offer lines. LinkedIn and DMs. A page plan and site copy. And review replies.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "AI drafts.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "You check the facts.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here's the rule for every prompt in this kit. AI drafts. You check every fact. Nothing it invented goes out under your name, or your client's.",
+   "note": "The rule and the recipe",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Facts",
+     "Draft",
+     "Check",
+     "Send"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "It will",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "fill gaps with guesses.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Why so strict? These tools write confident sentences about things they don't know. Years in business, review counts, prices. If you didn't give it the fact, assume it guessed.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Years",
+     "Reviews",
+     "Prices"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Every good"
+    },
+    {
+     "t": "prompt has",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "The job, in one line",
+    "Your real facts",
+    "The rules it must follow",
+    "The format you want back"
+   ],
+   "vo": "Every good prompt has four parts. The job, in one line. The real facts you supply. The rules it has to follow. And the format you want back.",
+   "numbered": true
+  },
+  {
+   "k": "strike",
+   "pre": "Skip",
+   "struck": "\"Act like a world-class agency.\"",
+   "post": [
+    {
+     "t": "Give it"
+    },
+    {
+     "t": "real facts.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Skip the act like a famous expert openers. They change the tone, not the truth. What makes an answer good is the facts you give it.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Keep private",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "things out.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One more rule. Don't paste a customer's name, phone number or health details into an AI tool. Give it business facts, never their customers' private data.",
+   "prop": {
+    "p": "person",
+    "label": "Customer",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "1",
+   "label": [
+    {
+     "t": "Niche finder,",
+     "style": "muted"
+    },
+    {
+     "t": "with your own data.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Prompt one, the niche finder. Many niche prompts ask the AI to research your city. It can't reliably count what's on Maps. So you bring the data from lesson two.",
+   "note": "Prompts that sell"
+  },
+  {
+   "k": "dm",
+   "app": "ChatGPT or Claude",
+   "from": "Your prompt",
+   "lines": [
+    "Score these 3 niches in [city].",
+    "Use only my data below.",
+    "Weigh site gaps, job value, reach.",
+    "Flag the biggest risk for each.",
+    "Write UNKNOWN for anything missing."
+   ],
+   "vo": "Paste your three finalists, your Maps tally, and a rough job value for each. Ask it to score them with your weights, flag the biggest risk, and mark anything unknown."
+  },
+  {
+   "k": "stat",
+   "title": "A GOOD ANSWER · EXAMPLE",
+   "rows": [
+    {
+     "label": "Plumbers",
+     "value": "7 of 10 weak sites · score 8"
+    },
+    {
+     "label": "Dental",
+     "value": "3 of 10 · score 6"
+    },
+    {
+     "label": "Estate law",
+     "value": "5 of 10 · score 6"
+    },
+    {
+     "label": "Plumbers' risk",
+     "value": "hard to reach in the day"
+    }
+   ],
+   "vo": "A good answer uses only your numbers. Plumbers, seven of ten with weak sites, score eight. Dental and estate law score six. Their risk, they're hard to reach during the day."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A score is",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not a decision.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Check its math against your sheet. If a number shows up that you didn't give it, delete it. The score helps you think. You still make the pick.",
+   "prop": {
+    "p": "slider",
+    "left": "AI score",
+    "right": "Your pick",
+    "to": 0.8
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "2",
+   "label": [
+    {
+     "t": "Offer lines,",
+     "style": "muted"
+    },
+    {
+     "t": "features into so-thats.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Prompt two, the offer builder. Paste your feature list and your offer sentence. Ask for one so that line per feature, in words an owner would say out loud."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Bad answer",
+    "sub": "conversion-focused, SEO-optimized"
+   },
+   "b": {
+    "label": "Good answer",
+    "sub": "a call button, so they reach you fast"
+   },
+   "vo": "A bad answer is buzzwords. Conversion focused, search optimized. A good one sounds like lesson E four. A call button on every screen, so customers reach you from a flooded kitchen."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Ban the",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "promise words.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Put the banned list in the prompt. No guaranteed, no page one, no pays for itself. Then read the answer for them anyway. These tools slip them back in.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Guaranteed",
+     "Page one",
+     "Pays for itself"
+    ]
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "3",
+   "label": [
+    {
+     "t": "LinkedIn",
+     "style": "muted"
+    },
+    {
+     "t": "headline and About.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Prompt three, your LinkedIn headline and About. Give it your offer sentence and your area. Ask for five headlines built from who, result and how, with no numbers."
+  },
+  {
+   "k": "quote",
+   "who": "A good headline",
+   "text": "Fast, clear sites that bring estate law firms more consults.",
+   "vo": "A good one reads like lesson E eight. Fast, clear websites that help Riverside County estate law firms get more consult requests. Nothing you can't back up."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Pick one,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "then make it yours.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Pick one of the five, and edit it until you'd say it to a lawyer's face. For the About, ask for four short parts, starting with the owner's problem.",
+   "prop": {
+    "p": "person",
+    "label": "Lawyer"
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "4",
+   "label": [
+    {
+     "t": "A DM",
+     "style": "muted"
+    },
+    {
+     "t": "in your own voice.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Prompt four, a DM that sounds like you. Paste three messages you really wrote. That's your voice sample. Then add the one true detail you found about this business."
+  },
+  {
+   "k": "dm",
+   "app": "ChatGPT or Claude",
+   "from": "Your prompt",
+   "lines": [
+    "My voice: [3 messages I wrote].",
+    "Write one opener in that voice.",
+    "Use only this detail: [detail].",
+    "Under 40 words, end in a question.",
+    "No link, no pitch."
+   ],
+   "vo": "Then the rules from lesson E eleven. Under forty words. End with a yes or no question. No link and no pitch. And only the detail you gave it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "You found the detail.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Not the AI.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The detail must be something you saw yourself, like their crew's panel upgrade post. If the draft adds a second detail, like their years in business, cut it. It guessed.",
+   "prop": {
+    "p": "tag",
+    "text": "Seen by you"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Read it out loud,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "then send it yourself.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Read the draft out loud. If you wouldn't say a word in real life, change it. Then send it yourself, by hand. Never let a tool send messages for you.",
+   "prop": {
+    "p": "person",
+    "label": "You",
+    "mark": "✓"
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "5",
+   "label": [
+    {
+     "t": "Page plan",
+     "style": "muted"
+    },
+    {
+     "t": "from your call notes.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Prompt five, the page plan. Paste your call notes sheet from lesson sixteen, with customer names taken out. Ask for a page list, sections in order, each tied to a note.",
+   "note": "Prompts for the build"
+  },
+  {
+   "k": "stat",
+   "title": "A GOOD ANSWER · EXAMPLE",
+   "rows": [
+    {
+     "label": "Hero",
+     "value": "their goal: no lost Saturday calls"
+    },
+    {
+     "label": "Services",
+     "value": "drains, water heaters, repipes"
+    },
+    {
+     "label": "Proof",
+     "value": "real reviews, word for word"
+    },
+    {
+     "label": "Missing",
+     "value": "which towns? ask Rob"
+    }
+   ],
+   "vo": "A good plan points back to the notes. The hero carries their goal. Services match what they said. And anything missing, like which towns they serve, becomes a question for the owner."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Missing facts",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "become questions.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That missing list is the best part. Every gap becomes a question for the owner, not a guess on the page. Send the questions in one email, before you write copy.",
+   "prop": {
+    "p": "tag",
+    "text": "NEED",
+    "sub": "ask the owner"
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "6",
+   "label": [
+    {
+     "t": "Site copy",
+     "style": "muted"
+    },
+    {
+     "t": "from real facts only.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Prompt six, a section of site copy. Give it only real facts. Services, towns, hours, a license number if they gave you one, and review quotes word for word."
+  },
+  {
+   "k": "dm",
+   "app": "A good answer",
+   "from": "About section, draft",
+   "lines": [
+    "Hollis Creek Plumbing fixes drains,",
+    "water heaters and pipes across",
+    "[NEED: towns served].",
+    "Family run since [NEED: year]."
+   ],
+   "vo": "Tell it to write NEED in brackets wherever a fact is missing. A good answer has those brackets in it. A bad one fills them with a year that sounds about right."
+  },
+  {
+   "k": "strike",
+   "pre": "Never",
+   "struck": "\"Family run since 1998.\"",
+   "post": [
+    {
+     "t": "Unless the owner"
+    },
+    {
+     "t": "told you.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Since nineteen ninety eight looks nice. If the owner didn't tell you, it's a false claim on their site. Fill every NEED from the owner, then delete the brackets."
+  },
+  {
+   "k": "bignum",
+   "value": "7",
+   "label": [
+    {
+     "t": "Review replies,",
+     "style": "muted"
+    },
+    {
+     "t": "drafted, then approved.",
+     "style": "serif"
+    }
+   ],
+   "vo": "Prompt seven, review reply drafts. Paste the review, the business name, the owner's name, and what really happened. Ask for a short reply using lesson twenty six's rules.",
+   "note": "Prompts after launch"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Review",
+     "text": "Water heater was out by noon. Great crew."
+    },
+    {
+     "who": "Draft reply",
+     "text": "Thanks, Sam. Glad the water heater went well. We appreciate you.",
+     "right": true
+    }
+   ],
+   "vo": "A good reply is short and names the job. Thanks, Sam. Glad the water heater went well. We appreciate you. No sales pitch, and no line copied from other replies."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Bad review?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Calm, short, take it offline.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "For a bad review, ask for calm and short, with an offer to call. For dental or law, tell it never to confirm they're a client. The owner approves it.",
+   "prop": {
+    "p": "people",
+    "a": "Draft",
+    "b": "Owner"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Keep the prompts",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "that worked.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Keep the prompts that gave good answers in one note, with your facts swapped for brackets. That's your kit. Your worksheet has fifteen to start from.",
+   "prop": {
+    "p": "tag",
+    "text": "Your kit"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Facts came from you or the owner",
+    "Unknowns marked, not guessed",
+    "No promise words",
+    "No private customer data",
+    "A person approved every word"
+   ],
+   "vo": "Check it yourself. Every fact came from you or the owner. Unknowns were marked, not guessed. No promise words. No private customer data. And a person approved every word.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Run the niche finder on your tally",
+    "Draft your so-that lines",
+    "Save the prompts that worked"
+   ],
+   "vo": "Do this now. Run the niche finder on your own Maps tally. Draft your so that lines with prompt two. Then save the prompts that worked in one note.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.34,
+  8.37,
+  7.6,
+  9.42,
+  7.39,
+  6.94,
+  8.33,
+  8.63,
+  9.1,
+  9.27,
+  7.58,
+  8.4,
+  9.73,
+  8.0,
+  8.4,
+  8.48,
+  7.67,
+  8.96,
+  7.39,
+  9.05,
+  7.77,
+  9.17,
+  9.82,
+  8.57,
+  8.39,
+  8.26,
+  8.54,
+  9.37,
+  8.43,
+  7.84,
+  8.02,
+  9.31,
+  7.94
+ ]
+}

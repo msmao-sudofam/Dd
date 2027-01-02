@@ -1,0 +1,730 @@
+{
+ "id": "L09-tracker-one-row-one-status",
+ "title": "Your tracker: one row, one status, one next step",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 3",
+ "counter": "L09",
+ "phone": {
+  "name": "Ridgeline Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "ONE",
+   "line": [
+    {
+     "t": "row, one status,",
+     "style": "muted"
+    },
+    {
+     "t": "one next step.",
+     "style": "serif"
+    }
+   ],
+   "vo": "This lesson is your tracker. One row per business, one status, and one next step with a date. Simple enough that you'll actually open it every day.",
+   "note": "Your tracker"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Why trackers die",
+    "Filter to today",
+    "One status per row",
+    "Dates that move",
+    "Do not contact",
+    "Loading your rows"
+   ],
+   "vo": "Here's the order. Why most trackers die. Your morning filter. One status per row. Dates that move. The do not contact column. Then loading your rows.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Most trackers die",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "because they're too clever.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Most trackers die because they're too clever. Fourteen columns, colours everywhere, formulas nobody remembers. After a week, you stop opening it."
+  },
+  {
+   "k": "stat",
+   "title": "A TRACKER THAT DIES · EXAMPLE",
+   "rows": [
+    {
+     "label": "Columns",
+     "value": "14",
+     "bad": true
+    },
+    {
+     "label": "Colour codes",
+     "value": "9",
+     "bad": true
+    },
+    {
+     "label": "Rows with a next date",
+     "value": "a few",
+     "bad": true
+    }
+   ],
+   "vo": "Here's what that looks like. Fourteen columns. Nine colour codes. Hardly any rows with a next step date. It looks busy, but it can't tell you what to do today."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Per row, you"
+    },
+    {
+     "t": "need three things",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Who",
+    "Where they are with you",
+    "What's next, and when"
+   ],
+   "vo": "You only need three things per row. Who the business is. Where they are with you right now. And what you do next, and when.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every morning:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "filter to today.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Every morning, filter the tracker to next step date equals today. That's your list for the day. Nothing more, nothing less.",
+   "note": "Your morning filter",
+   "prop": {
+    "p": "tag",
+    "text": "Next step date = today",
+    "sub": "your morning filter"
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "8",
+   "label": [
+    {
+     "t": "rows due today,",
+     "style": "muted"
+    },
+    {
+     "t": "example.",
+     "style": "serif"
+    }
+   ],
+   "vo": "In this example, eight rows show up. Those are your eight things to do. You don't decide who to message. The tracker already decided for you."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No deciding.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Just doing.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "That's the point. Deciding who to contact every morning wastes your best energy. When the list is already made, you just start at the top."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The"
+    },
+    {
+     "t": "columns",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "ID, name, town",
+    "Channel and contact point",
+    "Problem I found",
+    "Demo link",
+    "Status",
+    "Last touch, next step, next date",
+    "Reply, exact words",
+    "Do not contact"
+   ],
+   "vo": "The columns are on your tracker worksheet. ID, name, town. Channel and contact point. The problem you found. Demo link. Status. Dates. Their exact reply. And do not contact.",
+   "note": "The columns"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Contact point:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "public business info only.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Contact point means a public handle, the business email they publish, or their business phone. Same rule as your market sheet. Business information only."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One status",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "per row. Not two.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now statuses. Each row gets exactly one status from the list. Not two. Not a note that says sort of replied. One.",
+   "note": "One status"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The status list,"
+    },
+    {
+     "t": "part one",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Researched",
+    "Sent 1",
+    "Follow-up 1",
+    "Follow-up 2",
+    "Replied",
+    "Call booked"
+   ],
+   "vo": "Here's the list. The first half follows your outreach. Researched. Sent one. Follow up one. Follow up two. Replied. Call booked."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "The status list,"
+    },
+    {
+     "t": "part two",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Call done",
+    "Proposal sent",
+    "Won",
+    "Nurture",
+    "Lost",
+    "Do not contact"
+   ],
+   "vo": "The second half follows the sale. Call done. Proposal sent. Won. Nurture. Lost. And do not contact. Twelve statuses, and each row has exactly one."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Two things happened?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Use the latest.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If a business replied and you also sent a demo, which status wins? The latest thing that happened. The status always shows where they are right now."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Status changes,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "date changes.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the most important habit. Every time the status changes, the next step date changes too. They move together, every single time.",
+   "note": "Dates that move"
+  },
+  {
+   "k": "stat",
+   "title": "HOLLIS CREEK PLUMBING · FICTIONAL",
+   "rows": [
+    {
+     "label": "Sent 1",
+     "value": "follow up in 3 days"
+    },
+    {
+     "label": "Replied",
+     "value": "send demo today"
+    },
+    {
+     "label": "Call booked",
+     "value": "call on Thursday"
+    }
+   ],
+   "vo": "Watch one row for a made up business, Hollis Creek Plumbing in Rialto. Sent one, then replied, then call booked. Each time, a new next step and a new date."
+  },
+  {
+   "k": "quote",
+   "who": "The rule",
+   "text": "A row with no date is a lost business.",
+   "vo": "Here's the rule. A row with no date is a lost business. Not because they said no. Because you forgot them."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Blank date allowed only for:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Won · Lost · Do not contact",
+       "style": "pill"
+      }
+     ]
+    }
+   ],
+   "vo": "The only rows allowed a blank date are won, lost and do not contact. Every other row always has a date. Your week three self-check looks for exactly that."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Next step:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a verb and a what.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Write the next step as a verb plus what. Follow up two by DM. Send demo link. Call back Tuesday. If it doesn't start with a verb, it's not a step."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Reply:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "exact words.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When someone replies, paste their exact words into the reply column. Don't summarize. In week four, those exact words help you predict your objections.",
+   "prop": {
+    "p": "tag",
+    "text": "Copy and paste",
+    "sub": "don't summarize"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Do not contact:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "means stop.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the do not contact column. If anyone says stop, put a Y here. The row turns grey, and that business is done.",
+   "note": "Do not contact",
+   "prop": {
+    "p": "tag",
+    "text": "Do not contact: Y"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every channel,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "forever.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Stop means stop on every channel, forever. Not just the one they replied on. Unless they contact you first, you never reach out again."
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Said no by DM",
+    "sub": "emailed a month later"
+   },
+   "b": {
+    "label": "Said no by DM",
+    "sub": "off every channel"
+   },
+   "vo": "Someone says no by DM, then gets an email a month later. That's how people get annoyed, and how complaints start. One no covers everything."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Grey it out.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Keep the row.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Don't delete the row. Keep it greyed out, with the Y. Then if that business ever turns up on a new list, you'll see straight away that they said stop."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Now:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "loading your rows.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now let's load the tracker. Your first hundred rows come straight from your week one market sheet. Same businesses, same columns where they match.",
+   "note": "Loading rows"
+  },
+  {
+   "k": "bignum",
+   "value": "150",
+   "label": [
+    {
+     "t": "rows",
+     "style": "muted"
+    },
+    {
+     "t": "by the end of the week.",
+     "style": "serif"
+    }
+   ],
+   "vo": "This week's goal is one hundred fifty rows. Add fifty more from the next towns over, the same way you built the first hundred. By hand."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Same rules:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "business info only.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Same rules as week one. Business info only. No personal cell numbers, no home addresses, no bought lists. One row at a time."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every row starts at",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Researched",
+       "style": "pill"
+      }
+     ]
+    }
+   ],
+   "vo": "A new row starts at researched. That means you've looked at the business and written the problem you found. Then give it a next step date."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Spread the dates.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Don't stack them.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When you set first dates, spread them across the coming weeks. If all hundred rows say Monday, Monday becomes impossible. Aim for a steady number each day.",
+   "prop": {
+    "p": "bars",
+    "values": [
+     8,
+     9,
+     8,
+     10,
+     8
+    ],
+    "label": "Example rows due per day"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Self-check"
+    },
+    {
+     "t": "tracker",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "150 rows",
+    "One status per row",
+    "A dated next step on every row",
+    "A do not contact column"
+   ],
+   "vo": "Your week three self-check asks for a few things here. One hundred fifty rows. One status on each. A dated next step on every row. And a do not contact column.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Open it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "every day.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The best tracker is the one you open every day. If yours starts to feel heavy, delete columns until it doesn't. Three things per row is all it needs."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Copy the tracker",
+    "Paste your 100 rows",
+    "Set a next-step date on every one"
+   ],
+   "vo": "Do this now. Make your own copy of the tracker. Paste in your hundred rows from the market sheet. Then set a next step date on every single one.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  7.76,
+  8.18,
+  7.74,
+  8.46,
+  6.25,
+  6.56,
+  7.43,
+  7.37,
+  9.39,
+  8.5,
+  6.03,
+  7.01,
+  7.94,
+  7.99,
+  7.03,
+  8.18,
+  5.56,
+  8.19,
+  7.58,
+  8.12,
+  5.84,
+  7.4,
+  7.71,
+  8.03,
+  7.87,
+  7.2,
+  6.81,
+  7.32,
+  8.36,
+  8.5,
+  7.9,
+  7.64
+ ]
+}

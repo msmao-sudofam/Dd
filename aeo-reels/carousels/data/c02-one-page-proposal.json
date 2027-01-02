@@ -1,0 +1,73 @@
+{
+ "id": "c02-one-page-proposal",
+ "title": "A one-page $2,500 proposal, filled in",
+ "tag": "PROPOSALS",
+ "caption": "Your client might read this on a phone between two jobs, so one page is plenty. This one’s filled in for a landscaper who wants patio work and keeps getting mowing calls. Swap in your own client and keep the order. The blank proposal template is free in my playbook, link in my bio.\n\n#webdesign #webdesigner #freelancewebdesigner #webdesignbusiness #sellingwebsites",
+ "alt": "Carousel showing a one-page $2,500 website proposal for a made-up landscaper, filled in section by section, with a short version to copy at the end.",
+ "slides": [
+  {
+   "k": "cover",
+   "big": "ONE PAGE",
+   "line": [
+    { "t": "A", "style": "muted" },
+    { "t": "$2,500 proposal,", "style": "hl" },
+    { "t": "every line filled in.", "style": "serif" }
+   ],
+   "sub": "Swap in your client and send it tonight."
+  },
+  {
+   "k": "template",
+   "h": "Open with what they told you",
+   "body": "WEBSITE FOR EXAMPLE LANDSCAPING\n\nWhat you told me: you want more patio jobs and fewer $40 mowing calls. Right now the site only shows lawns, and there’s no way to ask for a quote after 5."
+  },
+  {
+   "k": "list",
+   "h": "Then what they’ll get",
+   "items": [
+    "A homepage that opens with patios",
+    "A page each for patios, walls, drainage and clean-ups",
+    "Your 12 best job photos and 6 Google reviews",
+    "A quote form that asks for size and budget",
+    "A call button on every screen"
+   ],
+   "mark": "check"
+  },
+  {
+   "k": "table",
+   "h": "Three prices, with your pick marked",
+   "cols": ["Option", "What’s in it", "Price"],
+   "rows": [
+    ["Starter", "1 page + call button", "$1,500"],
+    ["Growth (my pick)", "5 pages + quote form", "$2,500"],
+    ["Pro", "10 pages + 3 mo. care", "$4,500"]
+   ]
+  },
+  {
+   "k": "list",
+   "h": "Four lines that save you later",
+   "items": [
+    "Pay half to start, half the day it goes live",
+    "Live 14 days after I get your photos and text",
+    "Three rounds of changes, one list per round",
+    "Not included: ads, logo, photo shoot, domain"
+   ],
+   "mark": "number"
+  },
+  {
+   "k": "text",
+   "h": "Don’t end with “let me know”",
+   "body": "End with the one word to send back. “Reply GROWTH and I’ll send the agreement and first invoice today.” They can answer that from the truck."
+  },
+  {
+   "k": "template",
+   "h": "The whole page. Copy this.",
+   "body": "YOU WANT: [in their words]\nRIGHT NOW: [what’s going wrong]\nYOU GET: [4 or 5 things they’ll see]\nPRICE: Growth $2,500 (my pick)\nOR: Starter $1,500, Pro $4,500\nPAYMENT: half now, half at launch\nLIVE: 14 days after I get your photos\nNOT INCLUDED: ads, logo, photo shoot\nNEXT: reply GROWTH to start"
+  },
+  {
+   "k": "cta",
+   "h": "Want the long version, blank?",
+   "sub": "8 sections and a checklist. Part 5 of my free playbook. Link in my bio.",
+   "item": "The proposal template"
+  }
+ ]
+}

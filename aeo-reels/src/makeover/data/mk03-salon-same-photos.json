@@ -1,0 +1,273 @@
+{
+ "id": "mk03-salon-same-photos",
+ "title": "Same salon, same photos, different order",
+ "tag": "MAKEOVER",
+ "caption": "No new photos, no new logo. The work goes first, then prices, then a button that books at 9 p.m. Vesper Row is made up, but try the same order on a real one near you. The free playbook at the link in my bio walks you through it. #webdesign #salonwebsite #freelancewebdesigner",
+ "site": "salon",
+ "beats": [
+  {
+   "k": "hook",
+   "vo": "Same salon. Same photos. I only changed the order.",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Same salon. Same photos.",
+       "style": "muted"
+      }
+     ],
+     "size": 74
+    },
+    {
+     "parts": [
+      {
+       "t": "Different"
+      },
+      {
+       "t": "order.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "go": -1.5
+  },
+  {
+   "k": "scroll",
+   "to": 0.44,
+   "vo": "So, the old one opens with three paragraphs about passion. You came for hair. There isn't any.",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Three paragraphs",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "about"
+      },
+      {
+       "t": "passion.",
+       "style": "serif"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "k": "problem",
+   "spot": "price",
+   "label": "So you try the next salon",
+   "vo": "What does it cost? Call for pricing. So you go open the next salon instead."
+  },
+  {
+   "k": "problem",
+   "spot": "book",
+   "label": "Try that at 9 p.m.",
+   "vo": "Want to book? Call. But only Tuesday through Saturday, ten to six."
+  },
+  {
+   "k": "problem",
+   "spot": "photos",
+   "label": "The best part, dead last",
+   "vo": "And the work, the thing that actually sells a salon, is at the very bottom. The size of a stamp."
+  },
+  {
+   "k": "swap",
+   "vo": "Okay. Now the new one.",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No new photos.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "New"
+      },
+      {
+       "t": "order.",
+       "style": "hl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "k": "hero",
+   "go": 0.2,
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Their own photos,"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "now they"
+      },
+      {
+       "t": "move.",
+       "style": "serif"
+      }
+     ]
+    }
+   ],
+   "vo": "I took their own color photos and made them move. Brown, copper, platinum. You get it before you read anything."
+  },
+  {
+   "k": "fix",
+   "spot": "photos",
+   "label": "The work goes first",
+   "vo": "The hair goes first, and it's huge."
+  },
+  {
+   "k": "fix",
+   "spot": "price",
+   "label": "Real prices, real times",
+   "vo": "Then prices, and how long each one takes."
+  },
+  {
+   "k": "fix",
+   "spot": "book",
+   "label": "Works at 9 p.m.",
+   "vo": "And a book button that stays on the screen, even at nine at night.",
+   "hold": 2.6
+  },
+  {
+   "k": "line",
+   "vo": "So here's what you tell the owner. Your work is great. Your website just saves it for last. I'd put it first.",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Your work is great. Your website just saves it for last. I'd put it"
+      },
+      {
+       "t": "first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "k": "cta",
+   "vo": "Want to try this on a salon near you? Start with my free playbook. Link in my bio.",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Try it on a salon",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "near you."
+      },
+      {
+       "t": "Free.",
+       "style": "serif"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": {
+  "before": {
+   "img": "salon-before.jpg",
+   "theme": "#0d0d0d",
+   "h": 1685,
+   "spots": {
+    "welcome": {
+     "x": 22,
+     "y": 390.8,
+     "w": 346,
+     "h": 251.6
+    },
+    "price": {
+     "x": 95.3,
+     "y": 992.8,
+     "w": 199.5,
+     "h": 13
+    },
+    "book": {
+     "x": 52.8,
+     "y": 1205.1,
+     "w": 284.4,
+     "h": 57.8
+    },
+    "photos": {
+     "x": 22,
+     "y": 1505.3,
+     "w": 346,
+     "h": 48
+    }
+   },
+   "slider": {
+    "y": 162.84375,
+    "h": 206,
+    "imgs": [
+     "salon-before-s1.jpg",
+     "salon-before-s2.jpg"
+    ]
+   }
+  },
+  "after": {
+   "live": "salon",
+   "img": "",
+   "theme": "#0b0908",
+   "h": 5643,
+   "spots": {
+    "photos": {
+     "x": 14,
+     "y": 112,
+     "w": 362,
+     "h": 420
+    },
+    "price": {
+     "x": 20,
+     "y": 3708.9,
+     "w": 350,
+     "h": 481.2
+    },
+    "book": {
+     "x": 20,
+     "y": 750,
+     "w": 350,
+     "h": 66,
+     "fixed": true
+    }
+   }
+  }
+ },
+ "dur": [
+  3.22,
+  5.84,
+  4.04,
+  3.85,
+  5.46,
+  1.32,
+  6.3,
+  2.31,
+  2.18,
+  5.65,
+  5.95,
+  4.11
+ ]
+}

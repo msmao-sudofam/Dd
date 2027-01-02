@@ -1,0 +1,194 @@
+{
+ "id": "w39-happy-with-our-site",
+ "title": "“We're happy with our website”",
+ "tag": "OBJECTIONS",
+ "keyword": "SITE",
+ "caption": "“We're happy with our website” isn't the same as “it's working.” Don't argue. Ask how many calls it brings in, then offer a free three-point check. Comment SITE and I'll send the checklist.",
+ "phone": {
+  "name": "Lakeside Law Group",
+  "rows": [
+   "No tap-to-call on mobile",
+   "Contact form: 9 fields",
+   "No reviews anywhere"
+  ],
+  "button": "Submit"
+ },
+ "beats": [
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "You reached",
+     "style": "muted"
+    },
+    {
+     "t": "out.",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "The owner",
+     "text": "“Thanks, but we're happy with our website.”"
+    },
+    {
+     "who": "You",
+     "text": "“Oh okay, no worries!”",
+     "right": true
+    }
+   ],
+   "vo": "You reach out, and they say, thanks, but we're happy with our website. And you say, no worries. Conversation over."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Happy with it",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "isn't",
+       "style": "muted"
+      },
+      {
+       "t": "working.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "But happy with it isn't the same as it's working. A lot of owners never check.",
+   "prop": {
+    "p": "site",
+    "focus": 1
+   },
+   "note": "Happy isn't working"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Don't argue.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Get",
+       "style": "muted"
+      },
+      {
+       "t": "curious.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "So don't argue. Get curious.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "Ask",
+   "text": "“Glad to hear it. How many calls a month does it bring in?”",
+   "sub": [
+    {
+     "t": "most can't answer.",
+     "style": "muted"
+    }
+   ],
+   "vo": "Say, glad to hear it. Out of curiosity, how many calls a month does it bring in? A lot of owners can't answer that.",
+   "note": "Get curious",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "step",
+   "n": "01",
+   "title": "Test it on a phone",
+   "sub": "can you call in one tap?",
+   "focus": 1,
+   "vo": "Then offer a free check. One. Open it on a phone. Can you call them in one tap?",
+   "note": "The free check"
+  },
+  {
+   "k": "step",
+   "n": "02",
+   "title": "Fill out the form",
+   "sub": "count the fields",
+   "focus": 2,
+   "vo": "Two. Fill out their contact form. If it's nine fields long, people quit halfway."
+  },
+  {
+   "k": "step",
+   "n": "03",
+   "title": "Look for proof",
+   "sub": "reviews, results, faces",
+   "focus": 3,
+   "vo": "Three. Look for proof. No reviews, no faces, no results means a visitor has no reason to pick them."
+  },
+  {
+   "k": "dm",
+   "app": "Email",
+   "from": "Lakeside Law Group",
+   "lines": [
+    "Totally get it. Ran a quick 3-point check anyway.",
+    "Two things may be costing you calls on mobile.",
+    "Want the screenshots? No pitch."
+   ],
+   "vo": "Send it like this. Totally get it, ran a quick check anyway. Two things may be costing you calls on mobile. Want the screenshots? No pitch.",
+   "note": "Send it like this"
+  },
+  {
+   "k": "strike",
+   "pre": "Don't sell them",
+   "struck": "a new site.",
+   "post": [
+    {
+     "t": "Show them"
+    },
+    {
+     "t": "what's missing.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Don't sell them a new site. Show them what the current one is missing."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "homepage checklist?",
+   "sub": "the free check, step by step",
+   "keyword": "SITE",
+   "vo": "Want the checklist I'd use for that free check? Comment site and I'll send it."
+  }
+ ],
+ "dur": [
+  6.42,
+  3.81,
+  1.91,
+  6.44,
+  5.42,
+  5.28,
+  6.68,
+  9.36,
+  3.75,
+  3.6
+ ]
+}

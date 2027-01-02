@@ -1,0 +1,16 @@
+@font-face{font-family:"Inter Tight";src:url(/public/fonts/InterTight-var.woff2);font-weight:100 900}
+@font-face{font-family:"Instrument Serif";src:url(/public/fonts/InstrumentSerif.woff2)}
+@font-face{font-family:"Instrument Serif";src:url(/public/fonts/InstrumentSerif-Italic.woff2);font-style:italic}
+@font-face{font-family:"JetBrains Mono";src:url(/public/fonts/JetBrainsMono-var.woff2);font-weight:100 800}
+:root{--paper:#F6F2EA;--deep:#ECE6DA;--card:#fff;--ink:#10131C;--soft:#3A3F4E;--muted:#8C90A0;--line:#DDD6C8;--cobalt:#3D3BF3;--csoft:#E6E5FF;--citrus:#D9FF43;--red:#E5484D;--green:#1F9D61;--night:#0B0D14}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:transparent}
+body{font-family:"Inter Tight";color:var(--ink);-webkit-font-smoothing:antialiased;font-kerning:normal}
+.art{position:relative;overflow:hidden;margin-bottom:40px}
+.abs{position:absolute}
+.s{font-family:"Instrument Serif";font-style:italic;font-weight:400;letter-spacing:0}
+.m{font-family:"JetBrains Mono";font-weight:600;letter-spacing:-.02em}
+.b{font-weight:800;letter-spacing:-.032em}
+.k{font-weight:900;letter-spacing:-.04em}
+.hl{background:linear-gradient(transparent 12%,var(--citrus) 12%,var(--citrus) 92%,transparent 92%);padding:0 .12em;margin:0 -.04em;border-radius:.08em;color:var(--ink);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.mut{color:var(--muted)}.cob{color:var(--cobalt)}.red{color:var(--red)}

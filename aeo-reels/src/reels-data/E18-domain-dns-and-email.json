@@ -1,0 +1,781 @@
+{
+ "id": "E18-domain-dns-and-email",
+ "title": "Domain, DNS and email, set up in the client's name",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E18",
+ "keyword": "SITE",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "THEIRS",
+   "line": [
+    {
+     "t": "domain, DNS and email,",
+     "style": "muted"
+    },
+    {
+     "t": "in the owner's name.",
+     "style": "serif"
+    }
+   ],
+   "note": "Their name, not yours",
+   "vo": "The domain is the address of the business. Their website and their email both hang off it. This lesson sets all three up in the owner's name, without breaking anything."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Two classic disasters",
+    "The domain in their account",
+    "DNS in plain words",
+    "Padlock and www",
+    "Keeping email working",
+    "New business email",
+    "The written record"
+   ],
+   "vo": "Here's the order. Two classic disasters. The domain in their account. DNS in plain words. The padlock and www. Keeping their email working. New business email. And the written record.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Disaster one:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the designer owns it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Disaster one. A designer buys the domain in their own account to save time. Years later they vanish, or there's a falling out, and the business can't move its own address.",
+   "prop": {
+    "p": "person",
+    "label": "Designer",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Disaster two:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "email dies at launch.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Disaster two. Launch day goes great. Then the owner calls on Monday. No emails since Friday. Something in the setup quietly broke their inbox, and nobody noticed for days."
+  },
+  {
+   "k": "strike",
+   "pre": "Not",
+   "struck": "bad luck.",
+   "post": [
+    {
+     "t": "A habit"
+    },
+    {
+     "t": "you can fix.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Neither one is bad luck. Both come from the same habit, changing things nobody owns on paper and nobody wrote down. This lesson is the habit that prevents them."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Their account,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "their email, their card.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Rule one, same as lesson twenty one. The owner buys the domain in their own registrar account, with their own email and their own card. You sit with them on a call.",
+   "prop": {
+    "p": "tag",
+    "text": "Owner",
+    "sub": "on the account"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "While they're"
+    },
+    {
+     "t": "in there",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Their email on the account",
+    "Auto renew switched on",
+    "A card that won't expire soon",
+    "Contact details correct",
+    "Transfer lock on"
+   ],
+   "vo": "While they're logged in, check five things. Their email on the account. Auto renew switched on. A card that won't expire soon. Correct contact details. And the transfer lock on."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Watch for",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the confirm email.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Watch for one email after they buy. Registrars usually ask the owner to confirm their contact details. If nobody clicks it, the domain can be paused. Tell them to look for it."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Owner",
+     "text": "My old web guy set up the domain years ago."
+    },
+    {
+     "who": "You",
+     "text": "No problem. Let's find whose account it's in.",
+     "right": true
+    },
+    {
+     "who": "Owner",
+     "text": "Honestly no idea."
+    }
+   ],
+   "vo": "Often the domain already exists, in someone else's account. An old web guy, a nephew, a past agency. First job, find out where it lives and whose name is on it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Look it up,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "then move it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "A public domain lookup shows which registrar holds it. The current holder unlocks it and shares a transfer code. Then the owner moves it into their own account.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Lookup",
+     "Unlock",
+     "Code",
+     "Transfer"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Start early.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Transfers take days.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Start this weeks before launch, not days. Transfers can take several days, and some registrars lock a domain for up to sixty days after a transfer or an owner change."
+  },
+  {
+   "k": "quote",
+   "who": "If the old holder drags their feet",
+   "text": "Can you move our domain into my own account this week?",
+   "vo": "If the old holder drags their feet, keep it polite and in writing. Can you move our domain into my own account this week? The owner sends that message, not you."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "DNS is",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the address book.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now DNS, in plain words. It's the address book for the domain. One part tells the internet where the website lives. Another part says where the email goes.",
+   "note": "DNS in plain words"
+  },
+  {
+   "k": "stat",
+   "title": "THE RECORDS YOU'LL SEE",
+   "rows": [
+    {
+     "label": "A record",
+     "value": "bare domain → server address"
+    },
+    {
+     "label": "CNAME",
+     "value": "www → another name"
+    },
+    {
+     "label": "MX",
+     "value": "where email is delivered"
+    },
+    {
+     "label": "TXT",
+     "value": "proof and email settings"
+    }
+   ],
+   "vo": "Four kinds come up. An A record points the bare domain at a server. A CNAME points www at another name. MX says where email goes. TXT holds proof and settings."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "For the website,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "you change two.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "For a new website, you usually change only two. The A record and the www CNAME. Your host shows the exact values. Copy and paste them, never retype them.",
+   "prop": {
+    "p": "tag",
+    "text": "2 records",
+    "sub": "A + CNAME"
+   }
+  },
+  {
+   "k": "bignum",
+   "value": "48 hrs",
+   "label": [
+    {
+     "t": "changes can take",
+     "style": "muted"
+    },
+    {
+     "t": "up to two days.",
+     "style": "serif"
+    }
+   ],
+   "prop": {
+    "p": "slider",
+    "left": "Minutes",
+    "right": "2 days",
+    "from": 0.1,
+    "to": 0.85
+   },
+   "vo": "Changes can show up in minutes, or take up to a day or two to reach everyone. That's normal. It's why lesson twenty two says never launch on a Friday afternoon."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One switch",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "moves everything.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here's the trap. Some hosts ask you to switch the nameservers instead. That moves the whole address book to the host. Every record, including email, has to be rebuilt there.",
+   "note": "Keeping email working",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Website",
+     "Email",
+     "Proof"
+    ],
+    "on": 2
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "Don't",
+   "struck": "switch nameservers blind.",
+   "post": [
+    {
+     "t": "Copy every record"
+    },
+    {
+     "t": "first.",
+     "style": "hl"
+    }
+   ],
+   "vo": "So never switch nameservers blind. If you have to, copy every existing record first and recreate it in the new place. Miss the MX records and email stops. That's disaster two."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Screenshot",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "before you touch anything.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Before you change a single record, screenshot or export the whole list, like lesson twenty two said. If anything breaks, you can put it back exactly as it was."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Leave"
+    },
+    {
+     "t": "alone",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "MX records",
+    "TXT records",
+    "Anything you don't recognise"
+   ],
+   "vo": "Leave these alone unless you know exactly what they do. MX records. TXT records. And anything you don't recognise. An odd record might run their email, their phones or a verification.",
+   "bad": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Padlock",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "on both versions.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Next, the padlock. Most hosts add a free security certificate on their own once the records point the right way. Check it with www and without, on your phone.",
+   "note": "Padlock, then email"
+  },
+  {
+   "k": "versus",
+   "top": "Pick one main address",
+   "a": {
+    "label": "Two versions",
+    "sub": "www and bare both live"
+   },
+   "b": {
+    "label": "One main",
+    "sub": "the other redirects to it"
+   },
+   "vo": "Pick one main address. With www or without, it doesn't matter which. The other one redirects to it, so every page only ever has one address."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Four ways in,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "one page out.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then test it. Type the address into your phone with and without www, and with and without https. All four should land on the same page, with the padlock showing.",
+   "prop": {
+    "p": "grid",
+    "n": 4,
+    "on": 4
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Their inbox",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is the real launch test.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Right after the switch, email the owner at their business address and ask them to reply. Then send a test from the site's form. Both must arrive, in their inbox.",
+   "prop": {
+    "p": "person",
+    "label": "Owner",
+    "mark": "✓"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Still on",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a free email address?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Some owners run the business from a free personal inbox. If they want an address at their own domain, set it up the same way. Their account, their card, their name."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Business"
+    },
+    {
+     "t": "email setup",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Owner signs up and pays",
+    "Add the MX records it gives",
+    "Add its proof records",
+    "Test sending and receiving"
+   ],
+   "vo": "The owner signs up with a business email provider and pays for it. You add the MX records it gives you. Then its proof records. Then test sending and receiving.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Proof records help mail",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "land in inboxes.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Those proof records show the email really comes from their domain. The provider lists them. They help messages reach the inbox instead of spam, but nothing guarantees it. Don't promise more.",
+   "prop": {
+    "p": "tag",
+    "text": "SPF · DKIM · DMARC",
+    "sub": "from the provider"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Moving old mail?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Plan it separately.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Moving years of old mail is a separate job. Many providers have import tools. Do it with the owner, outside busy hours, and never promise it'll be done by launch."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Write down",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "where everything lives.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Last, the written record. One page that says where everything lives and who controls it. It's this lesson's worksheet, and a copy lives in the client folder.",
+   "note": "The written record",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Domain",
+     "DNS",
+     "Host",
+     "Email"
+    ]
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "On the"
+    },
+    {
+     "t": "record",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Registrar and account email",
+    "Renewal date, auto renew",
+    "Where DNS is managed",
+    "Records before and after",
+    "Host and email provider",
+    "Who has access"
+   ],
+   "vo": "Registrar and account email. Renewal date and auto renew. Where the DNS is managed. Every record, before and after. The host and email provider. And who has access, with which role."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Give the owner",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a copy.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Send the owner a copy, and add it to your handoff doc from lesson twenty three. If you ever stop working together, the next person is set up in five minutes.",
+   "prop": {
+    "p": "people",
+    "a": "You",
+    "b": "Next person"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Domain in the owner's account",
+    "Auto renew and lock on",
+    "Old records saved",
+    "Email tested both ways",
+    "Padlock on every version",
+    "Record sent to the owner"
+   ],
+   "vo": "Check it yourself. Domain in the owner's account. Auto renew and lock on. Old records saved. Email tested both ways. Padlock on every version. And the record sent to the owner.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Look up one client's domain",
+    "Screenshot its current records",
+    "Fill in the record sheet"
+   ],
+   "vo": "Do this now. Look up where one client's domain lives. Screenshot its current records. Then fill in the domain and email record sheet, and send the owner a copy.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  8.93,
+  10.15,
+  9.11,
+  9.39,
+  8.73,
+  8.64,
+  9.54,
+  9.42,
+  8.48,
+  8.37,
+  9.13,
+  8.36,
+  8.11,
+  8.61,
+  8.42,
+  8.58,
+  9.44,
+  9.41,
+  8.46,
+  9.92,
+  8.4,
+  7.57,
+  8.73,
+  8.56,
+  8.53,
+  8.54,
+  10.31,
+  8.7,
+  8.32,
+  9.87,
+  8.59,
+  9.59,
+  8.7
+ ]
+}

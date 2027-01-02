@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/ig-webhook.js": { "maxDuration": 30 },
+    "api/ig-token-refresh.js": { "maxDuration": 30 }
+  },
+  "crons": [
+    { "path": "/api/ig-token-refresh", "schedule": "0 9 1 * *" }
+  ]
+}

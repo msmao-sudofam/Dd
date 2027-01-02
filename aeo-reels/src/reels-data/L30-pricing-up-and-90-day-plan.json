@@ -1,0 +1,780 @@
+{
+ "id": "L30-pricing-up-and-90-day-plan",
+ "title": "Pricing up and your 90-day plan",
+ "wide": true,
+ "tag": "CLOSE & KEEP · WEEK 8",
+ "counter": "L30",
+ "phone": {
+  "name": "Hollis Creek Plumbing",
+  "rows": [
+   "Tap to call · Fontana",
+   "Free estimates · Licensed",
+   "Free estimate"
+  ],
+  "button": "Call now"
+ },
+ "beats": [
+  {
+   "k": "hook",
+   "big": "90",
+   "line": [
+    {
+     "t": "days",
+     "style": "muted"
+    },
+    {
+     "t": "you can control.",
+     "style": "serif"
+    }
+   ],
+   "vo": "This is the last lesson. You'll decide when your next price goes up, and then build a ninety day plan out of things you actually control.",
+   "note": "Your next 90 days"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "When to raise your price",
+    "How much, and for whom",
+    "Why no income targets",
+    "Your weekly targets",
+    "The daily block",
+    "The two-week check-in",
+    "Then and now"
+   ],
+   "vo": "Here's the order. When to raise your price. How much, and for whom. Why no income targets. Weekly targets. The daily block. The two week check in. And then and now.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Use a rule,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not a feeling.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Start with price. Most people raise it on a feeling, or never. You'll use a simple rule instead. It's part one of Worksheet eight D.",
+   "note": "Pricing up",
+   "prop": {
+    "p": "tag",
+    "text": "8D",
+    "sub": "pricing + 90-day plan"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Raise it when"
+    },
+    {
+     "t": "any two are true",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Booked out more than 3 weeks",
+    "Last 3 proposals: no pushback",
+    "You've added proof or value"
+   ],
+   "vo": "Raise it when any two of these are true. You're booked out more than three weeks. Your last three proposals were accepted without pushback on price. Or you've added proof or value.",
+   "numbered": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Something new",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "they can see.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Added value means something an owner can see. A real case study. An automation that works. A faster turnaround. Being tired of the old price doesn't count."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Only one?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Wait.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Only one is true? Wait. One busy month can be luck. Two signs together is a better reason."
+  },
+  {
+   "k": "stat",
+   "title": "GROWTH · EXAMPLE PRICES",
+   "rows": [
+    {
+     "label": "Now",
+     "value": "$2,500"
+    },
+    {
+     "label": "Next proposal",
+     "value": "$2,800"
+    }
+   ],
+   "vo": "And one step, not a leap. The worksheet suggests ten to fifteen percent or so. In this example, Growth goes from twenty five hundred to about twenty eight hundred."
+  },
+  {
+   "k": "strike",
+   "pre": "Don't raise it",
+   "struck": "mid-project.",
+   "post": [
+    {
+     "t": "Only on"
+    },
+    {
+     "t": "the next proposal.",
+     "style": "hl"
+    }
+   ],
+   "vo": "It only applies to the next proposal. Never to a client who's already signed. The price in their agreement is the price."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Care plan price?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "60 days' notice.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If you change a care plan price, give sixty days' notice, in writing. Say what's changing and when. And check that your agreement allows it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Change it",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "everywhere at once.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Change it everywhere on the same day. Your price page, your proposal template, your payment links. An owner who finds two prices will ask for the lower one.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Price page",
+     "Proposal",
+     "Links"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "More pushback?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Read your notes.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If the next few owners push back harder, you've learned something. Go back to your call notes and see what they said before you change it again."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No income target.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "On purpose.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the plan. You might expect it to start with how much you want to make. It doesn't, and there's a good reason.",
+   "note": "The 90-day plan"
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "Not in your hands",
+    "sub": "whether an owner says yes"
+   },
+   "b": {
+    "label": "In your hands",
+    "sub": "whether you sent the message"
+   },
+   "vo": "You can't control whether an owner says yes. You can control whether you sent the message. So the plan is made of actions."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Actions tell you",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "what to do tomorrow.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "An income target you miss just makes you feel bad. An action target you miss tells you what to do tomorrow."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Six things"
+    },
+    {
+     "t": "to count",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "New messages sent",
+    "Follow-ups sent",
+    "Calls held",
+    "Proposals sent",
+    "New demos built",
+    "Care plan reports sent"
+   ],
+   "vo": "Part two of the worksheet has six things to count each week. New messages. Follow ups. Calls held. Proposals sent. New demos built. And care plan reports sent on time.",
+   "numbered": true
+  },
+  {
+   "k": "stat",
+   "title": "EXAMPLE WEEK · PICK YOUR OWN",
+   "rows": [
+    {
+     "label": "New messages",
+     "value": "100"
+    },
+    {
+     "label": "Follow-ups",
+     "value": "50"
+    },
+    {
+     "label": "Calls held",
+     "value": "3"
+    },
+    {
+     "label": "Proposals",
+     "value": "2"
+    },
+    {
+     "label": "Demos built",
+     "value": "3"
+    }
+   ],
+   "vo": "Here's an example week. A hundred new messages, fifty follow ups, three calls, two proposals, three demos. That's one example, not a standard. Yours can be half that."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Messages are yours.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Calls are partly theirs.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "The first two are fully yours. Calls and proposals depend partly on other people, so treat those as something to aim for, not a grade."
+  },
+  {
+   "k": "quote",
+   "who": "How to pick",
+   "text": "Choose numbers you can hit on your worst week, not your best.",
+   "vo": "Here's how to pick. Choose numbers you can hit on your worst week, not your best. The week the car breaks down. The week the kids are home."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Not sure?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Pick the lower one.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "A plan you keep for thirteen weeks at half speed beats a plan you drop after two. If you're not sure, pick the lower number. You can raise it later.",
+   "prop": {
+    "p": "slider",
+    "left": "Easy",
+    "right": "Too much",
+    "to": 0.4
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "More messages.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Same rules.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Keep the outreach rules from week three. Real problems, short messages, no cold texts, and every opt out respected. A bigger target is no reason to get sloppy."
+  },
+  {
+   "k": "stat",
+   "title": "DAILY BLOCK · EXAMPLE",
+   "rows": [
+    {
+     "label": "Days",
+     "value": "Mon to Thu"
+    },
+    {
+     "label": "Time",
+     "value": "8:00 to 9:30"
+    },
+    {
+     "label": "Calendar name",
+     "value": "Pipeline"
+    }
+   ],
+   "vo": "Next, the block that makes it happen. In this example, Monday to Thursday, eight to nine thirty in the morning. It's on the calendar, and it's called pipeline.",
+   "note": "The daily block"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Busy?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Keep the block.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "You've done this since week three. The difference is that now you'll also have client work. When you get busy, this block is the first thing you'll want to skip."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Shorten it.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Don't delete it.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If you skip it for a month because you're building, you finish the build with nobody to talk to next. Shorten the block if you must. Don't delete it.",
+   "prop": {
+    "p": "bars",
+    "values": [
+     90,
+     90,
+     30,
+     90
+    ],
+    "label": "minutes per day · example"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Every two weeks:",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "check in.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then every two weeks, a check in with yourself. Fifteen minutes. Put all the dates in your calendar today.",
+   "note": "The two-week check-in"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Three"
+    },
+    {
+     "t": "boxes",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "What I hit",
+    "What I missed",
+    "One change I'll make"
+   ],
+   "vo": "The worksheet has three boxes for each date. What I hit. What I missed. And one change I'll make.",
+   "numbered": true
+  },
+  {
+   "k": "quote",
+   "who": "One change · example",
+   "text": "Replies are low, so I'll rewrite the first line of my message.",
+   "vo": "Here's what a change looks like. Replies are low, so I'll rewrite the first line of my message. Then check it against the D M sheet from week three."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One change",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "at a time.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "One change, not five. If you change everything at once and it gets better, you won't know what worked."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "One skill.",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "A few names.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Two more lines at the bottom. One skill to get better at this quarter. And who you'll ask for a review or a referral, by name."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Week zero,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "next to today.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Last, Worksheet eight E. Then and now. Take out the starting sheet you filled in at week zero, and put it next to today.",
+   "note": "Then and now",
+   "prop": {
+    "p": "tag",
+    "text": "8E",
+    "sub": "then and now"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Compare"
+    },
+    {
+     "t": "what you built",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Offer sentence and prices",
+    "Demo system",
+    "Pipeline",
+    "Sales call",
+    "Proposal, agreement, links",
+    "Delivery kit",
+    "Care plan and automation",
+    "Report and case study"
+   ],
+   "vo": "Your offer and prices. Your demo system. Your pipeline. Your sales call. Proposal, agreement and links. Your delivery kit. Care plan and automation. Your report and case study. Which exist now?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Empty row?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "That's your next job.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "It compares what you've built, not what you've earned. Income has a line, but it's optional and private. If a row is still empty, that's your next job."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Five minutes,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "out loud.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then present it. Five minutes, out loud, to yourself or to a friend. What you had, what you have now, and what you'll do each week. Time it.",
+   "prop": {
+    "p": "person",
+    "label": "You",
+    "mark": "✓"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Week eight self-check,"
+    },
+    {
+     "t": "your plan",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Weekly targets for actions",
+    "No income targets",
+    "Days and time of your block",
+    "A check-in every 2 weeks",
+    "Then-and-now sheet filled in"
+   ],
+   "vo": "The last of your week eight self check. Weekly action targets, no income targets. Your block's days and time. A check in every two weeks. And then and now, filled in.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Fill Worksheet 8D",
+    "Fill Worksheet 8E",
+    "Practise your 5 minutes out loud",
+    "Use a timer"
+   ],
+   "vo": "Do this now. Fill in Worksheet eight D, then eight E. Then practise your five minute presentation once, out loud, with a timer. Then go start your next block.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  7.07,
+  8.86,
+  7.16,
+  9.54,
+  8.47,
+  4.79,
+  8.66,
+  6.38,
+  7.3,
+  8.51,
+  7.38,
+  5.76,
+  6.34,
+  5.6,
+  9.09,
+  9.03,
+  7.15,
+  7.32,
+  7.77,
+  8.78,
+  8.41,
+  8.52,
+  7.71,
+  5.45,
+  4.91,
+  7.83,
+  5.34,
+  6.54,
+  6.32,
+  10.62,
+  8.07,
+  7.29,
+  8.97,
+  8.57
+ ]
+}

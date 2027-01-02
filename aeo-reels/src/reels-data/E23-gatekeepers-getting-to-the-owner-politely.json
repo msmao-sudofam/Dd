@@ -1,0 +1,657 @@
+{
+ "id": "E23-gatekeepers-getting-to-the-owner-politely",
+ "title": "Gatekeepers: getting to the owner, politely",
+ "wide": true,
+ "tag": "CLOSE & KEEP · EXTRA",
+ "counter": "E23",
+ "keyword": "CALL",
+ "beats": [
+  {
+   "k": "hook",
+   "big": "HELP",
+   "line": [
+    {
+     "t": "Ask the front desk",
+     "style": "muted"
+    },
+    {
+     "t": "for help, not a way past.",
+     "style": "serif"
+    }
+   ],
+   "vo": "The person who answers isn't a wall between you and the owner. They decide whether the owner ever hears about you. This lesson is how to treat them.",
+   "note": "Who answers",
+   "prop": {
+    "p": "people",
+    "a": "You",
+    "b": "Front desk"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "In this"
+    },
+    {
+     "t": "lesson",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Who usually answers",
+    "The honest opener",
+    "\"What's this regarding?\"",
+    "A name, a time, a message",
+    "Allies, spouses, switching"
+   ],
+   "vo": "Here's the order. Who usually answers. The honest opener. What to say when they ask what it's about. A name, a time and a message. Then allies, spouses, and when to switch.",
+   "numbered": true
+  },
+  {
+   "k": "stat",
+   "title": "WHO PICKS UP · COMMON PATTERNS",
+   "rows": [
+    {
+     "label": "Dental",
+     "value": "front desk or office manager"
+    },
+    {
+     "label": "Trades",
+     "value": "dispatcher, or a spouse"
+    },
+    {
+     "label": "Law",
+     "value": "receptionist"
+    },
+    {
+     "label": "Salons",
+     "value": "whoever's at the desk"
+    }
+   ],
+   "vo": "Who answers depends on the niche. Dental offices, the front desk or an office manager. Trades, a dispatcher, or sometimes a spouse. Law firms, a receptionist. Salons, whoever's at the desk."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Their job is",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "protecting the owner's time.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Their job is to protect the owner's time, and sales calls are part of what they screen. So they're not being rude. They're doing their job well.",
+   "prop": {
+    "p": "person",
+    "label": "Front desk",
+    "mark": "?"
+   }
+  },
+  {
+   "k": "strike",
+   "pre": "Don't try",
+   "struck": "to get past them.",
+   "post": [
+    {
+     "t": "Ask them"
+    },
+    {
+     "t": "for help.",
+     "style": "hl"
+    }
+   ],
+   "vo": "So don't try to get past them. Ask them for help. People like helping someone who's honest and quick. They don't like being tricked.",
+   "prop": {
+    "p": "arrow"
+   }
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Never"
+    },
+    {
+     "t": "say these",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "\"He's expecting my call.\"",
+    "\"It's personal.\"",
+    "\"Just returning his call.\"",
+    "\"I'm a customer.\""
+   ],
+   "vo": "First, the lines you never use. He's expecting my call. It's personal. Just returning his call. I'm a customer. If it isn't true, you don't say it. Ever.",
+   "note": "No tricks, just help",
+   "bad": true
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Tricks get found out",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "in one sentence.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Besides being dishonest, they backfire. The owner picks up expecting someone they know, and gets a stranger. You've lost them, and the front desk won't trust you again."
+  },
+  {
+   "k": "quote",
+   "who": "The honest opener",
+   "text": "Hi, this is Sam. I build websites for dental offices in Upland. Could you help me with something quick?",
+   "vo": "Here's the honest version, to a made up dental office. Hi, this is Sam. I build websites for dental offices in Upland. Could you help me with something quick?"
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "\"Could you help me?\"",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "is hard to refuse.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Could you help me works because it's a real request. You're not pretending. You're asking a person for a small favour, and most people are happy to say yes."
+  },
+  {
+   "k": "quote",
+   "who": "Then the ask",
+   "text": "I noticed something on your Google listing. Who handles your website, and when's a good time to reach them?",
+   "vo": "Then the ask. I noticed something on your Google listing. Who handles your website, and when's a good time to reach them? Two questions, both easy."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Ask who handles it,",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "not for the owner.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Notice it says who handles your website, not can I talk to the owner. In a dental office, that might be the office manager. Lesson fifteen's practice cards have one.",
+   "prop": {
+    "p": "flow",
+    "steps": [
+     "Front desk",
+     "Manager",
+     "Dentist"
+    ]
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "\"What's this regarding?\"",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Tell the truth.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "They'll often ask, what's this regarding? Don't dodge it. A vague answer sounds like you're hiding a sales call. Because you would be."
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Front desk",
+     "text": "What's this regarding?"
+    },
+    {
+     "who": "You",
+     "text": "Honestly, it's a sales call, but a short one. Your listing has no website link, and I made a free demo of a fix.",
+     "right": true
+    }
+   ],
+   "vo": "Like this. Honestly, it's a sales call, but a short one. Your listing has no website link, and I made a free demo of a fix. Plain and specific."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Honest and specific",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "beats clever.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Saying it's a sales call feels risky. It tends to land better than dodging. They know what it is, and they know it's about their office, not a script.",
+   "prop": {
+    "p": "slider",
+    "left": "Vague",
+    "right": "Specific",
+    "to": 0.85
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Leave with a name",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "and a time.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now the two things to leave with, even if you don't reach anyone. The right person's name. And the best time to call back. Write both in the tracker.",
+   "note": "Name, time, message"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Front desk",
+     "text": "That'd be Linda, our office manager. She's with patients till two."
+    },
+    {
+     "who": "You",
+     "text": "Thanks. Is tomorrow after two good?",
+     "right": true
+    },
+    {
+     "who": "Front desk",
+     "text": "Try around three."
+    }
+   ],
+   "vo": "That'd be Linda, our office manager, she's busy till two. Thanks, is tomorrow after two good? Try around three. Now you have a name, a time and a reason."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Log their name",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "too.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Log the front desk person's name as well. Next time, you can say, hi Ana, it's Sam again, you said to try Linda around three. That's a warm call now.",
+   "prop": {
+    "p": "tag",
+    "text": "Front desk: Ana",
+    "sub": "helped · try Linda at 3"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Taking a message?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Make it easy to pass on.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Sometimes they'll offer to take a message. Say yes, and make it easy to pass on. One line of who you are, one line of why, and your number."
+  },
+  {
+   "k": "quote",
+   "who": "The message",
+   "text": "It's Sam, 909-555-0142. I build dental websites locally. I made a free demo for your listing, and I'm happy to email it.",
+   "vo": "Sam, nine oh nine, five five five, oh one four two. I build dental websites locally. I made a free demo for your listing, and I'm happy to email it."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Ask for",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "an email to send it to.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Then ask if there's an email you could send the demo to, so they can look when they're free. A link in their inbox does more than a sticky note."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "The front desk feels",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "the problem first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Here's something worth knowing. The front desk often feels the problem before the owner does. They answer the calls a better site might handle. Like, what are your hours?",
+   "note": "Allies and spouses",
+   "prop": {
+    "p": "person",
+    "label": "Front desk",
+    "mark": "!"
+   }
+  },
+  {
+   "k": "quote",
+   "who": "An ally question",
+   "text": "Do you get a lot of calls asking the same things?",
+   "vo": "So ask them one genuine question. Do you get a lot of calls asking the same things? If yes, they've just become someone who wants this fixed too."
+  },
+  {
+   "k": "strike",
+   "pre": "Don't",
+   "struck": "go around them.",
+   "post": [
+    {
+     "t": "Thank them"
+    },
+    {
+     "t": "by name.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Never go around them once they've helped. Don't call back and ask for the owner as if you'd never spoken. Thank them by name, every time. They remember."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "A spouse answers?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Slow down.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "Now a different gatekeeper. At small trade businesses, the owner's spouse sometimes answers. It may even be a home phone. Be extra polite, extra brief, and don't push.",
+   "prop": {
+    "p": "people",
+    "a": "Spouse",
+    "b": "Owner"
+   }
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "Spouse",
+     "text": "He's on a roof. Who's calling?"
+    },
+    {
+     "who": "You",
+     "text": "It's Sam, I build websites for local roofers. When's a good time to catch him? Or I can email instead.",
+     "right": true
+    }
+   ],
+   "vo": "He's on a roof, who's calling? It's Sam, I build websites for local roofers. When's a good time to catch him? Or I can email instead. Give them an easy out."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Might be a personal cell?",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "Check first.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "If the business number seems to ring a personal phone, lesson eleven's rule applies. Check it against the national and your state's Do Not Call rules before calling again."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "No callback after",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "two tries?",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When do you stop calling? If you've left two messages with the front desk and heard nothing back, switch channel once. Use the one they're active on.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "DM",
+     "Email",
+     "Walk-in"
+    ],
+    "on": 3
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Front desks suit",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "a walk-in.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "For dental offices and salons, a quiet walk in with lesson eleven's one page printout works well. The person at the desk can hand it straight to the owner."
+  },
+  {
+   "k": "quote",
+   "who": "If the desk says no",
+   "text": "Got it. I won't call again. Thanks for your help.",
+   "vo": "And if the front desk says, we're not interested, treat it as a no from the business. Got it, I won't call again. Thanks for your help. Then mark do not contact."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Check it"
+    },
+    {
+     "t": "yourself",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "No lies, no tricks",
+    "A true \"regarding\" answer",
+    "A name and a best time",
+    "Message: who, why, number",
+    "Every no marked"
+   ],
+   "vo": "Check it yourself. No lies and no tricks. A truthful answer to what's this regarding. A name and a best time on every row. A clear message. And every no marked.",
+   "note": "Check it yourself"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Do this"
+    },
+    {
+     "t": "now",
+     "style": "serif"
+    }
+   ],
+   "items": [
+    "Write your front desk opener",
+    "Write your honest \"regarding\" line",
+    "Log names on 10 calls"
+   ],
+   "vo": "Do this now. Write your front desk opener. Write your honest answer to what's this regarding. Then on your next ten calls, log every name and best time you're given.",
+   "numbered": true,
+   "note": "Do this now"
+  }
+ ],
+ "dur": [
+  7.88,
+  9.04,
+  10.48,
+  7.36,
+  6.94,
+  7.97,
+  8.96,
+  8.56,
+  8.05,
+  7.9,
+  8.77,
+  6.99,
+  7.34,
+  7.62,
+  7.61,
+  8.19,
+  7.78,
+  7.39,
+  7.65,
+  7.44,
+  9.04,
+  7.74,
+  8.0,
+  8.9,
+  8.19,
+  9.25,
+  7.93,
+  8.25,
+  8.38,
+  8.62,
+  8.81
+ ]
+}

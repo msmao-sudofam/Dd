@@ -1,0 +1,176 @@
+{
+ "id": "w37-not-right-time",
+ "title": "“Now's not the right time”",
+ "tag": "OBJECTIONS",
+ "keyword": "DM",
+ "caption": "There's never a right time to spend money. When an owner says “not now”, show what waiting costs, ask when would be right, and put a start date in writing. Comment DM and I'll send my not-now follow-up messages.",
+ "beats": [
+  {
+   "k": "quote",
+   "who": "The owner says",
+   "text": "“Now's not the right time.”",
+   "vo": "Now's not the right time. You'll hear it a lot. Here's what it usually means, and what to send back.",
+   "prop": {
+    "p": "tag",
+    "text": "Not now",
+    "sub": "usually not no"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "There's never a",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "right time.",
+       "style": "hl"
+      }
+     ],
+     "size": 100
+    }
+   ],
+   "vo": "There's never a right time to spend money. Busy season, they're too busy. Slow season, money's tight.",
+   "prop": {
+    "p": "chips",
+    "items": [
+     "Busy season",
+     "Slow season"
+    ]
+   },
+   "note": "Never a right time"
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "It usually",
+     "style": "muted"
+    },
+    {
+     "t": "means",
+     "style": "hl"
+    }
+   ],
+   "items": [
+    "Can't see the cost of waiting",
+    "Slammed right now",
+    "Not sold yet"
+   ],
+   "vo": "It usually means one of three things. They can't see what waiting costs. They're slammed. Or they're not sold yet."
+  },
+  {
+   "k": "stat",
+   "title": "the cost of waiting · a roofer",
+   "rows": [
+    {
+     "label": "Storm season starts",
+     "value": "in 6 weeks"
+    },
+    {
+     "label": "Site build time",
+     "value": "3 weeks"
+    },
+    {
+     "label": "Start next month",
+     "value": "miss the rush",
+     "bad": true
+    }
+   ],
+   "vo": "So show the cost of waiting. Picture a roofer six weeks before storm season. The build takes three. Wait a month, and the site misses the rush.",
+   "note": "Show the cost"
+  },
+  {
+   "k": "chat",
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“Makes sense. When would be the right time?”",
+     "right": true
+    },
+    {
+     "who": "The owner",
+     "text": "“Probably spring.”"
+    },
+    {
+     "who": "You",
+     "text": "“Then let's start in February so it's live for spring.”",
+     "right": true
+    }
+   ],
+   "vo": "Or ask, when would be the right time? Probably spring. Great, then we start in February, so it's live when spring hits."
+  },
+  {
+   "k": "dm",
+   "app": "Text",
+   "from": "Carla · Coastal Roofing",
+   "lines": [
+    "Hey Carla, you mentioned spring.",
+    "If we start Feb 1, it's live before storm calls pick up.",
+    "Want me to hold that slot?"
+   ],
+   "vo": "Then put it in writing. Hey Carla, you mentioned spring. If we start February first, it's live before storm calls pick up. Want me to hold that slot?"
+  },
+  {
+   "k": "strike",
+   "pre": "Don't hear",
+   "struck": "no.",
+   "post": [
+    {
+     "t": "Hear"
+    },
+    {
+     "t": "not yet.",
+     "style": "hl"
+    }
+   ],
+   "vo": "Don't hear no. Hear not yet, and give it a date.",
+   "note": "Give it a date",
+   "prop": {
+    "p": "slider",
+    "left": "No",
+    "right": "Not yet",
+    "from": 0.1,
+    "to": 0.9
+   }
+  },
+  {
+   "k": "versus",
+   "a": {
+    "label": "“okay, talk later”",
+    "sub": "they forget you"
+   },
+   "b": {
+    "label": "“hold Feb 1?”",
+    "sub": "you're on the calendar"
+   },
+   "vo": "Okay, talk later, and they forget you exist. Want me to hold February first, and you're already on their calendar."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my",
+   "big": "DM script pack?",
+   "sub": "including the not-now follow-ups",
+   "keyword": "DM",
+   "vo": "Want my follow up messages for not right now? Comment DM and I'll send the script pack."
+  }
+ ],
+ "dur": [
+  5.77,
+  6.17,
+  7.14,
+  8.35,
+  7.36,
+  9.04,
+  2.83,
+  6.65,
+  4.55
+ ]
+}

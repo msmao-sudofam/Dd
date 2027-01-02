@@ -1,0 +1,204 @@
+{
+ "id": "w76-price-too-high",
+ "title": "What 'your price is too high' really means",
+ "tag": "PRICING",
+ "keyword": "PRICE",
+ "caption": "\"Too high\" is rarely about the number. It means they can't see what they get back. Ask \"compared to what?\", close with their own math, and keep them with a monthly numbers text. Comment PRICE for the pricing sheet.",
+ "beats": [
+  {
+   "k": "quote",
+   "who": "The client says",
+   "text": "“Your price is too high.”",
+   "sub": [
+    {
+     "t": "for a $1,000 site",
+     "style": "muted"
+    }
+   ],
+   "vo": "Your price is too high. And you'll hear it even at a thousand dollars.",
+   "note": "The objection",
+   "prop": {
+    "p": "tag",
+    "text": "Too high?"
+   }
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "It's rarely",
+       "style": "muted"
+      },
+      {
+       "t": "the number.",
+       "style": "serif"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "It's what they"
+      },
+      {
+       "t": "can't see.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "It's almost never the number. It's that they can't see what they get back for it.",
+   "prop": {
+    "p": "slider",
+    "left": "The price",
+    "right": "What they get back",
+    "from": 0.2,
+    "to": 0.9
+   }
+  },
+  {
+   "k": "chat",
+   "intro": [
+    {
+     "t": "Ask,",
+     "style": "muted"
+    },
+    {
+     "t": "don't defend",
+     "style": "serif"
+    }
+   ],
+   "msgs": [
+    {
+     "who": "You",
+     "text": "“Too high compared to what?”",
+     "right": true
+    },
+    {
+     "who": "The client",
+     "text": "“I guess I don't know what I'd get back.”"
+    }
+   ],
+   "vo": "So don't defend it. Ask, too high compared to what? Most of the time the real answer is, I don't know what I'd get back."
+  },
+  {
+   "k": "list",
+   "title": [
+    {
+     "t": "Find, close,"
+    },
+    {
+     "t": "keep",
+     "style": "hl"
+    }
+   ],
+   "numbered": true,
+   "items": [
+    "Find owners losing calls",
+    "Close with their math",
+    "Keep with monthly numbers"
+   ],
+   "vo": "So fix the whole chain. Find owners who are clearly losing calls. Close with their math, not your design. Keep them with numbers every month.",
+   "note": "The fix"
+  },
+  {
+   "k": "stat",
+   "title": "the math · a hair salon",
+   "rows": [
+    {
+     "label": "One new regular, per year",
+     "value": "$900"
+    },
+    {
+     "label": "Site price",
+     "value": "$1,800"
+    },
+    {
+     "label": "Regulars to pay it off",
+     "value": "2"
+    }
+   ],
+   "vo": "Picture a salon. One new regular might spend nine hundred a year. Two new regulars, and an eighteen hundred dollar site has paid off."
+  },
+  {
+   "k": "dm",
+   "app": "Text message",
+   "from": "Glow Salon · monthly",
+   "lines": [
+    "This month from your site:",
+    "34 calls",
+    "12 booking requests",
+    "Top search: balayage near me"
+   ],
+   "vo": "Then send one simple text every month. Calls from the site, booking requests, and the top search that found them."
+  },
+  {
+   "k": "words",
+   "lines": [
+    {
+     "parts": [
+      {
+       "t": "Clients who see numbers",
+       "style": "muted"
+      }
+     ]
+    },
+    {
+     "parts": [
+      {
+       "t": "stop asking",
+       "style": "pill"
+      },
+      {
+       "t": "about price.",
+       "style": "hl"
+      }
+     ]
+    }
+   ],
+   "vo": "When clients see numbers every month, they stop asking about price. They ask what else you can do.",
+   "prop": {
+    "p": "person",
+    "label": "The client",
+    "mark": "✓"
+   },
+   "note": "Why it works"
+  },
+  {
+   "k": "strike",
+   "pre": "The price wasn't",
+   "struck": "too high.",
+   "post": [
+    {
+     "t": "The value was"
+    },
+    {
+     "t": "invisible.",
+     "style": "hl"
+    }
+   ],
+   "vo": "The price wasn't too high. The value was invisible."
+  },
+  {
+   "k": "cta",
+   "pre": "Want my free",
+   "big": "pricing sheet?",
+   "sub": "with the math for 6 niches",
+   "keyword": "PRICE",
+   "vo": "Want the pricing sheet with the math for six niches? Comment price."
+  }
+ ],
+ "dur": [
+  3.83,
+  3.8,
+  7.86,
+  9.19,
+  7.53,
+  6.11,
+  5.85,
+  2.67,
+  3.76
+ ]
+}
