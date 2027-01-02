@@ -1,8 +1,6 @@
 // Keyword table from Dd-aeo-reels/aeo-reels/playbook/DM-FLOW.md. Order matters: first match wins.
 const BASE = 'https://websiteclosers-playbook.vercel.app/';
 
-export const COURSE_URL = 'https://closeandkeep.vercel.app/';
-
 const QUESTION = 'Quick question: do you want 1-on-1 help landing website clients, or is this enough for now?';
 
 // button: Instagram button titles, kept to 20 characters or less (Messenger's limit; Instagram's isn't documented).
@@ -23,8 +21,6 @@ export const KEYWORDS = [
     line: 'Four blanks that turn "a website" into an offer, with care plans built in.' },
   { word: 'NICHE', asset: 'niche picker', url: BASE + '#niche', button: 'Open niche picker',
     line: 'Score 20 niches in 10 minutes and pick the one to build around.' },
-  { word: 'CLOSE', asset: 'Close and Keep course', url: COURSE_URL, button: 'Open the course',
-    line: 'The full course on closing website clients and keeping them on a care plan.' },
 ];
 
 // Public replies, picked at random. Never put a link here.

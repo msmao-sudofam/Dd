@@ -71,7 +71,7 @@ test('keyword matching table', () => {
     ['WEB', 'WEB'], ['web!', 'WEB'], ['website', null], ['websites please', null],
     ['price pls', 'PRICE'], ['Price?', 'PRICE'], ['send the niche one', 'NICHE'],
     ['NICHE and PRICE', 'PRICE'], // two keywords: first in table order (PRICE before NICHE)
-    ['CLOSE', 'CLOSE'], ['closed', null], ['dms', null], ['DM me', 'DM'],
+    ['CLOSE', null], ['closed', null], ['dms', null], ['DM me', 'DM'],
     ['🔥WEB🔥', 'WEB'], ['"web"', 'WEB'], ['#PRICE', 'PRICE'], ['WEB👇please', 'WEB'], ['recall', null], ['offers', null],
     ['', null], [undefined, null], [null, null], [42, null],
   ];

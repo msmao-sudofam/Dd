@@ -1,6 +1,6 @@
 # wc-dm-bot
 
-Our own comment-to-DM bot for **@thewebsiteclosers**, in place of ManyChat. Someone comments a keyword (WEB, SITE, CALL, PRICE, DM, CLIENT, OFFER, NICHE, CLOSE) on any post or reel. The bot sends them one DM with a button to that part of the playbook, then replies under their comment with one of 5 short lines (no links).
+Our own comment-to-DM bot for **@thewebsiteclosers**, in place of ManyChat. Someone comments a keyword (WEB, SITE, CALL, PRICE, DM, CLIENT, OFFER, NICHE) on any post or reel. The bot sends them one DM with a button to that part of the playbook, then replies under their comment with one of 5 short lines (no links).
 
 **Status, Dec 28 2026: not live.** Two keys are missing, see the owner steps. Launch order and tests: [LAUNCH-CHECK.md](LAUNCH-CHECK.md).
 
@@ -21,7 +21,7 @@ It uses Meta's official Instagram API with **Unified login** (graph.facebook.com
 
 1. Meta sends the comment to `/api/ig-webhook`. The bot checks the `X-Hub-Signature-256` header against the app secret. Bad signature means 401 and nothing happens.
 2. It skips our own comments (that includes the bot's own public replies).
-3. It looks for a keyword: any case, whole word, anywhere in the comment. "web!" counts, "website" doesn't. If a comment has two keywords, the one higher in the table wins (WEB, SITE, CALL, PRICE, DM, CLIENT, OFFER, NICHE, CLOSE).
+3. It looks for a keyword: any case, whole word, anywhere in the comment. "web!" counts, "website" doesn't. If a comment has two keywords, the one higher in the table wins (WEB, SITE, CALL, PRICE, DM, CLIENT, OFFER, NICHE).
 4. It skips a comment it remembers handling (see Duplicates).
 5. It sends the private reply: the DM text from DM-FLOW.md plus a button to the chapter. If Instagram refuses the button, it sends the same text with the link written out.
 6. Only if the DM went out, it reads the replies already under the comment. If one of our 5 lines is there, it stops. If not, it posts one, picked at random. If the replies can't be read, it posts nothing. The DM has already gone out either way.

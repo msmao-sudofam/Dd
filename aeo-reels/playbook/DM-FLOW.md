@@ -69,6 +69,20 @@ They say yes again:
 ```text
 It's $497 for the month. You get four 1-on-1 calls, 45 minutes each, and we work on your real leads, your calls and your prices. I can't promise you clients, that part is on you, but you won't be guessing. Want to do a short call to see if it fits?
 ```
+They want the short call:
+```text
+Good. Send me two times that work in the next few days, with your time zone. 15 minutes is enough.
+```
+The call went well, or they're ready to join without one. First check they're 18 or older and not borrowing to pay:
+```text
+Here's the link to join: https://whop.com/checkout/plan_4f6djkjHXlzIf/
+
+It's $497 once, no subscription. Do the first call, and if it's not for you, tell me before the second one and you get all your money back.
+```
+They went quiet after the link. Send once, the next day:
+```text
+Any questions before you decide? If now's not the time, that's fine, just tell me.
+```
 They say it's too much, or not now:
 ```text
 No problem. Use the free playbook first, start with {PART}. If you want to pick this up later, just message me here.
@@ -78,6 +92,35 @@ They only want the free thing:
 All good, enjoy it. If you get stuck on a real call, message me what they said and I'll tell you how I'd answer.
 ```
 If they're under 18, or would have to borrow to pay: don't sell. Point them to the free playbook.
+
+## 3b. After they pay
+
+Whop sends the receipt and the welcome message on its own (on since Jan 1). The welcome message asks for three call times, their last messages and their prices. Their answer lands in **Whop messages**, not Instagram.
+
+They sent their times:
+```text
+Got it. You're booked for {DAY} at {TIME} {TIME ZONE}. Here's the call link: {LINK}
+
+We'll go through who you sell to, what you offer and where you get stuck.
+```
+They paid but haven't answered after a day:
+```text
+Hey, glad you joined. Send me three times that work for your first call and your time zone, and I'll lock it in.
+```
+After every call:
+```text
+Good call. Before the next one:
+1. {TASK}
+2. {TASK}
+3. {TASK}
+
+Next call is {DAY} at {TIME}. If you get stuck before then, message me here.
+```
+They ask for a refund before call 2:
+```text
+No problem. I'll refund the full $497 today.
+```
+The four calls: 1) who they sell to, the offer, where they get stuck. 2) Their outreach, line by line. 3) Practice the sales call, objections included. 4) Price, proposal and the next 30 days.
 
 ## 4. Follow-up if they don't open it (ManyChat: 23 h later, only if they replied to the DM and didn't click the button)
 

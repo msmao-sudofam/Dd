@@ -111,4 +111,4 @@ Vercel, the bot's project, Logs. Look soon after each test, since old logs are n
 - Use "comment WEB" in a reel only after step 7 passes with a no-role account. If App Review is needed, stay on "link in my bio" until it is approved.
 - Start with one reel and one keyword. Watch the logs for the first hour, then switch the rest.
 - Keep the bio link as a backup in the caption.
-- Once live, the bot also answers everyday comments that contain a keyword, such as "nice site" or "call me", on every reel. `WEB` is the safest word. `SITE`, `CALL`, `PRICE`, `CLIENT` and `CLOSE` turn up in normal talk.
+- Once live, the bot also answers everyday comments that contain a keyword, such as "nice site" or "call me", on every reel. `WEB` is the safest word. `SITE`, `CALL`, `PRICE` and `CLIENT` turn up in normal talk.
